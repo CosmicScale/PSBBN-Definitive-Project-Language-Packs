@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド・用語解説(feega)　2003.5.7  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="200" z="0"  valign="center">
+	<LINE>お支払いに使用するクレジットカードの情報です。</LINE>
+	<LINE>継続コースを購入する場合は、feegaへクレジットカード</LINE>
+	<LINE>情報を登録する必要があります。株式会社ソニーファイ</LINE>
+	<LINE>ナンスインターナショナルは、登録したクレジットカード</LINE>
+	<LINE>について、登録時および登録後一定期間ごとに、クレジッ</LINE>
+	<LINE>トカードの有効/無効をクレジットカード会社に確認しま</LINE>
+	<LINE>す。</LINE>
+	<LINE>継続コースを利用中に、登録したクレジットカードが無効</LINE>
+	<LINE>と確認された場合は、他の有効なクレジットカードを登録</LINE>
+	<LINE>するまで、継続コースでのコンテンツ/サービスの利用が</LINE>
+	<LINE>停止されます。</LINE>
+	<LINE>なお、クレジットカード情報は、feegaメニューの</LINE>
+	<LINE>「feega登録内容の確認・変更」で、いつでも確認/変更</LINE>
+	<LINE>できます。</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="term_C_12.xml" LnkNum="5"/>
+
+    <TEXT  id="menu_item_03" group="menu_item"  value="クレジットカード情報" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

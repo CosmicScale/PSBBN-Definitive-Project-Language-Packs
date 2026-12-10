@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Selezionare "Canali" nel Menu Principale.</LINE>
+	<LINE>Puoi selezionare il tuo canale preferito e goderti contenuti</LINE>
+	<LINE>come giochi e musica. </LINE>
+	<LINE></LINE>
+	<LINE>Ogni canale è composto dai seguenti elementi.</LINE>
+	<LINE>Gli articoli disponibili variano a seconda del canale.</LINE>
+	<LINE></LINE>
+	<LINE>◆Raccolta</LINE>
+	<LINE> Puoi fruire di vari tipi di contenuti. Nella "Raccolta"</LINE>
+	<LINE> troverai:</LINE>
+	<LINE></LINE>
+	<LINE>・Raccolta</LINE>
+	<LINE> Questa opzione ti consente di usufruire dei contenuti</LINE>
+	<LINE> memorizzati sull'unità "PlayStation BB".</LINE>
+	<LINE></LINE>
+	<LINE>・Disco</LINE>
+	<LINE> Questa opzione ti consente di divertirti con dischi in formato</LINE>
+	<LINE> "PlayStation 2" e "PlayStation", CD audio e DVD video.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Suggerimenti】</LINE>
+	<LINE>Se accendi la "PlayStation 2" con un disco inserito,</LINE>
+	<LINE>il disco si avvierà automaticamente.</LINE>
+	<LINE></LINE>
+	<LINE>・Dispositivo esterno</LINE>
+	<LINE> Questo elemento trasferisce dati tra un dispositivo esterno</LINE>
+	<LINE> come una fotocamera digitale e l'unità "PlayStation BB".</LINE>
+	<LINE> I nomi degli elementi visualizzati variano a seconda del</LINE>
+	<LINE> canale utilizzato.</LINE>
+	<LINE></LINE>
+	<LINE>◆Preferiti</LINE>
+	<LINE> Goditi tutti i tuoi contenuti preferiti insieme.</LINE>
+	<LINE> Aggiungendo i contenuti memorizzati sull'unità "PlayStation BB"</LINE>
+	<LINE> a "Preferiti", viene creato un collegamento a tali contenuti.</LINE>
+	<LINE> Questa operazione non consuma lo spazio libero nella</LINE>
+	<LINE> l'unità "PlayStation BB".</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_5.xml" LnkNum="1"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Godetevi i Canali" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

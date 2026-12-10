@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE version="1.1" xmlns="http://www.scei.co.jp/bn/2002/" screen_w="640" screen_h="480" >
+    <SCRIPT id="main" src="play.amx" type="binary/small"/>
+</RESOURCE>

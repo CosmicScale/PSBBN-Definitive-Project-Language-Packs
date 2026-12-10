@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+	<SCRIPT id="main" src="psbbdisc.amx" type="binary/small"/>
+	<SCRIPT id="focus" src="../parts/focus.amx" type="binary/small"/>
+	<SCRIPT id="confirm_err" src="../parts/confirm_err.amx" type="binary/small"/>
+	<SCRIPT id="confirm_d" src="../parts/confirm_d.amx" type="binary/small"/>
+	<SCRIPT id="confirm_moment" src="../parts/confirm_moment.amx" type="binary/small"/>
+
+	<TEXT id="msggame_error_nodisc"	value='Nenhum disco.' />
+	<TEXT id="msggame_error_notplaydisc"	value='O disco não pode ser iniciado.' />
+	<TEXT id="msggame_warn_wait"	value='Por favor, aguarde o início do jogo.' />
+	<TEXT id="msggame_warn_wait2"	value='' />
+	<TEXT id="msggame_warn_console_power"	value='Não desligue o PlayStation®2.' />
+	<TEXT id="msggame_warn_console_disctray"	value='Não abra a bandeja do disco.' />
+	<TEXT id="msggame_input_fail_noname"	value='Nenhum nome inserido.' />
+	<TEXT id="msggame_execdisc_loadingfail"	value='Falha ao ler o disco.' />
+	<TEXT id="msggame_execdisc_insertdisc"	value='Por favor, insira um disco.' />
+	<TEXT id="msggame_execdisc_wrongdisc"	value='Disco incorreto.' />
+
+	<TEXT id="msgmovie_dvd_none"	value='Nenhum disco.' />
+	<TEXT id="msgmovie_dvd_error"	value='O disco não pode ser lido.' />
+	<TEXT id="msgmovie_dvd_notplay"	value='O disco não pode ser reproduzido' />
+	<TEXT id="msgmovie_dvd_noboot"	value='Falha ao iniciar o DVD Player.' />
+	<TEXT id="msgmovie_warn_wait"	value='Por favor, aguarde até que o vídeo seja reproduzido' />
+	<TEXT id="msgmovie_warn_wait2"	value='' />
+	<TEXT id="msgmovie_warn_console_power"	value='Não desligue o PlayStation®2.' />
+	<TEXT id="msgmovie_warn_console_disctray"	value='Não abra a bandeja do disco. ' />
+
+	<TEXT id="msgtop_localdisk_nodisc">
+Nenhum disco.
+	</TEXT>
+
+	<TEXT id="text_error_not_psbbdisc">
+Disco incorreto.
+Insira um disco do PlayStation®BB.
+	</TEXT>
+
+	<TEXT id="text_error_unknown">
+Ocorreu um erro ao ler o disco.
+(%ERRORNO)
+	</TEXT>
+
+	<LINK id="top" href="../top.xml" />
+
+</RESOURCE>

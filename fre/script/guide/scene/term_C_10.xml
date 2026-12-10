@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  用語解説　2004 5.28  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="false" width="346.0" visible="12" x="270" y="200" z="0" fontsize="13" valign="center">
+    <LINE>Abréviation de "SMTP Authentication".</LINE>
+    <LINE>C'est un mécanisme qui ajoute une fonction d'authentification</LINE>
+    <LINE>de l'utilisateur au protocole SMTP.</LINE>
+    <LINE>Seuls les utilisateurs légitimes qui ont été authentifiés par le</LINE>
+    <LINE>serveur SMTP peuvent envoyer des e-mails, et les fraudes telles</LINE>
+    <LINE>que l'envoi d'e-mails à partir de serveurs SMTP exploités par</LINE>
+    <LINE>d'autres organisations dans le but de dissimuler l'identité, ou la</LINE>
+    <LINE>transmission d'e-mails à des tiers peuvent être évitées.</LINE>
+    <LINE>Avec POP avant SMTP, il est nécessaire d'effectuer une opération</LINE>
+    <LINE>de réception (authentification de l'utilisateur sur le serveur POP)</LINE>
+    <LINE>avant d'envoyer un e-mail, mais avec SMTP AUTH, cela n'est</LINE>
+    <LINE>pas nécessaire.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="term_B_3.xml" LnkNum="9"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Authentification SMTP" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

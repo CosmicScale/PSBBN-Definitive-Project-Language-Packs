@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+	<!-- スクリプト -->
+	
+	<SCRIPT id="main" src="menu/ps2init.amx" type="binary/small"/>
+	<SCRIPT id="focus" src="../parts/focus.amx" type="binary/small"/>
+	<SCRIPT id="scroll_bar" src="../parts/scroll_bar.amx" type="binary/small"/>
+	<SCRIPT id="list" src="menu/list.amx" type="binary/small"/>
+	<SCRIPT id="list2" src="menu/list2.amx" type="binary/small"/>
+	<SCRIPT id="window" src="menu/window.amx" type="binary/small"/>
+	<SCRIPT id="title" src="menu/title.amx" type="binary/small"/>
+	<SCRIPT id="timezone" src="menu/timezone.amx" type="binary/small"/>
+	<SCRIPT id="dialog" src="../parts/dialog.amx" type="binary/small"/>
+	<SCRIPT id="clock_set"	src="../parts/clock_set.amx" type="binary/small"/>
+
+	<!-- テクスチャ -->
+	
+	<IMG id="sysconf_img_1" src="menu/texture/clock.tm2"/>
+
+	<!-- リンク -->
+	
+	<LINK id="bg" href="../common/bg.xml"/>
+	<LINK id="init_setup" href="init_setup.xml"/>
+
+	<!-- 日付/時間メニュー -->
+	
+	<menu id="sysconf_menu_1">
+		<item value="Ajuste do Relógio"/>
+		<item value="Formato de Hora"/>
+		<item value="Formato de Data"/>
+		<item value="Horário de Verão"/>
+		<item value="Fuso Horário"/>
+	</menu>
+
+	<menu id="sysconf_value_1_3">
+		<item value="Padrão (Horário de inverno)"/>
+		<item value="Horário de verão"/>
+	</menu>
+
+	<menu id="sysconf_value_1_4">
+		<item id="97" value="(GMT－11:00) Samoa"/>
+		<item id="68" value="(GMT－11:00) Midway"/>
+		<item id="113" value="(GMT－10:00) Havaí"/>
+		<item id="114" value="(GMT－09:00) Alasca"/>
+		<item id="17" value="(GMT－08:00) Pacífico (Canadá)"/>
+		<item id="115" value="(GMT－08:00) Pacífico (EUA)"/>
+		<item id="65" value="(GMT－08:00) Tijuana"/>
+		<item id="18" value="(GMT－07:00) Montanha (Canadá)"/>
+		<item id="116" value="(GMT－07:00) Montanha (EUA)"/>
+		<item id="66" value="(GMT－07:00) Chihuahua"/>
+		<item id="25" value="(GMT－06:00) Ilha de Páscoa"/>
+		<item id="19" value="(GMT－06:00) Central (Canadá)"/>
+		<item id="117" value="(GMT－06:00) Central (EUA)"/>
+		<item id="67" value="(GMT－06:00) México"/>
+		<item id="20" value="(GMT－05:00) Leste (Canadá)"/>
+		<item id="118" value="(GMT－05:00) Leste (EUA)"/>
+		<item id="79" value="(GMT－05:00) Panamá"/>
+		<item id="120" value="(GMT－04:00) Caracas"/>
+		<item id="40" value="(GMT－04:00) Noroeste da Groenlândia"/>
+		<item id="24" value="(GMT－04:00) Santiago"/>
+		<item id="21" value="(GMT－04:00) Atlântico (Canadá)"/>
+		<item id="83" value="(GMT－04:00) Porto Rico"/>
+		<item id="22" value="(GMT－03:30) Terra Nova (Canadá)"/>
+		<item id="41" value="(GMT－03:00) Sudoeste da Groenlândia"/>
+		<item id="81" value="(GMT－01:00) Açores"/>
+		<item id="42" value="(GMT－01:00) Leste da Groenlândia"/>
+		<item id="23" value="(GMT－01:00) Praga"/>
+		<item id="70" value="(GMT＋00:00) Casablanca"/>
+		<item id="103" value="(GMT＋00:00) Ilhas Canárias"/>
+		<item id="48" value="(GMT＋00:00) Dublin"/>
+		<item id="82" value="(GMT＋00:00) Lisboa"/>
+		<item id="44" value="(GMT＋00:00) Reykjavik"/>
+		<item id="112" value="(GMT＋00:00) Londres"/>
+		<item id="73" value="(GMT＋01:00) Amsterdã"/>
+		<item id="2" value="(GMT＋01:00) Argel"/>
+		<item id="3" value="(GMT＋01:00) Andorra-a-Velha"/>
+		<item id="9" value="(GMT＋01:00) Viena"/>
+		<item id="71" value="(GMT＋01:00) Windhoek"/>
+		<item id="76" value="(GMT＋01:00) Oslo"/>
+		<item id="30" value="(GMT＋01:00) Copenhague"/>
+		<item id="27" value="(GMT＋01:00) Zagreb"/>
+		<item id="15" value="(GMT＋01:00) Sarajevo"/>
+		<item id="98" value="(GMT＋01:00) San Marino"/>
+		<item id="38" value="(GMT＋01:00) Gibraltar"/>
+		<item id="63" value="(GMT＋01:00) Skopje"/>
+		<item id="105" value="(GMT＋01:00) Estocolmo"/>
+		<item id="108" value="(GMT＋01:00) Túnis"/>
+		<item id="1" value="(GMT＋01:00) Tirana"/>
+		<item id="35" value="(GMT＋01:00) Paris"/>
+		<item id="64" value="(GMT＋01:00) Valeta"/>
+		<item id="60" value="(GMT＋01:00) Vaduz"/>
+		<item id="43" value="(GMT＋01:00) Budapeste"/>
+		<item id="100" value="(GMT＋01:00) Bratislava"/>
+		<item id="29" value="(GMT＋01:00) Praga"/>
+		<item id="14" value="(GMT＋01:00) Bruxelas"/>
+		<item id="121" value="(GMT＋01:00) Belgrado"/>
+		<item id="37" value="(GMT＋01:00) Berlim"/>
+		<item id="106" value="(GMT＋01:00) Berna"/>
+		<item id="104" value="(GMT＋01:00) Madri"/>
+		<item id="69" value="(GMT＋01:00) Mônaco"/>
+		<item id="101" value="(GMT＋01:00) Liubliana"/>
+		<item id="62" value="(GMT＋01:00) Luxemburgo"/>
+		<item id="50" value="(GMT＋01:00) Roma"/>
+		<item id="80" value="(GMT＋01:00) Varsóvia"/>
+		<item id="39" value="(GMT＋02:00) Atenas"/>
+		<item id="52" value="(GMT＋02:00) Amã"/>
+		<item id="109" value="(GMT＋02:00) Istambul"/>
+		<item id="49" value="(GMT＋02:00) Jerusalém"/>
+		<item id="31" value="(GMT＋02:00) Cairo"/>
+		<item id="86" value="(GMT＋02:00) Kaliningrado"/>
+		<item id="110" value="(GMT＋02:00) Kiev"/>
+		<item id="16" value="(GMT＋02:00) Sófia"/>
+		<item id="107" value="(GMT＋02:00) Damasco"/>
+		<item id="32" value="(GMT＋02:00) Tallinn"/>
+		<item id="28" value="(GMT＋02:00) Nicósia"/>
+		<item id="61" value="(GMT＋02:00) Vilnius"/>
+		<item id="85" value="(GMT＋02:00) Bucareste"/>
+		<item id="59" value="(GMT＋02:00) Beirute"/>
+		<item id="34" value="(GMT＋02:00) Helsinque"/>
+		<item id="13" value="(GMT＋02:00) Minsk"/>
+		<item id="102" value="(GMT＋02:00) Joanesburgo"/>
+		<item id="58" value="(GMT＋02:00) Riga"/>
+		<item id="56" value="(GMT＋03:00) Kuwait"/>
+		<item id="47" value="(GMT＋03:00) Bagdá"/>
+		<item id="11" value="(GMT＋03:00) Manama"/>
+		<item id="87" value="(GMT＋03:00) Moscou"/>
+		<item id="46" value="(GMT＋03:30) Teerã"/>
+		<item id="111" value="(GMT＋04:00) Abu Dhabi"/>
+		<item id="88" value="(GMT＋04:00) Izhevsk"/>
+		<item id="4" value="(GMT＋04:00) Erevan"/>
+		<item id="53" value="(GMT＋04:00) Cazaquistão Ocidental"/>
+		<item id="36" value="(GMT＋04:00) Tbilisi"/>
+		<item id="10" value="(GMT＋04:00) Baku"/>
+		<item id="77" value="(GMT＋04:00) Mascate"/>
+		<item id="84" value="(GMT＋04:00) Ilha da Reunião"/>
+		<item id="0" value="(GMT＋04:30) Cabul"/>
+		<item id="54" value="(GMT＋05:00) Cazaquistão Central"/>
+		<item id="78" value="(GMT＋05:00) Karachi"/>
+		<item id="119" value="(GMT＋05:00) Tashkent"/>
+		<item id="57" value="(GMT＋05:00) Bishkek"/>
+		<item id="45" value="(GMT＋05:30) Calcutá"/>
+		<item id="72" value="(GMT＋05:45) Catmandu"/>
+		<item id="90" value="(GMT＋06:00) Omsk"/>
+		<item id="55" value="(GMT＋06:00) Cazaquistão Oriental"/>
+		<item id="12" value="(GMT＋06:00) Dacca"/>
+		<item id="91" value="(GMT＋07:00) Norilsk"/>
+		<item id="122" value="(GMT＋07:00) Bangkok"/>
+		<item id="124" value="(GMT＋08:00) Kuala Lumpur"/>
+		<item id="125" value="(GMT＋08:00) Singapura"/>
+		<item id="126" value="(GMT＋08:00) Taipei"/>
+		<item id="5" value="(GMT＋08:00) Perth"/>
+		<item id="92" value="(GMT＋08:00) Bratsk"/>
+		<item id="26" value="(GMT＋08:00) Pequim"/>
+		<item id="123" value="(GMT＋08:00) Hong Kong"/>
+		<item id="127" value="(GMT＋09:00) Seul"/>
+		<item id="51" value="(GMT＋09:00) Tóquio"/>
+		<item id="93" value="(GMT＋09:00) Yakutsk"/>
+		<item id="6" value="(GMT＋09:30) Adelaide"/>
+		<item id="94" value="(GMT＋10:00) Vladivostok"/>
+		<item id="7" value="(GMT＋10:00) Sydney"/>
+		<item id="8" value="(GMT＋10:30) Lord Howe"/>
+		<item id="74" value="(GMT＋11:00) Nova Caledônia"/>
+		<item id="95" value="(GMT＋11:00) Magadan"/>
+		<item id="75" value="(GMT＋12:00) Wellington"/>
+		<item id="33" value="(GMT＋12:00) Suva"/>
+		<item id="96" value="(GMT＋12:00) Petropavlovsk-Kamchatsky"/>
+	</menu>
+
+	<!-- 時刻設定確認ダイアログ -->
+	
+	<TEXT id="msgutil_inittime_outofrange" value='Foi definida uma data não suportada pelo PlayStation®BB Navigator.\n\nPor favor, altere as configurações.' />
+
+	<!-- 設定終了ダイアログ -->
+	
+	<TEXT id="finish_message" value='Estas configurações podem ser alteradas\nmais tarde na tela de Configuração do Sistema.' />
+
+</RESOURCE>

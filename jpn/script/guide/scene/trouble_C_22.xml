@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  困ったときは　2003.4.11  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" scrollbar="true" skipline="1" width="380.0" visible="13" x="270" y="110" z="0"  >
+	<LINE>Q.26</LINE>
+	<LINE>  Q.01に該当する症状に対応する操作を行っても状況が改善されな</LINE>
+	<LINE>  い、あるいはいずれの症状にも該当しない場合</LINE>
+	<LINE></LINE>
+	<LINE>A.26</LINE>
+	<LINE>ユーティリティメニューから、以下の操作を行ってください。</LINE>
+	<LINE></LINE>
+	<LINE>→「"PlayStation BB Unit"の診断と修復」から、診断と修復を</LINE>
+	<LINE>  行う。</LINE>
+	<LINE></LINE>
+	<LINE>修復時に、破損しているフォルダやデータは削除される場合があ</LINE>
+	<LINE>ります。</LINE>
+	<LINE></LINE>
+	<LINE>診断と修復を行っても解決しない場合</LINE>
+	<LINE>→「"PlayStation BB Navigator"のインストール」から、再イン</LINE>
+	<LINE>  ストールを行う。</LINE>
+	<LINE></LINE>
+	<LINE>"PlayStation BB Navigator"の再インストールを実行しても、</LINE>
+	<LINE>"PlayStation BB Unit"に保存されているデータや設定した内容</LINE>
+	<LINE>は削除されたり変更されたりすることはありません。</LINE>
+	<LINE></LINE>
+	<LINE>それでも解決しない場合</LINE>
+	<LINE>→「"PlayStation BB Unit"の初期化」から、初期化を行う。</LINE>
+	<LINE></LINE>
+	<LINE>"PlayStation BB Unit"の初期化を行うと、</LINE>
+	<LINE>"PlayStation BB Unit"に保存されているデータやソフトウェア</LINE>
+	<LINE>はすべて削除されます。</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0"@@【ご注意】</LINE>
+	<LINE>ユーティリティメニューの操作およびご注意について詳しくは、</LINE>
+	<LINE>"PlayStation BB Navigator"の取扱説明書をご覧ください。</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="trouble_B_3.xml" LnkNum="26"/>
+
+    <TEXT  id="menu_item_0" group="menu_item" value="Q.26" />
+    <TEXT  id="menu_item_1" group="menu_item" value="" />
+    <TEXT  id="menu_item_2" group="menu_item" value="" />
+    <TEXT  id="menu_item_3" group="menu_item" value="" />
+    <TEXT  id="menu_item_4" group="menu_item" value="" />
+    <TEXT  id="menu_item_5" group="menu_item" value="" />
+
+</RESOURCE>

@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド・用語解説(feega)　2003.5.7  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="200" z="0" fontsize="12"  valign="center">
+	<LINE>Покупка товаров и услуг при помощи feega.</LINE>
+	<LINE>Sony Finance International Co. Ltd. будет взимать плату</LINE>
+	<LINE>за платные товары и услуги, которые можно приобрести,</LINE>
+	<LINE>используя feega от имени поставщика товара и услуг</LINE>
+	<LINE>При выполнении покупки, пожалуйста, следуйте</LINE>
+	<LINE>инструкциям на экране.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Совет】</LINE>
+	<LINE>После выполнения товара или услуги, вы получите</LINE>
+	<LINE>номер квитанции и номер обращения CIN</LINE>
+	<LINE>на экране и по эл. почте. Данные номера</LINE>
+	<LINE>могут вам пригодится при обращении в поддержку feega,</LINE>
+	<LINE>так что сохраните их, сделав копию или записав.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Выбор товара или услуги◆</LINE>
+	<LINE>Данный экран отображает список товаров или услуг, доступных для покупки.</LINE>
+	<LINE>На экране выбора товара или услуг будут отображаться значки,</LINE>
+	<LINE>указанные ниже.</LINE>
+	<LINE>@@IMG src="../images/feegaicon.png" x="0" y="0" w="430" h="165"@@</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Контракт◆</LINE>
+	<LINE>Срок действия и стоимость товара или услуги указывается</LINE>
+	<LINE>при выборе контракта.</LINE>
+	<LINE>Контракт может быть фиксированным или действовать</LINE>
+	<LINE>бессрочно.</LINE>
+	<LINE></LINE>
+	<LINE>・Бессрочный контракт</LINE>
+	<LINE>  Вы будете оплачивать товар или услугу за фиксированную</LINE>
+	<LINE>  стоимость в месяц, пока не решите ее отменить.</LINE>
+	<LINE>  При оплате данного контратка можно использовать</LINE>
+	<LINE>  кредитную карту, которую требуется добавить заранее в feega.</LINE>
+	<LINE>  Оплата за месяц будет действовать с даты оплаты</LINE>
+	<LINE>  до конца месяца. Вы должны будете оплатить</LINE>
+	<LINE>  полный месяц независимо от даты отмена контракта.</LINE>
+	<LINE>  Если вы приобрете или отмените бессрочный контракт</LINE>
+	<LINE>  несколько раз за один месяц, то вы должны будете</LINE>
+	<LINE>  оплатить за один месяц.</LINE> <!--Бред какой-то, может быть, что за каждый оформленный контракт/подписку каждый раз платишь как за месяц?-->
+	<LINE>・Фиксированный контракт</LINE>
+	<LINE>  Оплата будет произведена только за определенный период.</LINE>
+	<LINE>  При оплате можно использовать кредитную карту или WebMoney(KDDI).</LINE>
+	<LINE>  Товар или услугу нельзя использовать после окончания контракта,</LINE>
+	<LINE>  но вы можете продлить контракт, повторно купив</LINE>
+	<LINE>  товар или услугу на фиксированный срок.</LINE>
+	<LINE>  Фиксированный контракт невозможно отменить после</LINE>
+	<LINE>  покупки.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Срок использования◆</LINE>
+	<LINE>Вы можете просмотреть срок использования товара или услуги</LINE>
+	<LINE>в разделе "Подтверждение сведений об использовании услуги".</LINE>
+	<LINE></LINE>
+	<LINE>В рамках бессрочного контрака первый месяц не требует</LINE>
+	<LINE>оплаты, в связи с этим срок использования можно</LINE>
+	<LINE>просмотреть с месяца, начиная с которого начинается</LINE>
+	<LINE>оплата контракта. Кроме того, количество использованный дней</LINE>
+	<LINE>будет отображаться по состоянию на последний день</LINE>
+	<LINE>текущего месяца.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Доступные услуги◆</LINE>
+	<LINE>Вы можете просмотреть доступные товары и услуги</LINE>
+	<LINE>со сроком действия в разделе "Список доступных услуг".</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="term_C_6.xml" LnkNum="2"/>
+
+    <TEXT  id="menu_item_03" group="menu_item"  value="Покупка товаров и услуг" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

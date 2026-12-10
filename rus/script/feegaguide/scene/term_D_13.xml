@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド・用語解説(feega)　2003.5.7  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="false" width="346.0" visible="14" x="270" y="200" z="0" fontsize="12"  valign="center">
+	<LINE>Один из способов оплаты, доступный в feega.</LINE>
+	<LINE>Предоплаченная карта с электронными деньгами,</LINE>
+	<LINE>предлагаемая WebMoney Co. Ltd., которая используется</LINE>
+	<LINE>при покупке товаров или услуг при помощи WebMoney(KDDI).</LINE>
+	<LINE>Данные карты можно приобрести в любом ближайшем магазине</LINE>
+	<LINE>(Компьютерный, игровой, конбини и др.).</LINE>
+	<LINE>Сотрите серебрянную полосу на карточке WebMoney(KDDI),</LINE>
+	<LINE>используя монетку, чтобы увидеть строку, состоящую</LINE>
+	<LINE>из символов и цифр.</LINE>
+	<LINE>Введя данную строку во время оплаты вы сможете</LINE>
+	<LINE>оплатить стоимостью, равную или ниже номинала карты.</LINE>
+	<LINE></LINE>
+	<LINE>WebMoney Co. Ltd. не имеет никакого отношения</LINE>
+	<LINE>к WebMoney Transfer :)</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="term_C_12.xml" LnkNum="2"/>
+
+    <TEXT  id="menu_item_03" group="menu_item"  value="WebMoney(KDDI)" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

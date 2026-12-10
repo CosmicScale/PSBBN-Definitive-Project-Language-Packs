@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Assistir Vídeo em DVD◆</LINE>
+	<LINE>Insira um vídeo em DVD na bandeja de discos na frente da</LINE>
+	<LINE>unidade principal do "PlayStation 2" e selecione "Disco" na "Coleção".</LINE>
+	<LINE>O DVD Player dedicado ao "PlayStation 2" será iniciado.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Atenção】</LINE>
+	<LINE>・Não remova o Memory Card (8MB) dedicado ao "PlayStation 2"</LINE>
+	<LINE>  no qual o DVD Player está instalado antes do início da</LINE>
+	<LINE>  reprodução do vídeo em DVD.</LINE>
+	<LINE>・Ao sair do Vídeo em DVD, remova o disco e, após o</LINE>
+	<LINE>  Menu Principal do "PlayStation BB Navigator" ser exibido, mude</LINE>
+	<LINE>  para o modo de espera. Para informações sobre como entrar no modo</LINE>
+	<LINE>  de espera, consulte Desligando o "PlayStation 2" em "Operações Básicas"</LINE>
+	<LINE>  neste Guia de Operação.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Visualizar Filmes Salvos no "PlayStation BB Unit"◆</LINE>
+	<LINE>Selecione "Coleção" ou "Favoritos".</LINE>
+	<LINE>Selecione o filme que deseja assistir na lista de filmes</LINE>
+	<LINE>no álbum.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Sobre a Operação de Reprodução◆</LINE>
+	<LINE>Durante a reprodução do filme, use o menu de operação (LIGAR/DESLIGAR</LINE>
+	<LINE>com o botão SELECT) com o Controle Analógico</LINE>
+	<LINE>(DUALSHOCK 2).</LINE>
+	<LINE></LINE>
+	<LINE>・Menu de Operação</LINE>
+	<LINE>@@IMG src="../images/moviemenu.png" x="0" y="0" w="502" h="153"@@</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE>・Controle Analógico (DUALSHOCK 2)</LINE>
+	<LINE>@@IMG src="../images/movieacon.png" x="0" y="0" w="502" h="254"@@</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_36.xml" LnkNum="2"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Assistir Filme" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

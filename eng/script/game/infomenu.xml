@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+	<SCRIPT id="main" src="infomenu.amx" type="binary/small"/>
+
+	<SCRIPT id="general_menu" src="../parts/general_menu.amx" type="binary/small"/>
+	<SCRIPT id="info_item" src="../parts/info_item.amx" type="binary/small"/>
+	<SCRIPT id="info_thumb" src="../parts/info_thumb.amx" type="binary/small"/>
+	<SCRIPT id="scroll_bar" src="../parts/scroll_bar.amx" type="binary/small"/>
+	<SCRIPT id="focus" src="../parts/focus.amx" type="binary/small"/>
+	<SCRIPT id="progress_bar" src="../parts/progress_bar.amx" type="binary/small"/>
+	<SCRIPT id="progress_window" src="../parts/progress_window.amx" type="binary/small"/>
+	<SCRIPT id="confirm_ok" src="../parts/confirm_ok.amx" type="binary/small"/>
+	<SCRIPT id="confirm_yesno" src="../parts/confirm_yesno.amx" type="binary/small"/>
+	<SCRIPT id="window" src="../parts/window.amx" type="binary/small"/>
+
+	<IMG id="default_icon" group="" src="../../data/tex/default_icon/Game.tm2"/>
+	<IMG id="broken_icon" group="" src="../../data/tex/default_icon/Game_broken.tm2"/>
+	<IMG id="disc_icon" group="" src="../../data/tex/disc_icon.tm2"/>
+	<IMG id="violence_icon" src="../../data/tex/guro.tm2" />
+
+	<TEXT id="info"	group="menu_title"  value="Information"  subgroup="info_item" />
+
+	<TEXT id="INFO_TITLE"	group="info_item" value="Title" edit="disable"
+					retgroup="menu_title" retid="info" />
+	<TEXT id="INFO_COPY"	group="info_item" value="Publisher" edit="disable"
+					retgroup="menu_title" retid="info" />
+	<TEXT id="INFO_NAME"	group="info_item" value="Product Number" edit="disable"
+					retgroup="menu_title" retid="info" />
+	<TEXT id="INFO_TYPE"	group="info_item" value="Format" edit="disable"
+					retgroup="menu_title" retid="info" />
+	<TEXT id="INFO_DATE"	group="info_item" value="Installation Date" edit="disable"
+					retgroup="menu_title" retid="info" />
+	<TEXT id="INFO_SIZE"	group="info_item" value="Size" edit="disable"
+					retgroup="menu_title" retid="info" />
+
+	<TEXT id="msggame_btn_enter"	value='Enter' />
+	<TEXT id="msggame_btn_back"	value='Back' />
+	<TEXT id="msggame_btn_option"	value='Options' />
+	<TEXT id="msggame_btn_display"	value='Channel' />
+	<TEXT id="msggame_btn_channel"	value='Display' />
+	<TEXT id="msggame_btn_r1"	value='R1' />
+	<TEXT id="msggame_btn_l1"	value='L1' />
+	<TEXT id="msggame_btn_xy"	value='X/Y' />
+	<TEXT id="msggame_common_yes"	value='Yes' />
+	<TEXT id="msggame_common_no"	value='No' />
+	<TEXT id="msggame_common_cancel"	value='Cancel' />
+	<TEXT id="msggame_common_ok"	value='OK' />
+	<TEXT id="msggame_unknown"	value='Unknown' />
+	<TEXT id="msggame_ch_game"	value='Game Collection' />
+	<TEXT id="GAME-FAVORITE"	value='Favorites' />
+	<TEXT id="GAME-COLLECTION"	value='PlayStation®Now!' />
+	<TEXT id="msggame_chtop_library"	value='Collection' />
+	<TEXT id="msggame_chtop_psdisc"	value='Disc' />
+	<TEXT id="msggame_chtop_ps1disc"	value='PlayStation® Disc' />
+	<TEXT id="msggame_chtop_ps2disc"	value='PlayStation®2 Disc' />
+	<TEXT id="msggame_optmenu_option"	value='Options' />
+	<TEXT id="msggame_optmenu_manual"	value='Manual' />
+	<TEXT id="msggame_optmenu_info"	value='Information' />
+	<TEXT id="msggame_optmenu_delete"	value='Delete' />
+	<TEXT id="msggame_info_info"	value='Information' />
+	<TEXT id="msggame_info_type"	value='Format' />
+	<TEXT id="msggame_info_size"	value='Size' />
+	<TEXT id="msggame_info_title"	value='Title' />
+	<TEXT id="msggame_info_publisher"	value='Publisher' />
+	<TEXT id="msggame_info_installdate"	value='Installation Date' />
+	<TEXT id="msggame_info_number"	value='Product Number' />
+	<TEXT id="msggame_info_corrupted"	value='Corrupted Data' />
+	<TEXT id="msggame_info_size_mega1"	value='%d MB' />
+	<TEXT id="msggame_info_size_mega2"	value='%d,%03d MB' />
+	<TEXT id="msggame_type_ps1"	value='PlayStation® Software' />
+	<TEXT id="msggame_type_ps2"	value='PlayStation®2 Software' />
+	<TEXT id="msggame_del_ask"	value='Delete this game from the PlayStation®BB Unit?' />
+	<TEXT id="msggame_del_ask2"	value='' />
+	<TEXT id="msggame_del_ask3"	value='Are you sure?' />
+	<TEXT id="msggame_del_ask_corrupted"	value='Do you want to delete this corrupted data?' />
+	<TEXT id="msggame_del"	value='Deleting...' />
+	<TEXT id="msggame_del_complete"	value='Delete completed.' />
+	<TEXT id="msggame_del_fail"	value='Delete failed.' />
+	<TEXT id="msggame_reading_data"	value='Loading data...' />
+	<TEXT id="msggame_error_nodata"	value='No data.' />
+	<TEXT id="msggame_reading_disc"	value='Reading disc...' />
+	<TEXT id="msggame_error_nodisc"	value='No disc is inserted.' />
+	<TEXT id="msggame_error_notplaydisc"	value='This disc cannot be played.' />
+	<TEXT id="msggame_warn_wait"	value='Please wait for the game to start.' />
+	<TEXT id="msggame_warn_console_power"	value='Do not turn off the PlayStation®2.' />
+	<TEXT id="msggame_warn_console_disctray"	value='Do not open the disc tray.' />
+	<TEXT id="msggame_input_fail_noname"	value='No title has been entered.' />
+	<TEXT id="msggame_execdisc_loadingfail"	value='The disc could not be read.' />
+	<TEXT id="msggame_execdisc_insertdisc"	value='Please insert a disc.' />
+	<TEXT id="msggame_execdisc_wrongdisc"	value='The wrong disc is inserted.' />
+	<TEXT id="msggame_execdisc_nostart"	value='The game could not be started.' />
+	<TEXT id="msggame_execdisc_dataerr1"	value='This data is corrupted.' />
+	<TEXT id="msggame_execdisc_dataerr2"	value='Please delete it.' />
+	<TEXT id="msggame_execdisc_nodisc"	value='No disc is inserted.' />
+	<TEXT id="msggame_exechdd_fail_count"	value='Usage count expired.' />
+	<TEXT id="msggame_exechdd_fail_date"	value='Date expired.' />
+	<TEXT id="msggame_exechdd_fail_broken"	value='The content management information is corrupted.' />
+	<TEXT id="msggame_exechdd_fail_illigal"	value='Invalid data.' />
+	<TEXT id="msggame_exechdd_vmcwarning"	value='Save data for this game will be stored on the Virtual Memory Card.' />
+	<TEXT id="msggame_exechdd_disc"	value='This game requires a disc to start.' />
+	<TEXT id="msggame_exechdd_dnas"	value='DNAS authentication failed.' />
+	<TEXT id="msggame_nosize"	value='Error Retrieving Size' />
+	<TEXT id="msggame_manual_waittime"	value='Please wait...' />
+	<TEXT id="msggame_notice_play"	value='#Play' />
+	<TEXT id="msggame_notice_notplay"	value='#Don&apos;t Play' />
+	<TEXT id="msggame_del_cannot"	value='#This game cannot be deleted.' />
+	<TEXT id="msggame_execdisc_abnormal"	value='#This game is corrupted. It cannot be started.' />
+	<TEXT id="msggame_exechdd"	value='#Do you want to proceed?' />
+	<TEXT id="msggame_exechdd_starting"	value='#Running...' />
+	<TEXT id="msggame_exechdd_fail_start"	value='#Failed to execute.' />
+	<TEXT id="msggame_exechdd_fail_exec"	value='#Cannot execute.' />
+	<TEXT id="msggame_exechdd_vmcwarning_save"	value='#Save data for this game will be stored on the Virtual Memory Card.' />
+	<TEXT id="msggame_exechdd_region_fail"	value='#The region code is not correct.' />
+	<TEXT id="msggame_execdisc_loading"	value='#Loading...' />
+	<TEXT id="msggame_error_unknown"	value='#Unknown Error' />
+	<TEXT id="msggame_error_unknown_disc"	value='#Unrecognized Disc' />
+
+</RESOURCE>

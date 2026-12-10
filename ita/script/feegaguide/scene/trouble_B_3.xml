@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  困ったときは(feega)　2003.4.22  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../qa.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" scrollbar="true" width="380.0" visible="13" x="270" y="100" z="0" fontsize="12" value="5;3;4;3;13;" >
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Domanda. 01</LINE>
+	<LINE>Non ho ricevuto l'e-mail che mi informava che la mia</LINE>
+	<LINE>registrazione a feega era stata completata o che la mia</LINE>
+	<LINE>iscrizione era stata annullata</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Domanda. 02</LINE>
+	<LINE>Ho dimenticato il mio feega-ID e la password per feega</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Domanda. 03</LINE>
+	<LINE>Richieste su feega, procedure di acquisto dei servizi</LINE>
+	<LINE>(se Domanda. 01 e Domanda. 02 non si applicano)</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Domanda. 04</LINE>
+	<LINE>Informazioni sui dettagli del contenuto/servizio</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Domanda. 05</LINE>
+	<LINE>Informazioni sulla homepage di "feega"</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="term_B_3.xml" LnkNum="4"/>
+    <LINK id="ln_1"   href="trouble_C_3.xml" />
+    <LINK id="ln_2"   href="trouble_C_4.xml" />
+    <LINK id="ln_3"   href="trouble_C_5.xml" />
+    <LINK id="ln_4"   href="trouble_C_6.xml" />
+    <LINK id="ln_5"   href="trouble_C_7.xml" />
+
+    <TEXT  id="menu_item_0" group="menu_item" value="Risoluzione dei problemi" />
+    <TEXT  id="menu_item_1" group="menu_item" value="" />
+    <TEXT  id="menu_item_2" group="menu_item" value="" />
+    <TEXT  id="menu_item_3" group="menu_item" value="" />
+    <TEXT  id="menu_item_4" group="menu_item" value="" />
+    <TEXT  id="menu_item_5" group="menu_item" value="" />
+
+</RESOURCE>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>・Come gestire e installare il disco "PlayStation BB Navigator"</LINE>
+	<LINE>→Consultare il manuale di istruzioni "PlayStation BB Navigator".</LINE>
+	<LINE>・Contratto di licenza per "PlayStation BB Navigator"</LINE>
+	<LINE>→Fare riferimento a "Informazioni sulla licenza di PlayStation BB Navigator"</LINE>
+	<LINE> Contratto" nella Guida "PlayStation BB" "Leggimi prima".</LINE>
+	<LINE>・"Dispositivi esterni compatibili con "PlayStation BB</LINE>
+	<LINE> Navigator"</LINE>
+	<LINE>→Puoi controllare le ultime informazioni sulla pagina di supporto</LINE>
+	<LINE> del nostro sito web (http://www.playstation.jp/info/). </LINE>
+	<LINE>・Gestione di "PlayStation 2"</LINE>
+	<LINE>→Fare riferimento al manuale di istruzioni della "PlayStation 2".</LINE>
+	<LINE>・Gestione dell'unità "PlayStation BB"</LINE>
+	<LINE>→Consultare il manuale di istruzioni l'unità "PlayStation BB" o</LINE>
+	<LINE> Unità disco rigido dedicata "PlayStation 2" e</LINE>
+	<LINE> Manuali di istruzioni dell'adattatore di rete dedicato "PlayStation 2".</LINE>
+	<LINE> dedicato "PlayStation 2".</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_3.xml" LnkNum="2"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Altri riferimenti" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

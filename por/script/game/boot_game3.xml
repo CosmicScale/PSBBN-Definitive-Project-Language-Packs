@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+	<SCRIPT id="main" src="file:/opt0/bn/script/game/boot_game3.amx" type="binary/small"/>
+	<SCRIPT id="focus" src="file:/opt0/bn/script/parts/focus.amx" type="binary/small"/>
+	<SCRIPT id="confirm_d" src="file:/opt0/bn/script/parts/confirm_d.amx" type="binary/small"/>
+	<SCRIPT id="confirm_moment" src="file:/opt0/bn/script/parts/confirm_moment.amx" type="binary/small"/>
+	<SCRIPT id="scroll_bar" src="file:/opt0/bn/script/parts/scroll_bar.amx" type="binary/small"/>
+	<SCRIPT id="confirm_yesno2" src="file:/opt0/bn/script/game/confirm_yesno2.amx" type="binary/small"/>
+	<SCRIPT id="notice" src="file:/opt0/bn/script/game/notice.amx" type="binary/small"/>
+
+	<TEXT id="msggame_warn_wait"	value='Por favor, aguarde enquanto o jogo inicia.' />
+	<TEXT id="msggame_warn_wait2"	value='' />
+	<TEXT id="msggame_warn_console_power"	value='Não desligue o PlayStation®2.' />
+	<TEXT id="msggame_warn_console_disctray"	value='Não abra a bandeja de disco.' />
+	<TEXT id="msggame_execdisc_loadingfail"	value='Falha ao carregar o disco.' />
+	<TEXT id="msggame_execdisc_insertdisc"	value='Por favor, insira um disco.' />
+	<TEXT id="msggame_execdisc_wrongdisc"	value='Disco incorreto.' />
+	<TEXT id="msggame_execdisc_nostart"	value='Este jogo não iniciará.' />
+	<TEXT id="msggame_execdisc_dataerr1"	value='Estes dados estão corrompidos.' />
+	<TEXT id="msggame_execdisc_dataerr2"	value='Por favor, exclua-os.' />
+	<TEXT id="msggame_execdisc_nodisc"	value='Não há disco.' />
+	<TEXT id="msggame_exechdd_fail_illigal"	value='Dados inválidos.' />
+	<TEXT id="msggame_exechdd_disc"	value='Este jogo requer um disco para iniciar.' />
+	<TEXT id="msggame_detecting_disc1"	value='Carregando o disco...' />
+	<TEXT id="msggame_detecting_disc2"	value='Após um tempo, por favor, selecione o jogo novamente.' />
+	<TEXT id="msggame_detecting_disc3"	value='' />
+	<TEXT id="msggame_navimenu_game_notfound"	value='Jogo não encontrado.' />
+
+	<TEXT id="msggame_notice_play"		value='Jogar' />
+	<TEXT id="msggame_notice_notplay"	value='Não jogar' />
+
+</RESOURCE>

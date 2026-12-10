@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+	<SCRIPT id="main" src="hddclear.amx" type="binary/small"/>
+	<SCRIPT id="focus" src="../parts/focus.amx" type="binary/small"/>
+	<SCRIPT id="window" src="../parts/window.amx" type="binary/small"/>
+	<SCRIPT id="label_item" src="../parts/label_item.amx" type="binary/small"/>
+	<SCRIPT id="confirm_ok" src="../parts/confirm_ok.amx" type="binary/small"/>
+	<SCRIPT id="confirm_d" src="../parts/confirm_d.amx" type="binary/small"/>
+	<SCRIPT id="confirm_yesno" src="../parts/confirm_yesno.amx" type="binary/small"/>
+	<SCRIPT id="confirm_moment" src="../parts/confirm_moment.amx" type="binary/small"/>
+
+	<LINK id="bg" href="../common/bg.xml" />
+	<LINK id="top" href="../top.xml"/>
+	<LINK id="utility_top" href="../top.xml"/>
+
+	<TEXT id="msgutil_btn_enter"	value='決定' />
+	<TEXT id="msgutil_btn_back"	value='戻る' />
+	<TEXT id="msgutil_common_yes"	value='はい' />
+	<TEXT id="msgutil_common_no"	value='いいえ' />
+	<TEXT id="msgutil_common_start"	value='開始' />
+	<TEXT id="msgutil_common_cancel_ask"	value='中断します。よろしいですか？' />
+
+	<TEXT id="msgutil_maintanance_hdd_erase_start_1"	value='PlayStation®BB Unitに保存されているデータの抹消を開始します。' />
+	<TEXT id="msgutil_maintanance_hdd_erase_start_2"	value='この作業を行う前にPlayStation®BBガイドをお読みください。' />
+	<TEXT id="msgutil_maintanance_hdd_erase_notice_1"	value='PlayStation®BB Unit内のすべてのソフトウェアとデータが抹消されます。抹消したデータは復旧することができません。' />
+	<TEXT id="msgutil_maintanance_hdd_erase_notice_2"	value='よろしいですか？' />
+	<TEXT id="msgutil_maintanance_hdd_erase_ask"	value='この作業には70分程度かかります。抹消作業を開始しますか？ ' />
+	<TEXT id="msgutil_maintanance_hdd_erase_wait1"	value='PlayStation®BB Unitのデータの抹消作業が開始されるまでしばらくお待ちください。' />
+	<TEXT id="msgutil_maintanance_hdd_erase_wait2"	value='PlayStation®2の電源を切らないでください。' />
+	<TEXT id="msgutil_maintanance_hdd_erase_1"	value='PlayStation®BB Unitのデータを抹消中です。 ' />
+	<TEXT id="msgutil_maintanance_hdd_erase_2"	value='PlayStation®2の電源を切ったり、PlayStation®BB Unitを抜かないでください。' />
+	<TEXT id="msgutil_maintanance_hdd_erase_complete_1"	value='PlayStation®BB Unitのデータの抹消が完了しました。' />
+	<TEXT id="msgutil_maintanance_hdd_erase_complete_2"	value='&btn_enter;ボタンを押すと終了します。' />
+	<TEXT id="msgutil_maintanance_hdd_erase_fail_1"	value='PlayStation®BB Unitのデータの抹消に失敗しました。 ' />
+	<TEXT id="msgutil_maintanance_hdd_erase_fail_2"	value='株式会社ソニー・コンピュータエンタテインメントのインフォメーションセンターへお問合せください。' />
+
+</RESOURCE>

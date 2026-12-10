@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド・用語解説(feega)　2003.5.7  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="200" z="0" fontsize="12"  valign="center">
+	<LINE>Acheter du contenu/des services compatibles avec feega.</LINE>
+	<LINE>Sony Finance International Co. Ltd. percevra les frais pour</LINE>
+	<LINE>le contenu/service payant qui peut être acheté en utilisant</LINE>
+	<LINE>feega au nom du fournisseur de contenu/service.</LINE>
+	<LINE>Lorsque vous achetez du contenu/service, suivez les</LINE>
+	<LINE>instructions à l'écran.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Conseils】</LINE>
+	<LINE>Lorsque vous achetez du contenu/service, vous serez</LINE>
+	<LINE>informé du numéro de reçu et du numéro de demande commun</LINE>
+	<LINE>à l'écran et par e-mail. Il est nécessaire pour les</LINE>
+	<LINE>demandes au centre client feega, veuillez donc le noter</LINE>
+	<LINE>et le conserver dans un endroit sûr.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Sélectionnez le contenu/service à acheter◆</LINE>
+	<LINE>Liste le contenu/service disponible à l'achat.</LINE>
+	<LINE>L'une des icônes suivantes s'affichera sur l'écran de</LINE>
+	<LINE>sélection du contenu/service.</LINE>
+	<LINE>@@IMG src="../images/feegaicon.png" x="0" y="0" w="430" h="165"@@</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Choisissez un forfait◆</LINE>
+	<LINE>L'expiration du contenu/service et les frais sont déterminés</LINE>
+	<LINE>par la sélection du forfait.</LINE>
+	<LINE>Les types de forfaits comprennent les forfaits continus et les</LINE>
+	<LINE>forfaits à durée déterminée.</LINE>
+	<LINE></LINE>
+	<LINE>・Forfait continu</LINE>
+	<LINE>  Un montant fixe sera prélevé chaque mois jusqu'à ce que</LINE>
+	<LINE>  vous annuliez, quelle que soit la façon dont vous utilisez le</LINE>
+	<LINE>  contenu/service.</LINE>
+	<LINE>  La seule méthode de paiement est la carte de crédit, et vous</LINE>
+	<LINE>  devez enregistrer les informations de votre carte de crédit</LINE>
+	<LINE>  avec feega.</LINE>
+	<LINE>  Le mois d'achat est gratuit à partir de la date d'achat</LINE>
+	<LINE>  jusqu'à la fin du mois. Vous serez facturé pour le mois entier</LINE>
+	<LINE>  quelle que soit la date d'annulation. Si vous achetez ou annulez</LINE>
+	<LINE>  le même forfait continu plusieurs fois dans le même mois,</LINE>
+	<LINE>  vous serez facturé pour le mois entier.</LINE>
+	<LINE>・Forfait à durée déterminée</LINE>
+	<LINE>  Les frais seront déduits en fonction de la période définie.</LINE>
+	<LINE>  Les cartes de crédit et WebMoney sont acceptées.</LINE>
+	<LINE>  Le contenu/service ne peut pas être utilisé après la date</LINE>
+	<LINE>  d'expiration, mais vous pouvez prolonger la période en</LINE>
+	<LINE>  achetant le même contenu/service pendant la période</LINE>
+	<LINE>  spécifiée.</LINE>
+	<LINE>  Une fois achetés, les forfaits à durée déterminée ne peuvent</LINE>
+	<LINE>  pas être annulés.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Afficher l'historique d'utilisation du service◆</LINE>
+	<LINE>Vous pouvez consulter l'historique d'utilisation du contenu/</LINE>
+	<LINE>service acheté dans "Confirmer les détails d'utilisation du service".</LINE>
+	<LINE></LINE>
+	<LINE>Dans le cas du forfait continu, le mois de début d'utilisation</LINE>
+	<LINE>est gratuit, l'historique d'utilisation peut donc être vérifié à</LINE>
+	<LINE>partir du mois suivant le mois où la facturation a commencé.</LINE>
+	<LINE>De plus, le montant utilisé pour le mois en cours sera affiché</LINE>
+	<LINE>à partir du dernier jour du mois en cours.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Voir les services disponibles◆</LINE>
+	<LINE>Vous pouvez consulter les contenus/services disponibles</LINE>
+	<LINE>jusqu'à la date d'expiration dans la "Liste des services disponibles".</LINE>
+	</TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="term_C_6.xml" LnkNum="2"/>
+
+	<TEXT  id="menu_item_03" group="menu_item"  value="Acheter du contenu/des services" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

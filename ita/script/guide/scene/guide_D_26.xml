@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="false" width="346.0" visible="14" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>È possibile controllare e modificare le informazioni sull'album</LINE>
+	<LINE>e sulla traccia da "Informazioni" nel menu Opzioni.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Suggerimenti】</LINE>
+	<LINE>・Una volta effettuato il check-out di una traccia, potrai</LINE>
+	<LINE> anche visualizzare la dimensione dei dati al momento del</LINE>
+	<LINE> check-out. Questa dimensione viene visualizzata dopo "/"</LINE>
+	<LINE> nella colonna "Dimensione".</LINE>
+	<LINE>・Quando si controllano le informazioni di una traccia estratta</LINE>
+	<LINE> (Checked-Out) su Net MD, il formato del file viene visualizzato</LINE>
+	<LINE> come segue, in base al bit rate impostato durante la registrazione</LINE>
+	<LINE> sull'unità "PlayStation BB".</LINE>
+	<LINE> ・ATRAC3 (LP2 Stereo): Quando impostato a 132kbps or 105kbps.</LINE>
+	<LINE> ・ATRAC3 (LP4 stereo): Quando impostato a 66kbps.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_22.xml" LnkNum="6"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Verifica/Modifica le informazioni" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

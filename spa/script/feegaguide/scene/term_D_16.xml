@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド・用語解説(feega)　2003.5.7  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="false" width="346.0" visible="14" x="270" y="200" z="0" fontsize="12"  valign="center">
+	<LINE>Información de la tarjeta de crédito utilizada para el pago. Si</LINE>
+	<LINE>compras un Curso Continuo, necesitas registrar la información</LINE>
+	<LINE>de tu tarjeta de crédito con feega. Sony Finance</LINE>
+	<LINE>International Co. Ltd. confirmará con la compañía</LINE>
+	<LINE>de la tarjeta de crédito si la tarjeta de crédito</LINE>
+	<LINE>registrada es válida o no en el momento del registro</LINE>
+	<LINE>y a intervalos regulares después del registro.</LINE>
+	<LINE>Si se descubre que la tarjeta de crédito registrada no es válida</LINE>
+	<LINE>mientras estás utilizando el Curso Continuo, tu uso</LINE>
+	<LINE>del Contenido/Servicios para el Curso Continuo será</LINE>
+	<LINE>suspendido hasta que registres otra tarjeta de crédito válida.</LINE>
+	<LINE>Además, puedes consultar/cambiar la información de tu tarjeta</LINE>
+	<LINE>de crédito en cualquier momento seleccionando "Consultar/Cambiar</LINE>
+	<LINE>detalles de registro de feega" en el menú de feega.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="term_C_12.xml" LnkNum="5"/>
+
+    <TEXT  id="menu_item_03" group="menu_item"  value="Información de Tarjeta de Crédito" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

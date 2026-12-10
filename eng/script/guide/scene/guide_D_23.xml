@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Select "Disc" in the "Collection".</LINE>
+	<LINE>On the screen that lists the tracks on the Audio CD, select</LINE>
+	<LINE>「●」(Record) from the operation menu at the bottom right</LINE>
+	<LINE>of the screen.</LINE>
+	<LINE>A new album is created in "Collection", and all tracks on the</LINE>
+	<LINE>Audio CD are saved in it.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Please Note】</LINE>
+	<LINE>・When you record an Audio CD for the first time after</LINE>
+	<LINE>  installing "PlayStation BB Navigator", a partition used for</LINE>
+	<LINE>  the music channel is created on the "PlayStation BB Unit"</LINE>
+	<LINE>  before recording starts.</LINE>
+	<LINE>  If the creation fails due to lack of free space, delete the</LINE>
+	<LINE>  games installed on the "PlayStation BB Unit" from the Game</LINE>
+	<LINE>  Channel to increase the free space.</LINE>
+	<LINE>  For more information on partitions within a "PlayStation BB</LINE>
+	<LINE>  Unit", please see "Partition" in the "PlayStation BB" Guide</LINE>
+	<LINE>  Glossary.</LINE>
+	<LINE>・If you press the &btn_back; button during recording, the recording</LINE>
+	<LINE>  will be canceled.</LINE>
+	<LINE>  A new album will not be created on the "PlayStation BB Unit".</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Setting Sound Quality of Music to Be Checked-Out◆</LINE>
+	<LINE>When recording an Audio CD to the "PlayStation BB Unit", you</LINE>
+	<LINE>can set the audio quality (bitrate) of the music data. This</LINE>
+	<LINE>sets the sound quality of the music data transferred</LINE>
+	<LINE>(checked-out) to the audio player.</LINE>
+	<LINE>The bitrate is preset to 132kbps. On the "Collection" top</LINE>
+	<LINE>screen, select "Audio Player" on the left side of the screen</LINE>
+	<LINE>and press the △ button. Select "Settings" in the Options</LINE>
+	<LINE>menu.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Please Note】</LINE>
+	<LINE>The bit rate of music data recorded on the "PlayStation BB</LINE>
+	<LINE>Unit" cannot be changed after recording.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Tips】</LINE>
+	<LINE>・Music data recorded at a higher bit rate and checked-out</LINE>
+	<LINE>  will have better sound quality than music data recorded at a</LINE>
+	<LINE>  lower sound quality and checked-out, and the data size will</LINE>
+	<LINE>  be larger.</LINE>
+	<LINE>・When playing on the "PlayStation BB Unit", the sound</LINE>
+	<LINE>  quality of the music data is constant regardless of the bit</LINE>
+	<LINE>  rate setting.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_22.xml" LnkNum="2"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value='Record Audio CDs to "Playstation BB Unit"' />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

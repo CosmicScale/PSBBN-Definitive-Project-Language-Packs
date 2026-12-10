@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Beachten Sie folgende Hinweise bevor Sie ihre Konsole</LINE>
+	<LINE>in den Standby-Modus versetzen. Schalten Sie danach die</LINE>
+	<LINE>Stromversorgung mit dem MAIN POWER-Schalter auf der</LINE>
+	<LINE>Rückseite Ihrer PlayStation 2 Konsole aus.</LINE>
+	<LINE></LINE>
+	<LINE>・Beim nutzen eines PlayStation BB Adapters (EXPANSION BAY):</LINE>
+	<LINE>  Stellen Sie sicher, dass die HDD-Zugriffsleuchte in der</LINE>
+	<LINE>  vorderen Lüftungsöffnung der PlayStation 2 nicht blinkt.</LINE>
+	<LINE>  Drücken Sie dann die Ein/Standby/RESET-Taste an der</LINE>
+	<LINE>  Vorderseite der PlayStation 2. Die Ein/Standby-Leuchte an der</LINE>
+	<LINE>  Vorderseite der PlayStation 2 leuchtet rot und die Konsole</LINE>
+	<LINE>  wechselt in den Standby-Modus. Sollte die Konsole nicht in den</LINE>
+	<LINE>  Standby-Modus wechseln, können Sie diesen durch halten der</LINE>
+	<LINE>	Ein/Standby/RESET-Taste an der Vorderseite der PlayStation 2</LINE>
+	<LINE>	erzwingen.</LINE>
+	<LINE></LINE>
+	<LINE>・Beim nutzen eines PlayStation BB Adapters (EXTERNAL):</LINE>
+	<LINE>  Stellen Sie sicher, dass die Festplattenzugriffsleuchte an</LINE>
+	<LINE>  dem PlayStation BB Adapter nicht blinkt. Drücken Sie dann die</LINE>
+	<LINE>  Ein/Standby/RESET-Taste an der Vorderseite der PlayStation 2</LINE>
+	<LINE>  Konsole. Die Ein/Standby-Leuchte an der Vorderseite der</LINE>
+	<LINE>  PlayStation 2 Konsole leuchtet rot und die Konsole wechselt in</LINE>
+	<LINE>	den Standby-Modus.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Hinweis】</LINE>
+	<LINE>Schalten Sie die Konsole nicht mit dem Hauptschalter auf der</LINE>
+	<LINE>Rückseite der PlayStation 2-Konsole aus, ohne Sie vorher</LINE>
+	<LINE>in den Standby-Modus zu versetzen. Dies kann zu Schäden an Ihrem</LINE>
+	<LINE>PlayStation BB Adapter oder zur Beschädigung oder zum Verlust</LINE>
+	<LINE>der auf der Konsole gespeicherten Daten und Software führen.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_8.xml" LnkNum="7"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value='PlayStation 2 Konsole ausschalten' />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

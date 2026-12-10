@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2003.4.11  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="15" margin="5" valign="center">
+	<LINE>画面に表示されるキーボード(画面キーボード)を使って、文字を入力</LINE>
+	<LINE>することができます。画面キーボードの操作には、アナログコント</LINE>
+	<LINE>ローラ(DUALSHOCK 2)を使います。</LINE>
+	<LINE>基本的な画面キーボードの表示と操作は、以下のとおりです。</LINE>
+	<LINE></LINE>
+	<LINE>@@IMG src="../images/SW_KBD_A.png" x="0" y="0" w="464" h="336"@@</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE>・アナログコントローラ(DUALSHOCK 2)の操作一覧</LINE>
+	<LINE>@@IMG src="../images/SW_KBD_B_&btn_enter_name;.png" x="0" y="0" w="502" h="608"@@</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE>◆文字を入力する(ひらがな入力の場合)</LINE>
+	<LINE>文字を入力する項目を選び&btn_enter;ボタンを押すと、画面キーボードが表示</LINE>
+	<LINE>されます。</LINE>
+	<LINE>文字を入力するには、方向キーで文字(キー)を選び、&btn_enter;ボタンを押し</LINE>
+	<LINE>ます。STARTボタンを押して確定します。変換するには、文字を入力</LINE>
+	<LINE>して△ボタンを押します。正しい漢字を選び、&btn_enter;ボタンを押します。</LINE>
+	<LINE>文字の入力が終わったら、STARTボタンを押します。画面キーボード</LINE>
+	<LINE>が終了します。</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【ヒント】</LINE>
+	<LINE>・間違って入力したときは、□ボタン(カーソル直前の文字を削除)ま</LINE>
+	<LINE>  たはR1ボタン+□ボタン(カーソル直後の文字を削除)で文字を削除</LINE>
+	<LINE>  し、正しい文字を入力しなおしてください。</LINE>
+	<LINE>・カタカナ、英字、数字、記号を入力するには、SELECTボタンを押し</LINE>
+	<LINE>  てキートップを切り替えます。</LINE>
+	<LINE>・変換候補の一覧に表示されない漢字は、「☆」のキートップの一覧</LINE>
+	<LINE>  から選ぶことができます。</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【ご注意】</LINE>
+	<LINE>・USBキーボードで文字を入力すると、画面キーボードは表示されな</LINE>
+	<LINE>  くなります。再び画面キーボードを表示したい場合は、文字を入力</LINE>
+	<LINE>  する画面で&btn_enter;ボタンを押してください。</LINE>
+	<LINE>・ネットワーク設定のルータ設定のみ、画面キーボードの操作方法が</LINE>
+	<LINE>  異なります。ルータ設定をするときの画面キーボードの操作につい</LINE>
+	<LINE>  て詳しくは、本操作ガイド「各種設定」の「ネットワーク設定」を</LINE>
+	<LINE>  ご覧ください。</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_8.xml" LnkNum="2"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="画面キーボード" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

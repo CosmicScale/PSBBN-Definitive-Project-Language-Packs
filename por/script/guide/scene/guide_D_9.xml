@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Você pode inserir caracteres usando o teclado exibido na</LINE>
+	<LINE>tela (teclado na tela). Use um Controle Analógico</LINE>
+	<LINE>(DUALSHOCK 2) para operar o teclado na tela. </LINE>
+	<LINE>A exibição básica e a operação do teclado na tela</LINE>
+	<LINE>são as seguintes:</LINE>
+	<LINE></LINE>
+	<LINE>@@IMG src="../images/SW_KBD_A.png" x="0" y="0" w="498" h="419"@@</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE>・Lista de operações do Controle Analógico (DUALSHOCK 2):</LINE>
+	<LINE>@@IMG src="../images/SW_KBD_B_&btn_enter_name;.png" x="0" y="0" w="502" h="608"@@</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE>◆Inserir caracteres (para entrada de hiragana)</LINE>
+	<LINE>Selecione o item para entrada de caracteres e pressione o botão &btn_enter;</LINE>
+	<LINE>para exibir o teclado na tela.</LINE>
+	<LINE>Para inserir caracteres, selecione um caractere (tecla) com as setas</LINE>
+	<LINE>e pressione o botão &btn_enter;. Pressione o botão START para</LINE>
+	<LINE>confirmar. Para converter, insira os caracteres e pressione o botão △ </LINE>
+	<LINE>Selecione o kanji correto e pressione o botão &btn_enter;. Após</LINE>
+	<LINE>inserir os caracteres, pressione o botão START. O teclado</LINE>
+	<LINE>na tela é fechado.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Dicas】</LINE>
+	<LINE>・Se você cometer um erro, use o botão □ (exclui o</LINE>
+	<LINE>  caractere imediatamente antes do cursor) ou o botão R1 + botão □</LINE>
+	<LINE>  (exclui o caractere imediatamente após o cursor)</LINE>
+	<LINE>  para excluir o caractere e, em seguida, insira o caractere</LINE>
+	<LINE>  correto.</LINE>
+	<LINE>・Para inserir katakana, alfabeto, números e símbolos, pressione</LINE>
+	<LINE>  o botão SELECT para alternar o topo da tecla. </LINE>
+	<LINE>・Kanji não exibidos na lista de candidatos de conversão podem</LINE>
+	<LINE>  ser selecionados na lista de teclas「☆」.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Atenção】</LINE>
+	<LINE>・Se o tipo de caractere for exibido em vermelho, não poderá ser</LINE>
+	<LINE>  convertido.</LINE>
+	<LINE>・Ao digitar caracteres com o teclado USB, o teclado</LINE>
+	<LINE>  na tela desaparece. Se você quiser exibir o teclado</LINE>
+	<LINE>  na tela novamente, pressione o botão &btn_enter; na tela de entrada</LINE>
+	<LINE>  de caracteres.</LINE>
+	<LINE>・O método de operação do teclado na tela é</LINE>
+	<LINE>  diferente apenas para as configurações do roteador nas Configurações de Rede.</LINE>
+	<LINE>  Para detalhes sobre as operações do teclado na tela ao fazer</LINE>
+	<LINE>  configurações do roteador, veja "Configurações de Rede" em "Configuração</LINE>
+	<LINE>  do Sistema" neste Guia de Operação. </LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_8.xml" LnkNum="2"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Teclado na Tela" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  必ずお読みください　2003.4.14  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="15" margin="5" valign="center">
+	<LINE>・ご使用にあたっては、本ガイド内の</LINE>
+	<LINE> 「"PlayStation BB Navigator"使用許諾条件について」、または</LINE>
+	<LINE>  "PlayStation BB Navigator"ディスクパッケージ裏面の</LINE>
+	<LINE>  「使用許諾契約書」を遵守してください。</LINE>
+	<LINE>・消失・破損からデータを守るため、"PlayStation 2"専用メモリー</LINE>
+	<LINE>  カード(8MB)またはメモリーカードへセーブできるデータについて</LINE>
+	<LINE>  はコピーをとるようにしてください。</LINE>
+	<LINE>・権利者の許諾を得ることなく、"PlayStation BB Navigator"</LINE>
+	<LINE>　(取扱説明書等を含む)およびこれに供される著作物の全部または</LINE>
+	<LINE>　一部を複製すること、ならびにこれらの著作物を改変し、頒布し、</LINE>
+	<LINE>　翻案し、公に上映し、公に演奏し、公に上演し、公衆送信(放送、</LINE>
+	<LINE>　有線放送および送信可能化を含む)し、公衆送信された当該著作物</LINE>
+	<LINE>　を公に伝達し、または貸与することは、法律により禁止されています。</LINE>
+	<LINE>・何らかの原因でデータが消失･破損した場合、データの復旧･修復は</LINE>
+	<LINE>  できません。万一データが消失・破損しても、当社は一切の責任を</LINE>
+	<LINE>  負いかねます。あらかじめご了承ください。</LINE>
+	<LINE>・当社が別途認める場合のほか、法律の規定により免責が認められない</LINE>
+	<LINE>  場合を除いて、当社はお客様が被った損害・費用に対して、一切</LINE>
+	<LINE>  の責任を負いかねますのでご了承ください。</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="kanarazu_B_3.xml" LnkNum="2"/>
+
+    <TEXT  id="menu_item_01" group="menu_item"  value="ご使用にあたって" />
+    <TEXT  id="menu_item_02" group="menu_item"  value="" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>A mentési adatokat a "Mentések kezelése" menüben</LINE>
+	<LINE>ellenőrizheted és kezelheted.</LINE>
+	<LINE>A mentési adatok az alábbi két helyen tárolódnak:</LINE>
+	<LINE></LINE>
+	<LINE>・Memóriakártya</LINE>
+	<LINE>  A "PlayStation 2"-höz készült Memóriakártyán (8 MB),</LINE>
+	<LINE>  valamint a PlayStation Memóriakártyán (SCPH-1020)</LINE>
+	<LINE>  tárolt adatokat kezeli.</LINE>
+	<LINE></LINE>
+	<LINE>・Mappa</LINE>
+	<LINE>  A "PlayStation BB Egység" mentési adatpartícióján tárolt</LINE>
+	<LINE>  adatokat kezeli. Játékmentések biztonsági mentésére</LINE>
+	<LINE>  használható. Több mappát is létrehozhatsz.</LINE>
+	<LINE></LINE>
+	<LINE>Az egyes helyeken tárolt mentési adatokat a Lehetőségek menüben</LINE>
+	<LINE>másolhatod, áthelyezheted vagy törölheted.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Tippek】</LINE>
+	<LINE>A méret és a szabad terület az alábbi mértékegységekben</LINE>
+	<LINE>jelenik meg:</LINE>
+	<LINE>・1 gigabájt = 1 024 megabájt</LINE>
+	<LINE>・1 megabájt = 1 024 kilobájt</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Megjegyzés】</LINE>
+	<LINE>・Bizonyos adatok nem másolhatók vagy helyezhetők át.</LINE>
+	<LINE>・Ha Memóriakártyát (SCPH-1020) használsz, kihúzás előtt</LINE>
+	<LINE>  győződj meg róla, hogy a "PlayStation 2" elején található</LINE>
+	<LINE>  be-/készenléti jelzőfény zölden világít (bekapcsolt</LINE>
+	<LINE>  állapot), illetve készenléti módban piros.</LINE>
+	<LINE>・Ha a "PlayStation 2"-höz készült Multitap</LINE>
+	<LINE>  (SCPH-10090) eszközt használod, csak az 1-A és 2-A</LINE>
+	<LINE>  memóriakártya-foglalat használható.</LINE>
+	<LINE></LINE>
+	<LINE>A mappák a Lehetőségek menüben hozhatók létre, másolhatók,</LINE>
+	<LINE>átnevezhetők vagy törölhetők.</LINE>
+	<LINE></LINE>
+	<LINE>Új mappa létrehozásához nyomd meg a △ gombot azon a</LINE>
+	<LINE>képernyőn, ahol bal oldalon a "Memóriakártya" és a "Mappa"</LINE>
+	<LINE>látható, miközben a "Mappa" van kijelölve. A Lehetőségek</LINE>
+	<LINE>menüben válaszd a "Mappa létrehozása" menüpontot.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Megjegyzés】</LINE>
+	<LINE>Mappát nem másolhatsz másik mappán belülre.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_53.xml" LnkNum="4"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Mentések kezelése" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

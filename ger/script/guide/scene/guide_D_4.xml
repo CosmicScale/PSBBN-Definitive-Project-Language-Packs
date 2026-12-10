@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>・Handhabung und Installation der PlayStation BB Navigator-Disc</LINE>
+	<LINE>  → Lesen Sie die Bedienungsanleitung des PlayStation BB</LINE>
+    <LINE>    Navigators.</LINE>
+	<LINE>・PlayStation BB Navigator Lizenzvereinbarung</LINE>
+	<LINE>  → Bitte lesen Sie die Lizenzbedingungen unter dem Punkt</LINE>
+	<LINE>    "Wichtige Informationen" des Guides.</LINE>
+	<LINE>・Mit dem PlayStation BB Navigator kompatible externe Geräte</LINE>
+	<LINE>  → Informationen über kompatible Geräte finden Sie auf</LINE>
+	<LINE>    unserer Website (http://www.playstation.jp/info/). </LINE>
+	<LINE>・Nutzung der PlayStation 2 Konsole</LINE>
+	<LINE>  → Bitte lesen Sie die Bedienungsanleitung Ihrer</LINE>
+    <LINE>    PlayStation 2 Konsole.</LINE>
+	<LINE>・Nutzung des PlayStation BB Adapters</LINE>
+	<LINE>  → Lesen Sie die Bedienungsanleitungen des PlayStation BB</LINE>
+	<LINE>    Navigators, der externen Festplatte und des</LINE>
+	<LINE>    PlayStation 2 Netzwerkadapters.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_3.xml" LnkNum="2"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Weitere Informationen" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Вы можете изменить конфигурацию вашей "PlayStation 2".</LINE>
+	<LINE>Если установлен "PlayStation BB Navigator", то в конфигурацию</LINE>
+	<LINE>будут добавлены пункты "Настройка ввода", "Настройка клавиатуры",</LINE>
+	<LINE>и "Настройка мыши".</LINE>
+	<LINE></LINE>
+	<LINE>◆О системе</LINE>
+	<LINE>・Консоль</LINE>
+	<LINE>  Будет указана модель вашей "PlayStation 2".</LINE>
+	<LINE>・MAC-адрес</LINE>
+	<LINE>  Будет указан MAC-адрес, привязанный к сетевому</LINE>
+	<LINE>  адаптеру (Network Adapter), подключенного к вашей "PlayStation 2".</LINE>
+	<LINE>・Проигрыватель DVD</LINE>
+	<LINE>  Будет указана версия встроеного DVD-проигрывателя</LINE>
+	<LINE>  вашей "PlayStation 2".</LINE>
+	<LINE>・Драйвер PlayStation®</LINE>
+	<LINE>　Будет указана версия драйвера PlayStation вашей "PlayStation 2".</LINE>
+	<LINE>・Диагностика</LINE>
+	<LINE>  Включите диагностику, если требуется настроить чтение диска.</LINE>
+	<LINE></LINE>
+	<LINE>◆Настройка часов</LINE>
+	<LINE>・Дата и время</LINE>
+	<LINE>  Настройте время встроенных часов вашей "PlayStation 2".</LINE>
+	<LINE>・Формат времени</LINE>
+	<LINE>  Укажите удобный формат времени (12-часовой или 24-часовой формат).</LINE>
+	<LINE>・Формат даты</LINE>
+	<LINE>  Укажите порядок отображения даты.</LINE>
+	<LINE>・Перевод часов</LINE>
+	<LINE>  Выберите переход на летнее или зимнее время.</LINE>
+	<LINE>・Часовой пояс</LINE>
+	<LINE>  Укажите часовой пояс, в котором вы находитесь.</LINE>
+	<LINE></LINE>
+	<LINE>◆Настройка экрана</LINE>
+	<LINE>・Формат экрана</LINE>
+	<LINE>・Компонентный видеовыход</LINE>
+	<LINE>  Укажите формат видеосигнала, который будет передаваться</LINE>
+	<LINE>  на ваш телевизор используя кабели для компонентного или RGB</LINE>
+	<LINE>  сигнала (продаются отдельно). Для подробной информации</LINE>
+	<LINE>  изучите руководство пользователя "PlayStation 2".</LINE>
+	<LINE></LINE>
+	<LINE>◆Настройка звука</LINE>
+	<LINE>・Оптический выход</LINE>
+	<LINE>  Включите поддержку вывода цифрового звука "PlayStation 2".</LINE>
+	<LINE>  Выберите пункт "Включить" и подключите "PlayStation 2"</LINE>
+	<LINE>  к цифровому устройству, используя оптический кабель.</LINE>
+	<LINE></LINE>
+	<LINE>◆Выбор языка</LINE>
+	<LINE>・Язык</LINE>
+	<LINE>  Будет указан язык, используемый в "PlayStation BB Unit".</LINE>
+	<LINE></LINE>
+	<LINE>◆Настройка ввода</LINE>
+	<LINE>・Ввод иероглифов</LINE>
+	<LINE>  Укажите способ ввода японских иероглифов</LINE>
+	<LINE>  при использовании USB клавиатуры.</LINE>
+	<LINE>・Привязка к клавишам</LINE>
+	<LINE>  Укажите вариант комбинаций клавиш при использовании</LINE>
+	<LINE>  при использовании USB клавиатуры.</LINE>
+	<LINE></LINE>
+	<LINE>◆Настройка клавиатуры</LINE>
+	<LINE>・Тип</LINE>
+	<LINE>  Укажите тип USB клавиатуры.</LINE>
+	<LINE>・Скорость печати</LINE>
+	<LINE>  Укажите время между нажатием клавишей для ввода символов.</LINE>
+	<LINE>・Скорость при удержании</LINE>
+	<LINE>  Укажите время, после которого начнется повторяющийся.</LINE>
+	<LINE>  ввод символа при зажатой клавише. </LINE>
+	<LINE></LINE>
+	<LINE>◆Настройка мыши</LINE>
+	<LINE>・Тип</LINE>
+	<LINE>  Укажите основную клавишу мыши:</LINE>
+	<LINE>   ・Для левой руки: основная клавиша - правая</LINE>
+	<LINE>   ・Для правой руки: основная клавиша - левая</LINE>
+	<LINE>・Скорость курсора</LINE>
+	<LINE>・Скорость двойного щелчка</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Совет】</LINE>
+	<LINE>В зависимости от модели "PlayStation 2", в конфигурации</LINE>
+	<LINE>могут отображаться настройки, не указаные в данном руководстве.</LINE>
+	<LINE>Изучите руководство пользователя "PlayStation 2”</LINE>
+	<LINE>для получения информации по данным настройкам.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_53.xml" LnkNum="1"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Конфигурации системы" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

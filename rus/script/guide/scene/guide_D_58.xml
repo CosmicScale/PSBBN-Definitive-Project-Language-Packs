@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2003.4.11  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Музыка, сохраненная на "PlayStation BB Unit", может быть</LINE> <!--Есть серьезные подозрения, что вот этот трансфер можно выполнить на любой MagicGate плеер, а не только минидисковые деки.-->
+	<LINE>передана на аудио-проигрыватель (Check-Out), например</LINE>
+	<LINE>на устройства, совместимые с форматом NetMD,</LINE>
+	<LINE>для возможности проигрывания музыки. Вы также можете</LINE>
+	<LINE>передать музыку в обратном направлении с аудио-проигрывателя на</LINE>
+	<LINE>"PlayStation BB Unit" (Check-In). Для этого соедините ваш</LINE>
+	<LINE>аудио-проигрыватель к "PlayStation 2" используя порт USB</LINE>
+	<LINE>на передней панели консоли.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Внимание!】</LINE>
+	<LINE>・Перед передачей музыки убедитесь в работоспособности</LINE>
+	<LINE>  и подготовьте ваш аудио-проигрыватель:</LINE>
+	<LINE>  ・Аудио-проигрыватель включен.</LINE>
+	<LINE>  ・В проигрыватель воткнут носитель с возможностью записи.</LINE>
+	<LINE>・Не подключайте несколько аудио-проигрывателей к "PlayStation 2".</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Check-Out◆</LINE>
+	<LINE>Выберите альбом или дорожку в категории "Коллекция" или "Избранное",</LINE>
+	<LINE>который вы хотите перенести на аудио-проигрыватель и нажмите</LINE>
+	<LINE>кнопку △. Выберите пункт "Check-Out" в меню "Опции".</LINE>
+	<LINE>Музыка будет передан на аудио-проигрыватель с битрейтом,</LINE>
+	<LINE>указанным при записи на "PlayStation BB Unit".</LINE>
+	<LINE>(Будет выполнен Check-Out).</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Внимание!】</LINE>
+	<LINE>・Если размер альбома или треков большой, то выполнение</LINE>
+	<LINE>  передачи может занять длительное время.</LINE>
+	<LINE>・При выполнении передачи для альбома, если будет</LINE>
+	<LINE>  присутствовать дорожка, над которой нельзя выполнить</LINE>
+	<LINE>  "Check-Out", то передача будет завершена перед этим треком.</LINE>
+	<LINE>  Если хотите передать оставшиеся дорожки, то потребуется</LINE>
+	<LINE>  выполнить "Check-Out" для каждого дорожки отдельно.</LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Check-In◆</LINE>
+	<LINE>Выберите альбом или дорожку, которую вы хотите передать обратно,</LINE>
+	<LINE>выбрав пункт "Аудио-проигрыватель" в "Коллекции" и нажмите кнопку △.</LINE>
+	<LINE>Выберите пункт "Check-In" в меню "Опции".</LINE>
+	<LINE>(Будет выполнен Check-In).</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Внимание!】</LINE>
+	<LINE>・Музыка, переданная с другого "PlayStation BB</LINE>
+	<LINE>  Unit" или с ПК не может быть передана обратно </LINE>
+	<LINE>・Check-in нельзя прервать.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Совет】</LINE>
+	<LINE>Список аудио-проигрывателей, совместимые с музыкальным каналом</LINE>
+	<LINE>"PlayStation BB Unit" указан на сайте:</LINE>
+	<LINE>(http://www.playstation.jp/info/)</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_22.xml" LnkNum="5"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Check-In/Check-Out" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

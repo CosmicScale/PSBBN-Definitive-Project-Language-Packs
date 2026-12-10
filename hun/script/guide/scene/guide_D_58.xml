@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2003.4.11  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>A "PlayStation BB Egység"-en tárolt zenei adatokat</LINE>
+	<LINE>átviheted (kivitel) egy audiolejátszóra, például egy Net</LINE>
+	<LINE>MD kompatibilis eszközre (a továbbiakban: "Net MD"),</LINE>
+	<LINE>és ott hallgathatod meg. A zenei adatokat az audiolejátszóról</LINE>
+	<LINE>vissza is hozhatod (beadás) a "PlayStation BB Egyég"-re.</LINE>
+	<LINE>Csatlakoztasd az audiolejátszót a "PlayStation 2" elején</LINE>
+	<LINE>található USB-porthoz.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Megjegyzés】</LINE>
+	<LINE>・Beadás/Kivitel előtt győződj meg róla, hogy az</LINE>
+	<LINE>  audiolejátszó a következő állapotban van:</LINE>
+	<LINE>  ・A készülék be van kapcsolva.</LINE>
+	<LINE>  ・Írható adathordozó van behelyezve.</LINE>
+	<LINE>・Ne csatlakoztass több audiolejátszót a "PlayStation 2"-höz</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Kivitel◆</LINE>
+	<LINE>A "Gyűjtemény" menü "Gyűjtemény" vagy "Kedvencek" részében</LINE>
+	<LINE>válaszd ki az albumot vagy számot, amelyet át szeretnél</LINE>
+	<LINE>vinni, majd nyomd meg a △ gombot. A Lehetőségek menüben</LINE>
+	<LINE>válaszd a "Kivitel" menüpontot. A zenei adatok azzal a</LINE>
+	<LINE>hangminőséggel kerülnek átvitelre, amellyel a</LINE>
+	<LINE>"PlayStation BB Egység"-en rögzítve lettek.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Megjegyzés】</LINE>
+	<LINE>・Ha sok szám van, vagy a zenei adatok mérete nagy, az</LINE>
+	<LINE>  átvitel hosszabb időt vehet igénybe.</LINE>
+	<LINE>・Ha egy album összes számát viszed át, és van köztük</LINE>
+	<LINE>  olyan, amely nem vihető át, az átvitel annál a számnál</LINE>
+	<LINE>  megszakad. Ha a megszakítás utáni számokat is át szeretnéd</LINE>
+	<LINE>  vinni, egyenként végezd el az átvitelüket.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Beadás◆</LINE>
+	<LINE>A "Gyűjtemény" menü "Audiolejátszó" részében válaszd ki</LINE>
+	<LINE>az albumot vagy számot, amelyet vissza szeretnél vinni,</LINE>
+	<LINE>majd nyomd meg a △ gombot. A Lehetőségek menüben</LINE>
+	<LINE>válaszd a "Beadás" menüpontot.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Megjegyzés】</LINE>
+	<LINE>・Másik "PlayStation BB Egység"-ről vagy számítógépről</LINE>
+	<LINE>  átvitt zenei adatokat nem lehet visszavinni.</LINE>
+	<LINE>・A beadás művelet nem szakítható meg.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Tippek】</LINE>
+	<LINE>A Zenecsatornával kompatibilis audiolejátszók listáját</LINE>
+	<LINE>a weboldalunk támogatási oldalán találod.</LINE>
+	<LINE>(http://www.playstation.jp/info/)</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_22.xml" LnkNum="5"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Beadás/Kivitel" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

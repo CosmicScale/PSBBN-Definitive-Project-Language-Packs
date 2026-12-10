@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+	<SCRIPT id="main" src="infomenu.amx" type="binary/small"/>
+
+	<SCRIPT id="general_menu" src="../parts/general_menu.amx" type="binary/small"/>
+	<SCRIPT id="info_item" src="../parts/info_item.amx" type="binary/small"/>
+	<SCRIPT id="info_thumb" src="../parts/info_thumb.amx" type="binary/small"/>
+	<SCRIPT id="scroll_bar" src="../parts/scroll_bar.amx" type="binary/small"/>
+	<SCRIPT id="focus" src="../parts/focus.amx" type="binary/small"/>
+	<SCRIPT id="progress_bar" src="../parts/progress_bar.amx" type="binary/small"/>
+	<SCRIPT id="progress_window" src="../parts/progress_window.amx" type="binary/small"/>
+	<SCRIPT id="confirm_ok" src="../parts/confirm_ok.amx" type="binary/small"/>
+	<SCRIPT id="confirm_d" src="../parts/confirm_d.amx" type="binary/small"/>
+	<SCRIPT id="confirm_yesno" src="../parts/confirm_yesno.amx" type="binary/small"/>
+	<SCRIPT id="window" src="../parts/window.amx" type="binary/small"/>
+
+	<TEXT id="INFO_ALBUM"	group="menu_title"  value="情報"  subgroup="info_album_item" />
+	<TEXT id="INFO_THUMB"	group="menu_title"  value="情報"  subgroup="info_thumb_item" />
+	<TEXT id="INFO_USBTMB"	group="menu_title"  value="情報"  subgroup="info_usbtmb_item" />
+
+	<TEXT id="INFO_ALBUM_TITLE"	group="info_album_item" value="アルバム名" edit="string"
+					retgroup="menu_title" retid="info_album" />
+	<TEXT id="INFO_ALBUM_SIZE"	group="info_album_item" value="サイズ" edit="disable"
+					retgroup="menu_title" retid="info_album" />
+	<TEXT id="INFO_ALBUM_DATE"	group="info_album_item" value="作成日時" edit="disable"
+					retgroup="menu_title" retid="info_album" />
+	<TEXT id="INFO_ALBUM_NUM"	group="info_album_item" value="枚数" edit="disable"
+					retgroup="menu_title" retid="info_album" />
+
+	<TEXT id="INFO_THUMB_NAME"	group="info_thumb_item" value="画像名" edit="string"
+					retgroup="menu_title" retid="info_thumb" />
+	<TEXT id="INFO_THUMB_TITLE"	group="info_thumb_item" value="アルバム名" edit="disable"
+					retgroup="menu_title" retid="info_thumb" />
+	<TEXT id="INFO_THUMB_SIZE"	group="info_thumb_item" value="サイズ" edit="disable"
+					retgroup="menu_title" retid="info_thumb" />
+	<TEXT id="INFO_THUMB_RESO"	group="info_thumb_item" value="解像度" edit="disable"
+					retgroup="menu_title" retid="info_thumb" />
+	<TEXT id="INFO_THUMB_TYPE"	group="info_thumb_item" value="ファイル形式" edit="disable"
+					retgroup="menu_title" retid="info_thumb" />
+	<TEXT id="INFO_THUMB_DATE"	group="info_thumb_item" value="作成日時" edit="disable"
+					retgroup="menu_title" retid="info_thumb" />
+
+	<TEXT id="INFO_USBTMB_NAME"	group="info_usbtmb_item" value="画像名" edit="disable"
+					retgroup="menu_title" retid="info_thumb" />
+	<TEXT id="INFO_USBTMB_SIZE"	group="info_usbtmb_item" value="サイズ" edit="disable"
+					retgroup="menu_title" retid="info_thumb" />
+	<TEXT id="INFO_USBTMB_RESO"	group="info_usbtmb_item" value="解像度" edit="disable"
+					retgroup="menu_title" retid="info_thumb" />
+	<TEXT id="INFO_USBTMB_TYPE"	group="info_usbtmb_item" value="ファイル形式" edit="disable"
+					retgroup="menu_title" retid="info_thumb" />
+
+	<TEXT id="text_USBMOUNT"	value="file:/mnt/storage0" />
+	<TEXT id="text_USBPSBB"		value="PSBB" />
+	<TEXT id="text_USBPHOTO"	value="PHOTO" />
+<!--
+	<TEXT id="msgutil_info_datatype"	value='種類' />
+-->
+	<TEXT id="BMP" value="BMP" />	
+	<TEXT id="GIF" value="GIF" />	
+	<TEXT id="PNG" value="PNG" />	
+	<TEXT id="TIFF" value="TIFF" />	
+	<TEXT id="JPEG" value="JPEG" />	
+	<TEXT id="FMT_ERR" value="フォーマットエラー" />	
+
+  <TEXT id="msgphoto_input_fail_noname" value="名前が入力されていません。" /> 
+  <TEXT id="msgphoto_input_fail_character" value="使用できない文字が含まれています｡" /> 
+  <TEXT id="msgphoto_input_fail_longname" value="名前が長すぎます｡" /> 
+  <TEXT id="msgphoto_input_fail_none" value="名前がありません｡" /> 
+  <TEXT id="msgphoto_input_fail_nochange" value="この項目は変更できません｡" /> 
+
+  <TEXT id="msgphoto_albuminfo_album" value="アルバム名" /> 
+  <TEXT id="msgphoto_albuminfo_date" value="作成日時" /> 
+  <TEXT id="msgphoto_albuminfo_time" value="時間" /> 
+  <TEXT id="msgphoto_albuminfo_filesize" value="サイズ" /> 
+  <TEXT id="msgphoto_albuminfo_album_number" value="枚数" /> 
+  <TEXT id="msgphoto_photoinfo_pict" value="画像名" /> 
+  <TEXT id="msgphoto_photoinfo_album" value="アルバム名" /> 
+  <TEXT id="msgphoto_photoinfo_data" value="作成日時" /> 
+  <TEXT id="msgphoto_photoinfo_size" value="サイズ" /> 
+  <TEXT id="msgphoto_photoinfo_resolution" value="解像度" /> 
+  <TEXT id="msgphoto_photoinfo_pixel" value="ピクセル" /> 
+  <TEXT id="msgphoto_photoinfo_fileform" value="ファイル形式" /> 
+  <TEXT id="msgphoto_pict_form_bmp" value="BMP" /> 
+  <TEXT id="msgphoto_pict_form_gif" value="GIF" /> 
+  <TEXT id="msgphoto_pict_form_png" value="PNG" /> 
+  <TEXT id="msgphoto_pict_form_tiff" value="TIFF" /> 
+  <TEXT id="msgphoto_pict_form_jpeg" value="JPEG" /> 
+  <TEXT id="msgphoto_info_size_kbyte1" value="%dキロバイト" /> 
+  <TEXT id="msgphoto_info_size_kbyte2" value="%d,%03dキロバイト" /> 
+  <TEXT id="msgphoto_info_size_mbyte1" value="%dメガバイト" /> 
+  <TEXT id="msgphoto_info_size_mbyte2" value="%d,%03dメガバイト" /> 
+  <TEXT id="msgphoto_info_size_err" value="サイズ取得エラー" /> 
+  <TEXT id="msgphoto_info_space" value="容量" /> 
+  <TEXT id="msgphoto_info_freespace" value="空き容量" /> 
+  <TEXT id="msgphoto_info_freespace_kbyte1" value="空き容量%4dキロバイト" /> 
+  <TEXT id="msgphoto_info_freespace_kbyte2" value="空き容量%d,%03dキロバイト" /> 
+  <TEXT id="msgphoto_info_freespace_mbyte1" value="空き容量%4dメガバイト" /> 
+  <TEXT id="msgphoto_info_freespace_mbyte2" value="空き容量%d,%03dメガバイト" /> 
+  <TEXT id="msgphoto_info_pict_num" value="%d枚" /> 
+
+</RESOURCE>

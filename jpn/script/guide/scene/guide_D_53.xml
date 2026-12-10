@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2003.4.11  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="15" margin="5" valign="center">
+	<LINE>"PlayStation 2"のシステム設定を変更したり、確認したりできま</LINE>
+	<LINE>す。</LINE>
+	<LINE>"PlayStation BB Navigator"をインストールすると、設定項目</LINE>
+	<LINE>に「文字入力」、「キーボード」、「マウス」が追加されます。</LINE>
+	<LINE></LINE>
+	<LINE>◆本体設定</LINE>
+	<LINE>・本体</LINE>
+	<LINE>  "PlayStation 2"の型名が表示されます。</LINE>
+	<LINE>・MACアドレス</LINE>
+	<LINE>  "PlayStation 2"専用ネットワークアダプターのNETWORK</LINE>
+	<LINE>  (ネットワーク)接続端子に割り当てられているMACアドレスが</LINE>
+	<LINE>  表示されます。</LINE>
+	<LINE>・DVDプレーヤー</LINE>
+	<LINE>  "PlayStation 2"専用DVDプレーヤーのバージョンが表示されます。</LINE>
+	<LINE>・"PlayStation"ドライバー</LINE>
+	<LINE>　バージョンが表示されます。</LINE>
+	<LINE>・自動診断</LINE>
+	<LINE>  ディスクを最適な状態で使えるよう、自動的に診断するかどうかを</LINE>
+	<LINE>  設定します。</LINE>
+	<LINE></LINE>
+	<LINE>◆日付と時刻</LINE>
+	<LINE>・時刻合わせ</LINE>
+	<LINE>  "PlayStation 2"に内蔵されている時計の時刻を設定します。</LINE>
+	<LINE>・時間表示</LINE>
+	<LINE>  12時間表示または24時間表示を選びます。</LINE>
+	<LINE>・日付表示</LINE>
+	<LINE>  年月日の表示順を選びます。</LINE>
+	<LINE>・サマータイム設定</LINE>
+	<LINE>  海外の一部地域では、「夏時間」を選びます。</LINE>
+	<LINE>・タイムゾーン</LINE>
+	<LINE>  住んでいる国や地域を選びます。</LINE>
+	<LINE></LINE>
+	<LINE>◆画面</LINE>
+	<LINE>・画面サイズ</LINE>
+	<LINE>・コンポーネント映像出力</LINE>
+	<LINE>  別売りのケーブルを使って"PlayStation 2"の出力信号に対応した</LINE>
+	<LINE>  コンポーネントビデオ入力端子やAVマルチ入力端子のあるテレビに</LINE>
+	<LINE>  つないだときに設定します。</LINE>
+	<LINE>  詳しくは、"PlayStation 2"の取扱説明書をご覧ください。</LINE>
+	<LINE></LINE>
+	<LINE>◆サウンド</LINE>
+	<LINE>・光デジタル出力</LINE>
+	<LINE>  "PlayStation 2"のDIGITAL OUT(OPTICAL)(光デジタル出力)</LINE>
+	<LINE>  端子の出力を設定します。</LINE>
+	<LINE>  オーディオ機器などを光デジタル接続コードでつないだときは、</LINE>
+	<LINE>  「入」を選びます。</LINE>
+	<LINE></LINE>
+	<LINE>◆表示言語</LINE>
+	<LINE>・表示言語</LINE>
+	<LINE>  画面表示で使われる言語を選びます。</LINE>
+	<LINE></LINE>
+	<LINE>◆文字入力</LINE>
+	<LINE>・日本語入力</LINE>
+	<LINE>  USBキーボードで日本語を入力する方式を選びます。</LINE>
+	<LINE>・キーバインド</LINE>
+	<LINE>  USBキーボードで使う、文字入力のショートカットの方式を選びます。</LINE>
+	<LINE></LINE>
+	<LINE>◆キーボード</LINE>
+	<LINE>・タイプ</LINE>
+	<LINE>  USBキーボードのタイプを設定します。</LINE>
+	<LINE>・リピート開始までの時間</LINE>
+	<LINE>  キーが押されてからリピートが開始されるまでの時間を設定しま</LINE>
+	<LINE>  す。</LINE>
+	<LINE>・キーリピートの速さ</LINE>
+	<LINE>  キーが押されている間に入力をリピートする速さを設定します。</LINE>
+	<LINE></LINE>
+	<LINE>◆マウス</LINE>
+	<LINE>・タイプ</LINE>
+	<LINE>  決定するボタンを設定します。</LINE>
+	<LINE>　　・左きき用：右ボタンで決定</LINE>
+	<LINE>　　・右きき用：左ボタンで決定</LINE>
+	<LINE>・マウスカーソルの速さ</LINE>
+	<LINE>・ダブルクリックの速さ</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【ヒント】</LINE>
+	<LINE>お使いの"PlayStation 2"によっては、上記以外の設定項目が</LINE>
+	<LINE>表示される場合があります。上記以外の設定項目について詳しくは、</LINE>
+	<LINE>"PlayStation 2"の取扱説明書をご覧ください。</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_53.xml" LnkNum="1"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="システム設定" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

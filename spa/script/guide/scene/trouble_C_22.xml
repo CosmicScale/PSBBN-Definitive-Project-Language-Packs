@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  困ったときは　2004.5.28  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+    <SCRIPT id="dialogbox"   src="../dialogbox.amx"          type="binary/small" />
+
+    <TEXTAREA id="textvalue" scrollbar="true" width="380.0" visible="13" x="270" y="110" z="0" fontsize="13" >
+    <LINE>P.26</LINE>
+    <LINE>  Si la situación no mejora incluso después de realizar</LINE>
+    <LINE>  la operación correspondiente al síntoma, correspondiente</LINE>
+	<LINE>  a P.01, o si ninguno de los síntomas aplica</LINE>
+    <LINE></LINE>
+    <LINE>R.26</LINE>
+    <LINE>Desde el menú de utilidades, realiza las siguientes operaciones:</LINE>
+    <LINE></LINE>
+    <LINE>→Realiza diagnóstico y reparación desde "Diagnóstico y reparación del</LINE>
+    <LINE> "Sistema PlayStation BB""</LINE>
+    <LINE></LINE>
+    <LINE>Durante la reparación, se pueden eliminar carpetas y datos corruptos.</LINE>
+    <LINE></LINE>
+    <LINE>Si el diagnóstico y reparación no ayudan</LINE>
+    <LINE>→Reinstala desde "Instalación de "PlayStation BB Navigator""</LINE>
+    <LINE></LINE>
+    <LINE>La reinstalación de "PlayStation BB Navigator" NO eliminará ni modificará</LINE>
+    <LINE>ningún dato o ajuste guardado en el "Sistema PlayStation BB".</LINE>
+    <LINE></LINE>
+    <LINE>¿Aún no funciona?</LINE>
+    <LINE>→Inicializa desde "Inicializar "Sistema PlayStation BB""</LINE>
+    <LINE></LINE>
+    <LINE>Si inicializas el "Sistema PlayStation BB", TODOS los datos y software</LINE>
+    <LINE>guardados en el "Sistema PlayStation BB" se eliminarán.</LINE>
+    <LINE></LINE>
+    <LINE>@@FONT r="246" g="181" b="59" a="1.0"@@【Tenga en cuenta】</LINE>
+    <LINE>Para detalles acerca de las operaciones y precauciones del</LINE>
+    <LINE>menú de utilidades consulta el manual de instrucciones</LINE>
+	<LINE>de "PlayStation BB Navigator".</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="trouble_B_3.xml" LnkNum="26"/>
+
+    <TEXT  id="menu_item_0" group="menu_item" value="P.26" />
+    <TEXT  id="menu_item_1" group="menu_item" value="" />
+    <TEXT  id="menu_item_2" group="menu_item" value="" />
+    <TEXT  id="menu_item_3" group="menu_item" value="" />
+    <TEXT  id="menu_item_4" group="menu_item" value="" />
+    <TEXT  id="menu_item_5" group="menu_item" value="" />
+
+</RESOURCE>

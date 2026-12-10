@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2003.4.11  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="15" margin="5" valign="center">
+	<LINE>"PlayStation 2"本体前面のUSB端子に、デジタルカメラを接続してく</LINE>
+	<LINE>ださい。</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【ご注意】</LINE>
+	<LINE>・画像を転送する前に、デジタルカメラが以下の状態になっているこ</LINE>
+	<LINE>  とを確認してください。</LINE>
+	<LINE>  ・電源が入っている。</LINE>
+	<LINE>  ・書き込み可能なメディアが差し込まれている。</LINE>
+	<LINE>・画像のフォーマットによっては、転送できない場合があります。</LINE>
+	<LINE>・"PlayStation 2"に複数のデジタルカメラを接続しないでください。</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆デジタルカメラから画像を転送する◆</LINE>
+	<LINE>「コレクション」の「デジタルカメラ」から操作します。デジタルカ</LINE>
+	<LINE>メラ内の画像が一覧表示される画面で右下の「●」(転送)を選びます。</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【ご注意】</LINE>
+	<LINE>・画像のサイズや枚数によって、転送に時間がかかる場合がありま</LINE>
+	<LINE>  す。</LINE>
+	<LINE>・"PlayStation BB Unit"からデジタルカメラへ画像を転送すること</LINE>
+	<LINE>  はできません。</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【ヒント】</LINE>
+	<LINE>フォトチャンネルに対応したデジタルカメラについては、当社ホーム</LINE>
+	<LINE>ページのサポートページ(http://www.playstation.jp/info/)</LINE>
+	<LINE>で確認できます。</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_28.xml" LnkNum="2"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="画像を転送する" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

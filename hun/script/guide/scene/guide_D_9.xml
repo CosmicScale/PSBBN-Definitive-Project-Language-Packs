@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>A képernyőn megjelenő billentyűzettel (képernyő-billentyűzet)</LINE>
+	<LINE>karaktereket írhatsz be. A képernyőn megjelenő billentyűzet</LINE>
+	<LINE>működtetéséhez használj analóg vezérlőt (DUALSHOCK 2). </LINE>
+	<LINE>A képernyő-billentyűzet kinézete és működése</LINE>
+	<LINE>a következő:</LINE>
+	<LINE></LINE>
+	<LINE>@@IMG src="../images/SW_KBD_A.png" x="0" y="0" w="498" h="419"@@</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE>・Analóg Vezérlő (DUALSHOCK 2) műveleti lista:</LINE>
+	<LINE>@@IMG src="../images/SW_KBD_B_&btn_enter_name;.png" x="0" y="0" w="502" h="608"@@</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE>◆Karakterek bevitele (hiragana bevitelhez)</LINE>
+	<LINE>Válaszd ki a karakterek bevitelére szolgáló elemet, és nyomd meg</LINE>
+	<LINE>az &btn_enter; gombot a képernyő-billentyűzet megjelenítéséhez.</LINE>
+	<LINE>Karakterek beviteléhez válassz ki egy karaktert (billentyűt) a nyilakkal,</LINE>
+	<LINE>majd nyomd meg az &btn_enter; gombot.A megerősítéshez nyomd meg a START gombot.</LINE>
+	<LINE>Az átváltáshoz írd be a karaktereket, majd nyomja meg a △ gombot.</LINE>
+	<LINE>Válaszd ki a megfelelö kandzsit, és nyomd meg az &btn_enter; gombot.</LINE>
+	<LINE>A karakterek bevitele után nyomd meg a START gombot.</LINE>
+	<LINE>A képernyő-billentyűzet kilép.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Tippek】</LINE>
+	<LINE>・Ha hibázol, a □ gombbal (a kurzor előtti karakter</LINE>
+	<LINE>  törlése) vagy az R1 gombbal + □ gombbal</LINE>
+	<LINE>  (a kurzor utáni karakter törlése) törölheted a karaktert, </LINE>
+	<LINE>  majd írd be a helyes karaktert.</LINE>
+	<LINE></LINE>
+	<LINE>・Katakana, ábécé, számok és szimbólumok beviteléhez nyomd meg a</LINE>
+	<LINE>  SELECT gombot a billentyűk felső részének váltásához.</LINE>
+	<LINE>・A konverziós jelöltek listájában nem szereplö kandzsi</LINE>
+	<LINE>  a 「☆」 billentyűk listájából választható ki.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Megjegyzés】</LINE>
+	<LINE>・Ha a karaktertípus piros színnel jelenik meg, akkor nem</LINE>
+	<LINE>  konvertálható.</LINE>
+	<LINE>・Amikor USB-billentyűzettel gépelsz be karaktereket,</LINE>
+	<LINE>  a képernyő-billentyűzet eltünik. Ha újra meg szeretnéd</LINE>
+	<LINE>  jeleníteni a képernyő-billentyűzetet, nyomd meg az &btn_enter; gombot a</LINE>
+	<LINE>  karakterbeviteli képernyőn.</LINE>
+	<LINE>・A képernyőn megjelenő billentyűzet működési módja csak a</LINE>
+	<LINE>  hálózati beállításokban található router beállításainál tér el.</LINE>
+	<LINE>  A router beállításainak módosításával kapcsolatos részletekért lásd </LINE>
+	<LINE>  a jelen használati útmutató "Rendszerbeállítások" című részében a</LINE>
+	<LINE>  "Hálózati beállítások" című részt. </LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_8.xml" LnkNum="2"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Képernyő-billentyűzet" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

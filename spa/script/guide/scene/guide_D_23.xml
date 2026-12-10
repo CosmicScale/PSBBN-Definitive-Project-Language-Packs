@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  困ったときは　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+    <SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+    <LINE>Selecciona "Disco" en "Colección".</LINE>
+    <LINE>En la pantalla que lista las pistas del CD de Audio, selecciona</LINE>
+    <LINE>「●」(Grabar) desde menú de función en la parte inferior derecha</LINE>
+    <LINE>de la pantalla.</LINE>
+    <LINE>Se crea un nuevo álbum en "Colección" y todas las pistas del</LINE>
+    <LINE>CD de Audio se guardan en él.</LINE>
+    <LINE></LINE>
+    <LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Tenga en cuenta】</LINE>
+    <LINE>・Cuando grabes un CD de Audio por primera vez después de</LINE>
+    <LINE>  instalar "PlayStation BB Navigator", se crea una partición usada</LINE>
+    <LINE>  para el canal de música en el "Sistema PlayStation BB" </LINE>
+	<LINE>  antes de que comience la grabación.</LINE>
+    <LINE>  Si la creación falla por falta de espacio libre, elimina los</LINE>
+    <LINE>  juegos instalados en el "Sistema PlayStation BB" desde</LINE>
+    <LINE>  la Colección de Juegos y aumenta el espacio libre.</LINE>
+    <LINE>  Para más información acerca de particiones en un "Sistema PlayStation BB"</LINE>
+    <LINE>  consulta "Partición" en el Glosario de la Guía de "PlayStation BB".</LINE>
+    <LINE>・Si pulsas el botón &btn_back; durante la grabación, la grabación</LINE>
+    <LINE>  se cancelará.</LINE>
+    <LINE>  No se creará un nuevo álbum en el "Sistema PlayStation BB".</LINE>
+    <LINE></LINE>
+    <LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Ajuste de la calidad de sonido de la música al transferir al reproductor◆</LINE>
+    <LINE>Al grabar un CD de Audio en el "Sistema PlayStation BB", puedes</LINE>
+    <LINE>establecer la calidad de audio (bitrate) de los datos de música. Lo</LINE>
+    <LINE>que se establece aquí es la calidad de sonido de los datos de música</LINE>
+    <LINE>transferidos al reproductor de audio.</LINE>
+    <LINE>El bitrate está preestablecido en 132kbps. En la pantalla superior de</LINE>
+    <LINE>"Colección", selecciona "Reproductor de audio" en el lado izquierdo de la</LINE>
+    <LINE>pantalla y pulsa el botón △. Selecciona "Ajustes" en el menú de de Opciones.</LINE>
+    <LINE></LINE>
+    <LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Tenga en cuenta】</LINE>
+    <LINE>El bitrate de los datos de música grabados en el "Sistema</LINE>
+    <LINE>PlayStation BB" no se puede cambiar después de la grabación.</LINE>
+    <LINE></LINE>
+    <LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Consejo】</LINE>
+    <LINE>・Los datos de música grabados con un bitrate más alto y transferidos</LINE>
+    <LINE>  al reproductor tendrán mejor calidad de sonido que los datos grabados</LINE>
+    <LINE>  con calidad más baja y transferidos al reproductor, pero</LINE>
+	<LINE>  el tamaño de los datos será mayor.</LINE>
+    <LINE>・Al reproducir en el "Sistema PlayStation BB", la calidad</LINE>
+    <LINE>  de sonido de los datos de música es constante</LINE>
+	<LINE>  independientemente del ajuste del bitrate.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_22.xml" LnkNum="2"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value='Grabar CD de Audio en "Sistema PlayStation BB"' />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

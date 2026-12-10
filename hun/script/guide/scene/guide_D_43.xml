@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>A "PlayStation 2"-vel e-maileket küldhetsz és fogadhatsz.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Indítás◆</LINE>
+	<LINE>A Navigátor menüben válaszd a "Levelezés" elemet, majd</LINE>
+	<LINE>nyomd meg az &btn_enter; gombot.</LINE>
+	<LINE></LINE>
+	<LINE>A "PlayStation BB Navigátor" telepítése után a Levelezés</LINE>
+	<LINE>első használatakor megjelenik az alapbeállítások képernyője.</LINE>
+	<LINE>Kövesd a képernyőn megjelenő utasításokat.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Megjegyzés】</LINE>
+	<LINE>・A Levelezés beállításához az alábbi adatok</LINE>
+	<LINE>  szükségesek.</LINE>
+	<LINE>  Ezeket az e-mail-címet biztosító szolgáltató</LINE>
+	<LINE>  tájékoztatása alapján add meg.</LINE>
+	<LINE></LINE>
+	<LINE>　・E-mail-cím</LINE>
+	<LINE>　・Kimenő levelek kiszolgálója (SMTP)</LINE>
+	<LINE>　・Bejövő levelek kiszolgálója (POP3)</LINE>
+	<LINE>　・E-mail-fiók</LINE>
+	<LINE>　・Jelszó</LINE>
+	<LINE></LINE>
+	<LINE>・Az e-mail-címtől függően az alapbeállításokon túl</LINE>
+	<LINE>  szükség lehet további beállításokra is, például</LINE>
+	<LINE>  hitelesítési mód megadására a levelek küldéséhez és</LINE>
+	<LINE>  fogadásához használt kiszolgálón.</LINE>
+	<LINE>  Ezek a beállítások az E-mail menü "Beállítások" pontján</LINE>
+	<LINE>  belül, a "Speciális kiszolgálóbeállítások" alatt érhetők el.</LINE>
+	<LINE>  A szükséges adatok részleteiről az e-mail-címet biztosító</LINE>
+	<LINE>  szolgáltató dokumentációjában találsz információt.</LINE>
+	<LINE></LINE>
+	<LINE>◆Alapbeállítások◆</LINE>
+	<LINE>・Név</LINE>
+	<LINE>  A megjelenített név </LINE>
+	<LINE>・E-mail-cím</LINE>
+	<LINE>・Kimenő levelek kiszolgálója (SMTP)</LINE>
+	<LINE>・Bejövő levelek kiszolgálója (POP3)</LINE>
+	<LINE>・E-mail-fiók</LINE>
+	<LINE>  Más néven "felhasználói azonosító" vagy </LINE>
+	<LINE>  "e-mail-felhasználónév".</LINE>
+	<LINE>  Az elnevezés szolgáltatónként eltérhet.</LINE>
+	<LINE>・Jelszó</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Tippek】</LINE>
+	<LINE>Az alapbeállításokat később is módosíthatod.</LINE>
+	<LINE>Részletekért lásd a jelen útmutató "Levelezés" részének</LINE>
+	<LINE>"Beállítások" menüpontját.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Befejezés◆</LINE>
+	<LINE>Nyomd meg a SELECT gombot az E-mail menü megjelenítéséhez,</LINE>
+	<LINE>válaszd a "Kilépés" lehetőséget, majd nyomd meg az &btn_enter; gombot.</LINE>
+	<LINE>Vagy az e-mail lista megjelenítésekor nyomd meg a &btn_back; gombot.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_43.xml" LnkNum="1"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Indítás/Befejezés" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

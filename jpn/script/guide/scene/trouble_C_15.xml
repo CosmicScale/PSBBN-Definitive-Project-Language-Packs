@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  困ったときは　2003.4.11  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" scrollbar="true" skipline="1" width="380.0" visible="13" x="270" y="110" z="0"  >
+	<LINE>Q.19</LINE>
+	<LINE>  メールの送信に失敗する</LINE>
+	<LINE></LINE>
+	<LINE>A.19</LINE>
+	<LINE>  →「メールの送受信に失敗する」の内容を確認してください。</LINE>
+	<LINE>・サーバー詳細設定メニューで「POP before SMTP」または</LINE>
+	<LINE>  「SMTP AUTH」を「する」に設定しているが、使用している</LINE>
+	<LINE>  メールサービスのサーバーがPOP before SMTPまたは</LINE>
+	<LINE>  SMTP AUTHに対応していない。</LINE>
+	<LINE>  →使用しているメールサービスのサーバーが対応していない場</LINE>
+	<LINE>    合は、POP before SMTPやSMTP AUTHを使うことはできません。</LINE>
+	<LINE>・サーバー詳細設定メニューで「SMTP AUTH」を「する」に設定</LINE>
+	<LINE>  したが、SMTP AUTHのユーザー名とパスワードの設定に漏れや</LINE>
+	<LINE>  誤りがある。</LINE>
+	<LINE>  →「SMTP AUTH」を「する」に設定する場合は、指定された</LINE>
+	<LINE>    SMTP AUTHのユーザー名とパスワードを正しく設定してくだ</LINE>
+	<LINE>    さい。</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="trouble_B_3.xml" LnkNum="19"/>
+
+    <TEXT  id="menu_item_0" group="menu_item" value="Q.19" />
+    <TEXT  id="menu_item_1" group="menu_item" value="" />
+    <TEXT  id="menu_item_2" group="menu_item" value="" />
+    <TEXT  id="menu_item_3" group="menu_item" value="" />
+    <TEXT  id="menu_item_4" group="menu_item" value="" />
+    <TEXT  id="menu_item_5" group="menu_item" value="" />
+
+</RESOURCE>

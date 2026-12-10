@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Выберите "Каналы" на главном экране.</LINE>
+	<LINE>Вы можете выбрать ваш любимый канал и наслаждаться</LINE>
+	<LINE>вашей медиа-коллекцией: игры, музыка, видео и т.д. </LINE>
+	<LINE></LINE>
+	<LINE>Каждый канал посвящен своему типу медиаконтента.</LINE>
+	<LINE>Доступные варианты зависят от канала.</LINE>
+	<LINE></LINE>
+	<LINE>◆Коллекция</LINE>
+	<LINE>  Вы можете наслаждаться разным видом медиа.</LINE>
+	<LINE>  В "Коллекции" вы можете выбрать:</LINE>
+	<LINE></LINE>
+	<LINE>  ・Коллекция</LINE>
+	<LINE>    Данная вкладка позволит вам проигрывать</LINE>
+	<LINE>    медиа, сохраненное на "PlayStation BB Unit".</LINE>
+	<LINE></LINE>
+	<LINE>  ・Диск</LINE>
+	<LINE>    Данная вкладка позволит вам проигрывать</LINE>
+	<LINE>    диски формата "PlayStation 2" и "PlayStation",</LINE>
+	<LINE>    Аудио CD и Видео DVD.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Совет】</LINE>
+	<LINE>Если вы включите "PlayStation 2" со вставленным диском,</LINE>
+	<LINE>то диск начнет проигрываться автоматически.</LINE>
+	<LINE></LINE>
+	<LINE>  ・Внешние устройства</LINE>
+	<LINE>    Данная вкладка позволит передавать данные с внешних</LINE>
+	<LINE>    устройств, например, между цифровой камерой и</LINE>
+	<LINE>    "PlayStation BB Unit". Название устройства зависит</LINE>
+	<LINE>    от канала.</LINE>
+	<LINE></LINE>
+	<LINE>◆Избранное</LINE>
+	<LINE>    Наслаждайтесь вашим избранным медиа любого типа.</LINE>
+	<LINE>    При добавлении медиа, сохраненное на "PlayStation BB Unit"</LINE>
+	<LINE>    во вкладку "Избранное", будет создан ярлык для быстрого доступа.</LINE>
+	<LINE>    Данное действие не требует свободного места</LINE>
+	<LINE>    на "PlayStation BB Unit".</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_5.xml" LnkNum="1"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Использование каналов" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

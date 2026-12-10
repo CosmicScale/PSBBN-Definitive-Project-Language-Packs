@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Végezd el a "PlayStation 2" hálózati beállításait és</LINE>
+	<LINE>kapcsolattesztjét.</LINE>
+	<LINE>A "PlayStation BB Navigátor" lehetőségeinek teljes</LINE>
+	<LINE>kihasználásához mindenképpen végezd el a beállításokat,</LINE>
+	<LINE>csatlakozz a hálózathoz, és mindig a legfrissebb verziót használd.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Ellenőrzés/Módosítás◆</LINE>
+	<LINE>Ellenőrizheted és módosíthatod a korábban megadott</LINE>
+	<LINE>beállításokat.</LINE>
+	<LINE>Ha a "PlayStation BB Navigátor" telepítése utáni első</LINE>
+	<LINE>indításkor megadott hálózati beállításokat törölni szeretnéd,</LINE>
+	<LINE>és később szeretnéd újra beállítani, válaszd ezt a lehetőséget.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Megjegyzés】</LINE>
+	<LINE>・A hálózati beállításokat az internetszolgáltatódtól kapott</LINE>
+	<LINE>  információk alapján végezd el.</LINE>
+	<LINE>・Egyes hálózatot használó szoftverek (például játékok)</LINE>
+	<LINE>  esetén szükség lehet külön hálózati beállításokra az adott</LINE>
+	<LINE>  programon belül.</LINE>
+	<LINE>  Részletekért nézd meg a szoftver használati útmutatóját.</LINE>
+	<LINE>・A router beállításai saját magán tárolódnak. Ha ellenőrizni</LINE>
+	<LINE>  vagy módosítani szeretnéd őket, használd a router saját</LINE>
+	<LINE>  beállítófelületét.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆A router beállításairól◆</LINE>
+	<LINE>Szükség esetén a routert a "PlayStation BB Navigátor"</LINE>
+	<LINE>segítségével is beállíthatod. A részletekért nézd meg az</LINE>
+	<LINE>eszköz használati útmutatóját és az internetszolgáltatódtól</LINE>
+	<LINE>kapott információkat.</LINE>
+	<LINE>A router beállításának befejezéséhez válaszd a "File"</LINE>
+	<LINE>lehetőséget a router beállító képernyő bal felső sarkában.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Megjegyzés】</LINE>
+	<LINE>A "PlayStation BB Navigátor" által leggyakrabban használt</LINE>
+	<LINE>portszámok: 80, 443, 8080. Egyes hálózatot használó</LINE>
+	<LINE>szoftverek (például játékok) külön portszámot igényelhetnek.</LINE>
+	<LINE>Részletekért nézd meg az adott szoftver használati</LINE>
+	<LINE>útmutatóját.</LINE>
+	<LINE></LINE>
+	<LINE>◆Karakterbevitel a router beállításánál</LINE>
+	<LINE>A képernyő-billentyűzetet analóg vezérlővel</LINE>
+	<LINE>(DUALSHOCK 2) kezelheted.</LINE>
+	<LINE></LINE>
+	<LINE>・Analóg vezérlő (DUALSHOCK 2)</LINE>
+	<LINE>@@IMG src="../images/router_controller_&btn_enter_name;.png" x="0" y="0" w="502" h="169"@@</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE>・Képernyő-billentyűzet</LINE>
+	<LINE>@@IMG src="../images/router_SW_KBD.png" x="0" y="0" w="502" h="240"@@</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Tippek】</LINE>
+	<LINE>USB egérrel is használhatod. Kattints a kívánt billentyűre</LINE>
+	<LINE>a képernyő-billentyűzeten az USB egérrel.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Kapcsolatteszt◆</LINE>
+	<LINE>Kapcsolattesztet végezhetsz annak ellenőrzésére, hogy</LINE>
+	<LINE>megfelelően csatlakozol-e a hálózathoz.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Megjegyzés】</LINE>
+	<LINE>A kapcsolatteszt sikertelen lehet, ha a hálózat foglalt.</LINE>
+	<LINE>Ilyenkor várj egy kicsit, majd próbáld újra.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_53.xml" LnkNum="2"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Hálózati beállítások" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

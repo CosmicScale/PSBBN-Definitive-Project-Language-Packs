@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2003.4.11  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="15" margin="5" valign="center">
+	<LINE>メールを受信するには、メールメニューで「送受信」を選び、&btn_enter;ボ</LINE>
+	<LINE>タンを押します。「受信」から操作します。</LINE>
+	<LINE></LINE>
+	<LINE>受信したメールは、受信メールの一覧に保存されます。方向キー上下</LINE>
+	<LINE>で読みたいメールを選び、&btn_enter;ボタンを押します。</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【ご注意】</LINE>
+	<LINE>・HTMLメールは、一部の情報が正しく表示されない場合があります。</LINE>
+	<LINE>・日本語・英語以外の言語で書かれたメールは、正しく表示されない</LINE>
+	<LINE>  場合があります。</LINE>
+	<LINE>・サイズが512キロバイト以上のメールは、受信できません。</LINE>
+	<LINE>・受信メールにファイルが添付されている場合、添付ファイルを開い</LINE>
+	<LINE>  たり、添付ファイルをつけたまま返信したりすることはできま</LINE>
+	<LINE>  せん。添付ファイルをつけたまま転送することはできます。</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【ヒント】</LINE>
+	<LINE>受信メール、送信済みメール、未送信メールは、メールの本文を拡大</LINE>
+	<LINE>して表示することができます。メールの一覧で読みたいメールを選</LINE>
+	<LINE>び、&btn_enter;ボタンを押します。△ボタンを押して、オプションメニューの</LINE>
+	<LINE>「文字表示切替」から操作します。本文の文字を大きく表示したり、</LINE>
+	<LINE>元の大きさに戻したりできます。</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_43.xml" LnkNum="5"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="受信する/メールを読む" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

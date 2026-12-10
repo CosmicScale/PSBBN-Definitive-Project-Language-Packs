@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Menu para operar álbuns, conteúdo, dados salvos, etc.</LINE>
+	<LINE>Pressione o botão △ para exibir o menu de Opções.</LINE>
+	<LINE></LINE>
+	<LINE>As operações básicas são as seguintes. Dependendo de onde você</LINE>
+	<LINE>o utiliza, diferentes operações podem ser realizadas. </LINE>
+	<LINE></LINE>
+	<LINE>・Adicionar aos Favoritos</LINE>
+	<LINE>  Você pode selecionar seu conteúdo favorito entre os conteúdos salvos</LINE>
+	<LINE>  no "PlayStation BB Unit" e adicioná-lo aos "Favoritos". </LINE>
+	<LINE></LINE>
+	<LINE>・Copiar</LINE>
+	<LINE>  Copia conteúdo e dados salvos. </LINE>
+	<LINE></LINE>
+	<LINE>・Mover</LINE>
+	<LINE>  Move conteúdo e dados salvos. </LINE>
+	<LINE></LINE>
+	<LINE>・Informações</LINE>
+	<LINE>  Verifica informações de álbuns, conteúdos e dados salvos. Você também</LINE>
+	<LINE>  pode editar as informações. Os itens editáveis são exibidos em</LINE>
+	<LINE>  azul.</LINE>
+	<LINE></LINE>
+	<LINE>・Excluir</LINE>
+	<LINE>  Exclui conteúdo e dados salvos.</LINE>
+	<LINE></LINE>
+	<LINE>・Remover dos Favoritos</LINE>
+	<LINE>  Remove o conteúdo dos Favoritos.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Atenção】</LINE>
+	<LINE>Excluir um álbum ou conteúdo da "Coleção" também</LINE>
+	<LINE>removerá o conteúdo adicionado aos "Favoritos". Excluir conteúdo</LINE>
+	<LINE>dos Favoritos não exclui o conteúdo original nas</LINE>
+	<LINE>Coleções.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_8.xml" LnkNum="4"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Menu de Opções" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

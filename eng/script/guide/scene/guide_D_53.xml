@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>You can change or check the System Settings of "PlayStation</LINE>
+	<LINE>2".</LINE>
+	<LINE>When "PlayStation BB Navigator" is installed, "Character</LINE>
+	<LINE>input", "Keyboard", and "Mouse" are added to Settings.</LINE>
+	<LINE></LINE>
+	<LINE>◆System Settings</LINE>
+	<LINE>・Version Information</LINE>
+	<LINE>  "The model name of the "PlayStation 2" main unit is</LINE>
+	<LINE>  displayed.</LINE>
+	<LINE>・MAC address</LINE>
+	<LINE>  Displays the MAC address assigned to the NETWORK</LINE>
+	<LINE>  connector of the "PlayStation 2" dedicated Network</LINE>
+	<LINE>  Adapter.</LINE>
+	<LINE>・DVD Player</LINE>
+	<LINE>  The version of the "PlayStation 2" dedicated DVD player is</LINE>
+	<LINE>  displayed.</LINE>
+	<LINE>・PlayStation®Driver</LINE>
+	<LINE>　Version is displayed.</LINE>
+	<LINE>・Diagnosis</LINE>
+	<LINE>  Set whether to automatically diagnose the disc for optimum</LINE>
+	<LINE>  playback.</LINE>
+	<LINE></LINE>
+	<LINE>◆Date and Time</LINE>
+	<LINE>・Clock Adjustment</LINE>
+	<LINE>  Set the time of the clock built into "PlayStation 2".</LINE>
+	<LINE>・Time Format</LINE>
+	<LINE>  Choose 12-hour or 24-hour display.</LINE>
+	<LINE>・Date</LINE>
+	<LINE>  Select the date display order.</LINE>
+	<LINE>・Daylight Saving Time</LINE>
+	<LINE>  Select "summer time" in some areas overseas.</LINE>
+	<LINE>・Time Zone</LINE>
+	<LINE>  Choose the appropriate time zone.</LINE>
+	<LINE></LINE>
+	<LINE>◆Screen</LINE>
+	<LINE>・Screen Size</LINE>
+	<LINE>・Component Video Out</LINE>
+	<LINE>  Set this when connecting to a TV with a component video</LINE>
+	<LINE>  input terminal or AV multi-input terminal that supports</LINE>
+	<LINE>  "PlayStation 2" output signals using a cable (sold</LINE>
+	<LINE>  separately). For details, refer to the "PlayStation 2"</LINE>
+	<LINE>  instruction manual.</LINE>
+	<LINE></LINE>
+	<LINE>◆Sound</LINE>
+	<LINE>・Digital Out (Optical)</LINE>
+	<LINE>  Sets the output of the DIGITAL OUT (OPTICAL) terminal</LINE>
+	<LINE>  of "PlayStation 2". Select "On" when connecting an audio</LINE>
+	<LINE>  device, etc. with an optical digital connection cord.</LINE>
+	<LINE></LINE>
+	<LINE>◆Language</LINE>
+	<LINE>・Language</LINE>
+	<LINE>  Select the language used on the main menu.</LINE>
+	<LINE></LINE>
+	<LINE>◆Character Input</LINE>
+	<LINE>・Japanese Input</LINE>
+	<LINE>  Select the method for entering Japanese with a USB</LINE>
+	<LINE>  keyboard.</LINE>
+	<LINE>・Key Binding</LINE>
+	<LINE>  Select the method of character input shortcuts used with the</LINE>
+	<LINE>  USB keyboard.</LINE>
+	<LINE></LINE>
+	<LINE>◆Keyboard</LINE>
+	<LINE>・Type</LINE>
+	<LINE>  Sets the type of USB keyboard.</LINE>
+	<LINE>・Repeat Time</LINE>
+	<LINE>  Sets the time from when the key is pressed until the repeat</LINE>
+	<LINE>  starts. </LINE>
+	<LINE>・Repeat Speed</LINE>
+	<LINE>  Sets how fast to repeat input while key is held down.</LINE>
+	<LINE></LINE>
+	<LINE>◆Mouse</LINE>
+	<LINE>・Type</LINE>
+	<LINE>  Set the button to decide:</LINE>
+	<LINE>   ・Left Handed: select with the right button</LINE>
+	<LINE>   ・Right Handed: select with the left button</LINE>
+	<LINE>・Cursor Speed</LINE>
+	<LINE>・Double Click Speed</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Tips】</LINE>
+	<LINE>Depending on the "PlayStation 2" you are using, settings</LINE>
+	<LINE>other than those listed above may be displayed. For</LINE>\
+	<LINE>details on additional settings, refer to the</LINE>
+	<LINE>"PlayStation 2" instruction manual.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_53.xml" LnkNum="1"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="System Settings" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

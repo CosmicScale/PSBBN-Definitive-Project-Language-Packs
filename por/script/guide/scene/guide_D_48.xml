@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Você pode alterar ou verificar as configurações básicas para usar a</LINE>
+	<LINE>função de E-mail, configurações relacionadas à criação de e-mail e</LINE>
+	<LINE>configurações do servidor.</LINE>
+	<LINE>Selecione "Configurações" no Menu de E-mail.</LINE>
+	<LINE></LINE>
+	<LINE>◆Configurações de Recebimento</LINE>
+	<LINE>・Verificar E-mails</LINE>
+	<LINE>  Defina o intervalo para verificar automaticamente se novos</LINE>
+	<LINE>  e-mails chegaram ao servidor. Se houver novos e-mails, um</LINE>
+	<LINE>  ícone será exibido no canto superior direito da tela para notificá-lo.</LINE>
+	<LINE>・Som de Notificação</LINE>
+	<LINE>  Defina se deseja notificar com som quando novos e-mails</LINE>
+	<LINE>  chegarem ao servidor. </LINE>
+	<LINE>・Limite de Tamanho de E-mail</LINE>
+	<LINE>  Apenas e-mails com tamanho inferior ao tamanho definido</LINE>
+	<LINE>  podem ser recebidos.</LINE>
+	<LINE></LINE>
+	<LINE>◆Configurações de Escrita</LINE>
+	<LINE>・Assinatura</LINE>
+	<LINE>  Defina uma assinatura que será adicionada automaticamente aos</LINE>
+	<LINE>  e-mails enviados.</LINE> 
+	<LINE>  Você também pode criar o conteúdo que deseja adicionar</LINE>
+	<LINE>  como sua assinatura.</LINE>
+	<LINE>・Citar Mensagem Original</LINE>
+	<LINE>  Define se os e-mails de resposta incluem o corpo do e-mail</LINE>
+	<LINE>  original.</LINE>
+	<LINE></LINE>
+	<LINE>◆Configurações Avançadas do Servidor</LINE>
+	<LINE>・Método de Autenticação</LINE>
+	<LINE>  Defina quando deseja enviar e receber e-mails usando APOP.</LINE>
+	<LINE>・Manter E-mails Recebidos no Servidor</LINE>
+	<LINE>  Defina se deseja deixar os e-mails recebidos no servidor.</LINE>
+	<LINE>・Número da Porta SMTP</LINE>
+	<LINE>・Número da Porta POP3</LINE>
+	<LINE>・POP antes de SMTP</LINE>
+	<LINE>・SMTP AUTH</LINE>
+	<LINE>　　・Nome de Usuário SMTP AUTH</LINE>
+	<LINE>　　・Senha</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Dicas】</LINE>
+	<LINE>Por padrão, o número da porta SMTP é definido como 25 e o</LINE>
+	<LINE>número da porta POP3 é definido como 110.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_43.xml" LnkNum="6"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Alterar Configurações" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

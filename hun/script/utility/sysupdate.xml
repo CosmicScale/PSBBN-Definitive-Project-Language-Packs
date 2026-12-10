@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+	<!-- スクリプト -->
+	<SCRIPT id="main" src="sysupdate.amx" type="binary/small"/>
+	<SCRIPT id="focus" src="../parts/focus.amx" type="binary/small"/>
+	<SCRIPT id="dialog" src="../parts/dialog.amx" type="binary/small"/>
+	<SCRIPT id="textarea" src="../parts/textarea.amx" type="binary/small"/>
+
+	<!-- リンク -->
+	<LINK id="bg" href="../common/bg.xml"/>
+	<LINK id="top" href="../top.xml"/>
+	<LINK id="utility_top" href="../top.xml"/>
+	<LINK id="init_setup" href="init_setup.xml"/>
+	<LINK id="ispconf" href="ispconf.xml"/>
+
+	<!-- dialog:アップデート開始確認 -->
+	<dialog id="sysupdate_start" type="confirm">
+		<msg id="msgutil_sysupdate_check"/>
+		<btn id="msgutil_sysupdate_start"/>
+	</dialog>
+
+	<!-- dialog:アップデート確認 -->
+	<dialog id="sysupdate_ask" type="confirm">
+		<msg id="msgutil_sysupdate_ask"/>
+		<btn id="msgutil_common_yes"/>
+		<btn id="msgutil_common_no"/>
+	</dialog>
+
+	<!-- dialog:使用許諾確認 -->
+	<dialog id="sysupdate_eura" type="confirm" mode="textarea">
+		<title id="msgutil_sysupdate_start_term"/>
+		<btn id="msgutil_sysupdate_start_term_yes"/>
+		<btn id="msgutil_sysupdate_start_term_no"/>
+	</dialog>
+
+	<!-- dialog:再起動(システムアップデート) -->
+	<dialog id="sysupdate_system_reboot" type="confirm">
+		<msg id="msgutil_sysupdate_complete_reboot"/>
+		<btn id="msgutil_sysupdate_reboot"/>
+	</dialog>
+
+	<!-- dialog:再起動(CD-ROMアップデート) -->
+	<dialog id="sysupdate_cdrom_reboot" type="confirm">
+		<msg id="msgutil_sysupdate_disc_copycomplete"/>
+		<btn id="msgutil_sysupdate_reboot"/>
+	</dialog>
+
+	<!-- dialog:バージョンチェック -->
+	<dialog id="sysupdate_checking" type="progress">
+		<msg id="msgutil_sysupdate_checking"/>
+		<cancel id="msgutil_common_cancel"/>
+	</dialog>
+
+	<!-- dialog:使用許諾ダウンロード中 -->
+	<dialog id="sysupdate_geteura" type="progress">
+		<msg id="msgutil_sysupdate_start_term_get"/>
+		<cancel id="msgutil_common_cancel"/>
+	</dialog>
+
+	<!-- dialog:ダウンロード中(ネットワーク) -->
+	<dialog id="sysupdate_download" type="progress">
+		<msg id="msgutil_sysupdate_download"/>
+		<cancel id="msgutil_common_cancel"/>
+	</dialog>
+
+	<!-- dialog:ダウンロード中(CD-ROM) -->
+	<dialog id="sysupdate_disccopy" type="progress">
+		<msg id="msgutil_sysupdate_disc_copywait"/>
+		<cancel id="msgutil_common_cancel"/>
+	</dialog>
+
+	<!-- dialog:アップデート中(system) -->
+	<dialog id="sysupdate_updateing" type="progress">
+		<msg id="msgutil_sysupdate_updateing"/>
+	</dialog>
+
+	<!-- dialog:アップデート中(topmenu) -->
+	<dialog id="sysupdate_topmenu" type="progress">
+		<msg id="msgutil_sysupdate_topmenu"/>
+		<cancel id="msgutil_common_cancel"/>
+	</dialog>
+
+	<!-- テキスト -->
+	<TEXT id="msgutil_btn_enter" value='Belépés'/>
+	<TEXT id="msgutil_btn_back" value='Vissza'/>
+	<TEXT id="msgutil_common_yes" value='Igen'/>
+	<TEXT id="msgutil_common_no" value='Nem'/>
+	<TEXT id="msgutil_common_cancel" value='Mégse'/>
+	<TEXT id="msgutil_common_ok" value='Ok'/>
+	<TEXT id="msgutil_sysupdate_check" value='Frissítések keresése a PlayStation®BB Navigátorhoz.'/>
+	<TEXT id="msgutil_sysupdate_start" value='Indítás'/>
+	<TEXT id="msgutil_sysupdate_checking" value='Verzióinformációk letöltése...'/>
+	<TEXT id="msgutil_sysupdate_check_cancel" value='A verzióinformációk letöltése megszakadt.'/>
+	<TEXT id="msgutil_sysupdate_error_notnetsetting" value='Szerverinformációkat nem lehetett lekérni.\n\nA szerverinformációk lekéréséhez menj a\n"Ellenörzés/Csere" a hálózati beállítások menüben.'/>
+	<TEXT id="msgutil_sysupdate_error_notgetver" value='Nem sikerült lekérni a verzióinformációkat. \nEllenőrizd a hálózati beállításokat. '/>
+	<TEXT id="msgutil_sysupdate_latestver" value='A legújabb verzió telepítve van.\n\nNincs szükség frissítésre. '/>
+	<TEXT id="msgutil_sysupdate_error_nospace" value='Nincs elég hely a PlayStation®BB Navigátor frissítéshez.\n\nKérlek, vedd fel a kapcsolatot a Sony Computer Entertainment Inc. információs központjával..'/>
+	<TEXT id="msgutil_sysupdate_ask" value='Frissítés indítása. Biztos vagy benne?'/>
+	<TEXT id="msgutil_sysupdate_download" value='PlayStation®BB Navigátor letöltése...\n\nNe kapcsold ki a PlayStation®2 tápellátását vagy hálózati kapcsolatát.'/>
+	<TEXT id="msgutil_sysupdate_error_download" value='Nem sikerült letölteni a PlayStation®BB Navigátor-t.'/>
+	<TEXT id="msgutil_sysupdate_fail_download" value='Nem sikerült frissíteni a PlayStation®BB Navigátor-t.\n\nNincs elég szabad hely. Töröld a felesleges játékokat.'/>
+	<TEXT id="msgutil_sysupdate_download_cancel" value='A PlayStation®BB Navigátor letöltése megszakadt.'/>
+	<TEXT id="msgutil_sysupdate_updateing" value='A PlayStation®BB Navigátor frissítése...\n\nKérlek, ne kapcsold ki a PlayStation®2-t.'/>
+	<TEXT id="msgutil_sysupdate_fail_update" value='Nem sikerült frissíteni a PlayStation®BB Navigátor-t.\n\nNincs elég szabad hely. Töröld a felesleges játékokat.'/>
+	<TEXT id="msgutil_sysupdate_fail" value='A frissítés sikertelen. A PlayStation®BB Navigátor tartalma összeegyeztethetetlen lehet. A telepítölemezröl történö újratelepítés után frissítsd újra.'/>
+	<TEXT id="msgutil_sysupdate_cannot" value='A verzióinformáció helytelen.\n\nKérek, vedd fel a kapcsolatot a Sony Computer Entertainment Inc. információs központjával..'/>
+	<TEXT id="msgutil_sysupdate_complete" value='Frissítés befejezve.'/>
+	<TEXT id="msgutil_sysupdate_complete_reboot" value='Frissítés befejezve. Az újraindítás aktiválja az új verziót.'/>
+	<TEXT id="msgutil_sysupdate_reboot" value='Újraindítás'/>
+	<TEXT id="msgutil_sysupdate_rebootwait" value='Várj amíg a PlayStation®BB Navigátor újraindul. Ne kapcsold ki a PlayStation®2-t.'/>
+	<TEXT id="msgutil_sysupdate_disc" value='Nem lehet frissíteni ezt a lemezt.'/>
+	<TEXT id="msgutil_sysupdate_disc_copywait" value='Kérlek ne nyisd ki a lemezt a PlayStation®BB Navigátor másolása közben. Kérlek ne kapcsold ki a PlayStation®2 konzolt.'/>
+	<TEXT id="msgutil_sysupdate_disc_copycancel" value='A PlayStation®BB Navigátor másolása megszakadt.'/>
+	<TEXT id="msgutil_sysupdate_disc_copyfailnospace" value='Nem sikerült másolni a PlayStation®BB Navigátor-t. Nincs elég szabad hely. Kérlek távolítsd el a felesleges filmeket vagy képeket.'/>
+	<TEXT id="msgutil_sysupdate_disc_copyfail" value='Nem sikerült másolni a PlayStation®BB Navigátor-t.'/>
+	<TEXT id="msgutil_sysupdate_disc_copycomplete" value='A frissítés befejeződött. Az új verzió az újraindítás és a lemez kiadásakor lép életbe.'/>
+	<TEXT id="msgutil_sysupdate_topmenu" value='Menü frissítése. Kérlek ne válaszd le a PlayStation®2 hálózatát és tápellátását.'/>
+	<TEXT id="msgutil_sysupdate_topmenu_cancel" value='A frissítés megszakadt.'/>
+	<TEXT id="msgutil_sysupdate_topmenu_fail" value='Nem sikerült frissíteni.'/>
+	<TEXT id="msgutil_sysupdate_start_term" value='Licencszerződés'/>
+	<TEXT id="msgutil_sysupdate_start_term_yes" value='Egyetért'/>
+	<TEXT id="msgutil_sysupdate_start_term_no" value='Nem ért egyet'/>
+	<TEXT id="msgutil_sysupdate_start_term_get" value='A licencfeltételek beszerzése...'/>
+	<TEXT id="msgutil_sysupdate_start_term_get_fail" value='Nem sikerült beszerezni a licencfeltételeket.'/>
+	<TEXT id="msgutil_sysupdate_start_term_get_cancel" value='A licencszerződés megszerzése megszakadt.'/>
+
+</RESOURCE>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE version="1.1" xmlns="http://www.scei.co.jp/bn/2002/" screen_w="640" screen_h="480">
+
+	<SCRIPT id="main" src="error.amx" type="binary/small"/>
+	<SCRIPT id="confirm_err" src="../parts/confirm_err.amx" type="binary/small"/>
+	<SCRIPT id="confirm_d" src="../parts/confirm_d.amx" type="binary/small"/>
+
+	<TEXT id="msgcom_error_read" value="Échec du chargement de la page.\n(%ERRORNO)" />
+	<TEXT id="msgcom_error_reload" value="Échec du rechargement de la page.\n(%ERRORNO)" />
+	<TEXT id="msgcom_error_description" value="Il y a une erreur dans la description de la page.\n(%ERRORNO)" />
+	<TEXT id="msgcom_error_runtime" value="Une erreur inconnue est survenue." />
+	<TEXT id="msgcom_error_old_version" value="PlayStation®BB n'est pas à jour.\nVeuillez le mettre à jour pour afficher cette page.\n(%ERRORNO)" />
+	<TEXT id="msgcom_error_network_connect_verify" value="Échec du chargement de la page.\nAssurez-vous que le câble Ethernet est correctement branché.\nEnsuite, vérifiez les paramètres dans le menu des paramètres réseau et connectez-vous au réseau."/>
+	<TEXT id="msgcom_error_network_update" value="Échec du chargement de la page.\nVeuillez mettre à jour PlayStation®BB."/>
+
+	<TEXT id="msgcom_error_read_cancel" value="Le chargement de la page a été interrompu." />
+	<TEXT id="msgcom_error_network_timeout" value="Délai d'attente dépassé." />
+
+	<TEXT id="msgcom_error_http" value="Erreur HTTP" />
+	<TEXT id="msgcom_error_system" value="Erreur système" />
+	<TEXT id="msgcom_error_internal" value="Erreur interne" />
+
+    <TEXT id="text_error_solution-1006" value="Assurez-vous que vos paramètres réseau sont corrects." />
+
+</RESOURCE>

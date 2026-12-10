@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Per ricevere e-mail, seleziona "Invia/Ricevi" dal Menu e-Mail</LINE>
+	<LINE>e premi il pulsante &btn_enter;. Seleziona "Ricevi".</LINE>
+	<LINE></LINE>
+	<LINE>Le e-mail ricevute vengono salvate nell'elenco delle e-mail ricevute.</LINE>
+	<LINE>Seleziona l'e-mail che desideri leggere utilizzando i tasti freccia</LINE>
+	<LINE>su/giù e premi il pulsante &btn_enter;.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Note】</LINE>
+	<LINE>・Alcune informazioni potrebbero non essere visualizzate</LINE>
+	<LINE> correttamente nelle e-mail HTML.</LINE>
+	<LINE>・Le e-mail scritte in lingue diverse dal giapponese o dall'inglese</LINE>
+	<LINE> potrebbero non essere visualizzate correttamente.</LINE>
+	<LINE>・Non è possibile ricevere e-mail di dimensioni superiori</LINE>
+	<LINE> a 512 kilobyte.</LINE>
+	<LINE>・Se un file è allegato all'e-mail ricevuta, non è possibile aprirlo</LINE>
+	<LINE> o rispondere con il file allegato. È possibile inoltrarlo con il</LINE>
+	<LINE> file allegato in allegato. Tuttavia, salvandolo come bozza, l'allegato</LINE>
+	<LINE> verrà rimosso. Se si desidera inoltrare il file con allegati, non</LINE>
+	<LINE> salvarlo come bozza.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Suggerimenti】</LINE>
+	<LINE>È possibile ingrandire e visualizzare le e-mail ricevute, inviate</LINE>
+	<LINE>e non inviate. Selezionare l'e-mail che si desidera leggere dall'elenco</LINE>
+	<LINE>e premere il pulsante &btn_enter;. Premere il pulsante △ per selezionare</LINE>
+	<LINE>"Dimensione testo" nel menu Opzioni. È possibile visualizzare il</LINE>
+	<LINE>testo in dimensioni maggiori o ripristinarlo alle dimensioni originali.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_43.xml" LnkNum="5"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Ricevi/Leggi e-mail" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

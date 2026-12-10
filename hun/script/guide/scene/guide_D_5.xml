@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Válaszd a "Csatornák" lehetőséget a "Főmenü"-ben.</LINE>
+	<LINE>Kedvenc csatornád kiválasztása után játékok és</LINE>
+	<LINE>zene áll rendelkezésre. </LINE>
+	<LINE></LINE>
+	<LINE>Minden csatorna a következő elemekből áll.</LINE>
+	<LINE>Az elérhető elemek csatornánként eltérőek lehetnek..</LINE>
+	<LINE></LINE>
+	<LINE>◆Gyűjtemény</LINE>
+	<LINE>  Különböző típusú tartalmakat használhatsz. A "Gyűjtemény"-ben</LINE>
+	<LINE>  megtalálod:</LINE>
+	<LINE></LINE>
+	<LINE>  ・Gyűjtemény</LINE>
+	<LINE>    Ezzel a lehetőséggel a "Playstation BB Egység"-en</LINE>
+	<LINE>    lévő tartalom használható.</LINE>
+	<LINE></LINE>
+	<LINE>  ・Lemez</LINE>
+	<LINE>    Ezzel a lehetőséggel a "PlayStation 2" és "PlayStation"</LINE>
+	<LINE>    formátumú lemezek, zenei CD-k és DVD-videók használhatók.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Tippek】</LINE>
+	<LINE>Ha a "PlayStation 2"-t behelyezett lemezzel</LINE>
+	<LINE>kapcsolod be, az automatikusan elindul.</LINE>
+	<LINE></LINE>
+	<LINE>  ・Külső eszköz</LINE>
+	<LINE>    Ez az eszköz adatokat visz át egy külső eszköz, például</LINE>
+	<LINE>    egy digitális fényképezőgép és a "PlayStation BB Egység" között.</LINE>
+	<LINE>    A megjelenített elemek nevei a használt csatornától függően</LINE>
+	<LINE>    eltérőek lehetnek.</LINE>
+	<LINE></LINE>
+	<LINE>◆Kedvencek</LINE>
+	<LINE>    Használd kedvenc tartalmaidat együtt.</LINE>
+	<LINE>    A "PlayStation BB Egység"-en tárolt tartalomhoz a</LINE>
+	<LINE>    "Hozzáadás a kedvencekhez"-el tudsz parancsikont létrehozni.</LINE>
+	<LINE>    Ez a művelet nem foglalja le a szabad helyet a</LINE>
+	<LINE>    "PlayStation BB Egység"-ről.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_5.xml" LnkNum="1"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="A csatornák használata" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

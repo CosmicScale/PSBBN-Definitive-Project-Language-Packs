@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Vous pouvez vérifier et gérer les données de sauvegarde dans</LINE>
+	<LINE>"Gestion des données de sauvegarde".</LINE>
+	<LINE>Les données de sauvegarde sont gérées à deux emplacements.</LINE>
+	<LINE></LINE>
+	<LINE>・Carte mémoire</LINE>
+	<LINE>  Gère les données enregistrées sur la carte mémoire dédiée</LINE>
+	<LINE>  à la "PlayStation 2" (8 Mo) et la carte mémoire PlayStation</LINE>
+	<LINE>  (SCPH-1020).</LINE>
+	<LINE></LINE>
+	<LINE>・Dossier</LINE>
+	<LINE>  Gère les données enregistrées dans la partition de sauvegarde</LINE>
+	<LINE>  sur l'unité "PlayStation BB". Il est utilisé pour la sauvegarde des</LINE>
+	<LINE>  données de jeu. Vous pouvez créer plusieurs dossiers.</LINE>
+	<LINE></LINE>
+	<LINE>Les données de sauvegarde stockées à chaque emplacement peuvent</LINE>
+	<LINE>être copiées, déplacées ou supprimées depuis le menu Options.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Conseils】</LINE>
+	<LINE>La taille et l'espace libre sont affichés dans les unités suivantes :</LINE>
+	<LINE>・1 Gigaoctet = 1 024 Mégaoctets</LINE>
+	<LINE>・1 Mégaoctet = 1 024 Kilo-octets</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Veuillez noter】</LINE>
+	<LINE>・Certaines données peuvent ne pas pouvoir être copiées ou déplacées.</LINE>
+	<LINE>・Lorsque vous utilisez une carte mémoire (SCPH-1020), assurez-vous</LINE>
+	<LINE>  que le voyant marche/veille situé sur le devant de la "PlayStation 2"</LINE>
+	<LINE>  est vert (marche) et le voyant marche/veille est rouge (veille)</LINE>
+	<LINE>  avant de débrancher.</LINE>
+	<LINE>・Lorsque vous utilisez le Multitap dédié à la "PlayStation 2"</LINE>
+	<LINE>  (SCPH-10090), seuls les emplacements de carte mémoire 1-A et 2-A</LINE>
+	<LINE>  peuvent être utilisés.</LINE>
+	<LINE></LINE>
+	<LINE>Les dossiers peuvent être créés, copiés, renommés ou supprimés</LINE>
+	<LINE>à partir du menu Options.</LINE>
+	<LINE></LINE>
+	<LINE>Pour créer un nouveau dossier, appuyez sur la touche △ tout en</LINE>
+	<LINE>sélectionnant "Dossier" sur l'écran où "Carte mémoire" et</LINE>
+	<LINE>"Dossier" sont affichés à gauche. Sélectionnez "Créer un dossier"</LINE>
+	<LINE>dans le menu Options.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Veuillez noter】</LINE>
+	<LINE>Vous ne pouvez pas copier un dossier à l'intérieur d'un autre dossier.</LINE>
+	</TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_53.xml" LnkNum="4"/>
+
+	<TEXT  id="menu_item_02" group="menu_item"  value="Gestion des données de sauvegarde" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

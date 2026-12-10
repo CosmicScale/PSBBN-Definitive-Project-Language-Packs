@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド・用語解説(feega)　2003.5.7  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="200" z="0"  valign="center">
+	<LINE>お客様情報を登録して、feegaへの入会手続きを行いま</LINE>
+	<LINE>す。feegaへの入会、基本サービスの利用、および年会費</LINE>
+	<LINE>は無料です。購入するコンテンツ/サービスごとに料金が</LINE>
+	<LINE>発生します。</LINE>
+	<LINE>feegaメニューの「feega入会」から操作します。</LINE>
+	<LINE>お客様情報を画面の指示に従って設定します。</LINE>
+	<LINE>クレジットカード情報を登録しておくと、コンテンツ/</LINE>
+	<LINE>サービスを購入するときに、その都度クレジットカード情</LINE>
+	<LINE>報を入力する必要がなくなります。登録しなくても入会手</LINE>
+	<LINE>続きはできます。</LINE>
+	<LINE>お客様情報の登録が完了すると、画面およびメールで、</LINE>
+	<LINE>feega-IDや共通問合せ番号が通知されます。</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【ご注意】</LINE>
+	<LINE>パスワードを入力するときは、以下の点に注意してくださ</LINE>
+	<LINE>い。</LINE>
+	<LINE>・パスワードは他人に教えたりしないよう適切に管理して</LINE>
+	<LINE>  ください。</LINE>
+	<LINE>・第三者が容易に推測できるような番号をパスワードにし</LINE>
+	<LINE>  ないでください。</LINE>
+	<LINE>  (例：姓・名・メールアドレスの全部、または一部など)</LINE>
+	<LINE>・パスワードは定期的に変更することをおすすめします。</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【ヒント】</LINE>
+	<LINE>・クレジットカードによっては、クレジットカード情報登</LINE>
+	<LINE>  録時にセキュリティコードの入力が必要な場合がありま</LINE>
+	<LINE>  す。セキュリティコードは、クレジットカード裏面の署</LINE>
+	<LINE>  名欄にある7桁または19桁の数字の右3桁の数字です。</LINE>
+	<LINE>・feega-IDおよびパスワードは、メモを取るなどして大切</LINE>
+	<LINE>  に保管してください。</LINE>
+	<LINE>  なお、feega-IDと同時に通知される共通問合せ番号は、</LINE>
+	<LINE>  feegaカスタマーセンターへのお問い合わせに必要で</LINE>
+	<LINE>  す。共通問合せ番号は、「feega登録内容の確認・変</LINE>
+	<LINE>  更」で確認できます。</LINE>
+	<LINE>・feega-IDおよびパスワードは、"PlayStation BB Unit"</LINE>
+	<LINE>  や"PlayStation 2"専用メモリーカード(8MB)に保存</LINE>
+	<LINE>  できます。</LINE>
+	<LINE>  詳しくは、本feegaガイドの「feega-IDとパスワード</LINE>
+	<LINE>  を保存する」をご覧ください。</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="term_C_6.xml" LnkNum="1"/>
+
+    <TEXT  id="menu_item_03" group="menu_item"  value="feegaへ入会する" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

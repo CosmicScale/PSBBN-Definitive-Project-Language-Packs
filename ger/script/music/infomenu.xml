@@ -1,0 +1,327 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+	<SCRIPT id="main" src="infomenu.amx" type="binary/small"/>
+
+	<SCRIPT id="general_menu" src="../parts/general_menu.amx" type="binary/small"/>
+	<SCRIPT id="info_item" src="../parts/info_item.amx" type="binary/small"/>
+	<SCRIPT id="info_thumb" src="../parts/info_thumb.amx" type="binary/small"/>
+
+	<SCRIPT id="label_item" src="../parts/label_item.amx" type="binary/small"/>
+	<SCRIPT id="album_item" src="../parts/album_item.amx" type="binary/small"/>
+	<SCRIPT id="scroll_bar" src="../parts/scroll_bar.amx" type="binary/small"/>
+	<SCRIPT id="confirm_d" src="../parts/confirm_d.amx" type="binary/small"/>
+	<SCRIPT id="focus" src="../parts/focus.amx" type="binary/small"/>
+
+	<IMG id="default_icon_album" group="" src="../../data/test/tex/default_icon/Music_Album.tm2"/>
+	<IMG id="default_icon_track" group="" src="../../data/test/tex/default_icon/Music_Track.tm2"/>
+
+	<TEXT id="album_info"	group="menu_title"  value="Informationen"  subgroup="album_info_item" />
+
+	<TEXT id="info_albumname" group="album_info_item" value="Album" clickable="on" edit="string"
+				retgroup="menu_title" retid="album_info" />
+	<TEXT id="info_artist" group="album_info_item" value="Künstler" clickable="on" edit="string"
+				retgroup="menu_title" retid="album_info" />
+	<TEXT id="info_year" group="album_info_item" value="Jahr" clickable="on"
+				retgroup="menu_title" retid="album_info" />
+	<TEXT id="info_genre" group="album_info_item" value="Genre" clickable="on"
+				retgroup="menu_title" retid="album_info" />
+	<TEXT id="info_length" group="album_info_item" value="Länge" clickable="on"
+				retgroup="menu_title" retid="album_info" />
+	<TEXT id="info_datasize" group="album_info_item" value="Größe" clickable="on"
+				retgroup="menu_title" retid="album_info" />
+
+	<TEXT id="album_info_editalbum"	group="menu_title"  value="Informationen"  subgroup="album_info_editalbum_item" />
+
+	<TEXT id="info_albumname" group="album_info_editalbum_item" value="Album" clickable="on" edit="string"
+				retgroup="menu_title" retid="album_info" />
+	<TEXT id="info_artist" group="album_info_editalbum_item" value="Künstler" clickable="on"
+				retgroup="menu_title" retid="album_info" />
+	<TEXT id="info_year" group="album_info_editalbum_item" value="Jahr" clickable="on"
+				retgroup="menu_title" retid="album_info" />
+	<TEXT id="info_genre" group="album_info_editalbum_item" value="Genre" clickable="on"
+				retgroup="menu_title" retid="album_info" />
+	<TEXT id="info_length" group="album_info_editalbum_item" value="Länge" clickable="on"
+				retgroup="menu_title" retid="album_info" />
+	<TEXT id="info_datasize" group="album_info_editalbum_item" value="Größe" clickable="on"
+				retgroup="menu_title" retid="album_info" />
+
+	<TEXT id="album_info_noedit"	group="menu_title"  value="Informationen"  subgroup="album_info_noedit_item" />
+
+	<TEXT id="info_albumname" group="album_info_noedit_item" value="Album" clickable="on"
+				retgroup="menu_title" retid="album_info" />
+	<TEXT id="info_artist" group="album_info_noedit_item" value="Künstler" clickable="on"
+				retgroup="menu_title" retid="album_info" />
+	<TEXT id="info_year" group="album_info_noedit_item" value="Jahr" clickable="on"
+				retgroup="menu_title" retid="album_info" />
+	<TEXT id="info_genre" group="album_info_noedit_item" value="Genre" clickable="on"
+				retgroup="menu_title" retid="album_info" />
+	<TEXT id="info_length" group="album_info_noedit_item" value="Länge" clickable="on"
+				retgroup="menu_title" retid="album_info" />
+	<TEXT id="info_datasize" group="album_info_noedit_item" value="Größe" clickable="on"
+				retgroup="menu_title" retid="album_info" />
+
+	<TEXT id="track_info"	group="menu_title"  value="Informationen"  subgroup="track_info_item" />
+
+	<TEXT id="info_songname" group="track_info_item" value="Titel" clickable="on" edit="string"
+				retgroup="menu_title" retid="track_info" />
+	<TEXT id="info_albumname" group="track_info_item" value="Album" clickable="on"
+				retgroup="menu_title" retid="track_info" />
+	<TEXT id="info_artist" group="track_info_item" value="Künstler" clickable="on"
+				retgroup="menu_title" retid="track_info" />
+	<TEXT id="info_year" group="track_info_item" value="Jahr" clickable="on"
+				retgroup="menu_title" retid="track_info" />
+	<TEXT id="info_genre" group="track_info_item" value="Genre" clickable="on"
+				retgroup="menu_title" retid="track_info" />
+	<TEXT id="info_checkout" group="track_info_item" value="Exportieren" clickable="on"
+				retgroup="menu_title" retid="track_info" />
+	<TEXT id="info_length" group="track_info_item" value="Länge" clickable="on"
+				retgroup="menu_title" retid="track_info" />
+	<TEXT id="info_datasize" group="track_info_item" value="Größe" clickable="on"
+				retgroup="menu_title" retid="track_info" />
+	<TEXT id="info_format" group="track_info_item" value="Dateiformat" clickable="on"
+				retgroup="menu_title" retid="track_info" />
+<!--
+	<TEXT id="info_quality" group="track_info_item" value="Sound Quality" clickable="on"
+				retgroup="menu_title" retid="track_info" />
+-->
+
+	<TEXT id="track_info_editalbum"	group="menu_title"  value="Informationen"  subgroup="track_info_editalbum_item" />
+
+	<TEXT id="info_songname" group="track_info_editalbum_item" value="Titel" clickable="on"
+				retgroup="menu_title" retid="track_info" />
+	<TEXT id="info_albumname" group="track_info_editalbum_item" value="Album" clickable="on"
+				retgroup="menu_title" retid="track_info" />
+	<TEXT id="info_artist" group="track_info_editalbum_item" value="Künstler" clickable="on"
+				retgroup="menu_title" retid="track_info" />
+	<TEXT id="info_year" group="track_info_editalbum_item" value="Jahr" clickable="on"
+				retgroup="menu_title" retid="track_info" />
+	<TEXT id="info_genre" group="track_info_editalbum_item" value="Genre" clickable="on"
+				retgroup="menu_title" retid="track_info" />
+	<TEXT id="info_checkout" group="track_info_editalbum_item" value="Exportieren" clickable="on"
+				retgroup="menu_title" retid="track_info" />
+	<TEXT id="info_length" group="track_info_editalbum_item" value="Länge" clickable="on"
+				retgroup="menu_title" retid="track_info" />
+	<TEXT id="info_datasize" group="track_info_editalbum_item" value="Größe" clickable="on"
+				retgroup="menu_title" retid="track_info" />
+	<TEXT id="info_format" group="track_info_editalbum_item" value="Dateiformat" clickable="on"
+				retgroup="menu_title" retid="track_info" />
+<!--
+	<TEXT id="info_quality" group="track_info_editalbum_item" value="Sound Quality" clickable="on"
+				retgroup="menu_title" retid="track_info" />
+-->
+
+	<TEXT id="track_info_noedit"	group="menu_title"  value="Informationen"  subgroup="track_info_noedit_item" />
+
+	<TEXT id="info_songname" group="track_info_noedit_item" value="Titel" clickable="on"
+				retgroup="menu_title" retid="track_info" />
+	<TEXT id="info_albumname" group="track_info_noedit_item" value="Album" clickable="on"
+				retgroup="menu_title" retid="track_info" />
+	<TEXT id="info_artist" group="track_info_noedit_item" value="Künstler" clickable="on"
+				retgroup="menu_title" retid="track_info" />
+	<TEXT id="info_year" group="track_info_noedit_item" value="Jahr" clickable="on"
+				retgroup="menu_title" retid="track_info" />
+	<TEXT id="info_genre" group="track_info_noedit_item" value="Genre" clickable="on"
+				retgroup="menu_title" retid="track_info" />
+	<TEXT id="info_checkout" group="track_info_noedit_item" value="Exportieren" clickable="on"
+				retgroup="menu_title" retid="track_info" />
+	<TEXT id="info_length" group="track_info_noedit_item" value="Länge" clickable="on"
+				retgroup="menu_title" retid="track_info" />
+	<TEXT id="info_datasize" group="track_info_noedit_item" value="Größe" clickable="on"
+				retgroup="menu_title" retid="track_info" />
+	<TEXT id="info_format" group="track_info_noedit_item" value="Dateiformat" clickable="on"
+				retgroup="menu_title" retid="track_info" />
+<!--
+	<TEXT id="info_quality" group="track_info_noedit_item" value="Sound Quality" clickable="on"
+				retgroup="menu_title" retid="track_info" />
+-->
+
+	<TEXT id="msgmusic_btn_enter"	value='Eingabe' />
+	<TEXT id="msgmusic_btn_back"	value='Zurück' />
+	<TEXT id="msgmusic_btn_option"	value='Optionen' />
+	<TEXT id="msgmusic_common_yes"	value='Ja' />
+	<TEXT id="msgmusic_common_no"	value='Nein' />
+	<TEXT id="msgmusic_common_cancel"	value='Abbrechen' />
+	<TEXT id="msgmusic_common_ok"	value='OK' />
+	<TEXT id="msgmusic_ch_music"	value='Music Channel' />
+	<TEXT id="msgmusic_menu_favorite"	value='Favoriten' />
+	<TEXT id="MUSIC-PSBBNOW"	value='Neue Aufnahmeinformation' />
+	<TEXT id="msgmusic_menu_library"	value='Bibliothek' />
+	<TEXT id="msgmusic_menu_cd"	value='Disc' />
+	<TEXT id="msgmusic_menu_pd"	value='Audioplayer' />
+	<TEXT id="msgmusic_optmenut_library_favorite"	value='Favoriten' />
+	<TEXT id="msgmusic_settting"	value='Einstellungen' />
+	<TEXT id="msgmusic_settting_rec_quality"	value='Aufnahmequalität' />
+	<TEXT id="msgmusic_settting_rec_quality_high"	value='132 kbps' />
+	<TEXT id="msgmusic_settting_rec_quality_normal"	value='105 kbps' />
+	<TEXT id="msgmusic_settting_rec_quality_low"	value='66 kbps' />
+	<TEXT id="msgmusic_tracktop_shuffle"	value='Shuffle' />
+	<TEXT id="msgmusic_tracktop_shuffle_on"	value='An' />
+	<TEXT id="msgmusic_tracktop_shuffle_off"	value='Aus' />
+	<TEXT id="msgmusic_plymod_repeat"	value='Repeat' />
+	<TEXT id="msgmusic_tracktop_shuffle_all"	value='All' />
+	<TEXT id="msgmusic_tracktop_shuffle_single"	value='1' />
+	<TEXT id="msgmusic_optmenu_album_option"	value='Optionen' />
+	<TEXT id="msgmusic_optmenu_album_checkout"	value='Exportieren' />
+	<TEXT id="msgmusic_optmenu_album_delete"	value='Löschen' />
+	<TEXT id="msgmusic_optmenu_album_info"	value='Informationen' />
+	<TEXT id="msgmusic_optmenu_favorite_option"	value='Optionen' />
+	<TEXT id="msgmusic_optmenu_favorite_checkout"	value='Exportieren' />
+	<TEXT id="msgmusic_optmenu_favorite_info"	value='Informationen' />
+	<TEXT id="msgmusic_optmenu_cd_option"	value='Optionen' />
+	<TEXT id="msgmusic_optmenu_cd_info"	value='Informationen' />
+	<TEXT id="msgmusic_optmenu_pd_option"	value='Optionen' />
+	<TEXT id="msgmusic_optmenu_pd_checkin"	value='Importieren' />
+	<TEXT id="msgmusic_optmenu_pd_info"	value='Informationen' />
+	<TEXT id="msgmusic_optmenut_library_option"	value='Optionen' />
+	<TEXT id="msgmusic_optmenut_library_addfavorite"	value='Zu Favoriten hinzufügen' />
+	<TEXT id="msgmusic_optmenut_library_checkout"	value='Exportieren' />
+	<TEXT id="msgmusic_optmenut_library_delete"	value='Löschen' />
+	<TEXT id="msgmusic_optmenut_library_info"	value='Informationen' />
+	<TEXT id="msgmusic_optmenut_tfavorite_option"	value='Optionen' />
+	<TEXT id="msgmusic_optmenut_tfavorite_checkout"	value='Exportieren' />
+	<TEXT id="msgmusic_optmenut_tfavorite_delete"	value='Aus Favoriten löschen' />
+	<TEXT id="msgmusic_optmenut_tfavorite_info"	value='Informationen' />
+	<TEXT id="msgmusic_optmenut_cdda_option"	value='Optionen' />
+	<TEXT id="msgmusic_optmenut_cdda_info"	value='Informationen' />
+	<TEXT id="msgmusic_optmenut_pd_option"	value='Optionen' />
+	<TEXT id="msgmusic_optmenut_pd_checkin"	value='Importieren' />
+	<TEXT id="msgmusic_optmenut_pd_info"	value='Informationen' />
+	<TEXT id="msgmusic_ainfo_audiocd"	value='Audio-CD' />
+	<TEXT id="msgmusic_ainfo_album"	value='Album' />
+	<TEXT id="msgmusic_ainfo_album_default"	value='Album' />
+	<TEXT id="msgmusic_ainfo_artist"	value='Künstler' />
+	<TEXT id="msgmusic_ainfo_artist_default"	value='Unbekannt' />
+	<TEXT id="msgmusic_ainfo_data"	value='Jahr' />
+	<TEXT id="msgmusic_ainfo_genre"	value='Genre' />
+	<TEXT id="msgmusic_ainfo_time"	value='Länge' />
+	<TEXT id="msgmusic_ainfo_filesize"	value='Größe' />
+	<TEXT id="msgmusic_tinfo_album"	value='Album' />
+	<TEXT id="msgmusic_tinfo_album_default"	value='Album' />
+	<TEXT id="msgmusic_tinfo_track"	value='Titel' />
+	<TEXT id="msgmusic_tinfo_track_default"	value='Titel' />
+	<TEXT id="msgmusic_tinfo_artist"	value='Künstler' />
+	<TEXT id="msgmusic_tinfo_artist_unknown"	value='Unbekannt' />
+	<TEXT id="msgmusic_tinfo_data"	value='Jahr' />
+	<TEXT id="msgmusic_tinfo_genre"	value='Genre' />
+	<TEXT id="msgmusic_tinfo_time"	value='Länge' />
+	<TEXT id="msgmusic_tinfo_size"	value='Größe' />
+	<TEXT id="msgmusic_tinfo_size_MB"	value='%d Megabytes' />
+	<TEXT id="msgmusic_tinfo_size_KB"	value='%d Kilobytes' />
+	<TEXT id="msgmusic_tinfo_size_fileformat"	value='Dateiformat' />
+	<TEXT id="msgmusic_tinfo_format_pcm"	value='PCM' />
+	<TEXT id="msgmusic_tinfo_format_lp2"	value='（LP2 Stereo）' />
+	<TEXT id="msgmusic_tinfo_format_lp4"	value='（LP4 Stereo）' />
+	<TEXT id="msgmusic_tinfo_format_mono"	value='（Mono）' />
+	<TEXT id="msgmusic_tinfo_format_stereo"	value='（Stereo）' />
+	<TEXT id="msgmusic_tinfo_format_atrac"	value='ATRAC3' />
+	<TEXT id="msgmusic_tinfo_filetype_atrac"	value='ATRAC' />
+	<TEXT id="msgmusic_tinfo_132k"	value='(132 kbps)' />
+	<TEXT id="msgmusic_tinfo_105k"	value='(105 kbps)' />
+	<TEXT id="msgmusic_tinfo_66k"	value='(66 kbps)' />
+	<TEXT id="msgmusic_tinfo_slash"	value='/' />
+
+
+	<TEXT id="msgmusic_info_playcnt"	value='Exportieren' />
+	<TEXT id="msgmusic_info_playcnt_n"	value='%d Wiedergabe(n) verfügbar' />
+	<TEXT id="msgmusic_addalbum_ask"	value='Audio-CD aufnehmen?' />
+	<TEXT id="msgmusic_addalbum_recarea"	value='Speicherplatz wird vorbereitet...' />
+	<TEXT id="msgmusic_addalbum_rec"	value='Aufnahmevorgang...' />
+	<TEXT id="msgmusic_addalbum_percent"	value='%3d％' />
+	<TEXT id="msgmusic_addalbum_rec_cancel_complete"	value='Aufnahme abgebrochen.' />
+	<TEXT id="msgmusic_addalbum_complete"	value='Aufnahmevorgang abgeschlossen.' />
+	<TEXT id="msgmusic_addalbum_fail"	value='Aufnahmevorgang fehlgeschlagen.' />
+	<TEXT id="msgmusic_addalbum_recarea_full"	value='Aufnahme nicht möglich. Nicht genügend freier Speicherplatz. Bitte löschen Sie nicht verwendete Dateien.' />
+	<TEXT id="msgmusic_addalbum_nospace"	value='Nicht genügend freier Speicherplatz.. Bitte löschen Sie nicht verwendete Titel aus ihrer Bibliothek.' />
+	<TEXT id="msgmusic_addalbum_warn_max"	value='Es können keine weiteren Alben erstellt werden. Bitte löschen nie nicht genutzte Alben und versuchen Sie es erneut.' />
+	<TEXT id="msgmusic_regtrack_ask"	value='Speicherzielort auswählen' />
+	<TEXT id="msgmusic_regtrack_add"	value='Zu Favoriten hinzufügen...' />
+	<TEXT id="msgmusic_regtrack_complete"	value='Zu Favoriten hinzugefügt.' />
+	<TEXT id="msgmusic_regtrack_fail"	value='Hinzufügen fehlgeschlagen.' />
+	<TEXT id="msgmusic_regtrack_nospace"	value='Nicht genügend freier Speicherplatz.' />
+	<TEXT id="msgmusic_regtrack_max"	value='Es können keine weiteren Titel hinzugefügt werden. Löschen Sie nicht benötigte Titel aus den Favoriten.' />
+	<TEXT id="msgmusic_album_del_ask"	value='Alle Titel in diesem Album wirklicht löschen?' />
+	<TEXT id="msgmusic_album_del_ask_entity"	value='Album wird von dem PlayStation®BB Gerät gelöscht. Zu Favoriten hinzugefügte Titel werden auch gelöscht.' />
+	<TEXT id="msgmusic_album_del_ask_entity2"	value='Sind Sie sicher?' />
+	<TEXT id="msgmusic_album_del"	value='Löschvorgang...' />
+	<TEXT id="msgmusic_album_del_complete"	value='Löschvorgang abgeschlossen.' />
+	<TEXT id="msgmusic_album_del_fail"	value='Löschvorgang fehlgeschlagen.' />
+	<TEXT id="msgmusic_track_del_ask"	value='Titel löschen?' />
+	<TEXT id="msgmusic_track_del_ask_entity"	value='Titel wird vom PlayStation®BB Gerät gelöscht. Zu Favoriten hinzugefügte Titel werden auch gelöscht.' />
+	<TEXT id="msgmusic_track_del_ask_entity2"	value='Sind Sie sicher?' />
+	<TEXT id="msgmusic_track_del"	value='Löschvorgang...' />
+	<TEXT id="msgmusic_track_del_complete"	value='Löschvorgang abgeschlossen.' />
+	<TEXT id="msgmusic_track_del_fail"	value='Löschvorgang fehlgeschlagen.' />
+	<TEXT id="msgmusic_track_warn_track_none"	value='Keine Titel zum löschen verfügbar.' />
+	<TEXT id="msgmusic_track_del_favorite_ask"	value='Von Favoriten entfernen?' />
+	<TEXT id="msgmusic_album_chkin_ask"	value='Alle Titel registrieren?' />
+	<TEXT id="msgmusic_album_chkin_cannot"	value='Nur auf diesem PlayStation®BB Gerät registrierte Alben können importiert werden.' />
+	<TEXT id="msgmusic_album_chkin"	value='Importiervorgang...' />
+	<TEXT id="msgmusic_album_chkin_complete"	value='Importiervorgang abgeschlossen.' />
+	<TEXT id="msgmusic_album_chkin_fail_cinfonone"	value='%d Titel konnten nicht importiert werden.' />
+	<TEXT id="msgmusic_album_chkin_fail"	value='Importiervorgang fehlgeschlagen.' />
+	<TEXT id="msgmusic_album_chkin_fail_otherdev"	value='Entweder wurde das Album nicht von diesem PlayStation®BB Gerät exportiert, oder das originale Album kann nicht gefunden werden.' />
+	<TEXT id="msgmusic_album_chkin_track_none"	value='Kein Titel zum importieren verfügbar.' />
+	<TEXT id="msgmusic_track_chkin_ask"	value='Möchten Sie diesen Titel importieren?' />
+	<TEXT id="msgmusic_track_chkin_cannot"	value='Nur auf diesem PlayStation®BB Gerät registrierte Titel können importiert werden.' />
+	<TEXT id="msgmusic_track_chkin"	value='Importiervorgang...' />
+	<TEXT id="msgmusic_track_chkin_complete"	value='Importiervorgang abgeschlossen.' />
+	<TEXT id="msgmusic_track_chkin_fail"	value='Importiervorgang fehlgeschlagen.' />
+	<TEXT id="msgmusic_track_chkin_fail_cinfonone"	value='Entweder wurde der Titel nicht von diesem PlayStation®BB Gerät exportiert, oder der originale Titel kann nicht gefunden werden.' />
+	<TEXT id="msgmusic_chkin_wdisable"	value='Speichermedium im Audioplayer ist schreibgeschützt.' />
+	<TEXT id="msgmusic_album_chkout_ask"	value='Alle Titel exportieren?' />
+	<TEXT id="msgmusic_album_chkout_announce_md"	value='Überprüfen Sie die Anzahl an zu exportierenden Titeln und der auf dem Audioplayer verfügbare Speicherplatz.' />
+	<TEXT id="msgmusic_album_chkout"	value='Exportiervorgang...' />
+	<TEXT id="msgmusic_album_chkout_complete"	value='Exportiervorgang abgeschlossen.' />
+	<TEXT id="msgmusic_album_chkout_fail_cntlimit"	value='Titel hat das Exportierlimit überschritten. Es wurden %d Titel exportiert.' />
+	<TEXT id="msgmusic_album_chkout_fail"	value='Exportiervorgang fehlgeschlagen.' />
+	<TEXT id="msgmusic_album_chkout_fail_cntover"	value='Exportierlimit wurde überschritten.' />
+	<TEXT id="msgmusic_chkout_fail_halfway"	value='Nicht genügend freier Speicherplatz auf dem Audioplayer. Es wurden %d Titel exportiert.' />
+	<TEXT id="msgmusic_album_chkout_fail_trkcp_prohibit"	value='Ein Titel konnte nicht exportiert werden. Es wurden %d Titel exportiert.' />
+	<TEXT id="msgmusic_album_chkout_prohibit"	value='Keine Titel zum exportieren verfügbar.' />
+	<TEXT id="msgmusic_track_chkout_ask"	value='Titel exportieren?' />
+	<TEXT id="msgmusic_track_chkout_announce_md"	value='Überprüfen Sie die Anzahl an zu exportierenden Titeln und der auf dem Audioplayer verfügbare Speicherplatz.' />
+	<TEXT id="msgmusic_track_chkout"	value='Exportiervorgang...' />
+	<TEXT id="msgmusic_track_chkout_complete"	value='Exportiervorgang abgeschlossen.' />
+	<TEXT id="msgmusic_track_chkout_fail"	value='Exportiervorgang fehlgeschlagen.' />
+	<TEXT id="msgmusic_track_chkout_fail_cntlimit"	value='Exportlimit überschritten.' />
+	<TEXT id="msgmusic_track_chkout_prohibit"	value='Dieser Titel kann nicht exportiert werden.' />
+	<TEXT id="msgmusic_chkout_cancel"	value='Exportiervorgang wir abgebrochen...' />
+	<TEXT id="msgmusic_chkout_cancel_complete"	value='Exportiervorgang abgebrochen.' />
+	<TEXT id="msgmusic_track_chkout_progress"	value='%d Titel wurden Exportiert.' />
+	<TEXT id="msgmusic_chkout_fail_wdisable"	value='Speichermedium im Audioplayer ist schreibgeschützt.' />
+	<TEXT id="msgmusic_chkout_fail_space"	value='Nicht genügend freier Speicherplatz auf dem Audioplayer.' />
+	<TEXT id="msgmusic_device_connect_confirm"	value='Verbindung zum Audioplayer überprüfen.' />
+	<TEXT id="msgmusic_icon_corrupt"	value='Datei ist beschädigt.' />
+	<TEXT id="msgmusic_icon_notsupport"	value='Datei wird nicht unterstützt.' />
+	<TEXT id="msgmusic_notsupport"	value='Dateiformat wird nicht unterstützt.' />
+	<TEXT id="msgmusic_album_getinfo"	value='Daten werden geladen...' />
+	<TEXT id="msgmusic_album_none"	value='Keine Daten' />
+	<TEXT id="msgmusic_album_corrupt"	value='Die Datenbankinformationen sind beschädigt. Bitte reparieren.' />
+	<TEXT id="msgmusic_track_none"	value='Keine Titel' />
+	<TEXT id="msgmusic_disc_reading"	value='Disc wird geladen...' />
+	<TEXT id="msgmusic_disc_none"	value='Keine Disc.' />
+	<TEXT id="msgmusic_disc_notreading"	value='Keine Audio-CD.' />
+	<TEXT id="msgmusic_disc_wrong"	value='Falsche disc.' />
+	<TEXT id="msgmusic_usb_connect_confirm"	value='Prüfe Verbindung...' />
+	<TEXT id="msgmusic_usb_nodevice"	value='Kein kompatibler' />
+	<TEXT id="msgmusic_usb_nodevice2"	value='Audioplayer gefunden.' />
+	<TEXT id="msgmusic_usb_insert1"	value='Kein Speichermedium' />
+	<TEXT id="msgmusic_usb_insert2"	value='im Audioplayer.' />
+	<TEXT id="msgmusic_warn_external_device_eject"	value='Audioplayer nicht entfernen.' />
+	<TEXT id="msgmusic_warn_console_power"	value='PlayStation®2 nicht ausschalten.' />
+	<TEXT id="msgmusic_warn_wait"	value='Bitte warten.' />
+	<TEXT id="msgmusic_warn_console_disctray"	value='Disc Laufwerk nicht öffnen.' />
+	<TEXT id="msgmusic_warn_unitwrong1"	value='There is an error in the contents of the PlayStation®BB Unit.' />
+	<TEXT id="msgmusic_warn_unitwrong2"	value='Please contact the information center of Sony Computer Entertainment Inc.' />
+	<TEXT id="msgmusic_input_fail_noname"	value='Bitte geben Sie einen Namen ein.' />
+	<TEXT id="msgmusic_input_fail_character"	value='Contains characters that cannot be used.' />
+	<TEXT id="msgmusic_input_fail_longname"	value='Der eingegebene Name ist zu lang.' />
+	<TEXT id="msgmusic_input_fail_none"	value='Kein Name vorhanden' />
+	<TEXT id="msgmusic_input_fail_nochange"	value='Dieses Objekt kann nicht geändert werden.' />
+	<TEXT id="msgmusic_hddimport_copy_found1"	value='vom Netzwerk heruntergeladen' />
+	<TEXT id="msgmusic_hddimport_copy_found2"	value='Inhalt gefunden.' />
+	<TEXT id="msgmusic_hddimport_copy_ask1"	value='Möchten Sie die Dateien importieren?' />
+	<TEXT id="msgmusic_hddimport_copy"	value='Ladevorgang...' />
+	<TEXT id="msgmusic_hddimport_copy_complete"	value='Import abgeschlossen.' />
+	<TEXT id="msgmusic_hddimport_copy_fail"	value='Import fehlgeschlagen.' />
+</RESOURCE>

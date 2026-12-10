@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  必ずお読みください　2003.5.1  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Korlátozások az OpenMG X szerzői jogi védelem miatt</LINE>
+	<LINE></LINE>
+	<LINE>A Zenecsatorna a Sony Corporation által fejlesztett "OpenMG X"</LINE>
+	<LINE>szerzői jogvédelmi technológiát használja a zenei tartalmak</LINE>
+	<LINE>védelmére. A szerzői joggal védett zenei adatok "PlayStation 2"</LINE>
+	<LINE>rendszeren történő kezeléséhez az OpenMG X fejlett titkosítási</LINE>
+	<LINE>technológiát használ az SDMI szabványok szerint.  Emiatt kérlek</LINE>
+	<LINE>vedd figyelembe, hogy a szolgáltatás használata során az alábbi</LINE>
+	<LINE>korlátozások érvényesek.</LINE>
+	<LINE></LINE>
+	<LINE>・A Zenecsatornával a "PlayStation BB Egység"-re mentett zenei</LINE>
+	<LINE>　adatok nem átszhatók le akkor sem, ha egy másik "PlayStation 2"</LINE>
+	<LINE>　rendszerre másolod őket.</LINE>
+	<LINE></LINE>
+	<LINE>・A "PlayStation 2"-ről külső eszközre vagy adathordozóra átvitt</LINE>
+	<LINE>  (kivett) zenei adatok nem játszhatók le akkor sem, ha</LINE>
+	<LINE>  egy másik "PlayStation 2"-re másolod őket.</LINE>
+	<LINE></LINE>
+	<LINE>・A külső eszközre vagy adathordozóra átvitt (kivett) zenei adatok</LINE>
+	<LINE>  csak az eredeti PlayStation 2 rendszerre vihetők vissza (beadás).</LINE>
+	<LINE></LINE>
+	<LINE>・A zenei adatok használati szabályai ha a szerzői jog</LINE>
+	<LINE>　tulajdonosa vagy a szolgáltató további használati szabályokat</LINE>
+	<LINE>　határoz meg a zenei adatokhoz, akkor csak az ezeknek megfelelő</LINE>
+	<LINE>  műveletek lesznek elérhetők. Az olyan zenei adatok esetében,</LINE>
+	<LINE>  például zenei CD-knél, ahol nincsenek külön használati feltételek,</LINE>
+	<LINE>  csak az SDMI alap szabályai (alapértelmezett használati szabályok)</LINE>
+	<LINE>  szerint végezhetők műveletek.</LINE>
+	<LINE>  Az alap szabály szerint "egy zenei adat legfeljebb 3 alkalommal</LINE>
+	<LINE>  vihető ki (kivitel)". </LINE>
+	<LINE></LINE>
+	<LINE>・Az SDMI szabályai miatt egyes zenei adatok nem kezelhetők a</LINE>
+	<LINE>  Zenecsatornával. A Zenecsatorna nem tudja kezelni a másolásvédelmi</LINE>
+	<LINE>  jelzéssel ellátott zenei adatokat.</LINE>
+	<LINE></LINE>
+	<LINE>・Zene csatorna frissítés a jelenlegi SDMI szabványokon alapul.</LINE>
+	<LINE>  Ha ezek a szabályok a jövőben megváltoznak, előfordulhat,</LINE>
+	<LINE>  hogy a Zenecsatorna egyes funkciói nem lesznek elérhetők.</LINE>
+	<LINE>  lyen esetben frissítést tervezünk biztosítani.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="kanarazu_B_3.xml" LnkNum="6"/>
+
+    <TEXT  id="menu_item_01" group="menu_item"  value="Korlátozások a szerzői jogi védelem miatt" />
+    <TEXT  id="menu_item_02" group="menu_item"  value="" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<RESOURCE version="1.1" xmlns="http://www.scei.co.jp/bn/2002/" screen_w="640" screen_h="480" >
+	<SCRIPT id="main" src="fg.amx" type="binary/small"/>
+	<SCRIPT id="busy" src="busy.amx" type="binary/small"/>
+
+	<TEXT id="msgtop_btn_enter" value="決定" />
+	<TEXT id="msgtop_btn_back" value="戻る" />
+	<TEXT id="fg:btn_l" value="" />
+	<TEXT id="msgtop_btn_option" value="オプション" />
+	<TEXT id="skb_btn_delete" value="削除" />
+	<TEXT id="skb_btn_convert" value="変換" />
+
+    <LINK id="bg" href="../common/bg.xml" />
+
+</RESOURCE>

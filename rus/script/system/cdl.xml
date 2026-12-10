@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE version="1.1" xmlns="http://www.scei.co.jp/bn/2002/" screen_w="640" screen_h="480" >
+	<SCRIPT id="main" src="cdl.amx" type="binary/small"/>
+	<SCRIPT id="focus" src="../parts/focus.amx" type="binary/small"/>
+	<SCRIPT id="window" src="../parts/window.amx" type="binary/small"/>
+	<SCRIPT id="confirm_err" src="../parts/confirm_err.amx" type="binary/small"/>
+	<SCRIPT id="confirm_ok" src="../parts/confirm_ok.amx" type="binary/small"/>
+	<SCRIPT id="confirm_d" src="../parts/confirm_d.amx" type="binary/small"/>
+	<SCRIPT id="confirm_yesno" src="../parts/confirm_yesno.amx" type="binary/small"/>
+	<SCRIPT id="confirm_moment" src="../parts/confirm_moment.amx" type="binary/small"/>
+	<SCRIPT id="progress_bar" src="../parts/progress_bar.amx" type="binary/small"/>
+	<SCRIPT id="scroll_bar" src="../parts/scroll_bar.amx" type="binary/small"/>
+	<SCRIPT id="confirm_yesno2" src="../game/confirm_yesno2.amx" type="binary/small"/>
+	<SCRIPT id="notice" src="../game/notice.amx" type="binary/small"/>
+
+	<TEXT id="text_inst_check_samever" value="Данные уже существуют в системе,\nповторная установка не требуется." />
+	<TEXT id="text_inst_check_lowver" value="Более новые данные уже существуют\nв системе, установка не требуется." />
+	<TEXT id="text_inst_check_nospc_dl" value="Недостаточно места для скачивания." />
+	<TEXT id="text_inst_check_nospc_pat" value="Недостаточно места для установки,
+	удалите ненужные данные." />
+	<TEXT id="text_inst_check_nospc_inst" value="Недостаточно места для установки." />
+
+	<TEXT id="text_inst_check_unknown" value="Произошла ошибка при инициализации скачивания." />
+
+	<TEXT id="text_download_error" value="Ошибка скачивания." />
+	<TEXT id="text_install_error" value="Ошибка установки." />
+	<TEXT id="text_auth_error" value='"Ошибка аутентификации DNAS.' />
+	<TEXT id="text_dlabort_error" value="Ошибка отмены скачивания." />
+
+	<TEXT id="text_download_not_completed" value="Время истекло.\n(%ERRORNO)" />
+	<TEXT id="msgcom_error_network_timeout" value="Время истекло." />
+
+	<TEXT id="text_error_type_download" value="Ошибка скачивания." />
+	<TEXT id="text_error_type_install" value="Ошибка установки." />
+	<TEXT id="msgcom_error_http" value="Ошибка HTTP." />
+	<TEXT id="msgcom_error_internal" value="Внутренняя ошибка." />
+	<TEXT id="msgcom_error_dnas" value='Ошибка аутентификации DNAS' />
+
+	<TEXT id="text_megabyte" value="Мегабайт(а)" />
+	<TEXT id="text_kilobyte" value="Килобайт(а)" />
+	<TEXT id="text_download" value="Идет скачивание..." />
+
+	<TEXT id="text_download_caution0" value="Не выключайте питание и не вытаскивайте" />
+	<TEXT id="text_download_caution1" value="сетевой кабель из системы PlayStation®2." />
+	<TEXT id="text_lefttime" value="Осталось" />
+	<TEXT id="text_hour" value="Час" />
+	<TEXT id="text_minute" value="Минут(" />
+	<TEXT id="text_second" value="Секунд" />
+	<TEXT id="text_percent" value="％" />
+
+	<TEXT id="text_install" value="Идет установка..." />
+	<TEXT id="text_install_caution0" value="Не выключайте питание" />
+	<TEXT id="text_install_caution1" value="системы PlayStation®2." />
+
+	<TEXT id="text_install_finished_game_playnow" value="Установка заврешена.\nИгру можно запустить\nиз игрового канала.\n\nХотите запустить игру?" />
+	<TEXT id="text_install_finished_movie_playnow" value="Скачивание завершено.\nВидео можно посмотреть\nиз видео канала.\n\nХотите посмотреть видео сейчас?" />
+	<TEXT id="text_install_finished" value="Установка завершена." />
+	<TEXT id="text_confirm_quit" value="Хотите прервать скачивание? \n %TITLE" />
+
+	<TEXT id="text_yes" value="Да" />
+	<TEXT id="text_no" value="Нет" />
+	<TEXT id="text_quit" value="Отменить" />
+
+	<TEXT id="msggame_exechdd_disc"	value='Эта игра требует диск для запуска.' />
+	<TEXT id="msggame_execdisc_insertdisc"	value='Пожалуйста, вставьте диск.' />
+
+	<TEXT id="msggame_detecting_disc1"	value='Идет загрузка...' />
+	<TEXT id="msggame_detecting_disc2"	value='После загрузки, пожалуйста,' />
+	<TEXT id="msggame_detecting_disc3"	value='выберите игру снова.' />
+
+	<TEXT id="msggame_execdisc_wrongdisc"	value='Неправильный диск.' />
+
+	<TEXT id="msggame_warn_wait"	value='Пожалуйста, подождите.' />
+	<TEXT id="msggame_warn_wait2"	value='Идет запуск игры.' />
+	<TEXT id="msggame_warn_console_power"	value='Не выключайте систему PlayStation®2.' />
+	<TEXT id="msggame_warn_console_disctray"	value='Не открывайте лоток дисковода.' />
+	<TEXT id="msggame_execdisc_dataerr1"	value='Данные повреждены.' />
+	<TEXT id="msggame_execdisc_dataerr2"	value='Пожалуйста, удалите их.' />
+
+	<TEXT id="msggame_execdisc_nostart"	value='Эту игру нельзя запустить.' />
+
+	<TEXT id="msggame_notice_play"		value='Играть' />
+	<TEXT id="msggame_notice_notplay"	value='Не играть' />
+	<TEXT id="msggame_execdisc_loadingfail"	value='Ошибка при загрузке диска.' />
+<!-- RUS Translation by Pey, 2022-2023, 2026, based on jap scripts -->
+</RESOURCE>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド・用語解説(feega)　2003.5.7  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="200" z="0" fontsize="12"  valign="center">
+	<LINE>Пожалуйста, обратите внимание при использовании feega:</LINE>
+	<LINE></LINE>
+	<LINE>・Если вы планируете покупать или использовать товар или услугу,</LINE>
+	<LINE>  которая не поддерживает feega, пожалуйста, свяжитесь</LINE>
+	<LINE>  с продавцом или ресурсом. Если планируете использовать ПО,</LINE>
+	<LINE>  например, игры, которое не поддерживает feega, просьба</LINE>
+	<LINE>  изучить руководство пользователя данного ПО.</LINE>
+	<LINE>・Перед регистрацией в feega требуется прочитать и принять</LINE>
+	<LINE>  правило пользования услугой, договор о сборе персональных</LINE>
+	<LINE>  данных и лицензинное соглашение. Вы можете изучить</LINE>
+	<LINE>  правила, догоры и соглашения feega в любое время,</LINE>
+	<LINE>  нажав по кнопке "Лицензионное соглашение feega".</LINE>
+	<LINE>・feega использует протокол SSL для защиты информации.</LINE>
+	<LINE>  SSL (Secure Socket Layer) шифрует введеные</LINE>
+	<LINE>  и передаваемые данные для того, чтобы передать</LINE>
+	<LINE>  их безопасно без компрометации.</LINE>
+	<LINE>・feega-ID и пароль являются данными, которыми распоряжаетесь</LINE>
+	<LINE>  только вы сами. Sony Computer Entertainment Inc.</LINE>
+	<LINE>  и Sony Finance International Inc. не отвечают за</LINE>
+	<LINE>  любые действия, выполняемые с вашего feega-ID.</LINE>
+	<LINE>  Если вашим feega-ID пользовались без вашего ведома,</LINE>
+	<LINE>  или данные вашего feega-ID были скомпрометированы,</LINE>
+	<LINE>  пожалуйста, свяжитесь со службой поддержки feega.</LINE>
+	<LINE>  как можно быстрее.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="term_C_3.xml" LnkNum="2"/>
+
+    <TEXT  id="menu_item_03" group="menu_item"  value="Особенности использования" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

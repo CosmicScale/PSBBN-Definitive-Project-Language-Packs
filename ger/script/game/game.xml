@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+	<SCRIPT id="main" src="game.amx" type="binary/small"/>
+	<SCRIPT id="general_menu" src="../parts/general_menu.amx" type="binary/small"/>
+	<SCRIPT id="general_menu_item" src="../parts/general_menu_item.amx" type="binary/small"/>
+	<SCRIPT id="label_item" src="../parts/label_item.amx" type="binary/small"/>
+	<SCRIPT id="album_item" src="../parts/album_item.amx" type="binary/small"/>
+	<SCRIPT id="scroll_bar" src="../parts/scroll_bar.amx" type="binary/small"/>
+	<SCRIPT id="radio_button_v" src="../parts/radio_button_v.amx" type="binary/small"/>
+	<SCRIPT id="toolbar" src="../parts/toolbar.amx" type="binary/small"/>
+	<SCRIPT id="focus" src="../parts/focus.amx" type="binary/small"/>
+	<SCRIPT id="focus_box" src="../parts/focus_box.amx" type="binary/small"/>
+	<SCRIPT id="progress_bar" src="../parts/progress_bar.amx" type="binary/small"/>
+	<SCRIPT id="progress_window" src="progress_window.amx" type="binary/small"/>
+	<SCRIPT id="confirm_ok" src="../parts/confirm_ok.amx" type="binary/small"/>
+	<SCRIPT id="confirm_d" src="../parts/confirm_d.amx" type="binary/small"/>
+	<SCRIPT id="confirm_moment" src="../parts/confirm_moment.amx" type="binary/small"/>
+	<SCRIPT id="confirm_yesno" src="../parts/confirm_yesno.amx" type="binary/small"/>
+	<SCRIPT id="window" src="../parts/window.amx" type="binary/small"/>
+	<SCRIPT id="edit_box" src="../parts/edit_box.amx" type="binary/small"/>
+	<SCRIPT id="device_image" src="../parts/device_image.amx" type="binary/small"/>
+	<SCRIPT id="game_dialog" src="game_dialog.amx" type="binary/small"/>
+	<SCRIPT id="scroll_image" src="../parts/scroll_image.amx" type="binary/small"/>
+	<SCRIPT id="confirm_yesno2" src="confirm_yesno2.amx" type="binary/small"/>
+	<SCRIPT id="notice" src="notice.amx" type="binary/small"/>
+
+	<IMG id="arrow" src="file:/opt0/bn/script/help/help_page_arrow.tm2" />
+	<IMG id="default_icon" group="" src="../../data/tex/default_icon/Game.tm2"/>
+	<IMG id="broken_icon" group="" src="../../data/tex/default_icon/Game_broken.tm2"/>
+	<IMG id="violence_icon" src="../../data/tex/default_icon/guro.tm2" />
+
+	<LINK id="bg" href="../common/bg.xml" />
+	<LINK id="top" href="../top.xml"/>
+	<LINK id="help" href="../help/help.xml"/>
+	<LINK id="info" href="info.xml"/>
+	<LINK id="infomenu" href="infomenu.xml" />
+	<LINK id="navimenu_boot" href="file:/opt0/bn/script/game/boot_game3.xml" />
+
+	<MENUGROUP id="chmenu1" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="chmenu1_title" label="Channel" />
+	    <ITEM id="msggame_chmenu_returntop" label="Channel auswählen" />
+	</MENUGROUP>
+	<MENUGROUP id="optmenu1" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="optmenu1_title" label="Optionen" />
+	    <ITEM id="msggame_navimenu_add_title" label="Zum Navigationsmenü hinzufügen" />
+	    <ITEM id="msggame_optmenu_delete" label="Löschen" />
+	    <ITEM id="msggame_optmenu_info" label="Informationen" />
+	</MENUGROUP>
+	<MENUGROUP id="optmenu2" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="optmenu2_title" label="Optionen" />
+	    <ITEM id="msggame_optmenu_info" label="Informationen" />
+	</MENUGROUP>
+	<MENUGROUP id="optmenu3" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="optmenu3_title" label="Optionen" />
+<!-- -->
+	    <ITEM id="msgmovie_sort" label="Sortierung ändern" />
+<!-- -->
+	</MENUGROUP>
+<!-- -->
+	<MENUGROUP id="optmenu_sort" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="optmenu_sort_title" label="Sortieren bei" />
+	    <ITEM id="msgmovie_sort_new" label="Neuste zuerst" />
+	    <ITEM id="msgmovie_sort_old" label="Älteste zuerst" />
+	</MENUGROUP>
+<!-- -->
+	<MENUGROUP id="optmenu4" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="optmenu4_title" label="Optionen" />
+	    <ITEM id="msggame_navimenu_add_title" label="Zum Navigationsmenü hinzufügen" />
+	    <ITEM id="msggame_optmenu_delete" label="Löschen" />
+	    <ITEM id="msggame_optmenu_info" label="Informationen" />
+	    <ITEM id="msggame_optmenu_manual" label="Anleitung" />
+	</MENUGROUP>
+
+	<MENUGROUP id="optmenu_ps1drv" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="optmenu_ps1drv_title" label="Optionen" />
+	    <ITEM id="msggame_optmenu_discspeed" label="Disc Geschwindigkeit" />
+	    <ITEM id="msggame_optmenu_texmap" label="Texture Mapping" />
+	</MENUGROUP>
+
+	<MENUGROUP id="optmenu_discspd" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="optmenu_discspd_title" label="Disc Geschwindigkeit" />
+	    <ITEM id="msggame_optmenu_discspeed_normal" label="Standard" />
+	    <ITEM id="msggame_optmenu_discspeed_high" label="Schnell" />
+	</MENUGROUP>
+
+	<MENUGROUP id="optmenu_texmap" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="optmenu_texmap_title" label="Texture Mapping" />
+	    <ITEM id="msggame_optmenu_texmap_normal" label="Standard" />
+	    <ITEM id="msggame_optmenu_texmap_bilinear" label="Smooth" />
+	</MENUGROUP>
+
+	<TEXT id="msggame_chtop_library" group="albummenu" value='Bibliothek' />
+	<TEXT id="msggame_chtop_psdisc" group="albummenu" value='Disc' />
+
+	<TEXT id="msggame_btn_enter"	value='Eingabe' />
+	<TEXT id="msggame_btn_back"	value='Zurück' />
+	<TEXT id="msggame_btn_option"	value='Optionen' />
+	<TEXT id="msggame_btn_display"	value='Channel' />
+	<TEXT id="msggame_btn_channel"	value='Display' />
+	<TEXT id="msggame_btn_r1"	value='R1' />
+	<TEXT id="msggame_btn_l1"	value='L1' />
+	<TEXT id="msggame_btn_xy"	value='X/Y' />
+	<TEXT id="msggame_common_yes"	value='Ja' />
+	<TEXT id="msggame_common_no"	value='Nein' />
+	<TEXT id="msggame_common_cancel"	value='Abbrechen' />
+	<TEXT id="msggame_common_ok"	value='OK' />
+	<TEXT id="msggame_unknown"	value='Unbekannt' />
+	<TEXT id="msggame_ch_game"	value='Spielesammlung' />
+	<TEXT id="GAME-FAVORITE"	value='Favoriten' />
+	<TEXT id="GAME-COLLECTION"	value='PlayStation®Now!' />
+	<TEXT id="msggame_chtop_library"	value='Bibliothek' />
+	<TEXT id="msggame_chtop_psdisc"	value='Disc' />
+	<TEXT id="msggame_chtop_ps1disc"	value='PlayStation® Disc' />
+	<TEXT id="msggame_chtop_ps2disc"	value='PlayStation®2 Disc' />
+	<TEXT id="msggame_optmenu_option"	value='Optionen' />
+	<TEXT id="msggame_optmenu_manual"	value='Anleitung' />
+	<TEXT id="msggame_optmenu_info"	value='Informationen' />
+	<TEXT id="msggame_optmenu_delete"	value='Löschen' />
+	<TEXT id="msggame_info_info"	value='Informationen' />
+	<TEXT id="msggame_info_type"	value='Dateityp' />
+	<TEXT id="msggame_info_size"	value='Dateigröße' />
+	<TEXT id="msggame_info_title"	value='Titel' />
+	<TEXT id="msggame_info_publisher"	value='Publisher' />
+	<TEXT id="msggame_info_installdate"	value='Installierungsdatum' />
+	<TEXT id="msggame_info_number"	value='Produktnummer' />
+	<TEXT id="msggame_info_corrupted"	value='Korrupte Datei' />
+	<TEXT id="msggame_info_size_mega1"	value='%d MB' />
+	<TEXT id="msggame_info_size_mega2"	value='%d,%03d MB' />
+	<TEXT id="msggame_type_ps1"	value='PlayStation® Format Software' />
+	<TEXT id="msggame_type_ps2"	value='PlayStation® 2 Format Software' />
+	<TEXT id="msggame_del_ask"	value='Spiel von PlayStation®BB Adapter löschen.' />
+	<TEXT id="msggame_del_ask2"	value='' />
+	<TEXT id="msggame_del_ask3"	value='Sind Sie sicher?' />
+	<TEXT id="msggame_del_ask_corrupted"	value='Möchten Sie diese korrupte Datei wirklich löschen?' />
+	<TEXT id="msggame_del"	value='Löschvorgang läuft...' />
+	<TEXT id="msggame_del_complete"	value='Löschvorgang abgeschlossen.' />
+	<TEXT id="msggame_del_fail"	value='Löschvorgang fehlgeschlagen.' />
+	<TEXT id="msggame_reading_data"	value='Daten werden geladen...' />
+	<TEXT id="msggame_error_nodata"	value='Keine Daten' />
+	<TEXT id="msggame_reading_disc"	value='Disc wird geladen...' />
+	<TEXT id="msggame_error_nodisc"	value='Keine Disc.' />
+	<TEXT id="msggame_error_notplaydisc"	value='Keine Spiele-Disc.' />
+	<TEXT id="msggame_warn_wait"	value='Spiel wird gestartet. Bitte warten...' />
+	<TEXT id="msggame_warn_wait2"	value='' />
+	<TEXT id="msggame_warn_console_power"	value='Schalten Sie die PlayStation®2 nicht aus und öffnen Sie nicht das Disc Laufwerk.' />
+	<TEXT id="msggame_warn_console_disctray"	value='' />
+	<TEXT id="msggame_input_fail_noname"	value='Kein Name eingegeben.' />
+	<TEXT id="msggame_execdisc_loadingfail"	value='Disc kann nicht geladen werden.' />
+	<TEXT id="msggame_execdisc_insertdisc"	value='Bitte Disc einlegen.' />
+	<TEXT id="msggame_execdisc_wrongdisc"	value='Falsche Disc' />
+	<TEXT id="msggame_execdisc_nostart"	value='Disc nicht startbar.' />
+	<TEXT id="msggame_execdisc_dataerr1"	value='Die Datei ist beschädigt.' />
+	<TEXT id="msggame_execdisc_dataerr2"	value='Bitte löschen.' />
+	<TEXT id="msggame_execdisc_nodisc"	value='Keine Disc.' />
+	<TEXT id="msggame_exechdd_fail_count"	value='Nutzungslimit überschritten.' />
+	<TEXT id="msggame_exechdd_fail_date"	value='Ablaufdatum überschritten.' />
+	<TEXT id="msggame_exechdd_fail_broken"	value='Die Informationen zur Inhaltsverwaltung sind korrupt. Bitte wiederherstellen.' />
+	<TEXT id="msggame_exechdd_fail_illigal"	value='Ungültige Daten.' />
+	<TEXT id="msggame_exechdd_vmcwarning"	value='Speicherdateien für dieses Spiel werden auf der Virtual Memory Card gespeichert.' />
+	<TEXT id="msggame_exechdd_disc"	value='Dieses Spiel benötigt eine Disc zum starten.' />
+	<TEXT id="msggame_exechdd_dnas"	value='"DNAS" Authentifizierungsfehler.' />
+	<TEXT id="msggame_nosize"	value='Größe konnte nicht berechnet werden' />
+	<TEXT id="msggame_manual_waittime"	value='Bitte warten.' />
+
+	<TEXT id="msggame_detecting_disc1"	value='Disc wird geladen...' />
+	<TEXT id="msggame_detecting_disc2"	value='Bitte starten Sie das Spiel später nochmal.' />
+	<TEXT id="msggame_detecting_disc3"	value='' />
+
+	<TEXT id="msggame_notice_play"		value='Spielen' />
+	<TEXT id="msggame_notice_notplay"	value='Nicht spielen' />
+
+<!-- -->
+	<TEXT id="msggame_ps1drv_setting"	value='Diese Einstellung geht nach ausschalten der Konsole oder starten eines Spiels verloren.' />
+<!-- -->
+
+	<TEXT id="msggame_navimenu_add"	value='Wird hinzugefügt...' />
+	<TEXT id="msggame_navimenu_add_complete"	value='Shortcut zum Navigationsmenü hinzugefügt.' />
+	<TEXT id="msggame_navimenu_add_fail"	value='Hinzufügen fehlgeschlagen.' />
+	<TEXT id="msggame_navimenu_add_prohibit"	value='Dieses Spiel kann nicht hinzugefügt werden.' />
+	<TEXT id="msggame_navimenu_adddata_prohibit"	value='Diese Datei kann nicht hinzugefügt werden.' />
+	<TEXT id="msggame_navimenu_add_prohibit_cntover"	value='Es können keine weiteren Shortcuts hinzugefügt werden.' />
+
+</RESOURCE>

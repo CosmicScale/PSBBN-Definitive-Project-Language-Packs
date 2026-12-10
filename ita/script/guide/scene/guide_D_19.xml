@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>È possibile aggiungere al Navigatore Menu fino a 4 collegamenti</LINE>
+	<LINE>ai giochi installati sull'unità "PlayStation BB". I giochi</LINE>
+	<LINE>aggiunti al Menu Navigator possono essere avviati da qualsiasi</LINE>
+	<LINE>punto in cui sia visualizzato il Menu Navigator.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Aggiungere una scorciatoia◆</LINE>
+	<LINE>Aggiungi il collegamento al Menu Navigator da "Raccolta"</LINE>
+	<LINE>in "Raccolta di Giochi". Seleziona il gioco a cui vuoi giocare</LINE>
+	<LINE>e premi il pulsante △. Seleziona "Aggiungi al Menu Navigator"</LINE>
+	<LINE>nel menu Opzioni.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Avvia il gioco dal collegamento◆</LINE>
+	<LINE>Premere il pulsante SELECT per visualizzare il Menu Navigator.</LINE>
+	<LINE>Seleziona il gioco che vuoi avviare e premi il pulsante &btn_enter;.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Rimuovi collegamento◆</LINE>
+	<LINE>Seleziona il collegamento che desideri rimuovere dal Menu Navigator</LINE>
+	<LINE>e premi il pulsante △. Seleziona "Rimuovi dal Menu Navigator"</LINE>
+	<LINE>nel menu Opzioni.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Note】</LINE>
+	<LINE>・Questa azione non elimina il gioco stesso.</LINE>
+	<LINE>・Se il gioco ha una funzione di disinstallazione, il collegamento</LINE>
+	<LINE> non verrà rimosso anche se il gioco registrato nel Menu Navigator</LINE>
+	<LINE> viene disinstallato dall'unità "PlayStation BB".</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_15.xml" LnkNum="5"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Aggiungi una scorciatoia al gioco" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>È possibile controllare e gestire i dati salvati in</LINE>
+	<LINE>"Gestione dei Dati Salvati". I dati salvati vengono</LINE>
+	<LINE>gestiti nei due posti seguenti:</LINE>
+	<LINE></LINE>
+	<LINE>・Memory Card</LINE>
+	<LINE> Gestisce i dati salvati sulla Memory Card dedicata</LINE>
+	<LINE> "PlayStation 2" (8 MB) e sulla Memory Card PlayStation</LINE>
+	<LINE> (SCPH-1020).</LINE>
+	<LINE></LINE>
+	<LINE>・Cartella</LINE>
+	<LINE> Gestisce i dati salvati nella partizione di salvataggio</LINE>
+	<LINE> dell'unità "PlayStation BB". Viene utilizzato per il</LINE>
+	<LINE> backup dei dati di salvataggio del gioco. È possibile</LINE>
+	<LINE> creare più cartelle.</LINE>
+	<LINE></LINE>
+	<LINE>I dati salvati in ogni posizione possono essere copiati,</LINE>
+	<LINE>spostati o eliminati dal menu Opzioni.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Suggerimenti】</LINE>
+	<LINE>Le dimensioni e lo spazio libero vengono visualizzati</LINE>
+	<LINE>nelle seguenti unità:</LINE>
+	<LINE>・1 Gigabyte = 1,024 Megabytes</LINE>
+	<LINE>・1 megabyte = 1,024 kilobytes</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Note】</LINE>
+	<LINE>・Alcuni dati potrebbero non essere copiati o spostati.</LINE>
+	<LINE>・Quando si utilizza una Memory Card (SCPH-1020), assicurarsi</LINE>
+	<LINE> che la spia di accensione/standby sulla parte anteriore della</LINE>
+	<LINE> "PlayStation 2" sia verde (accesa) e che la spia di</LINE>
+	<LINE> accensione/standby sia rossa (standby) prima di scollegarla.</LINE>
+	<LINE>・Quando si utilizza il Multitap dedicato "PlayStation 2"</LINE>
+	<LINE> (SCPH-10090), è possibile utilizzare solo gli slot per</LINE>
+	<LINE> Memory Card 1-A e 2-A.</LINE>
+	<LINE></LINE>
+	<LINE>Le cartelle possono essere create ex novo, copiate,</LINE>
+	<LINE>rinominate o eliminate dal menu Opzioni.</LINE>
+	<LINE></LINE>
+	<LINE>Per creare una nuova cartella, premere il pulsante △</LINE>
+	<LINE>mentre si seleziona "Cartella" nella schermata in cui</LINE>
+	<LINE>sono visualizzate "Scheda di memoria" e "Cartella" sulla</LINE>
+	<LINE>sinistra. Selezionare "Crea cartella" nel menu Opzioni.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Note】</LINE>
+	<LINE>Non è possibile copiare una cartella all'interno di</LINE>
+	<LINE>un'altra cartella.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_53.xml" LnkNum="4"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Gestione dei Dati Salvati" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

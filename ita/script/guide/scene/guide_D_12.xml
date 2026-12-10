@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="false" width="346.0" visible="11" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Il Menu Navigator è fondamentalmente un menu che può essere</LINE>
+	<LINE>visualizzato da qualsiasi posizione, tranne in alcune situazioni,</LINE>
+	<LINE>come quando si utilizza la Posta Elettronica. Premere il pulsante</LINE>
+	<LINE>SELECT per visualizzare il Menu Navigator.</LINE>
+	<LINE></LINE>
+	<LINE>Dal Menu Navigator è possibile effettuare le seguenti operazioni:</LINE>
+	<LINE>・Torna al Menu Principale.</LINE>
+	<LINE>・Avvia un gioco registrato nel Menu Navigator.</LINE>
+	<LINE>・Utilizzare la Posta Elettronica.</LINE>
+	<LINE>・Controllare la versione di "PlayStation BB Navigator"</LINE>
+	<LINE> e la notazione dei diritti.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_8.xml" LnkNum="5"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Menu Navigator" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

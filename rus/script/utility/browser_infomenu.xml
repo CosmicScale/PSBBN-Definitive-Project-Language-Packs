@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+	<SCRIPT id="main" src="browser_infomenu.amx" type="binary/small"/>
+	<TEXT id="box" group="" value="■" />
+
+	<SCRIPT id="general_menu" src="../parts/general_menu.amx" type="binary/small"/>
+	<SCRIPT id="info_item" src="../parts/info_item.amx" type="binary/small"/>
+	<SCRIPT id="info_thumb" src="../parts/info_thumb.amx" type="binary/small"/>
+	<SCRIPT id="scroll_bar" src="../parts/scroll_bar.amx" type="binary/small"/>
+	<SCRIPT id="focus" src="../parts/focus.amx" type="binary/small"/>
+	<SCRIPT id="progress_bar" src="../parts/progress_bar.amx" type="binary/small"/>
+	<SCRIPT id="progress_window" src="../parts/progress_window.amx" type="binary/small"/>
+	<SCRIPT id="confirm_ok" src="../parts/confirm_ok.amx" type="binary/small"/>
+	<SCRIPT id="confirm_yesno" src="../parts/confirm_yesno.amx" type="binary/small"/>
+	<SCRIPT id="window" src="../parts/window.amx" type="binary/small"/>
+
+	<TEXT id="info_thumb"	group="menu_title"  value="Подробнее" subgroup="info_thumb_item" />
+
+	<TEXT id="msgutil_devinfo_title"	group="fake_thumb_item" value="Имя" edit="disable"
+					retgroup="menu_title" retid="info_thumb" />
+	<TEXT id="msgutil_devinfo_location"	group="info_thumb_item" value="Расположение" edit="disable"
+					retgroup="menu_title" retid="info_thumb" />
+	<TEXT id="msgutil_info_size"	group="info_thumb_item" value="Размер" edit="disable"
+					retgroup="menu_title" retid="info_thumb" />
+	<TEXT id="msgutil_info_date"	group="info_thumb_item" value="Последнее изменение" edit="disable"
+					retgroup="menu_title" retid="info_thumb" />
+	<TEXT id="msgutil_info_datatype"	group="info_thumb_item" value="Тип" edit="disable"
+					retgroup="menu_title" retid="info_thumb" />
+	<TEXT id="msgutil_info_ope"	group="info_thumb_item" value="Защита" edit="disable"
+					retgroup="menu_title" retid="info_thumb" />
+
+	<TEXT id="msgutil_btn_enter"	value='Ввод' />
+	<TEXT id="msgutil_btn_back"	value='Назад' />
+	<TEXT id="msgutil_btn_ver"	value='Опции' />
+	<TEXT id="msgutil_common_yes"	value='Да' />
+	<TEXT id="msgutil_common_no"	value='Нет' />
+	<TEXT id="msgutil_common_cancel"	value='Отменить' />
+	<TEXT id="msgutil_common_ok"	value='ОК' />
+	<TEXT id="msgutil_topmenu_mcmanager"	value='Менеджер сохранений' />
+
+	<TEXT id="msgutil_savedata_menu_hdd"	value='Директория' />
+	<TEXT id="msgutil_savedata_menu_mc"	value='Карта Памяти' />
+	<TEXT id="msgutil_savedata_chmenu_makefolder"	value='Создать директорию' />
+	<TEXT id="msgutil_savedata_optmenuhdd_option"	value='Опции' />
+	<TEXT id="msgutil_savedata_optmenuhdd_delete"	value='Удалить' />
+	<TEXT id="msgutil_savedata_optmenuhdd_info"	value='Подробнее' />
+	<TEXT id="msgutil_savedata_optmenumc_option"	value='Опции' />
+	<TEXT id="msgutil_savedata_optmenumc_copy"	value='Копировать' />
+	<TEXT id="msgutil_savedata_optmenumc_rename"	value='Переименовать' />
+	<TEXT id="msgutil_savedata_optmenumc_move"	value='Переместить' />
+	<TEXT id="msgutil_savedata_optmenumc_delete"	value='Удалить' />
+	<TEXT id="msgutil_savedata_optmenumc_info"	value='Подробнее' />
+	<TEXT id="msgutil_savedata_optmenuvmc_option"	value='Опции' />
+	<TEXT id="msgutil_savedata_optmenuvmc_copy"	value='Копировать' />
+	<TEXT id="msgutil_savedata_optmenuvmc_move"	value='Переместить' />
+	<TEXT id="msgutil_savedata_optmenuvmc_delete"	value='Удалить' />
+	<TEXT id="msgutil_savedata_optmenuvmc_info"	value='Подробнее' />
+
+	<TEXT id="msgutil_mcdel_wait"	value='Не вытаскивайте Карту Памяти.' />
+	<TEXT id="msgutil_hddcopy_overwrite_wait"	value='Не выключайте систему PlayStation®2' />
+	<TEXT id="msgutil_warn_wait"	value='Пожалуйста, подождите.' />
+	<TEXT id="msgutil_vmccopy_device_select"	value='Укажите место сохранения.' />
+	<TEXT id="msgutil_vmccopy_ask"	value='Вы уверены?' />
+	<TEXT id="msgutil_vmccopy"	value='Идет копирование...' />
+	<TEXT id="msgutil_vmccopy_complete"	value='Копирование завершено.' />
+	<TEXT id="msgutil_vmccopy_fail"	value='Ошибка при копировании.' />
+	<TEXT id="msgutil_vmccopy_nospace"	value='Недостаточно места для копирования.' />
+	<TEXT id="msgutil_vmccopy_nospace_delete"	value='Недостаточно места для копирования, удалите ненужные данные.' />
+	<TEXT id="msgutil_vmccopy_morefile"	value='Нельзя создать больше копий.' />
+	<TEXT id="msgutil_mccopy_decision"	value='Выберите место сохранения.' />
+	<TEXT id="msgutil_mccopy_prohibit_"	value='Эти данные нельзя скопировать.' />
+	<TEXT id="msgutil_mccopy_overwrite"	value='Перезаписать данные?' />
+	<TEXT id="msgutil_mccopy_prohibit_media"	value='Нельзя скопировать на этот носитель.' />
+	<TEXT id="msgutil_mcform_ask"	value='Хотите отформатировать место сохранения?' />
+	<TEXT id="msgutil_mcform_wait"	value='Идет форматирование...' />
+	<TEXT id="msgutil_mcform_fail"	value='Ошибка форматирования.' />
+	<TEXT id="msgutil_mcform_unform"	value='Не отформатировано.' />
+	<TEXT id="msgutil_mcform_unform_ask"	value='Отформатировать?' />
+	<TEXT id="msgutil_mcform_unform_wait"	value='Идет форматирование...' />
+	<TEXT id="msgutil_mcform_unform_complete"	value='Форматирование завершено.' />
+	<TEXT id="msgutil_hddcopy_datamany"	value='Слишком много данных в месте сохранения.' />
+	<TEXT id="msgutil_hddcopy_longname"	value='Слишком длинное название.' />
+	<TEXT id="msgutil_hddcopy_rename"	value='Пожалуйста, введите другое название.' />
+	<TEXT id="msgutil_hddcopy_samedata"	value='Данные с таким же названием уже есть.' />
+	<TEXT id="msgutil_hddcopy_nodevice"	value='Не выбрано место сохранения.' />
+	<TEXT id="msgutil_hddcopy_error1"	value='%s' />
+	<TEXT id="msgutil_hddcopy_error4"	value='нужно удалить.' />
+	<TEXT id="msgutil_hddcopy_error2"	value='повреждены.' />
+	<TEXT id="msgutil_hddcopy_error3"	value='Для продолжения' /> <!--Оно где-то используется?-->
+	<TEXT id="msgutil_hddcopy_complete_prohibit"	value='Нельзя скопировать данные с защитой от копирования.' />
+	<TEXT id="msgutil_hddcopy_fail_media"	value='Ошибка при копировании на этот носитель.' />
+	<TEXT id="msgutil_hddcopy_overwrite_ask"	value='Перезаписать данные?' />
+	<TEXT id="msgutil_vmcmove_device_select"	value='Выберите место сохранения.' />
+	<TEXT id="msgutil_vmcmove_ask"	value='Переместить?' />
+	<TEXT id="msgutil_vmcmove"	value='Идет перемещение...' />
+	<TEXT id="msgutil_vmcmove_complete"	value='Перемещение завершено.' />
+	<TEXT id="msgutil_vmcmove_fail"	value='Ошибка перемещения.' />
+	<TEXT id="msgutil_vmcmove_nospace"	value='Недостаточно свободного места.' />
+	<TEXT id="msgutil_vmcmove_morefile"	value='Больше нельзя переместить.' />
+	<TEXT id="msgutil_hddmove_datamany"	value='Слишком много данных в месте сохранения.' />
+	<TEXT id="msgutil_hddmove_rename"	value='Пожалуйста, введите название.' />
+	<TEXT id="msgutil_hddmove_prohibit"	value='Эти данные нельзя переместить.' />
+	<TEXT id="msgutil_hddmove_prohibit_media"	value='Нельзя переместить на этот носитель.' />
+	<TEXT id="msgutil_hddmove_nodevice"	value='Не выбрано место сохранения.' />
+	<TEXT id="msgutil_hddmove_overwrite_ask"	value='Хотите перезаписать данные?' />
+	<TEXT id="msgutil_hddmove_overwrite_form_ask"	value='Отформатировать носитель?' />
+	<TEXT id="msgutil_hddmove_overwrite_form_wait"	value='Идет форматирование...' />
+	<TEXT id="msgutil_vmcdel_ask"	value='Удалить?' />
+	<TEXT id="msgutil_vmcdel"	value='Идет удаление...' />
+	<TEXT id="msgutil_vmcdel_complete"	value='Удаление завершено.' />
+	<TEXT id="msgutil_vmcdel_fail"	value='Ошибка при удалении.' />
+	<TEXT id="msgutil_mcdel_prohibit"	value='Эти данные нельзя удалить.' />
+	<TEXT id="msgutil_hddrename_input"	value='Пожалуйста, введите название.' />
+	<TEXT id="msgutil_hddrename_wait"	value='Идет переименование...' />
+	<TEXT id="msgutil_hddrename_complete"	value='Переименование завершено.' />
+	<TEXT id="msgutil_hddrename_fail"	value='Ошибка при переименовании.' />
+	<TEXT id="msgutil_hddrename_nodata"	value='Данные отсутствуют.' />
+	<TEXT id="msgutil_hddrename_samedata"	value='Данные с таким названием уже существуют.' />
+	<TEXT id="msgutil_hddrename_illigaldata"	value='Используются неподдерживаемые символы.' />
+	<TEXT id="msgutil_hddrename_samesysdata"	value='Системные данные с таким названием уже существуют.' />
+	<TEXT id="msgutil_hdddelete1"	value='Все данные в этой директории' />
+	<TEXT id="msgutil_hdddelete2"	value='будут удалены.' />
+	<TEXT id="msgutil_hdddir_make_ask"	value='Создать директорию?' />
+	<TEXT id="msgutil_hdddir_make_inputname"	value='Введите название директории.' />
+	<TEXT id="msgutil_hdddir_make_wait"	value='Создается директория...' />
+	<TEXT id="msgutil_hdddir_make_complete"	value='Директория создана.' />
+	<TEXT id="msgutil_hdddir_make_fail"	value='Ошибка при создании директории.' />
+	<TEXT id="msgutil_hdddir_make_max"	value='Достигунто максимальное количество директорий. Удалите ненужные директории.' />
+	<TEXT id="msgutil_hdddir_rename_prohibit"	value='Эту директорию нельзя переименовать.' />
+	<TEXT id="msgutil_hdddir_delete_prohibit"	value='Эту директорию нельзя удалить.' />
+	<TEXT id="msgutil_hdddir_new"	value='Новая директория %d' />
+	<TEXT id="msgutil_hdddir_copy"	value='Скопировать %d%s' />
+	<TEXT id="msgutil_hdddir_delete_complete"	value='Директория удалена.' />
+	<TEXT id="msgutil_hdddir_delete_fail"	value='Ошибка при удалении директории.' />
+	<TEXT id="msgutil_hdddir_nospace"	value='Недостаточно места для создания директории.' />
+	<TEXT id="msgutil_hdddir_foldername"	value='Название директории' />
+	<TEXT id="msgutil_hddform_wait"	value='Идет форматирование...' />
+<!--В яп скриптах следующие две строчки закомменчены-->
+	<TEXT id="msgutil_devinfo_title"	value='Имя' />
+	<TEXT id="msgutil_devinfo_location"	value='Расположение' />
+
+	<TEXT id="msgutil_devinfo_location_ps2"	value='PS2' />
+	<TEXT id="msgutil_devinfo_location_mc"	value='Карта Памяти(MC) /' />
+	<TEXT id="msgutil_devinfo_location_mcps2"	value='Карта Памяти(MC) (PS2) /' />
+	<TEXT id="msgutil_devinfo_location_pocket"	value='PocketStation® /' />
+	<TEXT id="msgutil_devinfo_location_vmc_e"	value='Виртуальная Карта Памяти(VMC) /' />
+	<TEXT id="msgutil_devinfo_location1"	value='1' />
+	<TEXT id="msgutil_devinfo_location2"	value='2' />
+	<TEXT id="msgutil_devinfo_location1a"	value='1-A' />
+	<TEXT id="msgutil_devinfo_location2a"	value='2-A' />
+	<TEXT id="msgutil_devinfo_nodata"	value='Данные отсутствуют.' />
+	<TEXT id="msgutil_devinfo_folder_none"	value='Директория не существует.' />
+	<TEXT id="msgutil_devinfo_mc_none1"	value='Карта Памяти' />
+	<TEXT id="msgutil_devinfo_mc_none2"	value='отсутствует.' />
+	<TEXT id="msgutil_devinfo_unformat"	value='Не отформатировано' />
+	<TEXT id="msgutil_devinfo_audiocd"	value='Аудио CD' />
+<!--В яп скриптах следующая строка закомменчена-->
+	<TEXT id="msgutil_info_size"	value='Размер' />
+
+	<TEXT id="msgutil_info_size_kbyte1"	value='%d килобайт(а)' />
+	<TEXT id="msgutil_info_size_kbyte2"	value='%d,%03d килобайт(а)' />
+	<TEXT id="msgutil_info_size_mbyte1"	value='%d мегабайт(а)' />
+	<TEXT id="msgutil_info_size_mbyte2"	value='%d,%03d мегабайт(а)' />
+	<TEXT id="msgutil_info_size_err"	value='Пустые данные' />
+	<TEXT id="msgutil_info_space"	value='Объем' />
+	<TEXT id="msgutil_info_freespace"	value='Свободно' />
+	<TEXT id="msgutil_info_freespace_kbyte1"	value='Свободно %4d килобайт(а)' />
+	<TEXT id="msgutil_info_freespace_kbyte2"	value='Свободно %d,%03d килобайт(а)' />
+	<TEXT id="msgutil_info_freespace_mbyte1"	value='Свободно %4d мегабайт(а)' />
+	<TEXT id="msgutil_info_freespace_mbyte2"	value='Свободно %d,%03d мегабайт(а)' />
+	<TEXT id="msgutil_info_conting"	value='Идет расчет...' />
+<!--В яп скриптах следующая строка закомменчена-->
+	<TEXT id="msgutil_info_datatype"	value='Тип' />
+
+	<TEXT id="msgutil_info_datatype_saveps1"	value='Сохраненные данные (PlayStation®)' />
+	<TEXT id="msgutil_info_datatype_saveps2"	value='Сохраненные данные (PlayStation®2)' />
+	<TEXT id="msgutil_info_datatype_pocket"	value='Сохраненные данные (PocketStation®)' />
+	<TEXT id="msgutil_info_datatype_setting"	value='Конфигурационные данные (PlayStation®2)' />
+	<TEXT id="msgutil_info_datatype_yourpsbb"	value='PlayStation®BB Navigator' />
+	<TEXT id="msgutil_info_datatype_ps2software"	value='Приложение PlayStation®2' />
+	<TEXT id="msgutil_info_datatype_systemdrv_title"	value='Системный драйвер' />
+	<TEXT id="msgutil_info_datatype_systemdrv"	value='Системный драйвер (PlayStation®2)' />
+	<TEXT id="msgutil_info_datatype_systemdata"	value='Системные данные' />
+	<TEXT id="msgutil_info_datatype_unknown"	value='Неизвестные данные' />
+	<TEXT id="msgutil_info_datatype_broken"	value='Поврежденные данные' />
+	<TEXT id="msgutil_info_datatype_general"	value='Основные данные' />
+	<TEXT id="msgutil_info_datatype_picture"	value='Фото' />
+	<TEXT id="msgutil_info_datatype_movie"	value='Видео' />
+	<TEXT id="msgutil_info_datatype_audio"	value='Аудио' />
+	<TEXT id="msgutil_info_datatype_text"	value='Текстовые данные' />
+	<TEXT id="msgutil_info_datatype_html"	value='HTML' />
+<!--В яп скриптах следующая строка закомменчена-->
+	<TEXT id="msgutil_info_date"	value='Последнее изменение' />
+
+	<TEXT id="msgutil_info_date_num1"	value='%04d/%02d/%02d  %2d:%02d:%02d' />
+	<TEXT id="msgutil_info_date_bar1"	value='----/--/--  --:--:--' />
+	<TEXT id="msgutil_info_date_num2"	value='%02d/%02d/%04d  %2d:%02d:%02d' />
+	<TEXT id="msgutil_info_date_bar2"	value='--/--/----  --:--:--' />
+	<TEXT id="msgutil_info_date_num3"	value='%02d/%02d/%04d  %2d:%02d:%02d' />
+	<TEXT id="msgutil_info_date_bar3"	value='--/--/----  --:--:--' />
+	<TEXT id="msgutil_info_date_num11"	value='%04d/%02d/%02d  %2d:%02d:%02d %s' />
+	<TEXT id="msgutil_info_date_bar11"	value='----/--/-- --:--:-- --' />
+	<TEXT id="msgutil_info_date_num12"	value='%02d/%02d/%04d  %2d:%02d:%02d %s' />
+	<TEXT id="msgutil_info_date_bar12"	value='--/--/---- --:--:-- --' />
+	<TEXT id="msgutil_info_date_num13"	value='%02d/%02d/%04d  %2d:%02d:%02d %s' />
+	<TEXT id="msgutil_info_date_bar13"	value='--/--/---- --:--:-- --' />
+<!--В яп скриптах следующая строка закомменчена-->
+	<TEXT id="msgutil_info_ope"	value='Защита' />
+
+	<TEXT id="msgutil_info_ope_none"	value='Отсутствует' />
+	<TEXT id="msgutil_info_ope_copy_prohibit"	value='От копирования' />
+	<TEXT id="msgutil_info_ope_move_prohibit"	value='От перемещения' />
+	<TEXT id="msgutil_info_ope_delete_prohibit"	value='От удаления' />
+	<TEXT id="msgutil_status_reading_data"	value='Идет загрузка данных...' />
+	<TEXT id="msgutil_status_reading_disc"	value='Идет загрузка диска...' />
+	<TEXT id="msgutil_status_loading"	value='Идет загрузка...' />
+	<TEXT id="msgutil_status_loading_fail"	value='Ошибка чтения диска.' />
+	<TEXT id="msgutil_status_dvdplayer"	value='Проигрыватель DVD' />
+	<TEXT id="msgutil_status_dvdplayer_fail"	value='Проигрыватель DVD не может запуститься.' />
+
+	<TEXT id="msgutil_error_macadr"	value='Ошибка' />
+	<TEXT id="msgutil_error_hdd2"	value='PlayStation®BB Unit.' />
+	<TEXT id="msgutil_error_hdd3"	value='Пожалуйста, перезапустите систему.' />
+	<TEXT id="msgutil_error_hdd1"	value='Возникла ошибка' />
+	<TEXT id="msgutil_error_fsck4"	value='запустите диагностику и проверьте диск.' />
+	<TEXT id="msgutil_error_fsck3"	value='Вставьте диск PlayStation®BB Navigator,' />
+	<TEXT id="msgutil_error_fsck2"	value='были повреждены.' />
+	<TEXT id="msgutil_error_fsck1"	value='Данные PlayStation®BB Unit' />
+	<TEXT id="msgutil_error_copy"	value='Достигнуто максимальное количество данных в месте назначения.' />
+	<TEXT id="msgutil_error_smart1"	value='Диск PlayStation®BB Unit' />
+	<TEXT id="msgutil_error_smart2"	value='может работать неправильно.' />
+	<TEXT id="msgutil_error_reinstall1"	value='Данные PlayStation®BB Unit' />
+	<TEXT id="msgutil_error_reinstall4"	value='и переустановите.' />
+	<TEXT id="msgutil_error_reinstall2"	value='могут быть повреждены.' />
+	<TEXT id="msgutil_error_reinstall3"	value='Вставьте диск PlayStation®BB Navigator' />
+	<TEXT id="msgutil_error_data1"	value='Данные повреждены.' />
+	<TEXT id="msgutil_error_data2"	value='Пожалуйста, удалите их.' />
+
+<!-- 以下追加分 Дополнительно/-->
+	<TEXT id="test_msgutil_info_copy_prohibit"	value='Копирование запрещено Перемещение запрещено' />
+<!-- RUS Translation by Pey, 2022-2023, 2026, based on jap scripts -->
+</RESOURCE>

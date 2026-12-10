@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+	<SCRIPT id="main" src="movie_player.amx" type="binary/small"/>
+
+	<SCRIPT id="general_menu" src="../parts/general_menu.amx" type="binary/small"/>
+	<SCRIPT id="label_item" src="../parts/label_item.amx" type="binary/small"/>
+	<SCRIPT id="album_item" src="../parts/album_item.amx" type="binary/small"/>
+	<SCRIPT id="thumb_item" src="thumb_item.amx" type="binary/small"/>
+	<SCRIPT id="scroll_bar" src="../parts/scroll_bar.amx" type="binary/small"/>
+	<SCRIPT id="radio_button_v" src="../parts/radio_button_v.amx" type="binary/small"/>
+	<SCRIPT id="toolbar" src="../parts/toolbar.amx" type="binary/small"/>
+	<SCRIPT id="focus" src="../parts/focus.amx" type="binary/small"/>
+	<SCRIPT id="focus_box" src="../parts/focus_box.amx" type="binary/small"/>
+	<SCRIPT id="progress_bar" src="../parts/progress_bar.amx" type="binary/small"/>
+	<SCRIPT id="confirm_ok" src="../parts/confirm_ok.amx" type="binary/small"/>
+	<SCRIPT id="confirm_yesno" src="../parts/confirm_yesno.amx" type="binary/small"/>
+	<SCRIPT id="confirm_d" src="../parts/confirm_d.amx" type="binary/small"/>
+	<SCRIPT id="progress_window" src="progress_window.amx" type="binary/small"/>
+	<SCRIPT id="window" src="../parts/window.amx" type="binary/small"/>
+	<SCRIPT id="edit_box" src="../parts/edit_box.amx" type="binary/small"/>
+	<SCRIPT id="device_image" src="../parts/device_image.amx" type="binary/small"/>
+	<SCRIPT id="movie_dialog" src="movie_dialog.amx" type="binary/small"/>
+
+	<IMG id="default_icon" group="" src="../../data/tex/default_icon/Movie.tm2"/>
+
+	<LINK id="bg" href="../common/bg.xml" />
+	<LINK id="movie" href="file://opt0/bn/script/movie/movie.xml"/>
+	<LINK id="top" href="../top.xml"/>
+	<LINK id="help" href="../help/help.xml"/>
+	<LINK id="info" href="../bn/info.xml"/>
+	<LINK id="infomenu" href="infomenu.xml" />
+	<LINK id="movie_player" href="movie_player.xml" />
+
+	<MENUGROUP id="optmenu1" datatype="xml" menutype="label" menustyle="right" >
+		<TITLE id="optmenu1_title" label="Options" />
+		<ITEM id="optmenu_fav" label="Add to Favorites" />
+		<ITEM id="optmenu_move" label="Move" />
+		<ITEM id="optmenu_delete" label="Delete" />
+		<ITEM id="optmenu_info" label="Information" />
+	</MENUGROUP>
+
+	<MENUGROUP id="optmenu3" datatype="xml" menutype="label" menustyle="right" >
+		<TITLE id="optmenu3_title" label="Options" />
+		<ITEM id="optmenu_delete" label="Remove from Favorites" />
+		<ITEM id="optmenu_info" label="Information" />
+	</MENUGROUP>
+
+	<MENUGROUP id="optmenu_favorite" datatype="xml" menutype="label" menustyle="right" >
+		<TITLE id="optmenu_favorite_title" label="Select Destination" />
+	</MENUGROUP>
+
+	<MENUGROUP id="optmenu_move" datatype="xml" menutype="label" menustyle="right" >
+		<TITLE id="optmenu_move_title" label="Select Destination" />
+	</MENUGROUP>
+
+	<TEXT id="msgmovie_menu_hdd" group="albummenu" value='Collection' />
+	<TEXT id="msgmovie_menu_dvd" group="albummenu" value='Disc' />
+	<TEXT id="msgmovie_menu_fav" group="albummenu" value='Favorites' />
+	<TEXT id="msgmovie_favalbum"	value='Favorites' />
+	<TEXT id="msgmovie_libalbum"	value='Album' />
+	<TEXT id="msgmovie_albumname"	value='Album Title' />
+	<TEXT id="msgmovie_album_del_ask"	value='Delete this album and all its videos?' />
+	<TEXT id="msgmovie_album_del_ask_entity" value="Delete this album from the PlayStation®BB Unit? Any videos added to your favorites will also be deleted." /> 
+	<TEXT id="msgmovie_album_del_ask_entity2" value="Are you sure?" /> 
+	<TEXT id="msgmovie_album_del" value="Deleting..." /> 
+	<TEXT id="msgmovie_album_del_complete" value="Delete completed." /> 
+	<TEXT id="msgmovie_album_del_fail" value="Delete failed." /> 
+	<TEXT id="msgmovie_regmovie_empty" value="There are no videos to add." /> 
+	<TEXT id="msgmovie_move_noalbum"	value='No destination available.' />
+
+	<TEXT id="msgmovie_btn_enter"	value='Enter' />
+	<TEXT id="msgmovie_btn_back"	value='Back' />
+	<TEXT id="msgmovie_btn_option"	value='Options' />
+	<TEXT id="msgmovie_btn_display"	value='Channel' />
+	<TEXT id="msgmovie_common_yes"	value='Yes' />
+	<TEXT id="msgmovie_common_no"	value='No' />
+	<TEXT id="msgmovie_common_cancel"	value='Cancel' />
+	<TEXT id="msgmovie_common_ok"	value='OK' />
+	<TEXT id="msgmovie_ch_movie"	value='Movie Channel' />
+	<TEXT id="MOVIE-FAVORITE"	value='Favorites' />
+	<TEXT id="MOVIE-NEWCOMMER"	value='What&apos;s New' />
+	<TEXT id="msgmovie_menu_hdd"	value='Collection' />
+	<TEXT id="msgmovie_menu_dvd"	value='Disc' />
+	<TEXT id="msgmovie_menuhdd_option"	value='Options' />
+	<TEXT id="msgmovie_menuhdd_add_favorite"	value='Add to Favorites' />
+	<TEXT id="msgmovie_menuhdd_move"	value='Move' />
+	<TEXT id="msgmovie_menuhdd_delete"	value='Delete' />
+	<TEXT id="msgmovie_menuhdd_info"	value='Information' />
+	<TEXT id="msgmovie_movie_del_ask"	value='Delete this video?' />
+	<TEXT id="msgmovie_movie_del_ask_entity"	value='Delete this video from the PlayStation®BB Unit? Any videos added to your favorites will also be deleted.' />
+	<TEXT id="msgmovie_movie_del_ask_entity2"	value='Are you sure?' />
+	<TEXT id="msgmovie_movie_del_ask_wrong"	value='Do you want to delete this corrupted data?' />
+	<TEXT id="msgmovie_movie_del"	value='Deleting...' />
+	<TEXT id="msgmovie_movie_del_complete"	value='Delete completed.' />
+	<TEXT id="msgmovie_movie_del_fail"	value='Delete failed.' />
+	<TEXT id="msgmovie_movie_del_cannot"	value='Cannot delete this video.' />
+	<TEXT id="msgmovie_album_del_ask"	value='Delete this album and all its videos?' />
+	<TEXT id="msgmovie_album_del_ask_entity1"	value='Delete this album from the PlayStation®BB Unit? Any videos added to your favorites will also be deleted.' />
+	<TEXT id="msgmovie_album_del_ask_entity2"	value='Are you sure?' />
+	<TEXT id="msgmovie_album_del"	value='Deleting...' />
+	<TEXT id="msgmovie_album_del_complete"	value='Delete completed.' />
+	<TEXT id="msgmovie_album_del_fail"	value='Delete failed.' />
+	<TEXT id="msgmovie_move_title"	value='Select Destination' />
+	<TEXT id="msgmovie_move_ask"	value='Move this video?' />
+	<TEXT id="msgmovie_move"	value='Moving...' />
+	<TEXT id="msgmovie_move_complete"	value='Move completed.' />
+	<TEXT id="msgmovie_move_fail"	value='Move failed.' />
+	<TEXT id="msgmovie_move_fail_max"	value='Cannot move any more videos. Please delete some videos from the selected album.' />
+	<TEXT id="msgmovie_move_nodevice"	value='No destination available.' />
+	<TEXT id="msgmovie_add_title"	value='Select Destination' />
+	<TEXT id="msgmovie_add"	value='Adding...' />
+	<TEXT id="msgmovie_add_complete"	value='Added to favorites.' />
+	<TEXT id="msgmovie_add_fail"	value='Failed to add.' />
+	<TEXT id="msgmovie_add_warn_filemax"	value='Cannot add any more videos. Please remove some videos from your favorites.' />
+	<TEXT id="msgmovie_add_warn_data_none"	value='There are no videos to add.' />
+	<TEXT id="msgmovie_add_album_title"	value='Create Album' />
+	<TEXT id="msgmovie_add_album"	value='Creating album...' />
+	<TEXT id="msgmovie_add_album_complete"	value='Album created.' />
+	<TEXT id="msgmovie_add_album_fail"	value='Failed to create album.' />
+	<TEXT id="msgmovie_add_album_fail_max"	value='Cannot create any more albums. Please delete some albums.' />
+	<TEXT id="msgmovie_add_album_new"	value='New Album' />
+	<TEXT id="msgmovie_hdd_reading"	value='Loading data...' />
+	<TEXT id="msgmovie_hdd_none"	value='No data.' />
+	<TEXT id="msgmovie_hdd_none_album"	value='This album contains no videos.' />
+	<TEXT id="msgmovie_hdd_corrupt"	value='A corrupted video has been found.' />
+	<TEXT id="msgmovie_hdd_nosupport"	value='This format is not supported.' />
+	<TEXT id="msgmovie_execdisc_dataerr1"	value='This data is corrupted.' />
+	<TEXT id="msgmovie_execdisc_dataerr2"	value='Please delete it.' />
+	<TEXT id="msgmovie_dvd_reading"	value='Reading disc...' />
+	<TEXT id="msgmovie_dvd_none"	value='No disc is inserted.' />
+	<TEXT id="msgmovie_dvd_error"	value='The disc could not be read.' />
+	<TEXT id="msgmovie_dvd_notplay"	value='This disc cannot be played.' />
+	<TEXT id="msgmovie_dvd_noboot"	value='The DVD Player could not be started.' />
+	<TEXT id="msgmovie_warn_wait"	value='Please wait for the movie to start.' />
+	<TEXT id="msgmovie_warn_wait2"	value='' />
+	<TEXT id="msgmovie_warn_console_power"	value='Do not turn off the PlayStation®2.' />
+	<TEXT id="msgmovie_warn_console_disctray"	value='Do not open the disc tray.' />
+	<TEXT id="msgmovie_input_fail_noname"	value='No title has been entered.' />
+	<TEXT id="msgmovie_input_trackname"	value='Please enter video information.' />
+	<TEXT id="msgmovie_input_movie_name"	value='Please enter a video title.' />
+	<TEXT id="msgmovie_input_fail_charcter"	value='This title contains invalid characters.' />
+	<TEXT id="msgmovie_input_fail_longname"	value='This title is too long.' />
+	<TEXT id="msgmovie_input_fail_none"	value='Nothing has been entered.' />
+	<TEXT id="msgmovie_input_fail_nochange"	value='This field cannot be changed.' />
+	<TEXT id="msgmovie_hddimport_copy_found1"	value='Downloaded from the Network' />
+	<TEXT id="msgmovie_hddimport_copy_found2"	value='Content found.' />
+	<TEXT id="msgmovie_hddimport_copy_ask1"	value='Do you want to import?' />
+	<TEXT id="msgmovie_hddimport_copy"	value='Importing...' />
+	<TEXT id="msgmovie_hddimport_copy_complete"	value='Import completed.' />
+	<TEXT id="msgmovie_hddimport_copy_fail"	value='Import failed.' />
+	<TEXT id="msgmovie_dev_dvdvideo"	value='DVD Video' />
+	<TEXT id="msgmovie_dev_dvdplayer"	value='DVD Player' />
+	<TEXT id="msgmovie_add_ask"	value='#Add this video to your favorites?' />
+	<TEXT id="msgmovie_add_album_ask"	value='#Do you want to create an album?' />
+	<TEXT id="msgmovie_del_favorite_ask"	value='Remove this video from your favorites?' />
+	
+</RESOURCE>

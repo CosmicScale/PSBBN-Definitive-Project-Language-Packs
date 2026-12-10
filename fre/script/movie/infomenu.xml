@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+	<SCRIPT id="main" src="infomenu.amx" type="binary/small"/>
+
+	<SCRIPT id="general_menu" src="../parts/general_menu.amx" type="binary/small"/>
+	<SCRIPT id="info_item" src="../parts/info_item.amx" type="binary/small"/>
+	<SCRIPT id="info_thumb" src="../parts/info_thumb.amx" type="binary/small"/>
+	<SCRIPT id="scroll_bar" src="../parts/scroll_bar.amx" type="binary/small"/>
+	<SCRIPT id="focus" src="../parts/focus.amx" type="binary/small"/>
+	<SCRIPT id="progress_bar" src="../parts/progress_bar.amx" type="binary/small"/>
+	<SCRIPT id="progress_window" src="../parts/progress_window.amx" type="binary/small"/>
+	<SCRIPT id="window" src="../parts/window.amx" type="binary/small"/>
+	<SCRIPT id="confirm_d" src="../parts/confirm_d.amx" type="binary/small"/>
+
+	<IMG id="default_icon" group="" src="../../data/tex/default_icon/Movie.tm2"/>
+	<IMG id="default_album_icon" group="" src="../../data/tex/default_icon/Movie_Album.tm2"/>
+	<IMG id="disc_icon" group="" src="../../data/tex/disc_icon.tm2"/>
+
+	<TEXT id="album_info"	group="menu_title"  value="Infos"  subgroup="ainfo_item" />
+	<TEXT id="INFO_TITLE"	group="ainfo_item" value="Nom de l'album" clickable="on" edit="string" retgroup="menu_title" retid="album_info" />
+	<TEXT id="INFO_SIZE"	group="ainfo_item" value="Taille" edit="disable"
+					retgroup="menu_title" retid="album_info" />
+	<TEXT id="INFO_DATE"	group="ainfo_item" value="Date de création" edit="disable"
+					retgroup="menu_title" retid="album_info" />
+	<TEXT id="INFO_CONT"	group="ainfo_item" value="Nombre de films" edit="disable"
+					retgroup="menu_title" retid="album_info" />
+
+	<TEXT id="favalbum_info"	group="menu_title"  value="Infos"  subgroup="fainfo_item" />
+	<TEXT id="INFO_TITLE"	group="fainfo_item" value="Nom de l'album" clickable="on" edit="string" 	retgroup="menu_title" retid="favalbum_info" />
+	<TEXT id="INFO_SIZE"	group="fainfo_item" value="Taille" edit="disable"
+					retgroup="menu_title" retid="favalbum_info" />
+	<TEXT id="INFO_DATE"	group="fainfo_item" value="Date de création" edit="disable"
+					retgroup="menu_title" retid="favalbum_info" />
+	<TEXT id="INFO_CONT"	group="fainfo_item" value="Nombre de films" edit="disable"
+					retgroup="menu_title" retid="favalbum_info" />
+
+	<TEXT id="info"	group="menu_title"  value="Infos"  subgroup="info_item" />
+	<TEXT id="INFO_ALBUM"	group="info_item" value="Nom de l'album" edit="disable" retgroup="menu_title" retid="info" />
+	<TEXT id="INFO_TITLE"	group="info_item" value="Titre" clickable="on" edit="string" retgroup="menu_title" retid="info" />
+	<TEXT id="INFO_SIZE"	group="info_item" value="Taille" edit="disable" retgroup="menu_title" retid="info" />
+	<TEXT id="INFO_DATE"	group="info_item" value="Date de création" edit="disable" retgroup="menu_title" retid="album_info" />
+	<TEXT id="INFO_PTIME"	group="info_item" value="Durée" edit="disable" retgroup="menu_title" retid="info" />
+
+	<TEXT id="fav_info"	group="menu_title"  value="Infos"  subgroup="finfo_item" />
+	<TEXT id="INFO_ALBUM"	group="finfo_item" value="Nom de l'album" edit="disable"
+					retgroup="menu_title" retid="fav_info" />
+	<TEXT id="INFO_TITLE"	group="finfo_item" value="Titre" edit="disable"
+					retgroup="menu_title" retid="fav_info" />
+	<TEXT id="INFO_SIZE"	group="finfo_item" value="Taille" edit="disable"
+					retgroup="menu_title" retid="fav_info" />
+	<TEXT id="INFO_DATE"	group="finfo_item" value="Date de création" edit="disable"
+					retgroup="menu_title" retid="fav_info" />
+	<TEXT id="INFO_PTIME"	group="finfo_item" value="Durée" edit="disable"
+					retgroup="menu_title" retid="fav_info" />
+
+	<TEXT id="msgutil_info_datatype_unknown"	value='Non classifié.' />
+	<TEXT id="msgutil_info_datatype_broken"	value='Données corrompues' />
+	<TEXT id="msgutil_info_datatype"	value='Données générales' />
+	<TEXT id="msgutil_info_datatype_picture"	value='Données d&apos;image' />
+	<TEXT id="msgutil_info_datatype_movie"	value='Données de film' />
+
+	<TEXT id="msgmovie_info_size_byte"	value='%d o' />
+	<TEXT id="msgmovie_info_size_kiro"	value='%d Ko' />
+	<TEXT id="msgmovie_info_size_mega1"	value='%d Mo' />
+	<TEXT id="msgmovie_info_size_mega2"	value='%d,%03d Mo' />
+
+	<TEXT id="msgmovie_menu_hdd" group="albummenu" value='Bibliothèque' />
+	<TEXT id="msgmovie_menu_dvd" group="albummenu" value='Disque' />
+	<TEXT id="msgmovie_menu_fav" group="albummenu" value='Favoris' />
+	<TEXT id="msgmovie_favalbum"	value='Favoris' />
+	<TEXT id="msgmovie_libalbum"	value='Album' />
+	<TEXT id="msgmovie_albumname"	value='Nom de l&apos;album' />
+	<TEXT id="msgmovie_album_del_ask" value='Supprimer tous les films de cet album ?' />
+	<TEXT id="msgmovie_album_del_ask_entity" value="Supprimer l'album de l'unité PlayStation®BB. Les films enregistrés comme favoris sont également supprimés en même temps." /> 
+	<TEXT id="msgmovie_album_del_ask_entity2" value="Êtes-vous sûr ?" /> 
+	<TEXT id="msgmovie_album_del" value="Suppression en cours..." /> 
+	<TEXT id="msgmovie_album_del_complete" value="Suppression terminée." /> 
+	<TEXT id="msgmovie_album_del_fail" value="Échec de la suppression." /> 
+	<TEXT id="msgmovie_regmovie_empty" value="Aucun film à ajouter." /> 
+	<TEXT id="msgmovie_move_noalbum"	value='Aucune destination.' />
+
+	<TEXT id="msgmovie_btn_enter"	value='Entrer' />
+	<TEXT id="msgmovie_btn_back"	value='Retour' />
+	<TEXT id="msgmovie_btn_option"	value='Options' />
+	<TEXT id="msgmovie_btn_display"	value='Channel' />
+	<TEXT id="msgmovie_common_yes"	value='Oui' />
+	<TEXT id="msgmovie_common_no"	value='Non' />
+	<TEXT id="msgmovie_common_cancel"	value='Annuler' />
+	<TEXT id="msgmovie_common_ok"	value='OK' />
+	<TEXT id="msgmovie_ch_movie"	value='Chaîne Vidéo' />
+	<TEXT id="MOVIE-FAVORITE"	value='Favoris' />
+	<TEXT id="MOVIE-NEWCOMMER"	value='Nouveautés' />
+	<TEXT id="msgmovie_menu_hdd"	value='Bibliothèque' />
+	<TEXT id="msgmovie_menu_dvd"	value='Disque' />
+	<TEXT id="msgmovie_menuhdd_option"	value='Options' />
+	<TEXT id="msgmovie_menuhdd_add_favorite"	value='Ajouter aux favoris' />
+	<TEXT id="msgmovie_menuhdd_move"	value='Déplacer' />
+	<TEXT id="msgmovie_menuhdd_delete"	value='Supprimer' />
+	<TEXT id="msgmovie_menuhdd_info"	value='Informations' />
+	<TEXT id="msgmovie_movie_del_ask"	value='Voulez-vous supprimer le film ?' />
+	<TEXT id="msgmovie_movie_del_ask_entity"	value='Suppression du film de l&apos;unité PlayStation®BB. Les films enregistrés comme favoris seront également supprimés.' />
+	<TEXT id="msgmovie_movie_del_ask_entity2"	value='Êtes-vous sûr ?' />
+	<TEXT id="msgmovie_movie_del_ask_wrong"	value='Êtes-vous sûr de vouloir supprimer ces données corrompues ?' />
+	<TEXT id="msgmovie_movie_del"	value='Suppression en cours...' />
+	<TEXT id="msgmovie_movie_del_complete"	value='Suppression terminée.' />
+	<TEXT id="msgmovie_movie_del_fail"	value='Échec de la suppression.' />
+	<TEXT id="msgmovie_movie_del_cannot"	value='Impossible de supprimer le film.' />
+	<TEXT id="msgmovie_album_del_ask"	value='Supprimer tous les films de cet album ?' />
+	<TEXT id="msgmovie_album_del_ask_entity1"	value='Suppression de l&apos;album de l&apos;unité PlayStation®BB. Les films enregistrés comme favoris seront également supprimés.' />
+	<TEXT id="msgmovie_album_del_ask_entity2"	value='Êtes-vous sûr ?' />
+	<TEXT id="msgmovie_album_del"	value='Suppression en cours...' />
+	<TEXT id="msgmovie_album_del_complete"	value='Suppression terminée.' />
+	<TEXT id="msgmovie_album_del_fail"	value='Échec de la suppression.' />
+	<TEXT id="msgmovie_move_title"	value='Sélectionner la destination' />
+	<TEXT id="msgmovie_move_ask"	value='Déplacer ?' />
+	<TEXT id="msgmovie_move"	value='Déplacement en cours...' />
+	<TEXT id="msgmovie_move_complete"	value='Déplacement terminé.' />
+	<TEXT id="msgmovie_move_fail"	value='Échec du déplacement.' />
+	<TEXT id="msgmovie_move_fail_max"	value='Impossible de déplacer. Supprimez les films inutiles de l&apos;album de destination.' />
+	<TEXT id="msgmovie_move_nodevice"	value='Aucun appareil.' />
+	<TEXT id="msgmovie_add_title"	value='Sélectionner la destination' />
+	<TEXT id="msgmovie_add"	value='Ajout en cours...' />
+	<TEXT id="msgmovie_add_complete"	value='Ajouté aux favoris.' />
+	<TEXT id="msgmovie_add_fail"	value='Échec de l&apos;ajout.' />
+	<TEXT id="msgmovie_add_warn_filemax"	value='Vous ne pouvez plus ajouter de films. \n Veuillez supprimer les films inutiles de vos favoris.' />
+	<TEXT id="msgmovie_add_warn_data_none"	value='Aucun film à ajouter.' />
+	<TEXT id="msgmovie_add_album_title"	value='Créer un album' />
+	<TEXT id="msgmovie_add_album"	value='Création de l&apos;album...' />
+	<TEXT id="msgmovie_add_album_complete"	value='Album créé.' />
+	<TEXT id="msgmovie_add_album_fail"	value='Échec de la création de l&apos;album.' />
+	<TEXT id="msgmovie_add_album_fail_max"	value='Impossible de créer plus d&apos;albums. Supprimez les albums inutiles.' />
+	<TEXT id="msgmovie_add_album_new"	value='Nouvel album' />
+	<TEXT id="msgmovie_hdd_reading"	value='Chargement...' />
+	<TEXT id="msgmovie_hdd_none"	value='Aucune donnée.' />
+	<TEXT id="msgmovie_hdd_none_album"	value='Cet album ne contient aucune donnée.' />
+	<TEXT id="msgmovie_hdd_corrupt"	value='Un film corrompu a été trouvé.' />
+	<TEXT id="msgmovie_hdd_nosupport"	value='Ce format n&apos;est pas pris en charge.' />
+	<TEXT id="msgmovie_execdisc_dataerr1"	value='Il y a des problèmes avec les données.' />
+	<TEXT id="msgmovie_execdisc_dataerr2"	value='Veuillez les supprimer.' />
+	<TEXT id="msgmovie_dvd_reading"	value='Lecture du disque...' />
+	<TEXT id="msgmovie_dvd_none"	value='Aucun disque.' />
+	<TEXT id="msgmovie_dvd_error"	value='Le disque ne peut pas être lu.' />
+	<TEXT id="msgmovie_dvd_notplay"	value='Le disque ne peut pas être lu.' />
+	<TEXT id="msgmovie_dvd_noboot"	value='Impossible de démarrer le lecteur DVD.' />
+	<TEXT id="msgmovie_warn_wait"	value='Veuillez patienter pendant le démarrage du film.' />
+	<TEXT id="msgmovie_warn_wait2"	value='' />
+	<TEXT id="msgmovie_warn_console_power"	value='Ne pas éteindre la PlayStation®2.' />
+	<TEXT id="msgmovie_warn_console_disctray"	value='Ne pas ouvrir le tiroir du disque.' />
+	<TEXT id="msgmovie_input_fail_noname"	value='Aucun nom saisi.' />
+	<TEXT id="msgmovie_input_trackname"	value='Saisir les informations du film.' />
+	<TEXT id="msgmovie_input_movie_name"	value='Saisir le nom du film.' />
+	<TEXT id="msgmovie_input_fail_charcter"	value='Contient des caractères non valides.' />
+	<TEXT id="msgmovie_input_fail_longname"	value='Nom trop long.' />
+	<TEXT id="msgmovie_input_fail_none"	value='Aucun nom saisi.' />
+	<TEXT id="msgmovie_input_fail_nochange"	value='Cet élément ne peut pas être modifié.' />
+	<TEXT id="msgmovie_hddimport_copy_found1"	value='Téléchargé depuis le réseau.' />
+	<TEXT id="msgmovie_hddimport_copy_found2"	value='Contenu trouvé.' />
+	<TEXT id="msgmovie_hddimport_copy_ask1"	value='Voulez-vous l&apos;importer ?' />
+	<TEXT id="msgmovie_hddimport_copy"	value='Importation en cours... ' />
+	<TEXT id="msgmovie_hddimport_copy_complete"	value='Importation terminée.' />
+	<TEXT id="msgmovie_hddimport_copy_fail"	value='Échec de l&apos;importation.' />
+	<TEXT id="msgmovie_dev_dvdvideo"	value='Vidéo DVD' />
+	<TEXT id="msgmovie_dev_dvdplayer"	value='Lecteur DVD' />
+	<TEXT id="msgmovie_add_ask"	value='#Ajouter aux favoris ?' />
+	<TEXT id="msgmovie_add_album_ask"	value='#Voulez-vous créer un album ?' />
+</RESOURCE>

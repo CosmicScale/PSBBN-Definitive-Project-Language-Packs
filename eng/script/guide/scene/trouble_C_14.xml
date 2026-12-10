@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  困ったときは　2004.5.28  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" scrollbar="true" skipline="1" width="380.0" visible="15" x="270" y="110" z="0" fontsize="13" >
+	<LINE>Q.18</LINE>
+	<LINE>  Sending and receiving e-mail fails</LINE>
+	<LINE></LINE>
+	<LINE>A.18</LINE>
+	<LINE>・There are omissions or errors in the contents of the basic</LINE>
+	<LINE>  settings</LINE>
+	<LINE>  →Check the settings in "Basic settings" of "Settings" in the</LINE>
+	<LINE>    E-mail Menu. For details on the contents to be set, refer to the</LINE>
+	<LINE>    materials provided by the business operator from which you</LINE>
+	<LINE>    obtained your email address.</LINE>
+	<LINE>・There are omissions or errors in the detailed server</LINE>
+	<LINE>  settings.</LINE>
+	<LINE>  →Depending on your e-mail address, you may need to set</LINE>
+	<LINE>    the authentication method of the server. Check the settings</LINE>
+	<LINE>    in "Advanced Server Settings" under "Settings" in the E-mail</LINE>
+	<LINE>    Menu.</LINE>
+	<LINE>    For details on the items that need to be set, please refer to</LINE>
+	<LINE>    the materials provided by the business operator who</LINE>
+	<LINE>    you obtained your e-mail address from.</LINE>
+	<LINE>・Due to lack of free space, the Mail application was forcibly</LINE>
+	<LINE>  terminated on the way.</LINE>
+	<LINE>  →Follow the on-screen instructions to delete some</LINE>
+	<LINE>    content, then start the Mail application and try again.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="trouble_B_3.xml" LnkNum="18"/>
+
+    <TEXT  id="menu_item_0" group="menu_item" value="Q.18" />
+    <TEXT  id="menu_item_1" group="menu_item" value="" />
+    <TEXT  id="menu_item_2" group="menu_item" value="" />
+    <TEXT  id="menu_item_3" group="menu_item" value="" />
+    <TEXT  id="menu_item_4" group="menu_item" value="" />
+    <TEXT  id="menu_item_5" group="menu_item" value="" />
+
+</RESOURCE>

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE version="1.1" xmlns="http://www.scei.co.jp/bn/2002/" screen_w="640" screen_h="480" >
+	<SCRIPT id="main" src="cdl.amx" type="binary/small"/>
+	<SCRIPT id="focus" src="../parts/focus.amx" type="binary/small"/>
+	<SCRIPT id="window" src="../parts/window.amx" type="binary/small"/>
+	<SCRIPT id="confirm_err" src="../parts/confirm_err.amx" type="binary/small"/>
+	<SCRIPT id="confirm_ok" src="../parts/confirm_ok.amx" type="binary/small"/>
+	<SCRIPT id="confirm_d" src="../parts/confirm_d.amx" type="binary/small"/>
+	<SCRIPT id="confirm_yesno" src="../parts/confirm_yesno.amx" type="binary/small"/>
+	<SCRIPT id="confirm_moment" src="../parts/confirm_moment.amx" type="binary/small"/>
+	<SCRIPT id="progress_bar" src="../parts/progress_bar.amx" type="binary/small"/>
+	<SCRIPT id="scroll_bar" src="../parts/scroll_bar.amx" type="binary/small"/>
+	<SCRIPT id="confirm_yesno2" src="../game/confirm_yesno2.amx" type="binary/small"/>
+	<SCRIPT id="notice" src="../game/notice.amx" type="binary/small"/>
+
+	<TEXT id="text_inst_check_samever" value="同じデータがすでに存在します。インストールする必要はありません。" />
+	<TEXT id="text_inst_check_lowver" value="新しいバージョンの同一データがすでに存在します。インストールする必要はありません。" />
+	<TEXT id="text_inst_check_nospc_dl" value="ダウンロードするための空き容量が不足しています。" />
+	<TEXT id="text_inst_check_nospc_pat" value="インストールするための空き容量が不足しています。不要なゲームを削除してください。" />
+	<TEXT id="text_inst_check_nospc_inst" value="インストールするための空き容量が不足しています。" />
+
+	<TEXT id="text_inst_check_unknown" value="ダウンロードの準備中にエラーが発生しました。" />
+
+	<TEXT id="text_download_error" value="ダウンロードに失敗しました。" />
+	<TEXT id="text_install_error" value="インストールに失敗しました。" />
+	<TEXT id="text_auth_error" value='"DNAS"認証エラーです。' />
+	<TEXT id="text_dlabort_error" value="ダウンロードの中断に失敗しました。" />
+
+	<TEXT id="text_download_not_completed" value="タイムアウトになりました。\n(%ERRORNO)" />
+	<TEXT id="msgcom_error_network_timeout" value="タイムアウトになりました。" />
+
+	<TEXT id="text_error_type_download" value="ダウンロードエラー " />
+	<TEXT id="text_error_type_install" value="インストールエラー " />
+	<TEXT id="msgcom_error_http" value="HTTPエラー " />
+	<TEXT id="msgcom_error_internal" value="内部エラー " />
+	<TEXT id="msgcom_error_dnas" value='"DNAS"認証エラー' />
+
+	<TEXT id="text_megabyte" value="メガバイト" />
+	<TEXT id="text_kilobyte" value="キロバイト" />
+	<TEXT id="text_download" value="をダウンロード中です..." />
+
+	<TEXT id="text_download_caution0" value="PlayStation®2の電源、ネットワークの" />
+	<TEXT id="text_download_caution1" value="接続を切らないでください。" />
+	<TEXT id="text_lefttime" value="あと" />
+	<TEXT id="text_hour" value="時間" />
+	<TEXT id="text_minute" value="分" />
+	<TEXT id="text_second" value="秒" />
+	<TEXT id="text_percent" value="％" />
+
+	<TEXT id="text_install" value="をインストール中です..." />
+	<TEXT id="text_install_caution0" value="PlayStation®2の電源を" />
+	<TEXT id="text_install_caution1" value="切らないでください。" />
+
+	<TEXT id="text_install_finished_game_playnow" value="インストールが完了しました。\nゲームコレクションから起動することができます。\n\n今すぐ起動しますか？" />
+	<TEXT id="text_install_finished_movie_playnow" value="インストールが完了しました。\nムービーチャンネルから再生することができます。\n\n今すぐ再生しますか？" />
+	<TEXT id="text_install_finished" value="インストールが完了しました。" />
+	<TEXT id="text_confirm_quit" value="%TITLE\nのダウンロードを中断しますか？" />
+
+	<TEXT id="text_yes" value="はい" />
+	<TEXT id="text_no" value="いいえ" />
+	<TEXT id="text_quit" value="中断" />
+
+	<TEXT id="msggame_exechdd_disc"	value='このゲームは起動時にディスクが必要です｡' />
+	<TEXT id="msggame_execdisc_insertdisc"	value='ディスクを挿入してください。' />
+
+	<TEXT id="msggame_detecting_disc1"	value='ディスクの読み込み中です。' />
+	<TEXT id="msggame_detecting_disc2"	value='しばらくしてから、もう一度ゲームを選択して' />
+	<TEXT id="msggame_detecting_disc3"	value='ください。' />
+
+	<TEXT id="msggame_execdisc_wrongdisc"	value='ディスクが違います。' />
+
+	<TEXT id="msggame_warn_wait"	value='ゲームが起動するまでしばらくお待ち' />
+	<TEXT id="msggame_warn_wait2"	value='ください。' />
+	<TEXT id="msggame_warn_console_power"	value='PlayStation®2の電源を切らないでください。' />
+	<TEXT id="msggame_warn_console_disctray"	value='ディスクトレイを開けないでください。' />
+	<TEXT id="msggame_execdisc_dataerr1"	value='このデータには異常があります。' />
+	<TEXT id="msggame_execdisc_dataerr2"	value='削除してください。' />
+
+	<TEXT id="msggame_execdisc_nostart"	value='起動しないゲームです。' />
+
+	<TEXT id="msggame_notice_play"		value='プレイする' />
+	<TEXT id="msggame_notice_notplay"	value='プレイしない' />
+	<TEXT id="msggame_execdisc_loadingfail"	value='ディスクの読み込みに失敗しました。' />
+
+</RESOURCE>

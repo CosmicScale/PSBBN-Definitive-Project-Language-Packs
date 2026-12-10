@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE version="1.1" xmlns="http://www.scei.co.jp/bn/2002/" screen_w="640" screen_h="480" >
+	<SCRIPT id="main" src="download.amx" type="binary/small"/>
+	<SCRIPT id="focus" src="../parts/focus.amx" type="binary/small"/>
+	<SCRIPT id="window" src="../parts/window.amx" type="binary/small"/>
+	<SCRIPT id="confirm_err" src="../parts/confirm_err.amx" type="binary/small"/>
+	<SCRIPT id="confirm_ok" src="../parts/confirm_ok.amx" type="binary/small"/>
+	<SCRIPT id="confirm_d" src="../parts/confirm_d.amx" type="binary/small"/>
+	<SCRIPT id="confirm_yesno" src="../parts/confirm_yesno.amx" type="binary/small"/>
+	<SCRIPT id="progress_bar" src="../parts/progress_bar.amx" type="binary/small"/>
+
+	<LINK id="movie_player" href="../movie/pssmovie.xml" />
+	<LINK id="photo_viewer" href="../photo/slideshow.xml" />
+	<LINK id="music_player" href="../music/music_player.xml" />
+	
+	<TEXT id="text_download_error" value="Letöltés sikertelen." />
+	<TEXT id="text_dlabort_error" value="Nem sikerült megszakítani a letöltést." />
+
+	<TEXT id="text_download_no_space" value="Nincs elég szabad hely a letöltéshez. Kérlek, töröld a nem kívánt filmeket, képeket vagy e-maileket." />
+	<TEXT id="text_download_not_completed" value="Időtúllépés.\n(%ERRORNO)" />
+	<TEXT id="msgcom_error_network_timeout" value="Időtúllépés." />
+	
+	<TEXT id="msgisp_photo_warn_albumcnt_max" value="Nem lehet letölteni, mert a Fotócsatorna gyűjteményben lévő albumok száma meghaladja a korlátot.\n\nKérlek, töröld a felesleges albumokat." />
+	<TEXT id="msgisp_photo_warn_datacnt_max" value="Nem lehet letölteni.\n\nKérlek, töröld a nem kívánt képeket a Fotócsatorna albumból %ALBUM." />
+	<TEXT id="msgisp_movie_warn_albumcnt_max" value="Nem tölthetö le, mert a Filmcsatorna gyűjteményben lévő albumok száma túllépte a korlátot.\n\nKérlek, töröld a felesleges albumokat." />
+	<TEXT id="msgisp_movie_warn_datacnt_max" value="Nem lehet letölteni.\n\nKérjük, töröld a nem kívánt filmeket a Filmcsatorna albumból %ALBUM." />
+	<TEXT id="msgisp_music_warn_albumcnt_max" value="Nem lehet letölteni, mert a Zenecsatorna gyűjteményedben lévő albumok száma meghaladja a korlátot.\n\nKérlek, töröld a felesleges albumokat." />
+	<TEXT id="msgisp_music_warn_datacnt_max" value="Nem lehet letölteni.\n\nKérjük, töröld a nem kívánt képeket a Fotócsatorna albumból %ALBUM." />
+	
+	<TEXT id="msgcom_error_http" value="HTTP hiba " />
+	<TEXT id="msgcom_error_internal" value="Belső hiba " />
+
+	<TEXT id="text_megabyte" value="MB" />
+	<TEXT id="text_kilobyte" value="KB" />
+	<TEXT id="text_download" value="Letöltés..." />
+	<TEXT id="text_download_caution0" value="Ne kapcsold ki a PlayStation®2-t" />
+	<TEXT id="text_download_caution1" value="vagy csatlakozz le a hálózatról." />
+	<TEXT id="text_download_cdvd_caution0" value="Ne kapcsold ki" />
+	<TEXT id="text_download_cdvd_caution1" value="a PlayStation®2-t." />
+	<TEXT id="text_lefttime" value="Hátralévő: " />
+	<TEXT id="text_hour" value="Óra" />
+	<TEXT id="text_minute" value="Perc" />
+	<TEXT id="text_second" value="Másodperc" />
+	<TEXT id="text_percent" value="％" />
+	<TEXT id="text_default_album_name" value="Letöltés" />
+
+	<TEXT id="text_install_finished_movie_playnow">
+A letöltés befejeződött.
+
+A film hozzá lett adva az albumhoz: "%ALBUM" a Filmcsatornán.
+
+Szeretnéd most lejátszani?
+	</TEXT>
+	
+	
+	<TEXT id="text_install_finished_photo_playnow">
+A letöltés befejeződött.
+
+A fotó hozzá lett adva az albumhoz: "%ALBUM" a Fotócsatornán.
+
+Szeretnéd most látni?
+	</TEXT>
+
+	<TEXT id="text_install_finished_music_playnow">
+A letöltés befejeződött.
+
+A szám hozzá lett adva az albumhoz: "%ALBUM" a Zenecsatornán.
+
+Szeretnéd most lejátszani?
+	</TEXT>
+
+	<TEXT id="text_confirm_quit">
+Biztosan megszakítod a letöltést?
+	</TEXT>
+
+	<TEXT id="text_yes" value="Igen" />
+	<TEXT id="text_no" value="Nem" />
+	<TEXT id="text_quit" value="Mégse" />
+
+	<IMG id="default_icon_movie" src="../../data/tex/default_icon/Movie.tm2" />
+	<IMG id="default_icon_photo" src="../../data/tex/default_icon/Photo.tm2" />
+	<IMG id="default_icon_music" src="../../data/tex/default_icon/Music_Track.tm2" />
+	<IMG id="default_icon_other" src="../../data/tex/default_icon/Game_broken.tm2" />
+
+</RESOURCE>

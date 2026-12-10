@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド・用語解説(feega)　2003.5.7  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="200" z="0" fontsize="12"  valign="center">
+	<LINE>Add meg az adataidat, és fejezd be a feega</LINE>
+	<LINE>regisztrációt. A tagság és az alap szolgáltatások</LINE>
+	<LINE>használata ingyenes, csak a vásárolt tartalmakért</LINE>
+	<LINE>kell fizetni.</LINE>
+	<LINE></LINE>
+	<LINE>Válaszd a "feega csatlakozás" menüpontot.</LINE>
+	<LINE>Kövesd a képernyőn megjelenő lépéseket.</LINE>
+	<LINE></LINE>
+	<LINE>Ha megadod a bankkártyád adatait, nem kell</LINE>
+	<LINE>minden vásárlásnál újra beírni. Ez nem kötelező.</LINE>
+	<LINE></LINE>
+	<LINE>A regisztráció végén megkapod a feega-ID-t és</LINE>
+	<LINE>a közös azonosítót a képernyőn és e-mailben.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Fontos】</LINE>
+	<LINE>・A jelszavadat kezeld bizalmasan.</LINE>
+	<LINE>・Ne használj könnyen kitalálható adatokat.</LINE>
+	<LINE>・Érdemes időnként megváltoztatni.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Tipp】</LINE>
+	<LINE>・Egyes kártyáknál biztonsági kód kell (hátul 3 szám).</LINE>
+	<LINE>・Írd fel a feega-ID-t és a jelszót, és őrizd meg.</LINE>
+	<LINE>・A közös azonosító kell az ügyfélszolgálathoz.</LINE>
+	<LINE>・Az adatokat elmentheted a PS2-re vagy memóriakártyára.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="term_C_6.xml" LnkNum="1"/>
+
+    <TEXT  id="menu_item_03" group="menu_item"  value="Regisztráció" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

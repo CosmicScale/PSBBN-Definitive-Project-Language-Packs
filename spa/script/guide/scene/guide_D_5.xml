@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+    <SCRIPT id="dialogbox"   src="../dialogbox.amx"          type="binary/small" />
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+        <LINE>Selecciona "Canales" en el Menú principal.</LINE>
+        <LINE>Puedes elegir tu canal favorito y disfrutar de contenido</LINE>
+        <LINE>como juegos y música.</LINE>
+        <LINE></LINE>
+        <LINE>Cada canal está compuesto por los siguientes elementos.</LINE>
+        <LINE>Los elementos disponibles varían según el canal.</LINE>
+        <LINE></LINE>
+        <LINE>◆Colección</LINE>
+        <LINE>  Puedes disfrutar de varios tipos de contenido. En "Colección"</LINE>
+        <LINE>  encontrarás:</LINE>
+        <LINE></LINE>
+        <LINE>  ・Colección</LINE>
+        <LINE>    Esta opción te permite disfrutar del contenido almacenado</LINE>
+        <LINE>    en el "Sistema PlayStation BB".</LINE>
+        <LINE></LINE>
+        <LINE>  ・Disco</LINE>
+        <LINE>    Esta opción te permite disfrutar de discos en formato</LINE>
+        <LINE>    "PlayStation 2" y "PlayStation", CDs de música y DVD-Vídeo.</LINE>
+        <LINE></LINE>
+        <LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Consejo】</LINE>
+        <LINE>Si enciendes la "PlayStation 2" con un disco insertado,</LINE>
+        <LINE>el disco se iniciará automáticamente.</LINE>
+        <LINE></LINE>
+        <LINE>  ・Dispositivo externo</LINE>
+        <LINE>    Este elemento transfiere datos entre un dispositivo externo</LINE>
+        <LINE>    (como una cámara digital) y el "Sistema PlayStation BB".</LINE>
+        <LINE>    Los nombres de los elementos mostrados varían según el canal</LINE>
+        <LINE>    utilizado.</LINE>
+        <LINE></LINE>
+        <LINE>◆Favoritos</LINE>
+        <LINE>    Disfruta de todo tu contenido favorito en un solo lugar.</LINE>
+        <LINE>    Al añadir contenido almacenado en el "Sistema PlayStation BB"</LINE>
+        <LINE>    a "Favoritos", se crea un acceso directo a ese contenido.</LINE>
+        <LINE>    Esta operación no consume espacio libre en</LINE>
+        <LINE>    el "Sistema PlayStation BB".</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_5.xml" LnkNum="1"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Disfrutar de los canales" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

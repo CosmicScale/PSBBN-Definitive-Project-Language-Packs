@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Escrever e Enviar Novo E-mail◆</LINE>
+	<LINE>Selecione "Escrever E-mail" no Menu de E-mail e pressione o botão</LINE>
+	<LINE>&btn_enter;. Defina o destino, assunto e corpo. Quando o e-mail estiver</LINE>
+	<LINE>concluído, selecione "Enviar" e pressione o botão &btn_enter;.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Responder/Encaminhar◆</LINE>
+	<LINE>Selecione um e-mail e pressione o botão △. Selecione "Responder"</LINE>
+	<LINE>ou "Encaminhar" no Menu de Opções.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Editar E-mail◆</LINE>
+	<LINE>Para editar um e-mail salvo como rascunho, selecione o e-mail</LINE>
+	<LINE>que deseja editar na lista de rascunhos e pressione o botão &btn_enter;.</LINE>
+	<LINE>Para editar um e-mail enviado ou não enviado, selecione o e-mail</LINE>
+	<LINE>que deseja editar e pressione o botão △. Selecione "Editar" no</LINE>
+	<LINE>Menu de Opções.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Enviar E-mail não Enviado◆</LINE>
+	<LINE>E-mails que falham ao serem enviados são salvos na lista de e-mails</LINE>
+	<LINE>não enviados. Para enviar um e-mail não enviado, selecione o e-mail</LINE>
+	<LINE>e pressione o botão △.</LINE>
+	<LINE>Selecione "Enviar" no Menu de Opções. Você também pode enviar</LINE>
+	<LINE>e-mails não enviados em lote. Selecione "Enviar/Receber" no Menu</LINE>
+	<LINE>de E-mail e pressione o botão &btn_enter;. Selecione "Enviar todos os E-mails</LINE>
+	<LINE>não Enviados".</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Dicas】</LINE>
+	<LINE>・Para especificar um destino a partir do catálogo de endereços,</LINE>
+	<LINE>  selecione o campo para definir o destino e pressione o botão △.</LINE>
+	<LINE>  Selecione "Catálogo de Endereços" no Menu de Opções.</LINE>
+	<LINE>・Se inserir vários endereços de e-mail para o destinatário, separe-os</LINE>
+	<LINE>  com vírgulas.</LINE>
+	<LINE>・Para salvar o e-mail que está editando como rascunho, pressione o</LINE>
+	<LINE>  botão &btn_back; na tela de criação ou edição de e-mail. Selecione "Sim"</LINE>
+	<LINE>  na tela de confirmação perguntando se deseja interromper a</LINE>
+	<LINE>  operação e pressione o botão &btn_enter;. Em seguida, selecione "Sim" na</LINE>
+	<LINE>  tela perguntando se deseja salvar como rascunho e pressione o</LINE>
+	<LINE>  botão &btn_enter;. O e-mail será salvo na sua lista de Rascunhos.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_43.xml" LnkNum="4"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Escrever/Enviar E-mail" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

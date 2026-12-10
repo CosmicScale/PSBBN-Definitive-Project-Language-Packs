@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Mit der auf dem Bildschirm angezeigten Tastatur</LINE>
+	<LINE>(Bildschirmtastatur) können Zeichen eingeben werden.</LINE>
+	<LINE>Die Bildschirmtastatur wird mit dem Analog-Controller</LINE>
+	<LINE>(DUALSHOCK 2) bedient. Die grundlegende Anzeige und</LINE>
+	<LINE>Bedienung der Bildschirmtastatur ist wie folgt:</LINE>
+	<LINE></LINE>
+	<LINE>@@IMG src="../images/SW_KBD_A.png" x="0" y="0" w="498" h="419"@@</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE>・Übersicht der Eingaben des Analog-Controllers (DUALSHOCK 2)</LINE>
+	<LINE>@@IMG src="../images/SW_KBD_B_&btn_enter_name;.png" x="0" y="0" w="502" h="608"@@</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE>◆Zeichen eingeben (bei Hiragana-Eingabe)</LINE>
+	<LINE>Wählen Sie das Feld zur Texteingabe aus und drücken Sie</LINE>
+	<LINE>die &btn_enter;-Taste, um die Bildschirmtastatur aufzurufen.</LINE>
+	<LINE>Um Zeichen einzugeben, wählen Sie diese mit dem Steuerkreuz</LINE>
+	<LINE>aus und bestätigen Sie mit der &btn_enter;-Taste.</LINE>
+	<LINE>Zum Abschließen drücken Sie die START-Taste.</LINE>
+	<LINE>Um Zeichen umzuwandeln, geben Sie diese ein und drücken Sie</LINE>
+	<LINE>dann die △-Taste.</LINE>
+	<LINE>Wählen Sie das richtige Kanji aus und bestätigen Sie mit &btn_back;.</LINE>
+	<LINE>Nach Abschluss der Eingabe drücken Sie erneut START,</LINE>
+	<LINE>um die Bildschirmtastatur zu schließen.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Tipp】</LINE>
+	<LINE>・Falls Sie sich vertippt haben, löschen Sie Zeichen mit</LINE>
+	<LINE>	der □-Taste (vor dem Cursor) oder</LINE>
+	<LINE>	R1 + □ (nach dem Cursor) und geben Sie diese neu ein.</LINE>
+	<LINE>・Um Katakana, Buchstaben, Zahlen oder Symbole</LINE>
+	<LINE>	einzugeben, drücken Sie die SELECT-Taste, um die</LINE>
+	<LINE>	Tastaturbelegung zu wechseln.</LINE>
+	<LINE>・Kanji, die nicht in der Umwandlungsliste erscheinen,</LINE>
+	<LINE>	können Sie über die "☆"-Tasten auswählen.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Hinweis】</LINE>
+	<LINE>・Ist die Zeichenart in Rot dargestellt,</LINE>
+	<LINE>	ist keine Umwandlung möglich.</LINE>
+	<LINE>・Bei Texteingabe über eine USB-Tastatur wird die</LINE>
+	<LINE>	Bildschirmtastatur nicht angezeigt. Um diese erneut</LINE>
+	<LINE>	aufzurufen, drücken Sie die &btn_enter;-Taste im Eingabefeld</LINE>
+	<LINE>・Bei der Routereinstellung in den</LINE>
+	<LINE>	Netzwerk-Einstellungen unterscheidet sich</LINE>
+	<LINE>	die Bedienung der Bildschirmtastatur.</LINE>
+	<LINE>	Siehe dazu den Punkt "ISP-Einstellungen"</LINE>
+	<LINE>	im Kapitel "Einstellungen" dieses Guides.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_8.xml" LnkNum="2"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Bildschirmtastatur" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

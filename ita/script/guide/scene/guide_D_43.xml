@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Con "PlayStation 2" puoi inviare e ricevere e-mail.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Per iniziare◆</LINE>
+	<LINE>Selezionare "Posta Elettronica" dal Menu Navigator e premere</LINE>
+	<LINE>il pulsante &btn_enter;.</LINE>
+	<LINE></LINE>
+	<LINE>Quando si utilizza la Posta Elettronica per la prima volta dopo</LINE>
+	<LINE>l'installazione di "PlayStation BB Navigator", verrà visualizzata</LINE>
+	<LINE>una schermata per le impostazioni di base. Seguire le istruzioni</LINE>
+	<LINE>sullo schermo per effettuare le impostazioni.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Note】</LINE>
+	<LINE>・Per configurare la Posta Elettronica sono necessarie le seguenti</LINE>
+	<LINE> informazioni. Si prega di impostare queste informazioni in base</LINE>
+	<LINE> al materiale fornito dall'operatore commerciale da cui si è</LINE>
+	<LINE>ottenuto l'indirizzo e-mail.</LINE>
+	<LINE>　・Indirizzo e-mail</LINE>
+	<LINE>　・Server di posta elettronica in uscita (SMTP)</LINE>
+	<LINE>　・Server di posta elettronica in arrivo (POP3)</LINE>
+	<LINE>　・Account di posta elettronica</LINE>
+	<LINE>　・Password</LINE>
+	<LINE>・A seconda dell'indirizzo e-mail, oltre alle impostazioni di base,</LINE>
+	<LINE> potrebbe essere necessario configurare impostazioni come il metodo</LINE>
+	<LINE> di autenticazione per il server utilizzato per inviare e ricevere</LINE>
+	<LINE> e-mail. Le impostazioni possono essere effettuate in "Impostazioni</LINE>
+	<LINE> server avanzate" sotto "Impostazioni" nel menu Posta Elettronica.</LINE>
+	<LINE> Per dettagli sulle voci da impostare, fare riferimento alla</LINE>
+	<LINE> documentazione fornita dall'operatore commerciale da cui si è</LINE>
+	<LINE> ottenuto l'indirizzo e-mail.</LINE>
+	<LINE></LINE>
+	<LINE>◆Impostazioni di base◆</LINE>
+	<LINE>・Nome</LINE>
+	<LINE>  Il tuo nome visualizzato.</LINE>
+	<LINE>・Indirizzo e-mail</LINE>
+	<LINE>・Server di posta elettronica in uscita (SMTP)</LINE>
+	<LINE>・Server di posta elettronica in arrivo (POP3)</LINE>
+	<LINE>・Account di posta elettronica</LINE>
+	<LINE>  Noto anche come "ID utente" o "nome utente e-mail". Il nome</LINE>
+	<LINE>  varia a seconda dell'azienda che fornisce l'indirizzo e-mail.</LINE>
+	<LINE>・Password</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Suggerimenti】</LINE>
+	<LINE>È possibile modificare le impostazioni di base in un secondo momento.</LINE>
+	<LINE>Per maggiori dettagli, consultare la sezione "Impostazioni" in</LINE>
+	<LINE>"Posta Elettronica" di questa Guida operativa.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Fine◆</LINE>
+	<LINE>Premere il pulsante SELECT per visualizzare il menu Posta Elettronica,</LINE>
+	<LINE>selezionare "Esci" e premere il pulsante &btn_enter;. Oppure premere il pulsante</LINE>
+	<LINE>&btn_back; mentre è visualizzato l'elenco e-mail.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_43.xml" LnkNum="1"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Inizio/Fine" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

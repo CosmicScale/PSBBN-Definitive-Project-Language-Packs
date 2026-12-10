@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Данные действия могут быть выполнены, используя</LINE>
+	<LINE>Аналоговый контроллер (DUALSHOCK 2): </LINE>
+	<LINE></LINE>
+	<LINE>@@IMG src="../images/anakon2_&btn_enter_name;.png" x="0" y="0" w="498" h="240"@@</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Совет】</LINE>
+	<LINE>・Для перемещения из списка в левой стороне экрана</LINE>
+	<LINE>  ("Коллекция", "Избранное" и пр.) к списку игр, альбомов,</LINE>
+	<LINE>  и другим вкладкам на правой стороне экрана, нажмите кнопку &btn_enter;.</LINE>
+	<LINE>  Нажмите кнопку &btn_back;, чтобы вернуться к списку на левой стороне. </LINE>
+	<LINE>・Если в правой стороне экрана указано несколько игр или альбомов,</LINE>
+	<LINE>  то вы можете прокручивать их, нажимая левую и правую</LINE>
+	<LINE>  кнопки направлений.</LINE>
+	<LINE>・Если требуется ввести текст, то выберите строку или окно</LINE>
+	<LINE> ввода текста и нажмите кнопку &btn_enter; для отображения экранной клавиатуры.</LINE>
+	<LINE>・Когда требуется ввести числовые настройки, например,</LINE>
+	<LINE>  при настройке сети, нажимайте кнопки направлений вверх и вниз.</LINE>
+	<LINE>  Используйте левую и правую кнопки направлений, переключая</LINE>
+	<LINE>  строки настроек. Укажите все значения, и закончите</LINE>
+	<LINE>  ввод числовых данных, нажав кнопку &btn_enter;.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_8.xml" LnkNum="1"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Аналоговый контроллер (DUALSHOCK 2)" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド・用語解説(feega)　2003.5.7  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="200" z="0" fontsize="12"  valign="center">
+	<LINE>L'ID Feega et le mot de passe peuvent être sauvegardés sur</LINE>
+	<LINE>l'unité "PlayStation BB" et sur la carte mémoire dédiée "PlayStation</LINE>
+	<LINE>2" (8 Mo).</LINE>
+	<LINE>Une fois sauvegardés, vous n'aurez plus besoin d'entrer votre</LINE>
+	<LINE>ID Feega et votre mot de passe lorsque vous utilisez du contenu/</LINE>
+	<LINE>des services.</LINE>
+	<LINE>L'ID Feega et le mot de passe sont sauvegardés sous le nom</LINE>
+	<LINE>d'information ID Feega.</LINE>
+	<LINE>Vous pouvez également vérifier, modifier et supprimer les ID Feega</LINE>
+	<LINE>et mots de passe sauvegardés.</LINE>
+	<LINE>Sélectionnez "Sauvegarder ID Feega et mot de passe" dans le</LINE>
+	<LINE>menu feega.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Veuillez noter】</LINE>
+	<LINE>・Un seul ensemble d'ID Feega et de mot de passe peut être</LINE>
+	<LINE>  sauvegardé sur l'unité "PlayStation BB" et sur les cartes</LINE>
+	<LINE>  mémoire dédiées "PlayStation 2" (8 Mo). Selon le contenu/</LINE>
+	<LINE>  service, vous ne pourrez peut-être utiliser que l'unité</LINE>
+	<LINE>  "PlayStation BB" ou la carte mémoire dédiée "PlayStation 2"</LINE>
+	<LINE>  (8 Mo).</LINE>
+	<LINE>・L'unité "PlayStation BB" et les cartes mémoire dédiées</LINE>
+	<LINE>  "PlayStation 2" (8 Mo) nécessitent au moins 25 Ko d'espace</LINE>
+	<LINE>  libre.</LINE>
+	<LINE>・Avant de sauvegarder, assurez-vous que l'unité "PlayStation BB"</LINE>
+	<LINE>  est connectée et que la carte mémoire dédiée "PlayStation 2"</LINE>
+	<LINE>  (8 Mo) est insérée dans l'emplacement 1 ou 2.</LINE>
+	<LINE></LINE>
+	<LINE>◆Sauvegarder en tant que nouveau</LINE>
+	<LINE>L'ID Feega et le mot de passe peuvent être sauvegardés.</LINE>
+	<LINE>Même si vous avez sélectionné "Non" à la question "Voulez-vous</LINE>
+	<LINE>sauvegarder votre ID Feega et votre mot de passe ?"</LINE>
+	<LINE></LINE>
+	<LINE>◆Confirmer/Modifier</LINE>
+	<LINE>Vous pouvez vérifier et modifier l'ID Feega et le mot de</LINE>
+	<LINE>passe sauvegardés.</LINE>
+	<LINE></LINE>
+	<LINE>◆Supprimer</LINE>
+	<LINE>L'ID Feega et le mot de passe sauvegardés peuvent être</LINE>
+	<LINE>supprimés.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Veuillez noter】</LINE>
+	<LINE>・La suppression de l'ID Feega et du mot de passe sauvegardés ne</LINE>
+	<LINE>  signifie pas que vous vous êtes désabonné de feega. De plus, le</LINE>
+	<LINE>  contenu/service en cours d'utilisation ne sera pas annulé. Pour</LINE>
+	<LINE>  annuler, veuillez vous référer à "Annuler le contenu/service"</LINE>
+	<LINE>  dans ce guide feega.</LINE>
+	<LINE>・Pour protéger vos informations personnelles, vous ne pouvez</LINE>
+	<LINE>  vérifier et modifier votre ID Feega et votre mot de passe que sur</LINE>
+	<LINE>  la "PlayStation 2" sur laquelle vous les avez sauvegardés.</LINE>
+	</TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="term_C_6.xml" LnkNum="3"/>
+
+	<TEXT  id="menu_item_03" group="menu_item"  value="Enregistrer l’ID feega et le mot de passe" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  困ったときは(feega)　2003.4.22  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" scrollbar="true" skipline="1" width="380.0" visible="13" x="270" y="110" z="0" fontsize="12"  >
+	<LINE>Q.03</LINE>
+	<LINE>  Demandes concernant feega, procédures d'achat de services</LINE>
+	<LINE>  (si Q.01 et Q.02 ne s'appliquent pas)</LINE>
+	<LINE></LINE>
+	<LINE>R.03</LINE>
+	<LINE>  → Veuillez contacter le centre client feega.</LINE>
+	<LINE></LINE>
+	<LINE>    Centre Client feega</LINE>
+	<LINE>    ◆Demandes par téléphone</LINE>
+	<LINE>     TÉL 045-650-2386 10:00～18:00 (ouvert toute l'année)</LINE>
+	<LINE>    ※Veuillez avoir à portée de main votre ID Feega,</LINE>
+	<LINE>     votre numéro de demande commun, votre numéro de reçu</LINE>
+	<LINE>     et les détails de l'erreur affichée.</LINE>
+	<LINE></LINE>
+	<LINE>    ◆Demandes par e-mail</LINE>
+	<LINE>     Adresse e-mail feega@sfi.sony.co.jp</LINE>
+	<LINE>     Assurez-vous d'inclure le numéro de demande commun, votre nom,</LINE>
+	<LINE>     vos coordonnées (numéro de téléphone fixe ou mobile),</LINE>
+	<LINE>     et votre adresse e-mail.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0"@@    【Veuillez noter】</LINE>
+	<LINE>    ・Nous ne pouvons pas répondre aux demandes concernant le</LINE>
+	<LINE>      contenu du jeu ou la "PlayStation 2".</LINE>
+	<LINE>    ・Si vous oubliez votre ID Feega et votre mot de passe,</LINE>
+	<LINE>      veuillez nous contacter par téléphone, et non par e-mail.</LINE>
+	</TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="trouble_B_3.xml" LnkNum="3"/>
+
+    <TEXT  id="menu_item_0" group="menu_item" value="Q.03" />
+    <TEXT  id="menu_item_1" group="menu_item" value="" />
+    <TEXT  id="menu_item_2" group="menu_item" value="" />
+    <TEXT  id="menu_item_3" group="menu_item" value="" />
+    <TEXT  id="menu_item_4" group="menu_item" value="" />
+    <TEXT  id="menu_item_5" group="menu_item" value="" />
+
+</RESOURCE>

@@ -1,0 +1,562 @@
+<?xml version="1.1" encoding="UTF-8"?>
+<RESOURCE version="1.1" xmlns="http://www.scei.co.jp/bn/2002/" screen_h="480">
+
+
+	<SCRIPT id="main"				src="main.amx" 				type="binary/small"/>
+	<SCRIPT id="focus"				src="../parts/focus.amx" 	type="binary/small"/>
+	<SCRIPT id="scroll_bar"			src="../parts/scroll_bar.amx"	type="binary/small"/>
+	<SCRIPT id="mailopt"			src="mailopt.amx" 			type="binary/small"/>
+	<SCRIPT id="mailgbl"			src="mailgbl.amx" 			type="binary/small"/>
+	<SCRIPT id="maillist"			src="maillist.amx" 			type="binary/small"/>
+	<SCRIPT id="mailline"			src="mailline.amx" 			type="binary/small"/>
+	<SCRIPT id="mailread"			src="mailread.amx" 			type="binary/small"/>
+	<SCRIPT id="mailwrite"			src="mailwrite.amx" 		type="binary/small"/>
+	<SCRIPT id="mailwriteskb"		src="mailwriteskb.amx" 		type="binary/small"/>
+	<SCRIPT id="mailaddr"			src="mailaddr.amx" 			type="binary/small"/>
+	<SCRIPT id="mailaline"			src="mailaline.amx" 		type="binary/small"/>
+	<SCRIPT id="mailaedit"			src="mailaedit.amx" 		type="binary/small"/>
+	<SCRIPT id="mailaddrskb"		src="mailaddrskb.amx" 		type="binary/small"/>
+	<SCRIPT id="mailset"			src="mailset.amx" 			type="binary/small"/>
+	<SCRIPT id="mailsetskb"			src="mailsetskb.amx" 		type="binary/small"/>
+	<SCRIPT id="mailseditfound"		src="mailseditfound.amx"	type="binary/small"/>
+	<SCRIPT id="mailseditrecept"	src="mailseditrecept.amx"	type="binary/small"/>
+	<SCRIPT id="mailseditdetail"	src="mailseditdetail.amx"	type="binary/small"/>
+	<SCRIPT id="mailseditcreate"	src="mailseditcreate.amx"	type="binary/small"/>
+	<SCRIPT id="mailradiobutton"	src="mailradiobutton.amx"	type="binary/small"/>
+	<SCRIPT id="mailspinnumber"		src="mailspinnumber.amx"	type="binary/small"/>
+	<SCRIPT id="mailsort"			src="mailsort.amx" 			type="binary/small"/>
+	<SCRIPT id="mailstedit"			src="mailstedit.amx" 		type="binary/small"/>
+	<SCRIPT id="mailrefresh"		src="mailrefresh.amx" 		type="binary/small"/>
+	<SCRIPT id="mailinfo"			src="mailinfo.amx"			type="binary/small"/>
+	<SCRIPT id="maildlgyesno"		src="maildlgyesno.amx" 		type="binary/small"/>
+	<SCRIPT id="maildlgok"			src="maildlgok.amx" 		type="binary/small"/>
+	<SCRIPT id="maildlgokstart"		src="maildlgokstart.amx" 	type="binary/small"/>
+	<SCRIPT id="maildlgnobtn"		src="maildlgnobtn.amx" 		type="binary/small"/>
+	<SCRIPT id="maildlgselect"		src="maildlgselect.amx" 	type="binary/small"/>
+	<SCRIPT id="mailprogresswindow"	src="mailprogresswindow.amx"	type="binary/small"/>
+	<SCRIPT id="mailprogressbar"	src="mailprogressbar.amx"	type="binary/small"/>
+
+
+	<!-- TEXTURE INFORMATION -->
+	<IMG id="opt_back"		src="texture/Option_Back.tm2"/>
+	<IMG id="separate"		src="texture/option_separate.tm2"/>
+	<IMG id="gbl_title"		src="texture/Grobal_TitleImage.tm2"/>
+	<IMG id="list_focus"	src="texture/list-focus.tm2"/>
+	<IMG id="list_back"		src="texture/list-back.tm2"/>
+	<IMG id="arrow"			src="texture/Arrow.tm2"/>
+	<IMG id="arrow_glow"	src="texture/Arrow_glow.tm2"/>
+	<IMG id="addr_back"		src="texture/addressGrid.tm2"/>
+	<IMG id="addr_focus"	src="texture/addressEditSelect_C.tm2"/>
+	<IMG id="aedit_back"	src="texture/addressEditGrid.tm2"/>
+	<IMG id="addr_top"		src="texture/address_top_bar.tm2"/>
+	<IMG id="to_back"		src="texture/From_Back_atesaki.tm2"/>
+	<IMG id="from_back"		src="texture/From_Back_sousin.tm2"/>
+	<IMG id="title_back"	src="texture/Title_Back.tm2"/>
+	<IMG id="date_back"		src="texture/DateBack.tm2"/>
+	<IMG id="box_draft"		src="texture/box_draft.tm2"/>
+	<IMG id="box_queue"		src="texture/box_misousin.tm2"/>
+	<IMG id="box_inbox"		src="texture/box_jyushin.tm2"/>
+	<IMG id="box_outbox"	src="texture/box_sousin.tm2"/>
+	<IMG id="bg"			src="texture/bg.tm2"/>
+	<IMG id="A01"			src="texture/A01.tm2"/>
+	<IMG id="A03"			src="texture/A03.tm2"/>
+	<IMG id="A05"			src="texture/A05.tm2"/>
+	<IMG id="A07"			src="texture/A07.tm2"/>
+	<IMG id="A09"			src="texture/A09.tm2"/>
+	<IMG id="A11"			src="texture/A11.tm2"/>
+	<IMG id="A13"			src="texture/A13.tm2"/>
+	<IMG id="A15"			src="texture/A15.tm2"/>
+
+
+	<!-- GLOBAL SCREEN INFORMATION -->
+	<GBL group="HEAD"
+		tex_x="180.0" tex_y="224.0" tex_z="0.0"
+		item_x="452.0" item_y="168.0" item_z="0.0"
+		line_height="32.0"
+	/>
+	<GBL_ITEM>
+		<ITEM id="MAILER_GBL_NEW" />
+		<ITEM id="MAILER_GBL_REFRESH" />
+		<ITEM id="MAILER_GBL_ADDR" />
+		<ITEM id="MAILER_GBL_SORT" />
+		<ITEM id="MAILER_GBL_SETTINGS" />
+		<ITEM id="MAILER_GBL_FINISH" />
+	</GBL_ITEM>
+
+
+	<!-- OPTION SCREEN INFORMATION -->
+	<OPT group="HEAD"
+		folder_x="517.0" folder_y="116.0" folder_z="0.0"
+		bg_x="517.0" bg_y="224.0" bg_z="0.0"
+		item_x="517.0" item_y="158.0" item_z="0.0"
+		line_height="30.0"
+	/>
+	<OPT_ITEM>
+		<ITEM id="MAILER_OPT_ADDR_ADD" />
+		<ITEM id="MAILER_OPT_ADDR_REF" />
+		<ITEM id="MAILER_OPT_SEND" />
+		<ITEM id="MAILER_OPT_REWRITE" />
+		<ITEM id="MAILER_OPT_REPLY" />
+		<ITEM id="MAILER_OPT_FWD" />
+		<ITEM id="MAILER_OPT_LOCK" />
+		<ITEM id="MAILER_OPT_LOUPE" />
+		<ITEM id="MAILER_OPT_DELE" />
+		<ITEM id="MAILER_OPT_INFOMATION" />
+		<ITEM id="MAILER_OPT_ADDR_DELE" />
+		<ITEM id="MAILER_OPT_ADDR_NEW" />
+	</OPT_ITEM>
+
+
+	<!-- MAIL LIST SCREEN INFORMATION -->
+	<LIST group="HEAD"
+		folder_x="320.0" folder_y="85.0" folder_z="0.0"
+		mail1_x="450.0" mail1_y="395.0" mail1_z="0.0"
+		mail2_x="580.0" mail2_y="395.0" mail2_z="0.0"
+		next_x="420.0" next_y="85.0" next_z="0.0"
+		prev_x="220.0" prev_y="85.0" prev_z="0.0"
+		index_x="320.0" index_y="116.0" index_z="0.0"
+		list_x="320.0" list_y="148.0" list_z="0.0"
+		bar_x="30.0" bar_y="254.0" bar_z="0.0" bar_h="230.0"
+		line_height="35.0"
+	/>
+
+
+	<!-- ADDRESS BOOK SCREEN INFORMATION -->
+	<ADDR group="HEAD"
+		folder_x="320.0" folder_y="85.0" folder_z="0.0"
+		addr_x="580.0" addr_y="395.0" addr_z="0.0"
+		index_x="320.0" index_y="116.0" index_z="0.0"
+		list_x="320.0" list_y="148.0" list_z="0.0"
+		bar_x="30.0" bar_y="254.0" bar_z="0.0" bar_h="230.0"
+		line_height="35.0"
+	/>
+
+
+	<!-- ADDRESS BOOK EDIT SCREEN INFORMATION -->
+	<AEDIT group="HEAD"
+		folder_x="320.0" folder_y="85.0" folder_z="0.0"
+		bg_x="320.0" bg_y="125.0" bg_z="0.0"
+		index_x="119.5" index_y="125.0" index_z="0.0"
+		text_x="188.0" text_y="125.0" text_z="0.0"
+		editbg_x="320.0" editbg_y="109.0" editbg_z="0.0"
+		editindex_x="119.5" editindex_y="109.0" editindex_z="0.0"
+		edittext_x="188.0" edittext_y="109.0" edittext_z="0.0"
+		line_height="38.0"
+	/>
+
+
+	<!-- MAIL READING SCREEN INFORMATION -->
+	<READ group="HEAD"
+		from_bg_x="233.0" from_bg_y="105.0" from_bg_z="0.0"
+		date_bg_x="521.0" date_bg_y="105.0" date_bg_z="0.0"
+		title_bg_x="320.0" title_bg_y="141.0" title_bg_z="0.0"
+		body_bg_x="321.0" body_bg_y="276.0" body_bg_z="0.0" body_bg_r="0.019" body_bg_g="0.055" body_bg_b="0.45" body_bg_a="1.0"
+		body_bg_w="575.0" body_bg_h="230.0"
+		from_text_x="110.0" from_text_y="107.0" from_text_z="0.0"
+		date_text_x="449.0" date_text_y="108.0" date_text_z="0.0"
+		title_text_x="109.0" title_text_y="143.0" title_text_z="0.0"
+		body_text_x="57.0" body_text_y="166.0" body_text_z="0.0"
+		bar_x="48.0" bar_y="277.0" bar_z="0.0" bar_h="210.0"
+	/>
+
+
+	<!-- EMAIL WRITING SCREEN INFORMATION -->
+	<WRITE group="HEAD"
+		folder_x="320.0" folder_y="85.0" folder_z="0.0"
+		btn_x="320.0" btn_y="392.0" btn_z="0.0"
+		info_x="607.0" info_y="370.0" info_z="0.0"
+	/>
+	<WRITE group="WRITE_PLANE"	x= "39.0" y="103.5" w= "60.0" h= "32.0"  r="0.0"   g="0.298" b="0.627" a="0.45" />
+	<WRITE group="WRITE_PLANE"	x= "39.0" y="139.0" w= "60.0" h= "32.0"  r="0.003" g="0.09"  b="0.62"  a="0.45" />
+	<WRITE group="WRITE_PLANE"	x="100.0" y="103.5" w="501.0" h= "32.0"  r="0.0"   g="0.298" b="0.627" a="0.45" />
+	<WRITE group="WRITE_PLANE"	x="100.0" y="139.0" w="501.0" h= "32.0"  r="0.003" g="0.09"  b="0.62"  a="0.45" />
+	<WRITE group="WRITE_PLANE"	x= "39.0" y="175.3" w="562.0" h="193.0"  r="0.019" g="0.055" b="0.45"  a="0.45" />
+	<WRITE group="WRITE_EDIT"	x= "39.0" y= "93.0" w= "60.0" h= "32.0"  r="0.2"   g="0.2"   b="0.6"   a="0.45" />
+	<WRITE group="WRITE_EDIT"	x="100.0" y= "93.0" w="501.0" h= "32.0"  r="0.019" g="0.055" b="0.522" a="0.45" />
+	<WRITE group="WRITE_EDIT2"	x= "39.0" y= "63.0" w="562.0" h="114.0"  r="0.019" g="0.055" b="0.522" a="0.45" />
+	<WRITE_ITEM>
+		<ITEM id="MAILER_WRITE_TO" />
+		<ITEM id="MAILER_WRITE_SUBJECT" />
+		<ITEM id="MAILER_WRITE_BODY" />
+		<ITEM id="MAILER_WRITE_SEND" />
+	</WRITE_ITEM>
+
+
+	<!-- INFORMATION SCREEN INFORMATION -->
+	<INFO group="HEAD"
+		folder_x="320.0" folder_y="85.0" folder_z="0.0"
+		body_bg_x="320.0" body_bg_y="248.0" body_bg_z="0.0" body_bg_r="0.019" body_bg_g="0.055" body_bg_b="0.45" body_bg_a="0.45"
+		body_bg_w="575.0" body_bg_h="278.0"
+		body_text_x="60.0" body_text_y="112.0" body_text_z="0.0"
+		bar_x="48.0" bar_y="249.0" bar_z="0.0" bar_h="258.0"
+	/>
+
+
+	<!-- SORT SETTING SCREEN INFORMATION -->
+	<SORT group="HEAD"
+		folder_x="320.0" folder_y="116.0" folder_z="0.0"
+		item_x="235.0" item_y="168.0" item_z="0.0"
+		key_x="265.0" key_y="168.0" key_z="0.0"
+		order_x="367.0" order_y="168.0" order_z="0.0"
+		line_width="94.0" line_height="32.0"
+	/>
+	<STKEY group="HEAD"
+		folder_x="320.0" folder_y="116.0" folder_z="0.0"
+		top_x="305.0" top_y="168.0" top_z="0.0"
+		info_x="335.0" info_y="168.0" info_z="0.0"
+		line_width="94.0" line_height="32.0"
+	/>
+	<STEDIT group="HEAD"
+		folder_x="320.0" folder_y="116.0" folder_z="0.0"
+		info_x="310.0" info_y="168.0" info_z="0.0"
+		line_width="98.0"
+	/>
+	<SORT_TOP_ITEM>
+		<ITEM id="MAILER_SORT_INBOX" />
+		<ITEM id="MAILER_SORT_OUTBOX" />
+		<ITEM id="MAILER_SORT_DRAFT" />
+		<ITEM id="MAILER_SORT_QUEUE" />
+	</SORT_TOP_ITEM>
+	<SORT_KEY_ITEM>
+		<ITEM id="MAILER_SORT_EDIT" />
+		<ITEM id="MAILER_SORT_UPDOWN" />
+	</SORT_KEY_ITEM>
+		<SORT_EDIT_INBOX_ITEM>
+			<ITEM id="MAILER_SORT_DATE" />
+			<ITEM id="MAILER_SORT_FROM" />
+			<ITEM id="MAILER_SORT_SUBJECT" />
+		</SORT_EDIT_INBOX_ITEM>
+		<SORT_EDIT_OUTBOX_ITEM>
+			<ITEM id="MAILER_SORT_DATE" />
+			<ITEM id="MAILER_SORT_TO" />
+			<ITEM id="MAILER_SORT_SUBJECT" />
+		</SORT_EDIT_OUTBOX_ITEM>
+		<SORT_EDIT_DRAFT_ITEM>
+			<ITEM id="MAILER_SORT_DATE" />
+			<ITEM id="MAILER_SORT_TO" />
+			<ITEM id="MAILER_SORT_SUBJECT" />
+		</SORT_EDIT_DRAFT_ITEM>
+		<SORT_EDIT_QUEUE_ITEM>
+			<ITEM id="MAILER_SORT_DATE" />
+			<ITEM id="MAILER_SORT_TO" />
+			<ITEM id="MAILER_SORT_SUBJECT" />
+		</SORT_EDIT_QUEUE_ITEM>
+	<SORT_UPDOWN_ITEM>
+		<ITEM id="MAILER_SORT_ASCENDING" />
+		<ITEM id="MAILER_SORT_DESCENDING" />
+	</SORT_UPDOWN_ITEM>
+
+
+	<!-- SEND/RECEIVE SCREEN INFORMATION -->
+	<REFRESH group="HEAD"
+		folder_x="320.0" folder_y="116.0" folder_z="0.0"
+		item_x="320.0" item_y="168.0" item_z="0.0"
+		line_height="32.0"
+	/>
+	<REFRESH_ITEM>
+		<ITEM id="MAILER_REFRESH_RECV" />
+		<ITEM id="MAILER_REFRESH_SEND" />
+	</REFRESH_ITEM>
+
+
+	<!-- SETTING SCREEN INFORMATION -->
+	<SET group="HEAD"
+		folder_x="320.0" folder_y="116.0" folder_z="0.0"
+		item_x="320.0" item_y="168.0" item_z="0.0"
+		line_height="32.0"
+	/>
+	<SET_ITEM>
+		<ITEM id="MAILER_SET_FOUND" />
+		<ITEM id="MAILER_SET_RECEPT" />
+		<ITEM id="MAILER_SET_CREATE" />
+		<ITEM id="MAILER_SET_DETAIL" />
+	</SET_ITEM>
+
+
+	<!-- SETTINGS EDIT SCREEN INFORMATION -->
+	<SEDIT group="HEAD"
+		folder_x="320.0" folder_y="116.0" folder_z="0.0"
+		radio_x="320.0" radio_y="168.0" radio_z="0.0"
+		spin_x="320.0" spin_y="168.0" spin_z="0.0"
+		sel_x="320.0" sel_y="168.0" sel_z="0.0"
+		line_height="32.0"
+	/>
+	<SEDIT group="EDIT"
+		title_x="108.0" title_y="90.0" title_z="0.0"
+		frame_x="310.0" frame_y="120.0" frame_z="0.0" frame_w="420.0" frame_h="48.0"
+	/>
+	<SEDIT_COMMON_ITEM>
+		<ITEM id="MAILER_SEDIT_YES" />
+		<ITEM id="MAILER_SEDIT_NO" />
+	</SEDIT_COMMON_ITEM>
+
+		<!-- "BASIC CONFIGURATION" -->
+		<SEDIT_FOUND group="HEAD"
+			folder_x="320.0" folder_y="116.0" folder_z="0.0"
+			item_x="305.0" item_y="168.0" item_z="0.0"
+			info_x="335.0" info_y="168.0" info_z="0.0"
+			line_height="32.0"
+		/>
+		<SEDIT_FOUND_ITEM>
+			<ITEM id="MAILER_SEDIT_FOUND_NAME" />
+			<ITEM id="MAILER_SEDIT_FOUND_ADDR" />
+			<ITEM id="MAILER_SEDIT_FOUND_SMTP" />
+			<ITEM id="MAILER_SEDIT_FOUND_POP3" />
+			<ITEM id="MAILER_SEDIT_FOUND_USER" />
+			<ITEM id="MAILER_SEDIT_FOUND_PASS" />
+		</SEDIT_FOUND_ITEM>
+
+		<!-- "RECEIVE SETTINGS" -->
+		<SEDIT_RECEPT group="HEAD"
+			folder_x="320.0" folder_y="116.0" folder_z="0.0"
+			item_x="305.0" item_y="168.0" item_z="0.0"
+			info_x="335.0" info_y="168.0" info_z="0.0"
+			line_height="32.0"
+			x_ofs="-95.0"
+		/>
+		<SEDIT_RECEPT_ITEM>
+			<ITEM id="MAILER_SEDIT_RECEPT_CHECK" />
+			<ITEM id="MAILER_SEDIT_RECEPT_SOUND" />
+			<ITEM id="MAILER_SEDIT_RECEPT_SIZE" />
+		</SEDIT_RECEPT_ITEM>
+		<SEDIT_RECEPT_CHECK_ITEM>
+			<ITEM id="MAILER_SEDIT_RECEPT_INTERVAL" />
+			<ITEM id="MAILER_SEDIT_RECEPT_START" />
+			<ITEM id="MAILER_SEDIT_RECEPT_NONE" />
+		</SEDIT_RECEPT_CHECK_ITEM>
+
+		<!-- "ADVANCED SETTING" -->
+		<SEDIT_DETAIL group="HEAD"
+			folder_x="320.0" folder_y="96.0" folder_z="0.0"
+			item_x="305.0" item_y="148.0" item_z="0.0"
+			info_x="335.0" info_y="148.0" info_z="0.0"
+			def_x="320.0" def_y="373.0" def_z="0.0"
+			line_height="26.0"
+		/>
+		<SEDIT_DETAIL_ITEM>
+			<ITEM id="MAILER_SEDIT_DETAIL_CERTIFY" />
+			<ITEM id="MAILER_SEDIT_DETAIL_MAIL" />
+			<ITEM id="MAILER_SEDIT_DETAIL_SMTP" />
+			<ITEM id="MAILER_SEDIT_DETAIL_POP3" />
+			<ITEM id="MAILER_SEDIT_DETAIL_POPSMTP" />
+			<ITEM id="MAILER_SEDIT_DETAIL_SMTPAUTH" />
+			<ITEM id="MAILER_SEDIT_DETAIL_SMTPAUTH_USER" />
+			<ITEM id="MAILER_SEDIT_DETAIL_SMTPAUTH_PASS" />
+			<ITEM id="MAILER_SEDIT_DETAIL_DEFAULT" />
+		</SEDIT_DETAIL_ITEM>
+		<SEDIT_DETAIL_CERTIFY_ITEM>
+			<ITEM id="MAILER_SEDIT_DETAIL_NORMAL" />
+			<ITEM id="MAILER_SEDIT_DETAIL_APOP" />
+		</SEDIT_DETAIL_CERTIFY_ITEM>
+
+		<!-- "SEND SETTINGS" -->
+		<SEDIT_CREATE group="HEAD"
+			folder_x="320.0" folder_y="116.0" folder_z="0.0"
+			item_x="305.0" item_y="168.0" item_z="0.0"
+			info_x="335.0" info_y="168.0" info_z="0.0"
+			line_height="32.0"
+		/>
+		<SEDIT_CREATE_ITEM>
+			<ITEM id="MAILER_SEDIT_CREATE_SIGN" />
+			<ITEM id="MAILER_SEDIT_CREATE_MARK" />
+		</SEDIT_CREATE_ITEM>
+		<SEDIT_CREATE_SIGN_ITEM>
+			<ITEM id="MAILER_SEDIT_CREATE_NONE" />
+			<ITEM id="MAILER_SEDIT_CREATE_ADDR" />
+			<ITEM id="MAILER_SEDIT_CREATE_NAME_ADDR" />
+			<ITEM id="MAILER_SEDIT_CREATE_TEXT" />
+		</SEDIT_CREATE_SIGN_ITEM>
+
+
+
+
+
+	<!-- TEXT INFORMATION -->
+
+    <TEXT id="msgmailer_btn_enter"	value='Confirmar' />
+    <TEXT id="msgmailer_btn_back"	value='Voltar' />
+    <TEXT id="msgmailer_btn_option"	value='Opções' />
+    <TEXT id="msgmailer_btn_set"	value='Avançado' />
+    <TEXT id="msgmailer_common_yes"    value='Sim' />
+    <TEXT id="msgmailer_common_no"    value='Não' />
+    <TEXT id="msgmailer_common_cancel"    value='Cancelar' />
+    <TEXT id="msgmailer_common_ok"    value='OK' />
+    <TEXT id="msgmailer_common_start"    value='Iniciar' />
+    <TEXT id="msgmailer_dlg_boot_ngpass"    value='O PlayStation®BB Unit pode ter\nsido conectado a outro\nPlayStation®2.\n\nDefina suas configurações de e-mail novamente.' />
+    <TEXT id="msgmailer_dlg_boot_ngpass_quit"    value='O PlayStation®BB Unit pode ter\nsido conectado a outro\nPlayStation®2.\n\nPor favor, defina suas configurações de e-mail novamente.' />
+    <TEXT id="msgmailer_dlg_boot_nospace"    value='O E-mail não pode ser usado porque há espaço livre insuficiente.\nExclua filmes ou imagens desnecessários.' />
+    <TEXT id="msgmailer_dlg_boot_fatal"    value='Ocorreu um erro. Não foi possível usar o E-mail.' />
+    <TEXT id="msgmailer_dlg_quit"    value='Sair do E-mail.\n\nVocê tem certeza?' />
+    <TEXT id="msgmailer_dlg_network_noconn"    value='Não foi possível conectar à rede.' />
+    <TEXT id="msgmailer_dlg_send"    value='Enviar e-mail?' />
+    <TEXT id="msgmailer_dlg_send_nomail"    value='Não há e-mails não enviados.' />
+    <TEXT id="msgmailer_dlg_send_prog"    value='Enviando...' />
+    <TEXT id="msgmailer_dlg_send_ok"    value='Enviado.' />
+    <TEXT id="msgmailer_dlg_send_cancel_prog"    value='Cancelando...' />
+    <TEXT id="msgmailer_dlg_send_cancel"    value='Você realmente deseja cancelar?' />
+    <TEXT id="msgmailer_dlg_send_cancel_ok"    value='Cancelado.\n%MAILNO de e-mail(s) enviado(s).' />
+    <TEXT id="msgmailer_dlg_send_done"    value='%MAILNO e-mail(s) enviado(s).' />
+    <TEXT id="msgmailer_dlg_send_noto"    value='Por favor, insira o endereço de e-mail do destinatário.' />
+    <TEXT id="msgmailer_dlg_send_nodata"    value='Falha ao enviar. Por favor, verifique suas configurações básicas.' />
+    <TEXT id="msgmailer_dlg_send_nospace"    value='Encerrando devido a espaço livre insuficiente.\nE-mails que estão sendo enviados podem ser perdidos.\nExclua filmes ou imagens desnecessários\nantes de usar o E-mail na próxima vez.' />
+    <TEXT id="msgmailer_dlg_send_err"    value='Falha ao enviar. (%ERRNO)' />
+    <TEXT id="msgmailer_dlg_recv_prog"    value='Recebendo...' />
+    <TEXT id="msgmailer_dlg_recv_cancel_prog"    value='Processando...' />
+    <TEXT id="msgmailer_dlg_recv_cancel"    value='Você deseja cancelar?' />
+    <TEXT id="msgmailer_dlg_recv_cancel_ok"    value='Cancelado\n%MAILNO e-mail(s) recebido(s).' />
+    <TEXT id="msgmailer_dlg_recv_done"    value='%MAILNO e-mail(s) recebido(s).' />
+    <TEXT id="msgmailer_dlg_recv_done_nomail"    value='Nenhum novo e-mail.' />
+    <TEXT id="msgmailer_dlg_recv_nodata"    value='Falha ao receber.\nPor favor, verifique suas configurações básicas.' />
+    <TEXT id="msgmailer_dlg_recv_nospace"    value='Encerrando devido a espaço livre insuficiente.\nE-mails que estão sendo enviados podem ser perdidos.\nExclua filmes ou imagens desnecessários\nantes de usar o E-mail na próxima vez.' />
+    <TEXT id="msgmailer_dlg_recv_done_with_sizeover"    value='%MAILNO e-mail(s) recebido(s).\nNão foi possível receber %BIGMAILNO e-mail(s) porque eles excedem o limite de tamanho configurado.\nVocê pode conseguir recebê-los alterando o limite de tamanho de e-mail.' />
+    <TEXT id="msgmailer_dlg_recv_err"    value='Falha ao receber. (%ERRNO)' />
+    <TEXT id="msgmailer_dlg_write_draft_2"    value='Você deseja salvar o e-mail editado como rascunho?' />
+    <TEXT id="msgmailer_dlg_write_draft_1"    value='Cancelar edição de e-mail.\nVocê tem certeza?' />
+    <TEXT id="msgmailer_dlg_write_draft_save_ok"    value='Salvo.' />
+    <TEXT id="msgmailer_dlg_write_body"    value='O texto sendo editado será descartado.\nVocê tem certeza?' />
+    <TEXT id="msgmailer_dlg_write_nospace"    value='Encerrando devido a espaço livre insuficiente.\nE-mails que estão sendo enviados podem ser perdidos.\nExclua filmes ou imagens desnecessários\nantes de usar o E-mail na próxima vez.' />
+    <TEXT id="msgmailer_dlg_write_to_toolong"    value='O destinatário não pode ser adicionado.\nVocê excedeu o número de caracteres que podem ser inseridos.' />
+    <TEXT id="msgmailer_dlg_lock"    value='Protegido.' />
+    <TEXT id="msgmailer_dlg_unlock"    value='A proteção foi removida.' />
+    <TEXT id="msgmailer_dlg_delete"    value='Excluir?' />
+    <TEXT id="msgmailer_dlg_delete_lock"    value='Não pode ser excluído.\nPor favor, remova a proteção.' />
+    <TEXT id="msgmailer_dlg_delete_ok"    value='Excluído.' />
+    <TEXT id="msgmailer_dlg_delete_nospace"    value='Encerrando devido a espaço livre insuficiente.\nE-mails que estão sendo enviados podem ser perdidos.\nExclua filmes ou imagens desnecessários\nantes de usar o E-mail na próxima vez.' />
+    <TEXT id="msgmailer_dlg_set_start"    value='Iniciar configurações básicas de e-mail.' />
+    <TEXT id="msgmailer_dlg_set_basic_warn"    value='Conclua as configurações básicas.\nVocê pode não conseguir enviar ou receber e-mails porque alguns itens não foram preenchidos.' />
+    <TEXT id="msgmailer_dlg_set_quit"    value='Configuração não encontrada.\nPor favor, configure suas configurações de e-mail.' />
+    <TEXT id="msgmailer_dlg_set_default"    value='Retornar as configurações do servidor para o padrão. Você tem certeza?' />
+    <TEXT id="msgmailer_dlg_set_default_ok"    value='As configurações retornaram ao padrão.' />
+    <TEXT id="msgmailer_dlg_addredit_add"    value='Adicionar ao catálogo de endereços?' />
+    <TEXT id="msgmailer_dlg_addredit_add_exist"    value='O endereço de e-mail já existe.\nVocê deseja sobrescrevê-lo?' />
+    <TEXT id="msgmailer_dlg_addredit_add_full"    value='Catálogo de endereços cheio.\nExclua endereços de e-mail desnecessários do seu catálogo de endereços.' />
+    <TEXT id="msgmailer_dlg_addredit_add_noadd"    value='Por favor, insira o endereço de e-mail.' />
+    <TEXT id="msgmailer_dlg_addredit_add_toolong"    value='Não foi possível adicionar ao catálogo de endereços.\nO nome ou endereço de e-mail é muito longo.' />
+    <TEXT id="msgmailer_dlg_addredit_add_ok"    value='Adicionado.' />
+    <TEXT id="msgmailer_dlg_addredit_delete"    value='Excluir.\nVocê tem certeza?' />
+    <TEXT id="msgmailer_dlg_addredit_delete_ok"    value='Excluído.' />
+    <TEXT id="msgmailer_dlg_sort_nospace"    value='Encerrando devido a espaço livre insuficiente.\nE-mails que estão sendo enviados podem ser perdidos.\nExclua filmes ou imagens desnecessários\nantes de usar o E-mail na próxima vez.' />
+    <TEXT id="msgmailer_gbl_write"    value='Escrever E-mail' />
+    <TEXT id="msgmailer_gbl_sendrecv"    value='Enviar/Receber' />
+    <TEXT id="msgmailer_gbl_addredit"    value='Editar Catálogo de Endereços' />
+    <TEXT id="msgmailer_gbl_sort"    value='Ordenar' />
+    <TEXT id="msgmailer_gbl_set"    value='Configurações' />
+    <TEXT id="msgmailer_gbl_quit"    value='Sair' />
+    <TEXT id="msgmailer_opt_title"    value='Opções' />
+    <TEXT id="msgmailer_list_title_inbox"    value='Caixa de Entrada' />
+    <TEXT id="msgmailer_list_title_outbox"    value='Enviados' />
+    <TEXT id="msgmailer_list_title_draft"    value='Rascunho' />
+    <TEXT id="msgmailer_list_title_queue"    value='Fila' />
+    <TEXT id="msgmailer_list_item_unread"    value='%MAILNO e-mail(s) não lido(s)' />
+    <TEXT id="msgmailer_list_opt_addradd"    value='Adicionar ao Catálogo de Endereços' />
+    <TEXT id="msgmailer_list_opt_reedit"    value='Editar' />
+    <TEXT id="msgmailer_list_opt_lock"    value='Proteger/Liberar' />
+    <TEXT id="msgmailer_list_opt_reply"    value='Responder' />
+    <TEXT id="msgmailer_list_opt_fwd"    value='Encaminhar' />
+    <TEXT id="msgmailer_list_opt_send"    value='Enviar' />
+    <TEXT id="msgmailer_list_opt_info"    value='Informações' />
+    <TEXT id="msgmailer_list_opt_delete"    value='Excluir' />
+    <TEXT id="msgmailer_list_opt_loupe"    value='Tamanho do Texto' />
+    <TEXT id="msgmailer_write_title"    value='Escrever E-mail' />
+    <TEXT id="msgmailer_write_title_reply"    value='Responder ao E-mail' />
+    <TEXT id="msgmailer_write_title_fwd"    value='Encaminhar E-mail' />
+    <TEXT id="msgmailer_write_title_reedit"    value='Editar E-mail' />
+    <TEXT id="msgmailer_write_item_to"    value='Para' />
+    <TEXT id="msgmailer_write_item_subject"    value='Assun.' />
+    <TEXT id="msgmailer_write_item_body_guide"    value='Concluir entrada: Shift+Enter' />
+    <TEXT id="msgmailer_write_item_send"    value='Enviar' />
+    <TEXT id="msgmailer_write_item_reply_subject"    value='Re: ' />
+    <TEXT id="msgmailer_write_item_reply_mark"    value='> ' />
+    <TEXT id="msgmailer_write_item_forward_subject"    value='Enc: ' />
+    <TEXT id="msgmailer_write_item_forward_tag_start"    value='---------- Mensagem Original ----------' />
+    <TEXT id="msgmailer_write_item_forward_tag_end"    value='---------- Fim da Mensagem Original ----------' />
+    <TEXT id="msgmailer_write_item_signature_delimiter"    value='-- ' />
+    <TEXT id="msgmailer_write_opt_addrref"    value='Catálogo de Endereços' />
+    <TEXT id="msgmailer_info_title"    value='Informações' />
+    <TEXT id="msgmailer_info_to"    value='Para:' />
+    <TEXT id="msgmailer_info_cc"    value='Cc:' />
+    <TEXT id="msgmailer_info_replyto"    value='Responder para:' />
+    <TEXT id="msgmailer_info_from"    value='De:' />
+    <TEXT id="msgmailer_info_date_inbox"    value='Hora de Envio:' />
+    <TEXT id="msgmailer_info_date_outbox"    value='Hora de Envio:' />
+    <TEXT id="msgmailer_info_date_draft"    value='Data e hora de criação:' />
+    <TEXT id="msgmailer_info_date_queue"    value='Data e hora de criação:' />
+    <TEXT id="msgmailer_info_xmailer"    value='X-Mailer:' />
+    <TEXT id="msgmailer_info_subject"    value='Assunto:' />
+    <TEXT id="msgmailer_info_size"    value='Tamanho:' />
+    <TEXT id="msgmailer_info_size_byte"    value='%MAILSIZE bytes' />
+    <TEXT id="msgmailer_info_lock"    value='Proteção:' />
+    <TEXT id="msgmailer_info_lock_on"    value='Lig.' />
+    <TEXT id="msgmailer_info_lock_off"    value='Desl.' />
+    <TEXT id="msgmailer_addrref_title"    value='Catálogo de Endereços' />
+    <TEXT id="msgmailer_addredit_title"    value='Editar Catálogo de Endereços' />
+    <TEXT id="msgmailer_addrlist_name"    value='Nome' />
+    <TEXT id="msgmailer_addrlist_addr"    value='Endereço' />
+    <TEXT id="msgmailer_addredit_item_name"    value='Nome' />
+    <TEXT id="msgmailer_addredit_item_addr"    value='Endereço' />
+    <TEXT id="msgmailer_addredit_opt_delete"    value='Excluir' />
+    <TEXT id="msgmailer_addredit_opt_new"    value='Adicionar Novo' />
+    <TEXT id="msgmailer_sendrecv_title"    value='Enviar/Receber' />
+    <TEXT id="msgmailer_sendrecv_item_recv"    value='Receber' />
+    <TEXT id="msgmailer_sendrecv_item_send"    value='Enviar todos os e-mails não enviados' />
+    <TEXT id="msgmailer_set_title"    value='Configurações' />
+    <TEXT id="msgmailer_set_item_basic"    value='Configurações Básicas' />
+    <TEXT id="msgmailer_set_item_basic_name"    value='Nome' />
+    <TEXT id="msgmailer_set_item_basic_addr"    value='Endereço de E-mail' />
+    <TEXT id="msgmailer_set_item_basic_smtp"    value='Servidor de Saída (SMTP)' />
+    <TEXT id="msgmailer_set_item_basic_pop3"    value='Servidor de Entrada (POP3)' />
+    <TEXT id="msgmailer_set_item_basic_user"    value='Nome de Usuário' />
+    <TEXT id="msgmailer_set_item_basic_pass"    value='Senha' />
+    <TEXT id="msgmailer_set_item_recv"    value='Configurações de Recebimento' />
+    <TEXT id="msgmailer_set_item_recv_check"    value='Verificar e-mails' />
+    <TEXT id="msgmailer_set_item_recv_check_interval"    value='Intervalo' />
+    <TEXT id="msgmailer_set_item_recv_check_interval_2"    value='%CHKINTV Minutos' />
+    <TEXT id="msgmailer_set_item_recv_check_start"    value='Inicialização do PlayStation®2' />
+    <TEXT id="msgmailer_set_item_recv_check_none"    value='Não Verificar' />
+    <TEXT id="msgmailer_set_item_recv_check_sound"    value='Som de Notificação' />
+    <TEXT id="msgmailer_set_item_recv_check_sound_yes"    value='Sim' />
+    <TEXT id="msgmailer_set_item_recv_check_sound_no"    value='Não' />
+    <TEXT id="msgmailer_set_item_recv_size"    value='Limite de tamanho de e-mail' />
+    <TEXT id="msgmailer_set_item_recv_size_kb"    value='%MAILSIZE KB' />
+    <TEXT id="msgmailer_set_item_detail"    value='Configurações Avançadas do Servidor' />
+    <TEXT id="msgmailer_set_item_detail_cert"    value='Método de autenticação' />
+    <TEXT id="msgmailer_set_item_detail_cert_std"    value='Padrão' />
+    <TEXT id="msgmailer_set_item_detail_cert_apop"    value='APOP' />
+    <TEXT id="msgmailer_set_item_detail_keep"    value='Manter e-mails no servidor' />
+    <TEXT id="msgmailer_set_item_detail_keep_yes"    value='Sim' />
+    <TEXT id="msgmailer_set_item_detail_keep_no"    value='Não' />
+    <TEXT id="msgmailer_set_item_detail_smtpport"    value='Porta SMTP' />
+    <TEXT id="msgmailer_set_item_detail_pop3port"    value='Porta POP3' />
+    <TEXT id="msgmailer_set_item_detail_popsmtp"    value='POP antes de SMTP' />
+    <TEXT id="msgmailer_set_item_detail_popsmtp_yes"    value='Sim' />
+    <TEXT id="msgmailer_set_item_detail_popsmtp_no"    value='Não' />
+    <TEXT id="msgmailer_set_item_detail_smtpauth"    value='SMTP AUTH' />
+    <TEXT id="msgmailer_set_item_detail_smtpauth_yes"    value='Sim' />
+    <TEXT id="msgmailer_set_item_detail_smtpauth_no"    value='Não' />
+    <TEXT id="msgmailer_set_item_detail_smtpauth_user"    value='Nome de Usuário SMTP AUTH' />
+    <TEXT id="msgmailer_set_item_detail_smtpauth_pass"    value='Senha' />
+    <TEXT id="msgmailer_set_item_detail_default"    value='Configurações Padrão' />
+    <TEXT id="msgmailer_set_item_write"    value='Configurações de Escrita' />
+    <TEXT id="msgmailer_set_item_write_signature"    value='Assinatura' />
+    <TEXT id="msgmailer_set_item_write_signature_none"    value='Nenhuma' />
+    <TEXT id="msgmailer_set_item_write_signature_addr"    value='Endereço de e-mail' />
+    <TEXT id="msgmailer_set_item_write_signature_nameaddr"    value='Nome e e-mail' />
+    <TEXT id="msgmailer_set_item_write_signature_text"    value='Criar' />
+    <TEXT id="msgmailer_set_item_reply_with_body"    value='Citar mensagem original' />
+    <TEXT id="msgmailer_set_item_reply_with_body_yes"    value='Sim' />
+    <TEXT id="msgmailer_set_item_reply_with_body_no"    value='Não' />
+    <TEXT id="msgmailer_sort_title"    value='Ordenação' />
+    <TEXT id="msgmailer_sort_item_inbox"    value='Caixa de Entrada' />
+    <TEXT id="msgmailer_sort_item_outbox"    value='Caixa de Saída' />
+    <TEXT id="msgmailer_sort_item_draft"    value='Rascunho' />
+    <TEXT id="msgmailer_sort_item_queue"    value='Fila' />
+    <TEXT id="msgmailer_sort_item_key"    value='Ordenação' />
+    <TEXT id="msgmailer_sort_item_key_date"    value='Data' />
+    <TEXT id="msgmailer_sort_item_key_from"    value='De' />
+    <TEXT id="msgmailer_sort_item_key_to"    value='Para' />
+    <TEXT id="msgmailer_sort_item_key_subject"    value='Assunto' />
+    <TEXT id="msgmailer_sort_item_order"    value='Ordem' />
+    <TEXT id="msgmailer_sort_item_order_ascend"    value='Crescente' />
+    <TEXT id="msgmailer_sort_item_order_descend"    value='Decrescente' />
+
+</RESOURCE>

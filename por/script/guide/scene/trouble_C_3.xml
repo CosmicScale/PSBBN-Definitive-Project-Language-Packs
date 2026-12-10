@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  困ったときは　2004.5.28  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" scrollbar="false" width="380.0" visible="13" x="270" y="110" z="0" fontsize="13" >
+	<LINE>P.01</LINE>
+    <LINE>  O jogo instalado no "PlayStation BB Unit" não pode ser</LINE>
+	<LINE>  iniciado</LINE>
+	<LINE></LINE>
+	<LINE>R.01</LINE>
+	<LINE>・Um "PlayStation BB Unit" está conectado a um</LINE>
+	<LINE>  "PlayStation 2" diferente daquele usado quando o jogo foi</LINE>
+	<LINE>  instalado.</LINE>
+	<LINE>  →O jogo instalado no "PlayStation BB Unit" só pode</LINE>
+	<LINE>    ser iniciado no "PlayStation 2" que foi usado quando o</LINE>
+	<LINE>    jogo foi instalado.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="trouble_B_3.xml" LnkNum="1"/>
+
+    <TEXT  id="menu_item_0" group="menu_item" value="P.01" />
+    <TEXT  id="menu_item_1" group="menu_item" value="" />
+    <TEXT  id="menu_item_2" group="menu_item" value="" />
+    <TEXT  id="menu_item_3" group="menu_item" value="" />
+    <TEXT  id="menu_item_4" group="menu_item" value="" />
+    <TEXT  id="menu_item_5" group="menu_item" value="" />
+
+</RESOURCE>

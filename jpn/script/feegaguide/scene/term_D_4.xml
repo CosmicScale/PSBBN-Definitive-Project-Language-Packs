@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド・用語解説(feega)　2003.5.7  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="200" z="0"  valign="center">
+	<LINE>feegaのご利用にあたっては、次の点をご確認ください。</LINE>
+	<LINE></LINE>
+	<LINE>・feegaに対応していないコンテンツ/サービスを利用する</LINE>
+	<LINE>  場合は、コンテンツ/サービス提供元の各社にお問い合</LINE>
+	<LINE>  わせください。</LINE>
+	<LINE>  また、feegaに対応していないゲームなどのソフトウェ</LINE>
+	<LINE>  アを利用する場合は、各ソフトウェアの解説書をご覧く</LINE>
+	<LINE>  ださい。</LINE>
+	<LINE>・入会の前にfeega利用規約と個人情報収集利用提供規約</LINE>
+	<LINE>  を必ずお読みになり、規約に同意していただく必要があ</LINE>
+	<LINE>  ります。</LINE>
+	<LINE>  feega利用規約と個人情報収集利用提供規約の内容は、</LINE>
+	<LINE>  「feega規約確認」でいつでもご確認いただけます。</LINE>
+	<LINE>・feegaでは、お客様のプライバシー保護のため、SSL暗</LINE>
+	<LINE>  号化通信を採用しています。SSL(Secure Socket Layer)</LINE>
+	<LINE>  は、入力していただいた情報を暗号化することによって</LINE>
+	<LINE>  お客様の個人情報を外部に漏れることなく、安全に送信</LINE>
+	<LINE>  するためのものです。</LINE>
+	<LINE>・feega-IDおよびパスワードは、これを保有しているお客</LINE>
+	<LINE>  様の責任で管理してください。当該IDを利用して行われ</LINE>
+	<LINE>  た行為については、株式会社ソニー・コンピュータエン</LINE>
+	<LINE>  タテインメントおよび株式会社ソニーファイナンスイン</LINE>
+	<LINE>  ターナショナルは責任を負いかねます。</LINE>
+	<LINE>  万一、許可なく自分のfeega-IDが利用された場合または</LINE>
+	<LINE>  feega-IDおよびパスワードが第三者に漏洩してしまった</LINE>
+	<LINE>  場合は、ただちにfeegaカスタマーセンターにお問い合</LINE>
+	<LINE>  わせください。</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="term_C_3.xml" LnkNum="2"/>
+
+    <TEXT  id="menu_item_03" group="menu_item"  value="利用上のご注意" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

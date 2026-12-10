@@ -1,0 +1,317 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+	<SCRIPT id="main" src="music.amx" type="binary/small"/>
+
+	<SCRIPT id="general_menu" src="../parts/general_menu.amx" type="binary/small"/>
+	<SCRIPT id="general_menu_item" src="../parts/general_menu_item.amx" type="binary/small"/>
+	<SCRIPT id="label_item" src="../parts/label_item.amx" type="binary/small"/>
+	<SCRIPT id="album_item" src="../parts/album_item.amx" type="binary/small"/>
+	<SCRIPT id="scroll_bar" src="../parts/scroll_bar.amx" type="binary/small"/>
+	<SCRIPT id="radio_button_v" src="../parts/radio_button_v.amx" type="binary/small"/>
+	<SCRIPT id="focus" src="../parts/focus.amx" type="binary/small"/>
+	<SCRIPT id="focus_box" src="../parts/focus_box.amx" type="binary/small"/>
+	<SCRIPT id="device_image" src="../parts/device_image.amx" type="binary/small"/>
+	<SCRIPT id="window" src="../parts/window.amx" type="binary/small"/>
+	<SCRIPT id="progress_bar" src="../parts/progress_bar.amx" type="binary/small"/>
+	<SCRIPT id="progress_window" src="progress_window.amx" type="binary/small"/>
+	<SCRIPT id="confirm_ok" src="../parts/confirm_ok.amx" type="binary/small"/>
+	<SCRIPT id="confirm_yesno" src="../parts/confirm_yesno.amx" type="binary/small"/>
+	<SCRIPT id="confirm_d" src="../parts/confirm_d.amx" type="binary/small"/>
+
+	<SCRIPT id="music_dialog" src="music_dialog.amx" type="binary/small"/>
+	<SCRIPT id="music_import" src="music_import.amx" type="binary/small"/>
+
+	<IMG id="default_icon" group="" src="../../data/test/tex/default_icon/Music_Album.tm2"/>
+	<IMG id="favorite_icon" group="" src="../../data/test/tex/default_icon/Favor_Album.tm2"/>
+	<IMG id="disc_icon" group="" src="../../data/test/tex/disc_icon.tm2"/>
+
+	<LINK id="bg" href="../common/bg.xml" />
+	<LINK id="top" href="file://opt0/bn/script/top.xml"/>
+	<LINK id="help" href="file://opt0/bn/script/help/help.xml"/>
+	<LINK id="manual" href="file://opt0/bn/script/help/help.xml"/>
+	<LINK id="info" href="file://opt0/bn/script/music/infomenu.xml"/>
+	<LINK id="player" href="file://opt0/bn/script/music/music_player.xml"/>
+
+
+	<TEXT id="text_CDLABEL" value="Диск" />
+	<TEXT id="text_PDLABEL" value="Проигрыватель аудио" />
+
+	<TEXT id="text_YES"	value="Да" />
+	<TEXT id="text_NO"	value="Нет" />
+	<TEXT id="text_OK"	value="ОК" />
+	<TEXT id="text_CANCEL"	value="Отмена" />
+	<TEXT id="text_PERCENT"	value="%3d％" />
+
+	<TEXT id="color_name_0"	value="Синий" />
+	<TEXT id="color_name_1"	value="Зеленый" />
+	<TEXT id="color_name_2"	value="Желтый" />
+	<TEXT id="color_name_3"	value="Оранжевый" />
+	<TEXT id="color_name_4"	value="Краснйы" />
+	<TEXT id="color_name_5"	value="Розовый" />
+	<TEXT id="color_name_6"	value="Фиолетовый" />
+
+	<TEXT id="albummenu_favo"	group="album_menu" value="Избранное" />
+	<TEXT id="albummenu_library"	group="album_menu" value="Коллекция" />
+	<TEXT id="albummenu_disc"	group="album_menu" value="Диск" />
+	<TEXT id="albummenu_pd"		group="album_menu" value="Проигрыватель аудио" />
+
+
+	<MENUGROUP id="optmenu0" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="optmenu0_title" label="Опции" />
+	    <ITEM id="command_checkout" label="Check-Out" />
+	    <ITEM id="command_delete" label="Удалить" />
+	    <ITEM id="command_info" label="Подробнее" />
+	</MENUGROUP>
+
+	<MENUGROUP id="optmenu1" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="optmenu1_title" label="Опции" />
+	    <ITEM id="command_checkout" label="Check-Out" />
+	    <ITEM id="command_info" label="Подробнее" />
+	</MENUGROUP>
+
+	<MENUGROUP id="optmenu2" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="optmenu2_title" label="Опции" />
+	    <ITEM id="command_info" label="Подробнее" />
+	</MENUGROUP>
+
+	<MENUGROUP id="optmenu3" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="optmenu3_title" label="Опции" />
+	    <ITEM id="command_checkin" label="Check-In" />
+	    <ITEM id="command_delete" label="Удалить" />
+	    <ITEM id="command_info" label="Подробнее" />
+	</MENUGROUP>
+
+	<MENUGROUP id="optmenu4" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="optmenu4_title" label="Опции" />
+		<ITEM id="submenu_preference" label="Конфигурация" subgroup="optmenu5" />
+	</MENUGROUP>
+
+	<MENUGROUP id="optmenu5" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="optmenu5_title" label="Конфигурация" />
+		<ITEM id="submenu_quality" label="Качество записи" subgroup="optmenu6" />
+	</MENUGROUP>
+
+	<MENUGROUP id="optmenu6" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="optmenu6_title" label="Качество записи" />
+		<ITEM id="radio_quality_high" label="132kbps" />
+		<ITEM id="radio_quality_norm" label="105kbps" />
+		<ITEM id="radio_quality_low" label="66kbps" />
+	</MENUGROUP>
+
+
+	<TEXT id="chmenu0" group="chmenu" subgroup="chmenu0" value="Канал" />
+	<TEXT id="chmenu_pref" group="chmenu0" value="Конфигурация" />
+	<TEXT id="chmenu_select" group="chmenu0" value="Выбрать канал" />
+
+	<TEXT id="optmenu0" group="optmenu" subgroup="optmenu0" value="Опции" />
+	<TEXT id="optmenu_checkout" group="optmenu0" value="Check-Out" />
+	<TEXT id="optmenu_delete" group="optmenu0" value="Удалить" />
+	<TEXT id="optmenu_info" group="optmenu0" value="Подробнее" />
+
+	<TEXT id="optmenu1" group="optmenu" subgroup="optmenu1" value="Опции" />
+	<TEXT id="optmenu_checkout" group="optmenu1" value="Check-Out" />
+	<TEXT id="optmenu_info" group="optmenu1" value="Подробнее" />
+
+	<TEXT id="optmenu2" group="optmenu" subgroup="optmenu2" value="Опции" />
+	<TEXT id="optmenu_info" group="optmenu2" value="Подробнее" />
+
+	<TEXT id="optmenu3" group="optmenu" subgroup="optmenu3" value="Опции" />
+	<TEXT id="optmenu_checkin" group="optmenu3" value="Check-In" />
+	<TEXT id="optmenu_delete" group="optmenu3" value="Удалить" />
+	<TEXT id="optmenu_info" group="optmenu3" value="Подробнее" />
+
+	<TEXT id="dialog_pref" group="chmenu_pref" value="Конфигурация" />
+	<TEXT id="pref_quality" group="dialog_pref" value="Качество записи" />
+	<TEXT id="quality_high" group="pref_quality" value="132kbps" />
+	<TEXT id="quality_norm" group="pref_quality" value="105kbps" />
+	<TEXT id="quality_low" group="pref_quality" value="66kbps" />
+
+	<TEXT id="msgmusic_btn_enter"	value='Ввод' />
+	<TEXT id="msgmusic_btn_back"	value='Назад' />
+	<TEXT id="msgmusic_btn_option"	value='Опции' />
+	<TEXT id="msgmusic_common_yes"	value='Да' />
+	<TEXT id="msgmusic_common_no"	value='Нет' />
+	<TEXT id="msgmusic_common_cancel"	value='Отмена' />
+	<TEXT id="msgmusic_common_ok"	value='ОК' />
+	<TEXT id="msgmusic_ch_music"	value='Музыкальный канал' />
+	<TEXT id="msgmusic_menu_favorite"	value='Избранная музыка' />
+	<TEXT id="MUSIC-PSBBNOW"	value='Свежие альбомы' />
+	<TEXT id="msgmusic_menu_library"	value='Коллекция' />
+	<TEXT id="msgmusic_menu_cd"	value='Диск' />
+	<TEXT id="msgmusic_menu_pd"	value='Проигрыватель аудио' />
+	<TEXT id="msgmusic_optmenut_library_favorite"	value='Избранные' />
+	<TEXT id="msgmusic_settting"	value='Конфигурация' />
+	<TEXT id="msgmusic_settting_rec_quality"	value='Качество записи' />
+	<TEXT id="msgmusic_settting_rec_quality_high"	value='132kbps' />
+	<TEXT id="msgmusic_settting_rec_quality_normal"	value='105kbps' />
+	<TEXT id="msgmusic_settting_rec_quality_low"	value='66kbps' />
+	<TEXT id="msgmusic_tracktop_shuffle"	value='Случайно' />
+	<TEXT id="msgmusic_tracktop_shuffle_on"	value='Вкл' />
+	<TEXT id="msgmusic_tracktop_shuffle_off"	value='Выкл' />
+	<TEXT id="msgmusic_plymod_repeat"	value='Повтор' />
+	<TEXT id="msgmusic_tracktop_shuffle_all"	value='Все' />
+	<TEXT id="msgmusic_tracktop_shuffle_single"	value='1' />
+	<TEXT id="msgmusic_optmenu_album_option"	value='Опции' />
+	<TEXT id="msgmusic_optmenu_album_checkout"	value='!Права!' />
+	<TEXT id="msgmusic_optmenu_album_delete"	value='Удалить' />
+	<TEXT id="msgmusic_optmenu_album_info"	value='Подробнее' />
+	<TEXT id="msgmusic_optmenu_favorite_option"	value='Опции' />
+	<TEXT id="msgmusic_optmenu_favorite_checkout"	value='Check-Out' />
+	<TEXT id="msgmusic_optmenu_favorite_info"	value='Подробнее' />
+	<TEXT id="msgmusic_optmenu_cd_option"	value='Опции' />
+	<TEXT id="msgmusic_optmenu_cd_info"	value='Подробнее' />
+	<TEXT id="msgmusic_optmenu_pd_option"	value='Опции' />
+	<TEXT id="msgmusic_optmenu_pd_checkin"	value='Check-In' />
+	<TEXT id="msgmusic_optmenu_pd_info"	value='Подробнее' />
+	<TEXT id="msgmusic_optmenut_library_option"	value='Опции' />
+	<TEXT id="msgmusic_optmenut_library_addfavorite"	value='Добавить в избранное' />
+	<TEXT id="msgmusic_optmenut_library_checkout"	value='Check-Out' />
+	<TEXT id="msgmusic_optmenut_library_delete"	value='Удалить' />
+	<TEXT id="msgmusic_optmenut_library_info"	value='Подробнее' />
+	<TEXT id="msgmusic_optmenut_tfavorite_option"	value='Опции' />
+	<TEXT id="msgmusic_optmenut_tfavorite_checkout"	value='Check-Out' />
+	<TEXT id="msgmusic_optmenut_tfavorite_delete"	value='Убрать из избранного' />
+	<TEXT id="msgmusic_optmenut_tfavorite_info"	value='Подробнее' />
+	<TEXT id="msgmusic_optmenut_cdda_option"	value='Опции' />
+	<TEXT id="msgmusic_optmenut_cdda_info"	value='Подробнее' />
+	<TEXT id="msgmusic_optmenut_pd_option"	value='Опции' />
+	<TEXT id="msgmusic_optmenut_pd_checkin"	value='Check-In' />
+	<TEXT id="msgmusic_optmenut_pd_info"	value='Подробнее' />
+	<TEXT id="msgmusic_ainfo_audiocd"	value='Аудио CD' />
+	<TEXT id="msgmusic_ainfo_album"	value='Название' />
+	<TEXT id="msgmusic_ainfo_album_default"	value='Music Compilation' />
+	<TEXT id="msgmusic_ainfo_artist"	value='Исполнитель' />
+	<TEXT id="msgmusic_ainfo_artist_default"	value='VA' />
+	<TEXT id="msgmusic_ainfo_data"	value='Год' />
+	<TEXT id="msgmusic_ainfo_genre"	value='Жанр' />
+	<TEXT id="msgmusic_ainfo_time"	value='Длительность' />
+	<TEXT id="msgmusic_ainfo_filesize"	value='Размер' />
+	<TEXT id="msgmusic_tinfo_album"	value='Название альбома' />
+	<TEXT id="msgmusic_tinfo_album_default"	value='Music Compilation' />
+	<TEXT id="msgmusic_tinfo_track"	value='Имя дорожки' />
+	<TEXT id="msgmusic_tinfo_track_default"	value='Track' />
+	<TEXT id="msgmusic_tinfo_artist"	value='Исполнитель' />
+	<TEXT id="msgmusic_tinfo_artist_unknown"	value='VA' />
+	<TEXT id="msgmusic_tinfo_data"	value='Год' />
+	<TEXT id="msgmusic_tinfo_genre"	value='Жанр' />
+	<TEXT id="msgmusic_tinfo_time"	value='Время' />
+	<TEXT id="msgmusic_tinfo_size"	value='Размер' />
+	<TEXT id="msgmusic_tinfo_size_MB"	value='%d мегабайт(а)' />
+	<TEXT id="msgmusic_tinfo_size_KB"	value='%d килобайт(а)' />
+	<TEXT id="msgmusic_tinfo_size_fileformat"	value='Формат' />
+	<TEXT id="msgmusic_tinfo_format_pcm"	value='PCM' />
+	<TEXT id="msgmusic_tinfo_format_lp2"	value='(LP2 Стерео)' />
+	<TEXT id="msgmusic_tinfo_format_lp4"	value='(LP4 Стерео）' />
+	<TEXT id="msgmusic_tinfo_format_mono"	value='（Моно）' />
+	<TEXT id="msgmusic_tinfo_format_stereo"	value='（Стерео）' />
+	<TEXT id="msgmusic_tinfo_format_atrac"	value='ATRAC3' />
+	<TEXT id="msgmusic_tinfo_filetype_atrac"	value='ATRAC' />
+	<TEXT id="msgmusic_tinfo_132k"	value='(132kbps)' />
+	<TEXT id="msgmusic_tinfo_105k"	value='(105kbps)' />
+	<TEXT id="msgmusic_tinfo_66k"	value='(66kbps)' />
+	<TEXT id="msgmusic_tinfo_slash"	value='/' />
+	<TEXT id="msgmusic_info_playcnt"	value='Check-Out' />
+	<TEXT id="msgmusic_info_playcnt_n"	value='%d раз осталось' />
+	<TEXT id="msgmusic_addalbum_ask"	value='Создать CD-запись？' />
+	<TEXT id="msgmusic_addalbum_recarea"	value='Идет выделение места для записи...' />
+	<TEXT id="msgmusic_addalbum_rec"	value='Идет запись...' />
+	<TEXT id="msgmusic_addalbum_percent"	value='%3d％' />
+	<TEXT id="msgmusic_addalbum_rec_cancel_complete"	value='Запись прервана.' />
+	<TEXT id="msgmusic_addalbum_complete"	value='Запись завершена.' />
+	<TEXT id="msgmusic_addalbum_fail"	value='Ошибка записи.' />
+	<TEXT id="msgmusic_addalbum_recarea_full"	value='Невозможно выделить место. Пожалуйста, удалите ненужные данные.' />
+	<TEXT id="msgmusic_addalbum_nospace"	value='Недостаточно места. Пожалуйста, удалите ненужные дорожки из вашей коллекции.' />
+	<TEXT id="msgmusic_addalbum_warn_max"	value='Невозможно записать, так как достигнуто максимальное количество альбомов в коллекции. Удалите ненужные альбомы.' />
+	<TEXT id="msgmusic_regtrack_ask"	value='Выберите место сохранения' />
+	<TEXT id="msgmusic_regtrack_add"	value='Идет добавление...' />
+	<TEXT id="msgmusic_regtrack_complete"	value='Добавление завершено.' />
+	<TEXT id="msgmusic_regtrack_fail"	value='Ошибка добавления.' />
+	<TEXT id="msgmusic_regtrack_nospace"	value='Недостаточно свободного места.' />
+	<TEXT id="msgmusic_regtrack_max"	value='Нельзя больше добавить. Удалите ненужные дорожки из избранных.' />
+	<TEXT id="msgmusic_album_del_ask"	value='Вы действительно хотите удалить альбом?' />
+	<TEXT id="msgmusic_album_del_ask_entity"	value='Будет удален альбом с PlayStation®BB Unit, в том числе альбом и все дорожки в нем будут удалены из избранного.' />
+	<TEXT id="msgmusic_album_del_ask_entity2"	value='Продолжить?' />
+	<TEXT id="msgmusic_album_del"	value='Идет удаление...' />
+	<TEXT id="msgmusic_album_del_complete"	value='Удаление завершено.' />
+	<TEXT id="msgmusic_album_del_fail"	value='Ошибка удаления.' />
+	<TEXT id="msgmusic_track_del_ask"	value='Удалить дорожку?' />
+	<TEXT id="msgmusic_track_del_ask_entity"	value='Будет удалена дорожка с PlayStation®BB Unit, в том числе она будет удалена из избранного.' />
+	<TEXT id="msgmusic_track_del_ask_entity2"	value='Продолжить?' />
+	<TEXT id="msgmusic_track_del"	value='Идет удаление...' />
+	<TEXT id="msgmusic_track_del_complete"	value='Удаление завершено.' />
+	<TEXT id="msgmusic_track_del_fail"	value='Ошибка удаления.' />
+	<TEXT id="msgmusic_track_warn_track_none"	value='Дорожка для удаления не выбрана.' />
+	<TEXT id="msgmusic_track_del_favorite_ask"	value='Удалить из избранного?' />
+	<TEXT id="msgmusic_album_chkin_ask"	value='Выполнить Check-In для альбома?' />
+	<TEXT id="msgmusic_album_chkin_cannot"	value='Check-In альбома можно выполнить только на том PlayStation®BB Unit, где был выполене Check-Out данного альбома.' />
+	<TEXT id="msgmusic_album_chkin"	value='Идет Check-In...' />
+	<TEXT id="msgmusic_album_chkin_complete"	value='Check-In завершен.' />
+	<TEXT id="msgmusic_album_chkin_fail_cinfonone"	value='Нельзя выполнить Check-In для %d дорожек.' />
+	<TEXT id="msgmusic_album_chkin_fail"	value='Ошибка при Check-In.' />
+	<TEXT id="msgmusic_album_chkin_fail_otherdev"	value='Альбом не проходил Check-Out на этом PlayStation®BB Unit или же альбом отсутствует.' />
+	<TEXT id="msgmusic_album_chkin_track_none"	value='Нету дорожек для Check-In.' />
+	<TEXT id="msgmusic_track_chkin_ask"	value='Выполнить Check-In для дорожки?' />
+	<TEXT id="msgmusic_track_chkin_cannot"	value='Check-In дорожки можно выполнить только на том PlayStation®BB Unit, где был проделан Check-Out данной дорожки.' />
+	<TEXT id="msgmusic_track_chkin"	value='Идет Check-In...' />
+	<TEXT id="msgmusic_track_chkin_complete"	value='Check-In завершен.' />
+	<TEXT id="msgmusic_track_chkin_fail"	value='Ошибка при Check-In.' />
+	<TEXT id="msgmusic_track_chkin_fail_cinfonone"	value='Дорожка не проходила Check-Out на этом PlayStation®BB Unit или же дорожка не найдена.' />
+	<TEXT id="msgmusic_chkin_wdisable"	value='Музыка в проигрываетеле аудио может быть защищена от копирования.' />
+	<TEXT id="msgmusic_album_chkout_ask"	value='Выполнить Check-Out для альбома?' />
+	<TEXT id="msgmusic_album_chkout_announce_md"	value='Проверьте количество Check-Out для альбома и свободное место на вашем проигрывателе аудио.' />
+	<TEXT id="msgmusic_album_chkout"	value='Идет Check-Out...' />
+	<TEXT id="msgmusic_album_chkout_complete"	value='Check-Out завершен.' />
+	<TEXT id="msgmusic_album_chkout_fail_cntlimit"	value='Была найдена дорожка с ограничением по Check-Out. Выполнено %d дорожек.' />
+	<TEXT id="msgmusic_album_chkout_fail"	value='Ошибка Check-Out.' />
+	<TEXT id="msgmusic_album_chkout_fail_cntover"	value='Достигнуто ограничение по Check-Out.' />
+	<TEXT id="msgmusic_chkout_fail_halfway"	value='Недостаточно места на проигрывателе аудио. Выполенно %d дорожек.' />
+	<TEXT id="msgmusic_album_chkout_fail_trkcp_prohibit"	value='Была найдена дорожка, для которой нельзя выполнить Check-Out. Выполнено %d дорожек.' />
+	<TEXT id="msgmusic_album_chkout_prohibit"	value='Альбом для Check-Out отсутствует.' />
+	<TEXT id="msgmusic_track_chkout_ask"	value='Выполнить Check-Out для дорожки?' />
+	<TEXT id="msgmusic_track_chkout_announce_md"	value='Проверьте количество Check-Out для дорожки и свободное место на вашем проигрывателе аудио.' />
+	<TEXT id="msgmusic_track_chkout"	value='Идет Check-Out...' />
+	<TEXT id="msgmusic_track_chkout_complete"	value='Check-Out завершен.' />
+	<TEXT id="msgmusic_track_chkout_fail"	value='Ошибка Check-Out.' />
+	<TEXT id="msgmusic_track_chkout_fail_cntlimit"	value='Достигнуто ограничение по Check-Out.' />
+	<TEXT id="msgmusic_track_chkout_prohibit"	value='Невозможно выполнить Check-Out для этой дорожки.' />
+	<TEXT id="msgmusic_chkout_cancel"	value='Идет отмена Check-Out' />
+	<TEXT id="msgmusic_chkout_cancel_complete"	value='Check-Out был прерван.' />
+	<TEXT id="msgmusic_track_chkout_progress"	value='Check-Out выполнен для %d дорожек.' />
+	<TEXT id="msgmusic_chkout_fail_wdisable"	value='Музыка в проигрываетеле аудио может быть защищена от копирования.' />
+	<TEXT id="msgmusic_chkout_fail_space"	value='Недостаточно места на проигрывателе аудио.' />
+	<TEXT id="msgmusic_device_connect_confirm"	value='Убедитесь, что проигрыватель аудио подключен.' />
+	<TEXT id="msgmusic_icon_corrupt"	value='Данные повреждены.' />
+	<TEXT id="msgmusic_icon_notsupport"	value='Данные не поддерживаются.' />
+	<TEXT id="msgmusic_notsupport"	value='Формат файла не поддерживается.' />
+	<TEXT id="msgmusic_album_getinfo"	value='Идет загрузка...' />
+	<TEXT id="msgmusic_album_none"	value='Данные отсутствуют.' />
+	<TEXT id="msgmusic_album_corrupt"	value='Информация о данных повреждена. Пожалуйста, исправьте.' />
+	<TEXT id="msgmusic_track_none"	value='Дорожка не выбрана.' />
+	<TEXT id="msgmusic_disc_reading"	value='Идет загрузкка диска...' />
+	<TEXT id="msgmusic_disc_none"	value='Диск отсутствует.' />
+	<TEXT id="msgmusic_disc_notreading"	value='Этот диск нельзя проиграть.' />
+	<TEXT id="msgmusic_disc_wrong"	value='Неверный диск.' />
+	<TEXT id="msgmusic_usb_connect_confirm"	value='Проверка соединения...' />
+	<TEXT id="msgmusic_usb_nodevice"	value='Проигрыватель аудио' />
+	<TEXT id="msgmusic_usb_nodevice2"	value='не подключен.' />
+	<TEXT id="msgmusic_usb_insert1"	value='Пожалуйста, подключите' />
+	<TEXT id="msgmusic_usb_insert2"	value='проигрыватель аудио.' />
+	<TEXT id="msgmusic_warn_external_device_eject"	value='Не отключайте ваш проигрыватель аудио.' />
+	<TEXT id="msgmusic_warn_console_power"	value='Не выключайте PlayStation®2.' />
+	<TEXT id="msgmusic_warn_wait"	value='Пожалуйста, подождите.' />
+	<TEXT id="msgmusic_warn_console_disctray"	value='Не открывайте лоток дисковода.' />
+	<TEXT id="msgmusic_warn_unitwrong1"	value='Ошибка сохраненных данных на PlayStation®BB Unit.' />
+	<TEXT id="msgmusic_warn_unitwrong2"	value='Пожалуйста, свяжитесь с технической поддержкой SCEE.' />
+	<TEXT id="msgmusic_input_fail_noname"	value='Строка для названия пустая.' />
+	<TEXT id="msgmusic_input_fail_character"	value='Используются неподдерживаемые символы.' />
+	<TEXT id="msgmusic_input_fail_longname"	value='Слишком длинное название.' />
+	<TEXT id="msgmusic_input_fail_none"	value='Строка для ввода пустая.' />
+	<TEXT id="msgmusic_input_fail_nochange"	value='Нельзя изменить.' />
+	<TEXT id="msgmusic_hddimport_copy_found1"	value='Контент найден.' />
+	<TEXT id="msgmusic_hddimport_copy_found2"	value='Идет скачивание с сети.' />
+	<TEXT id="msgmusic_hddimport_copy_ask1"	value='Хотите скопировать?' />
+	<TEXT id="msgmusic_hddimport_copy"	value='Идет копирование...' />
+	<TEXT id="msgmusic_hddimport_copy_complete"	value='Копирование завершено.' />
+	<TEXT id="msgmusic_hddimport_copy_fail"	value='Ошибка копирования.' />
+		<!-- RUS Translation by Pey, 2022-2023, 2026, based on jap scripts -->
+</RESOURCE>

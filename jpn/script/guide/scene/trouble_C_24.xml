@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  困ったときは　2003.4.11  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" scrollbar="true" skipline="1" width="380.0" visible="13" x="270" y="110" z="0"  >
+	<LINE>Q.13</LINE>
+	<LINE>  ミュージックチャンネルでチェックアウトできない</LINE>
+	<LINE></LINE>
+	<LINE>A.13</LINE>
+	<LINE>・オーディオプレーヤーが正しく接続されていない、またはオー</LINE>
+	<LINE>  ディオプレーヤーの電源が入っていない。</LINE>
+	<LINE>  →オーディオプレーヤーの接続および電源を確認してくださ</LINE>
+	<LINE>    い。</LINE>
+	<LINE>・オーディオプレーヤーにメディアが差し込まれていない。</LINE>
+	<LINE>  →書き込み可能なメディアを差し込んでください。</LINE>
+	<LINE>・オーディオプレーヤー内のメディアが、書き込み禁止に設定さ</LINE>
+	<LINE>  れている。</LINE>
+	<LINE>  →メディアの書き込み禁止の設定を解除してください。</LINE>
+	<LINE>・オーディオプレーヤー内のメディアの空き容量が不足してい</LINE>
+	<LINE>  る。</LINE>
+	<LINE>  →メディア内の不要なデータを消去してください。また、</LINE>
+	<LINE>    Net MDなど、メディアの取り替えが可能なオーディオプレー</LINE>
+	<LINE>    ヤーをお使いの場合は、空き容量が十分に残っているメディ</LINE>
+	<LINE>    アに取り替えてください。</LINE>
+	<LINE>・チェックアウトの回数制限を超えている。</LINE>
+	<LINE>  →特に利用条件が付加されていない音楽データの場合は、</LINE>
+	<LINE>    チェックアウトは3回までです。</LINE>
+	<LINE>・転送禁止のトラックである。</LINE>
+	<LINE>  →転送が禁止されているトラックは、チェックアウトできま</LINE>
+	<LINE>    せん。</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="trouble_B_3.xml" LnkNum="13"/>
+
+    <TEXT  id="menu_item_0" group="menu_item" value="Q.13" />
+    <TEXT  id="menu_item_1" group="menu_item" value="" />
+    <TEXT  id="menu_item_2" group="menu_item" value="" />
+    <TEXT  id="menu_item_3" group="menu_item" value="" />
+    <TEXT  id="menu_item_4" group="menu_item" value="" />
+    <TEXT  id="menu_item_5" group="menu_item" value="" />
+
+</RESOURCE>

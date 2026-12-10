@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド・用語解説(feega)　2003.5.7  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="200" z="0"  valign="center">
+	<LINE>feega-IDおよびパスワードを、</LINE>
+	<LINE>"PlayStation BB Unit"および"PlayStation 2"</LINE>
+	<LINE>専用メモリーカード(8MB)に保存することができます。</LINE>
+	<LINE>保存すると、コンテンツ/サービスを利用するときに</LINE>
+	<LINE>feega-IDおよびパスワードを入力する必要がなくなりま</LINE>
+	<LINE>す。feega-IDおよびパスワードは、feega-ID情報とい</LINE>
+	<LINE>う名称で保存されます。</LINE>
+	<LINE>また、保存したfeega-IDおよびパスワードを、確認・変</LINE>
+	<LINE>更、削除することができます。</LINE>
+	<LINE>feegaメニューの「feega-IDとパスワードの保存」から</LINE>
+	<LINE>操作します。</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【ご注意】</LINE>
+	<LINE>・"PlayStation BB Unit"および"PlayStation 2"</LINE>
+	<LINE>  専用メモリーカード(8MB)に保存できるfeega-ID</LINE>
+	<LINE>  およびパスワードは1組ずつです。コンテンツ/サービス</LINE>
+	<LINE>  によっては、"PlayStation BB Unit"および</LINE>
+	<LINE>  "PlayStation 2"専用メモリーカード(8MB)のどちら</LINE>
+	<LINE>  かしか利用できない場合があります。</LINE>
+	<LINE>・"PlayStation BB Unit"および"PlayStation 2"</LINE>
+	<LINE>  専用メモリーカード(8MB)には、25KB以上の空き容量</LINE>
+	<LINE>  が必要です。</LINE>
+	<LINE>・保存などを行う前に、"PlayStation BB Unit"が接続</LINE>
+	<LINE>  され、"PlayStation 2"専用メモリーカード(8MB)が</LINE>
+	<LINE>  差込口1または2に差し込まれていることを確認して</LINE>
+	<LINE>  ください。</LINE>
+	<LINE></LINE>
+	<LINE>◆新規保存</LINE>
+	<LINE>feega-IDおよびパスワードを保存することができます。</LINE>
+	<LINE>入会するときに「feega-IDとパスワードを保存します</LINE>
+	<LINE>か？」で「いいえ」を選択しても、ここから新規で保存す</LINE>
+	<LINE>ることができます。</LINE>
+	<LINE></LINE>
+	<LINE>◆確認・変更</LINE>
+	<LINE>保存したfeega-IDおよびパスワードを、確認・変更する</LINE>
+	<LINE>ことができます。</LINE>
+	<LINE></LINE>
+	<LINE>◆削除</LINE>
+	<LINE>保存したfeega-IDおよびパスワードを、削除することが</LINE>
+	<LINE>できます。</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【ご注意】</LINE>
+	<LINE>・保存したfeega-IDおよびパスワードを削除しても、</LINE>
+	<LINE>  feegaを退会したことにはなりません。また、利用中の</LINE>
+	<LINE>  コンテンツ/サービスも解約されません。解約するとき</LINE>
+	<LINE>  は、本feegaガイドの「コンテンツ/サービスを解約す</LINE>
+	<LINE>  る」をご覧ください。</LINE>
+	<LINE>・個人情報保護のため、feega-IDおよびパスワードの確</LINE>
+	<LINE>  認・変更は、保存した"PlayStation 2"以外ではできま</LINE>
+	<LINE>  せん。</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="term_C_6.xml" LnkNum="3"/>
+
+    <TEXT  id="menu_item_03" group="menu_item"  value="feega-IDとパスワードを保存する" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

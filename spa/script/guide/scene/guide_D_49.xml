@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+    <SCRIPT id="dialogbox"   src="../dialogbox.amx"          type="binary/small" />
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+        <LINE>Puedes añadir la dirección de correo de la persona con la que</LINE>
+        <LINE>intercambias correos a la libreta de direcciones. Al redactar un correo,</LINE>
+        <LINE>puedes seleccionar el destinatario desde la libreta de direcciones.</LINE>
+        <LINE></LINE>
+        <LINE>Para editar la libreta de direcciones, selecciona "Editar libreta de</LINE>
+        <LINE>direcciones" desde el Menú de correo y pulsa el botón &btn_enter;. Aparecerá</LINE>
+        <LINE>la pantalla de edición de la libreta de direcciones.</LINE>
+        <LINE></LINE>
+        <LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Añadir a la libreta de direcciones◆</LINE>
+        <LINE>Pulsa el botón △ en la pantalla de edición de la libreta de direcciones.</LINE>
+        <LINE>Selecciona "Añadir nuevo" en el menú de Opciones.</LINE>
+        <LINE></LINE>
+        <LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Consejos】</LINE>
+        <LINE>También puedes añadir la dirección del remitente desde un correo recibido</LINE>
+        <LINE>a tu libreta de direcciones. Selecciona el correo recibido y pulsa el botón △.</LINE>
+        <LINE>Selecciona "Añadir a la libreta de direcciones" en el menú de Opciones.</LINE>
+        <LINE></LINE>
+        <LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Editar nombre o dirección de correo◆</LINE>
+        <LINE>Selecciona el nombre/dirección de correo que quieres editar y pulsa</LINE>
+        <LINE>el botón &btn_enter;.</LINE>
+        <LINE></LINE>
+        <LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Eliminar de la libreta de direcciones◆</LINE>
+        <LINE>Selecciona la dirección de correo que quieres eliminar y pulsa el botón △.</LINE>
+        <LINE>Selecciona "Eliminar" en el menú de Opciones.</LINE>
+        <LINE></LINE>
+        <LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Tenga en cuenta】</LINE>
+        <LINE>Por favor, anota las direcciones de correo importantes.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_43.xml" LnkNum="7"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Usar la libreta de direcciones" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

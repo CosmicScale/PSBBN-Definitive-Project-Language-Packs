@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Im Optionsmenü können Sie Alben, Inhalte und Speicherdaten editieren.</LINE>
+	<LINE>Drücken Sie die △-Taste, um das Optionsmenü anzuzeigen.</LINE>
+	<LINE></LINE>
+	<LINE>Die grundlegenden Operationen sind wie folgt. Welche Operationen</LINE>
+	<LINE>durchgeführt werden können, hängt vom jeweiligen Dateityp ab.</LINE>
+	<LINE></LINE>
+	<LINE>・Zu Favoriten hinzufügen</LINE>
+	<LINE>  Sie können aus den auf dem PlayStation BB Adapter gespeicherten</LINE>
+	<LINE>  Inhalten von ihnen gewählte Inhalte zu Ihren Favoriten hinzufügen. </LINE>
+	<LINE></LINE>
+	<LINE>・Kopieren</LINE>
+	<LINE>  Inhalte kopieren und Daten speichern.</LINE>
+	<LINE></LINE>
+	<LINE>・Bewegen</LINE>
+	<LINE>  Inhalte verschieben und Daten speichern.</LINE>
+	<LINE></LINE>
+	<LINE>・Informationen</LINE>
+	<LINE>  Sehen Sie die Informationen Ihrer Alben, Inhalte und gespeicherten</LINE>
+	<LINE>  Daten ein. Sie können bestimmte Elemente auch bearbeiten.</LINE>
+	<LINE>  Diese werden blau angezeigt.</LINE>
+	<LINE></LINE>
+	<LINE>・Löschen</LINE>
+	<LINE>  Inhalte löschen und Daten speichern.</LINE>
+	<LINE></LINE>
+	<LINE>・Aus Favoriten entfernen</LINE>
+	<LINE>  Entfernen Sie den Inhalt aus den Favoriten.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Hinweis】</LINE>
+	<LINE>Wenn Sie ein Album oder einen Inhalt aus der Sammlung löschen,</LINE>
+	<LINE>wird der hinzugefügte Inhalt auch aus den Favoriten gelöscht.</LINE>
+	<LINE>Wenn Sie Inhalte aus den Favoriten löschen, werden diese nicht</LINE>
+	<LINE>aus der Sammlung gelöscht.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_8.xml" LnkNum="4"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Optionsmenü" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

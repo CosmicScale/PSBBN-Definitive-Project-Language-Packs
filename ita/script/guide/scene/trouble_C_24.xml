@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  困ったときは　2003.4.11  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" scrollbar="true" skipline="1" width="380.0" visible="13" x="270" y="110" z="0" fontsize="13" >
+	<LINE>Domanda. 13</LINE>
+	<LINE>Non riesco a fare Check-Out della musica su Canale della Musica</LINE>
+	<LINE></LINE>
+	<LINE>Risposta. 13</LINE>
+	<LINE>・Il lettore audio non è collegato correttamente oppure non è acceso.</LINE>
+	<LINE>→Controllare la connessione e l'alimentazione del lettore audio.</LINE>
+	<LINE>・Nessun supporto è collegato al lettore audio.</LINE>
+	<LINE>→Inserire un supporto scrivibile.</LINE>
+	<LINE>・I contenuti multimediali nel lettore audio sono protetti da scrittura.</LINE>
+	<LINE>→Annullare l'impostazione di protezione da scrittura per il supporto.</LINE>
+	<LINE>・Non c'è abbastanza spazio libero sul supporto del lettore audio.</LINE>
+	<LINE>→Cancellare i dati non necessari dal supporto. Inoltre, se si utilizza</LINE>
+	<LINE> un lettore audio che consente di sostituire i supporti, come Net MD,</LINE>
+	<LINE> sostituire il supporto con uno che abbia spazio libero sufficiente.</LINE>
+	<LINE>・Hai superato il numero di Check-Out.</LINE>
+	<LINE>→Nel caso di dati musicali senza condizioni di utilizzo allegate,</LINE>
+	<LINE> è possibile effettuare il Check-Out fino a 3 volte.</LINE>
+	<LINE>・È vietato il trasferimento di questa traccia.</LINE>
+	<LINE>→Non si può fare il Check-Out per i brani per i quali è</LINE>
+	<LINE> vietato il trasferimento.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="trouble_B_3.xml" LnkNum="13"/>
+
+    <TEXT  id="menu_item_0" group="menu_item" value="Domanda. 13" />
+    <TEXT  id="menu_item_1" group="menu_item" value="" />
+    <TEXT  id="menu_item_2" group="menu_item" value="" />
+    <TEXT  id="menu_item_3" group="menu_item" value="" />
+    <TEXT  id="menu_item_4" group="menu_item" value="" />
+    <TEXT  id="menu_item_5" group="menu_item" value="" />
+
+</RESOURCE>

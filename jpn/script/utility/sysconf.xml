@@ -1,0 +1,382 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+	<!-- スクリプト -->
+
+	<SCRIPT id="main" src="sysconf.amx" type="binary/small"/>
+	<SCRIPT id="focus" src="../parts/focus.amx" type="binary/small"/>
+	<SCRIPT id="scroll_bar" src="../parts/scroll_bar.amx" type="binary/small"/>
+	<SCRIPT id="clock_set" src="../parts/clock_set.amx" type="binary/small"/>
+	<SCRIPT id="list" src="menu/list.amx" type="binary/small"/>
+	<SCRIPT id="list2" src="menu/list2.amx" type="binary/small"/>
+	<SCRIPT id="window" src="menu/window.amx" type="binary/small"/>
+	<SCRIPT id="clock" src="menu/clock.amx" type="binary/small"/>
+	<SCRIPT id="title" src="menu/title.amx" type="binary/small"/>
+	<SCRIPT id="timezone" src="menu/timezone.amx" type="binary/small"/>
+
+	<!-- テクスチャ -->
+
+	<IMG id="sysconf_img_0" src="menu/texture/version.tm2"/>
+	<IMG id="sysconf_img_1" src="menu/texture/clock.tm2"/>
+	<IMG id="sysconf_img_2" src="menu/texture/screen.tm2"/>
+	<IMG id="sysconf_img_3" src="menu/texture/sound.tm2"/>
+	<IMG id="sysconf_img_4" src="menu/texture/language.tm2"/>
+	<IMG id="sysconf_img_5" src="menu/texture/input.tm2"/>
+	<IMG id="sysconf_img_6" src="menu/texture/keyboard.tm2"/>
+	<IMG id="sysconf_img_7" src="menu/texture/mouse.tm2"/>
+<!--	<IMG id="sysconf_img_8" src="menu/texture/parental.tm2"/> -->
+	<IMG id="sysconf_img_8" src="menu/texture/controller.tm2"/>
+	<IMG id="sysconf_img_9" src="menu/texture/pad.tm2"/>
+
+	<!-- リンク -->
+
+	<LINK id="bg" href="../common/bg.xml"/>
+	<LINK id="top" href="../top.xml"/>
+
+	<!-- システム設定タイトル -->
+
+	<TEXT id="sysconf" value="システム設定"/>
+
+	<!-- システム設定メニュー -->
+
+	<menu id="sysconf_menu">
+		<item value="本体設定"/>
+		<item value="日付と時刻"/>
+		<item value="画面"/>
+		<item value="サウンド"/>
+		<item value="表示言語"/>
+		<item value="文字入力"/>
+		<item value="キーボード"/>
+		<item value="マウス"/>
+		<item value="リモートコントローラ"/>
+		<item value="コントローラー"/>
+	</menu>
+
+	<!-- 本体メニュー -->
+
+	<menu id="sysconf_menu_0">
+		<item value="本体"/>
+		<item value="MACアドレス"/>
+		<item value="DVDプレーヤー"/>
+		<item value="PlayStation®ドライバー"/>
+		<item value="自動診断"/>
+	</menu>
+
+	<menu id="sysconf_value_0_4">
+		<item value="する"/>
+		<item value="しない"/>
+	</menu>
+
+	<!-- 日付/時間メニュー -->
+
+	<menu id="sysconf_menu_1">
+		<item value="時刻合わせ"/>
+		<item value="時間表示"/>
+		<item value="日付表示"/>
+		<item value="サマータイム設定"/>
+		<item value="タイムゾーン"/>
+	</menu>
+
+	<menu id="sysconf_value_1_1">
+		<item value="12時間"/>
+		<item value="24時間"/>
+	</menu>
+
+	<menu id="sysconf_value_1_2">
+		<item value="年/月/日"/>
+		<item value="日/月/年"/>
+		<item value="月/日/年"/>
+	</menu>
+
+	<menu id="sysconf_value_1_3">
+		<item value="標準時間"/>
+		<item value="夏時間"/>
+	</menu>
+
+	<menu id="sysconf_value_1_4">
+		<item id="97" value="(GMT－11:00) サモア諸島"/>
+		<item id="68" value="(GMT－11:00) ミッドウェー諸島"/>
+		<item id="113" value="(GMT－10:00) ハワイ"/>
+		<item id="114" value="(GMT－09:00) アラスカ"/>
+		<item id="17" value="(GMT－08:00) 太平洋標準時 (カナダ)"/>
+		<item id="115" value="(GMT－08:00) 太平洋標準時 (米国)"/>
+		<item id="65" value="(GMT－08:00) ティファナ"/>
+		<item id="18" value="(GMT－07:00) 山地標準時 (カナダ)"/>
+		<item id="116" value="(GMT－07:00) 山地標準時 (米国)"/>
+		<item id="66" value="(GMT－07:00) チワワ"/>
+		<item id="25" value="(GMT－06:00) イースター島"/>
+		<item id="19" value="(GMT－06:00) 中部標準時 (カナダ)"/>
+		<item id="117" value="(GMT－06:00) 中部標準時 (米国)"/>
+		<item id="67" value="(GMT－06:00) メキシコシティ"/>
+		<item id="20" value="(GMT－05:00) 東部標準時 (カナダ)"/>
+		<item id="118" value="(GMT－05:00) 東部標準時 (米国)"/>
+		<item id="79" value="(GMT－05:00) パナマシティ"/>
+		<item id="120" value="(GMT－04:00) カラカス"/>
+		<item id="40" value="(GMT－04:00) グリーンランド北西部"/>
+		<item id="24" value="(GMT－04:00) サンティアゴ"/>
+		<item id="21" value="(GMT－04:00) 大西洋標準時 (カナダ)"/>
+		<item id="83" value="(GMT－04:00) プエルトリコ"/>
+		<item id="22" value="(GMT－03:30) ニューファンドランド標準時 (カナダ)"/>
+		<item id="41" value="(GMT－03:00) グリーンランド南西部"/>
+		<item id="81" value="(GMT－01:00) アゾレス諸島"/>
+		<item id="42" value="(GMT－01:00) グリーンランド東部"/>
+		<item id="23" value="(GMT－01:00) プライア"/>
+		<item id="70" value="(GMT＋00:00) カサブランカ"/>
+		<item id="103" value="(GMT＋00:00) カナリア諸島"/>
+		<item id="48" value="(GMT＋00:00) ダブリン"/>
+		<item id="82" value="(GMT＋00:00) リスボン"/>
+		<item id="44" value="(GMT＋00:00) レイキャビク"/>
+		<item id="112" value="(GMT＋00:00) ロンドン"/>
+		<item id="73" value="(GMT＋01:00) アムステルダム"/>
+		<item id="2" value="(GMT＋01:00) アルジェ"/>
+		<item id="3" value="(GMT＋01:00) アンドララベラ"/>
+		<item id="9" value="(GMT＋01:00) ウィーン"/>
+		<item id="71" value="(GMT＋01:00) ウィントフック"/>
+		<item id="76" value="(GMT＋01:00) オスロ"/>
+		<item id="30" value="(GMT＋01:00) コペンハーゲン"/>
+		<item id="27" value="(GMT＋01:00) ザグレブ"/>
+		<item id="15" value="(GMT＋01:00) サラエボ"/>
+		<item id="98" value="(GMT＋01:00) サンマリノ"/>
+		<item id="38" value="(GMT＋01:00) ジブラルタル"/>
+		<item id="63" value="(GMT＋01:00) スコピエ"/>
+		<item id="105" value="(GMT＋01:00) ストックホルム"/>
+		<item id="108" value="(GMT＋01:00) チュニス"/>
+		<item id="1" value="(GMT＋01:00) ティラナ"/>
+		<item id="35" value="(GMT＋01:00) パリ"/>
+		<item id="64" value="(GMT＋01:00) バレッタ"/>
+		<item id="60" value="(GMT＋01:00) ファドゥーツ"/>
+		<item id="43" value="(GMT＋01:00) ブダペスト"/>
+		<item id="100" value="(GMT＋01:00) ブラチスラバ"/>
+		<item id="29" value="(GMT＋01:00) プラハ"/>
+		<item id="14" value="(GMT＋01:00) ブリュッセル"/>
+		<item id="121" value="(GMT＋01:00) ベオグラード"/>
+		<item id="37" value="(GMT＋01:00) ベルリン"/>
+		<item id="106" value="(GMT＋01:00) ベルン"/>
+		<item id="104" value="(GMT＋01:00) マドリード"/>
+		<item id="69" value="(GMT＋01:00) モナコ"/>
+		<item id="101" value="(GMT＋01:00) リュブリャナ"/>
+		<item id="62" value="(GMT＋01:00) ルクセンブルグ"/>
+		<item id="50" value="(GMT＋01:00) ローマ"/>
+		<item id="80" value="(GMT＋01:00) ワルシャワ"/>
+		<item id="39" value="(GMT＋02:00) アテネ"/>
+		<item id="52" value="(GMT＋02:00) アンマン"/>
+		<item id="109" value="(GMT＋02:00) イスタンブール"/>
+		<item id="49" value="(GMT＋02:00) エルサレム"/>
+		<item id="31" value="(GMT＋02:00) カイロ"/>
+		<item id="86" value="(GMT＋02:00) カリーニングラード"/>
+		<item id="110" value="(GMT＋02:00) キエフ"/>
+		<item id="16" value="(GMT＋02:00) ソフィア"/>
+		<item id="107" value="(GMT＋02:00) ダマスカス"/>
+		<item id="32" value="(GMT＋02:00) タリン"/>
+		<item id="28" value="(GMT＋02:00) ニコシア"/>
+		<item id="61" value="(GMT＋02:00) ビリニュス"/>
+		<item id="85" value="(GMT＋02:00) ブカレスト"/>
+		<item id="59" value="(GMT＋02:00) ベイルート"/>
+		<item id="34" value="(GMT＋02:00) ヘルシンキ"/>
+		<item id="13" value="(GMT＋02:00) ミンスク"/>
+		<item id="102" value="(GMT＋02:00) ヨハネスブルグ"/>
+		<item id="58" value="(GMT＋02:00) リガ"/>
+		<item id="56" value="(GMT＋03:00) クウェート"/>
+		<item id="47" value="(GMT＋03:00) バグダッド"/>
+		<item id="11" value="(GMT＋03:00) マナーマ"/>
+		<item id="87" value="(GMT＋03:00) モスクワ"/>
+		<item id="99" value="(GMT＋03:00) リヤド"/>
+		<item id="46" value="(GMT＋03:30) テヘラン"/>
+		<item id="111" value="(GMT＋04:00) アブダビ"/>
+		<item id="88" value="(GMT＋04:00) イジェフスク"/>
+		<item id="4" value="(GMT＋04:00) エレバン"/>
+		<item id="53" value="(GMT＋04:00) カザフスタン西部"/>
+		<item id="36" value="(GMT＋04:00) トビリシ"/>
+		<item id="10" value="(GMT＋04:00) バクー"/>
+		<item id="77" value="(GMT＋04:00) マスカット"/>
+		<item id="84" value="(GMT＋04:00) レユニオン島"/>
+		<item id="0" value="(GMT＋04:30) カブール"/>
+		<item id="54" value="(GMT＋05:00) カザフスタン中部"/>
+		<item id="78" value="(GMT＋05:00) カラチ"/>
+		<item id="119" value="(GMT＋05:00) タシケント"/>
+		<item id="57" value="(GMT＋05:00) ビシュケク"/>
+		<item id="89" value="(GMT＋05:00) ペルミ"/>
+		<item id="45" value="(GMT＋05:30) カルカッタ"/>
+		<item id="72" value="(GMT＋05:45) カトマンズ"/>
+		<item id="90" value="(GMT＋06:00) オムスク"/>
+		<item id="55" value="(GMT＋06:00) カザフスタン東部"/>
+		<item id="12" value="(GMT＋06:00) ダッカ"/>
+		<item id="91" value="(GMT＋07:00) ノリリスク"/>
+		<item id="122" value="(GMT＋07:00) バンコク"/>
+		<item id="124" value="(GMT＋08:00) クアラルンプール"/>
+		<item id="125" value="(GMT＋08:00) シンガポール"/>
+		<item id="126" value="(GMT＋08:00) 台北"/>
+		<item id="5" value="(GMT＋08:00) パース"/>
+		<item id="92" value="(GMT＋08:00) ブラツーク"/>
+		<item id="26" value="(GMT＋08:00) 北京"/>
+		<item id="123" value="(GMT＋08:00) 香港"/>
+		<item id="127" value="(GMT＋09:00) ソウル"/>
+		<item id="51" value="(GMT＋09:00) 東京"/>
+		<item id="93" value="(GMT＋09:00) ヤクーツク"/>
+		<item id="6" value="(GMT＋09:30) アデレード"/>
+		<item id="94" value="(GMT＋10:00) ウラジオストク"/>
+		<item id="7" value="(GMT＋10:00) シドニー"/>
+		<item id="8" value="(GMT＋10:30) ロードハウ島"/>
+		<item id="74" value="(GMT＋11:00) ニューカレドニア"/>
+		<item id="95" value="(GMT＋11:00) マガダン"/>
+		<item id="75" value="(GMT＋12:00) ウェリントン"/>
+		<item id="33" value="(GMT＋12:00) スバ"/>
+		<item id="96" value="(GMT＋12:00) ペトロパブロフスク・カムチャツキー"/>
+	</menu>
+
+	<!-- 画面メニュー -->
+
+	<menu id="sysconf_menu_2">
+		<item value="画面サイズ"/>
+		<item value="コンポーネント映像出力"/>
+	</menu>
+
+	<menu id="sysconf_value_2_0">
+		<item value="4:3"/>
+		<item value="フル"/>
+		<item value="16:9"/>
+	</menu>
+
+	<menu id="sysconf_value_2_1">
+		<item value="Y Cb/Pb Cr/Pr"/>
+		<item value="RGB"/>
+	</menu>
+
+	<!-- サウンドメニュー -->
+
+	<menu id="sysconf_menu_3">
+		<item value="光デジタル出力"/>
+	</menu>
+
+	<menu id="sysconf_value_3_0">
+		<item value="入"/>
+		<item value="切"/>
+	</menu>
+
+	<!-- 言語メニュー -->
+
+	<menu id="sysconf_menu_4">
+		<item value="表示言語"/>
+	</menu>
+
+	<menu id="sysconf_value_4_0">
+		<item value="日本語"/>
+		<item value="英語"/>
+	</menu>
+
+	<!-- 文字入力メニュー -->
+
+	<menu id="sysconf_menu_5">
+		<item value="日本語入力"/>
+		<item value="キーバインド"/>
+	</menu>
+
+	<menu id="sysconf_value_5_0">
+		<item value="ローマ字入力"/>
+		<item value="カナ入力"/>
+	</menu>
+
+	<menu id="sysconf_value_5_1">
+		<item value="設定１"/>
+		<item value="設定２"/>
+	</menu>
+
+	<!-- キーボードメニュー -->
+
+	<menu id="sysconf_menu_6">
+		<item value="タイプ"/>
+		<item value="リピート開始までの時間"/>
+		<item value="キーリピートの速さ"/>
+	</menu>
+
+	<menu id="sysconf_value_6_0">
+		<item value="日本語キーボード"/>
+		<item value="英語キーボード"/>
+	</menu>
+
+	<menu id="sysconf_value_6_1">
+		<item value="短い"/>
+		<item value="標準"/>
+		<item value="長い"/>
+	</menu>
+
+	<menu id="sysconf_value_6_2">
+		<item value="遅い"/>
+		<item value="標準"/>
+		<item value="速い"/>
+	</menu>
+
+	<!-- マウスメニュー -->
+
+	<menu id="sysconf_menu_7">
+		<item value="タイプ"/>
+		<item value="マウスカーソルの速さ"/>
+		<item value="ダブルクリックの速さ"/>
+	</menu>
+
+	<menu id="sysconf_value_7_0">
+		<item value="左きき用"/>
+		<item value="右きき用"/>
+	</menu>
+
+	<menu id="sysconf_value_7_1">
+		<item value="遅い"/>
+		<item value="標準"/>
+		<item value="速い"/>
+	</menu>
+
+	<menu id="sysconf_value_7_2">
+		<item value="遅い"/>
+		<item value="標準"/>
+		<item value="速い"/>
+	</menu>
+
+	<!-- パレンタルロックメニュー -->
+<!--	<menu id="sysconf_menu_8">
+		<item value="パスワード設定"/>
+		<item value="Webブラウザ起動"/>
+	</menu>
+-->
+	<!-- リモコンメニュー -->
+
+	<menu id="sysconf_menu_8">
+		<item value="リモートコントローラ"/>
+	</menu>
+
+	<menu id="sysconf_value_8_0">
+		<item value="ゲームプレイ機能  入"/>
+		<item value="ゲームプレイ機能  切"/>
+	</menu>
+
+	<!-- Controller Menu -->
+	<menu id="sysconf_menu_9">
+		<item value="○ボタンの動作"/>
+	</menu>
+	<menu id="sysconf_value_9_0">
+		<item value="決定"/>
+		<item value="戻る"/>
+	</menu>
+
+	<!-- リモコンメニュー -->
+
+	<menu id="sysconf_menu_0_0">
+		<item value="リモートコントローラ"/>
+	</menu>
+
+	<menu id="sysconf_value_0_0_0">
+		<item value="入"/>
+		<item value="切"/>
+	</menu>
+
+	<!-- DVDプログレッシブ設定解除メニュー -->
+
+	<menu id="sysconf_menu_0_2">
+		<item value="プログレッシブ設定解除"/>
+	</menu>
+
+	<menu id="sysconf_value_0_2_0">
+		<item value="する"/>
+		<item value="しない"/>
+	</menu>
+
+</RESOURCE>

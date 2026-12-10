@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2003.4.11  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="15" margin="5" valign="center">
+	<LINE>アナログコントローラ(DUALSHOCK 2)を使って、以下の操作が</LINE>
+	<LINE>できます。</LINE>
+	<LINE></LINE>
+	<LINE>@@IMG src="../images/anakon2_&btn_enter_name;.png" x="0" y="0" w="498" h="240"@@</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【ヒント】</LINE>
+	<LINE>・画面左側に表示される項目(「コレクション」や「お気に入り」な</LINE>
+	<LINE>  ど)から画面右側に表示されるゲームやアルバムなどに移動するに</LINE>
+	<LINE>  は、&btn_enter;ボタンを押します。左側の項目に戻るには、&btn_back;ボタンを押し</LINE>
+	<LINE>  ます。</LINE>
+	<LINE>・画面右側にゲームやアルバムが複数表示されている場合は、方向</LINE>
+	<LINE>  キー左右でスクロールできます。</LINE>
+	<LINE>・文字入力ができる項目を選んで&btn_enter;ボタンを押すと、画面キーボード</LINE>
+	<LINE>  が表示されます。</LINE>
+	<LINE>・ネットワーク設定などの設定画面で数値を設定する場合は、方向</LINE>
+	<LINE>  キー上下で数値を選びます。方向キー左右で設定する箇所を切り替</LINE>
+	<LINE>  え、項目内のすべての数値を設定してから&btn_enter;ボタンを押します。</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_8.xml" LnkNum="1"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="アナログコントローラ(DUALSHOCK 2)" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

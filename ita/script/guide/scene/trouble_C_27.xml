@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  困ったときは　2003.4.11  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" scrollbar="true" skipline="1" width="380.0" visible="13" x="270" y="110" z="0" fontsize="13" >
+	<LINE>Domanda. 16</LINE>
+	<LINE>Non riesco a fare Check-In della musica su Canale della Musica</LINE>
+	<LINE></LINE>
+	<LINE>Risposta. 16</LINE>
+	<LINE>・I contenuti multimediali nel lettore audio sono protetti</LINE>
+	<LINE> da scrittura.</LINE>
+	<LINE>→Se il supporto è protetto da scrittura, le informazioni in esso</LINE>
+	<LINE> contenute non possono essere modificate né archiviate. Annullare</LINE>
+	<LINE> l'impostazione di protezione da scrittura del supporto.</LINE>
+	<LINE>・Stai tentando di effettuare il Check-In di dati musicali di cui</LINE>
+	<LINE> e stato fatto il Check-Out da un'altra l'unità "PlayStation BB" o da</LINE>
+	<LINE> un computer, oppure di tracce registrate con un dispositivo</LINE>
+	<LINE> audio generico.</LINE>
+	<LINE>→È possibile effettuare il Check-In solo dei dati musicali con</LINE>
+	<LINE> Check-Out dalla stessa l'unità "PlayStation BB".</LINE>
+	<LINE>・La traccia o l'album originale è stato eliminato dalla</LINE>
+	<LINE> l'unità "PlayStation BB".</LINE>
+	<LINE>→Non è possibile effettuare il Check-In dei dati musicali le cui</LINE>
+	<LINE> tracce o album originali sono stati eliminati.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="trouble_B_3.xml" LnkNum="16"/>
+
+    <TEXT  id="menu_item_0" group="menu_item" value="Domanda. 16" />
+    <TEXT  id="menu_item_1" group="menu_item" value="" />
+    <TEXT  id="menu_item_2" group="menu_item" value="" />
+    <TEXT  id="menu_item_3" group="menu_item" value="" />
+    <TEXT  id="menu_item_4" group="menu_item" value="" />
+    <TEXT  id="menu_item_5" group="menu_item" value="" />
+
+</RESOURCE>

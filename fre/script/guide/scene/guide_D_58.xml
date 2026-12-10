@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2003.4.11  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Les données musicales enregistrées sur l'unité "PlayStation BB" peuvent</LINE>
+	<LINE>être transférées (extraites) vers un lecteur audio tel qu'un appareil</LINE>
+	<LINE>compatible Net MD (ci-après appelé "Net MD") pour être écoutées sur le</LINE>
+	<LINE>lecteur audio. Vous pouvez également transférer (enregistrer) des</LINE>
+	<LINE>données musicales du lecteur audio vers l'unité "PlayStation BB".</LINE>
+	<LINE>Connectez le lecteur audio au port USB situé sur le devant de la</LINE>
+	<LINE>"PlayStation 2".</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Veuillez noter】</LINE>
+	<LINE>・Avant d'enregistrer/extraire, assurez-vous que votre lecteur audio</LINE>
+	<LINE>  est dans les conditions suivantes :</LINE>
+	<LINE>  ・L'appareil est allumé.</LINE>
+	<LINE>  ・Un média inscriptible est inséré.</LINE>
+	<LINE>・Ne connectez pas plusieurs lecteurs audio à la "PlayStation 2".</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Extraire◆</LINE>
+	<LINE>Sélectionnez l'album ou le morceau que vous voulez extraire de la</LINE>
+	<LINE>"Bibliothèque" ou des "Favoris" dans la "Bibliothèque" et appuyez sur la</LINE>
+	<LINE>touche △. Sélectionnez "Extraire" dans le menu Options.</LINE>
+	<LINE>Les données musicales seront extraites avec la qualité sonore</LINE>
+	<LINE>définie lors de leur enregistrement sur l'unité "PlayStation BB".</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Veuillez noter】</LINE>
+	<LINE>・S'il y a de nombreux morceaux ou si la taille des données musicales</LINE>
+	<LINE>  est importante, l'extraction prendra du temps.</LINE>
+	<LINE>・Lors de l'extraction de tous les morceaux d'un album, si un morceau</LINE>
+	<LINE>  ne peut pas être extrait, l'extraction s'arrêtera à ce morceau.</LINE>
+	<LINE>  Si vous voulez extraire les morceaux après l'interruption, extrayez-les</LINE>
+	<LINE>  un par un.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Enregistrer◆</LINE>
+	<LINE>Sélectionnez l'album ou le morceau que vous voulez enregistrer depuis</LINE>
+	<LINE>"Lecteur audio" dans la "Bibliothèque" et appuyez sur la touche △. Vous</LINE>
+	<LINE>pouvez sélectionner "Enregistrer" dans le menu Options.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Veuillez noter】</LINE>
+	<LINE>・Les données musicales extraites d'une autre unité "PlayStation BB"</LINE>
+	<LINE>  ou d'un ordinateur ne peuvent pas être enregistrées.</LINE>
+	<LINE>・L'enregistrement ne peut pas être interrompu.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Conseils】</LINE>
+	<LINE>Pour les lecteurs audio compatibles avec la chaîne musicale, consultez</LINE>
+	<LINE>la page de support sur notre site web.</LINE>
+	<LINE>(http://www.playstation.jp/info/)</LINE>
+	</TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_22.xml" LnkNum="5"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Enregistrer / Extraire" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

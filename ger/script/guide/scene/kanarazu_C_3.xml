@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  必ずお読みください　2004.5.28  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>"PlayStation BB Navigator" (nachfolgend als "dieses Produkt"</LINE>
+	<LINE>bezeichnet) enthält mehrere unabhängige Software, für die</LINE>
+	<LINE>jeweils unterschiedliche Urheberrechtsinhaber und Nutzungs-</LINE>
+	<LINE>bedingungen gelten. Bitte lesen Sie die folgenden Hinweise.</LINE>
+	<LINE></LINE>
+	<LINE>1) Alle Rechte an Software und Daten sind Sony Computer</LINE>
+	<LINE>   Entertainment Inc. oder ihren jeweiligen Eigentümern</LINE>
+	<LINE>   vorbehalten.</LINE>
+	<LINE>2) Dieses Produkt ist ausschließlich für den privaten Gebrauch</LINE>
+	<LINE>   gedacht. Sie dürfen dabei nur eine Kopie dieses Produkts auf</LINE>
+	<LINE>   eine einzelne PlayStation 2-Festplatte kopieren (installieren).</LINE>
+	<LINE>3) Bei der Verwendung dieses Produkts sind das Urheberrechtsgesetz</LINE>
+	<LINE>   und andere relevante Gesetze zu beachten.</LINE>
+	<LINE>4) Dieses Produkt darf ohne Genehmigung des Rechteinhabers nicht</LINE>
+	<LINE>   analysiert werden.</LINE>
+	<LINE>5) Im Falle eines physischen Defekts der "PlayStation BB Navigator"</LINE>
+	<LINE>   Disc oder Anleitung wird eine kostenlose Ersatzoption angboten.</LINE>
+	<LINE>6) Mit Ausnahme des vorstehenden Absatzes übernehmen weder Sony</LINE>
+	<LINE>   Computer Entertainment Inc. noch die jeweiligen Rechteinhaber</LINE>
+	<LINE>   jegliche Gewährleistung für dieses Produkt, einschließlich der</LINE>
+	<LINE>   Nutzbarkeit, der Eignung für bestimmte Dienstleistungen und der</LINE>
+	<LINE>   Fehlerfreiheit der in diesem Produkt enthaltenen Software.</LINE>
+	<LINE>7) Die Haftung unseres Unternehmens für Schäden, die dem Kunden</LINE>
+	<LINE>   durch die Verwendung dieses Produkts oder durch Mängel dieses</LINE>
+	<LINE>   Produkts entstanden sind, ist auf den Preis dieses Produkts</LINE>
+	<LINE>   begrenzt und beschränkt sich auf direkte und Schäden, die dem</LINE>
+	<LINE>   Kunden tatsächlich durch unser Verschulden entstanden sind, es</LINE>
+	<LINE>   sei denn, es liegt Vorsatz oder grobe Fahrlässigkeit ihrerseits</LINE>
+	<LINE>	 vor.</LINE>
+	<LINE>8) Die Spezifikationen dieses Produkts können zu Verbesserungszwecken</LINE>
+	<LINE>   ohne vorherige Ankündigung geändert werden.</LINE>
+	<LINE>9) Sofern nicht anders angegeben, gilt diese Vereinbarung auch für</LINE>
+	<LINE>   alle zukünftigen Versionen dieses Produkts.</LINE>
+	<LINE>10) Wenn ein Update verfügbar ist, führen Sie dieses bitte umgehend</LINE>
+	<LINE>    durch. Andernfalls können einige oder alle Funktionen nicht mehr</LINE>
+	<LINE>    zur Verfügung stehen.</LINE>
+	<LINE>11) Auch wenn einzelne Klauseln dieser Vereinbarung gesetzlich</LINE>
+	<LINE>    ungültig sind, bleiben die übrigen Klauseln davon unberührt.</LINE>
+	<LINE>12) Für alle Streitigkeiten im Zusammenhang mit dieser Vereinbarung</LINE>
+	<LINE>    ist das Bezirksgericht Tokio zuständig.</LINE>
+	<LINE>13) Wenn für die Software in diesem Produkt separate Einzel-</LINE>
+	<LINE>    bestimmungen gelten, haben diese Vorrang vor den Bestimmungen</LINE>
+	<LINE>    dieser Vereinbarung. Anmerkung 1</LINE>
+	<LINE></LINE>
+	<LINE>Anmerkung 1) Einzelheiten zu den Bestimmungen finden Sie in den</LINE>
+	<LINE>			   entsprechenden Dateien der PlayStation BB Navigator</LINE>
+	<LINE>			   Disc oder auf der offiziellen Website von Sony Computer</LINE>
+	<LINE>			   Entertainment Inc. (http://www.scei.co.jp/bn/)</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="kanarazu_B_3.xml" LnkNum="1"/>
+
+    <TEXT  id="menu_item_01" group="menu_item"  value='Lizenzbedingungen' />
+    <TEXT  id="menu_item_02" group="menu_item"  value="" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

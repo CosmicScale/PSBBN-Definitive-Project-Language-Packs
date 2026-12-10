@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  困ったときは　2003.4.11  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" scrollbar="true" skipline="1" width="380.0" visible="13" x="270" y="110" z="0" fontsize="13" >
+	<LINE>Q.13</LINE>
+	<LINE>  I cannot check-out music on Music Channel</LINE>
+	<LINE></LINE>
+	<LINE>A.13</LINE>
+	<LINE>・The audio player is not properly connected or the audio</LINE>
+	<LINE>  player is not turned on.</LINE>
+	<LINE>  →Check the connection and power of the audio player.</LINE>
+	<LINE>・No media is plugged into the audio player.</LINE>
+	<LINE>  →Please insert writable media.</LINE>
+	<LINE>・The media in the audio player is write-protected.</LINE>
+	<LINE>  →Cancel the write-protection setting for the media.</LINE>
+	<LINE>・There is not enough free space on the media on the audio</LINE>
+	<LINE>  player.</LINE>
+	<LINE>  →Erase some data on the media. Also, if you are</LINE>
+	<LINE>    using an audio player that allows you to replace media,</LINE>
+	<LINE>    such as Net MD, replace the media with one that has</LINE>
+	<LINE>    sufficient free space.</LINE>
+	<LINE>・You have exceeded the number of check-outs.</LINE>
+	<LINE>  →In the case of music data that does not have usage</LINE>
+	<LINE>    conditions attached, you can check-out up to 3 times.</LINE>
+	<LINE>・This track is prohibited from being transferred.</LINE>
+	<LINE>  →Tracks for which transfer is prohibited cannot be checked-</LINE>
+	<LINE>    out.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="trouble_B_3.xml" LnkNum="13"/>
+
+    <TEXT  id="menu_item_0" group="menu_item" value="Q.13" />
+    <TEXT  id="menu_item_1" group="menu_item" value="" />
+    <TEXT  id="menu_item_2" group="menu_item" value="" />
+    <TEXT  id="menu_item_3" group="menu_item" value="" />
+    <TEXT  id="menu_item_4" group="menu_item" value="" />
+    <TEXT  id="menu_item_5" group="menu_item" value="" />
+
+</RESOURCE>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+	<SCRIPT	id="main"		src="../text_nofocus.amx"		type="binary/small"/> 
+	<SCRIPT	id="focus"		src="../common/focus.amx"		type="binary/small"/>
+	<SCRIPT	id="scroll_bar"		src="../common/scroll_bar.amx"	type="binary/small"/>
+	<SCRIPT	id="textarea"		src="../common/textarea.amx"	type="binary/small"/>
+	<SCRIPT id="trim_tex"		src="../common/trim_tex.amx"    	type="binary/small" />
+    	<SCRIPT	id="dialogbox"		src="../dialogbox.amx"          	type="binary/small" />
+
+	<TEXTAREA id="textvalue" scrollbar="false" skipline="1" width="346.0" visible="11" x="82" y="107" z="0" align="left" fontsize="15" margin="5">
+		<LINE>Sony Computer Entertainment Inc.</LINE>
+		<LINE></LINE>
+		<LINE>@@IMG src="../images/info_logo.png" x="0" y="-4" w="73" h="39"@@　　　　　Centre d'information</LINE>
+		<LINE></LINE>
+		<LINE></LINE>
+		<LINE>TÉL 0570-000-929</LINE>
+		<LINE>（Téléphone portable・PHS 03-3475-7444）</LINE>
+		<LINE>Heures d'ouverture : 10h00 à 18h00</LINE>
+		<LINE>URL http://www.playstation.jp/info/</LINE>
+		<LINE></LINE>
+		<LINE>@@ACTION number="2"@@À propos des informations personnelles</LINE>
+	</TEXTAREA>
+
+	<!-- リンク -->
+	<LINK	id="ln_back"	href="support_top.xml" LnkNum ="3" />
+	<LINK	id="ln_3"	href="support_question_personal.xml" />
+
+	<!-- アクション設定 -->
+    	<ACTION number="2" group="link" href="support_question_personal.xml" />
+
+	<!-- Ringに記述するラベル、MAX 3行 -->
+	<TEXT	id="menu_item_1"	group="menu_item"	value="Informations de contact"  />
+	
+</RESOURCE>

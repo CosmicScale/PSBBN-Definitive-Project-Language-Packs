@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  困ったときは　2003.4.11  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" scrollbar="true" skipline="1" width="380.0" visible="13" x="270" y="110" z="0" fontsize="13" >
+	<LINE>Q.16</LINE>
+	<LINE>  I cannot check-in music on Music Channel</LINE>
+	<LINE></LINE>
+	<LINE>A.16</LINE>
+	<LINE>・The media in the audio player is write-protected.</LINE>
+	<LINE>  →If the media is write-protected, the information on the</LINE>
+	<LINE>    media cannot be edited and cannot be checked-in. Cancel</LINE>
+	<LINE>    the write-protection setting of the media.</LINE>
+	<LINE>・You are trying to check-in music data that has been</LINE>
+	<LINE>  checked-out from another "PlayStation BB Unit" or</LINE>
+	<LINE>  computer, or tracks recorded with a general audio device.</LINE>
+	<LINE>  →Only music data checked-out from the same "PlayStation</LINE>
+	<LINE>    BB Unit" can be checked-in.</LINE>
+	<LINE>・The original track or album has been deleted from the</LINE>
+	<LINE>  "PlayStation BB Unit".</LINE>
+	<LINE>  →Music data whose original tracks or albums have been</LINE>
+	<LINE>    deleted cannot be checked-in.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="trouble_B_3.xml" LnkNum="16"/>
+
+    <TEXT  id="menu_item_0" group="menu_item" value="Q.16" />
+    <TEXT  id="menu_item_1" group="menu_item" value="" />
+    <TEXT  id="menu_item_2" group="menu_item" value="" />
+    <TEXT  id="menu_item_3" group="menu_item" value="" />
+    <TEXT  id="menu_item_4" group="menu_item" value="" />
+    <TEXT  id="menu_item_5" group="menu_item" value="" />
+
+</RESOURCE>

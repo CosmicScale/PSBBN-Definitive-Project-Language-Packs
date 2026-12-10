@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Audio-CDs abspielen◆</LINE>
+	<LINE>Wählen Sie den Punkt "Disc" in der Bibliothek.</LINE>
+	<LINE>Wählen Sie auf dem Bildschirm, auf dem die Titel der Audio-CD</LINE>
+	<LINE>aufgelistet werden, den Titel aus, den Sie abspielen möchten.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Auf dem PlayStation BB Adapter gespeicherte Titel abspielen◆</LINE>
+	<LINE>Wählen Sie dazu den Punkt "Favoriten" oder "Bibliothek" in der</LINE>
+	<LINE>Bibliothek. Wählen Sie nun den Titel, den Sie abspielen möchten,</LINE>
+	<LINE>auf dem Bildschirm aus, der die Titel des Albums auflistet.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Steuerung der Playerfunktionen◆</LINE>
+	<LINE>Die Playerfunktionen können über das Bildschirmmenü oder</LINE>
+	<LINE>einen Analog-Controller (DUALSHOCK 2) gesteuert werden.</LINE>
+	<LINE></LINE>
+	<LINE>・Bildschirmmenü</LINE>
+	<LINE>@@IMG src="../images/musicmenu.png" x="0" y="0" w="502" h="182"@@</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE>・Analog-Controller (DUALSHOCK 2)</LINE>
+	<LINE>@@IMG src="../images/musicacon.png" x="0" y="0" w="502" h="254"@@</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_22.xml" LnkNum="3"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Musik hören" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

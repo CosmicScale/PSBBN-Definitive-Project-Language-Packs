@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  困ったときは　2003.4.11  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" scrollbar="true" skipline="1" width="380.0" visible="13" x="270" y="110" z="0"  >
+	<LINE>Q.18</LINE>
+	<LINE>  メールの送受信に失敗する</LINE>
+	<LINE></LINE>
+	<LINE>A.18</LINE>
+	<LINE>・基本設定の内容に漏れや誤りがある。</LINE>
+	<LINE>  →メールメニュー「設定」の「基本設定」の設定内容を確認し</LINE>
+	<LINE>    てください。設定する内容について詳しくは、メールアドレ</LINE>
+	<LINE>    スを入手した事業者から提供される資料などをご覧くださ</LINE>
+	<LINE>    い。</LINE>
+	<LINE>・サーバー詳細設定の内容に漏れや誤りがある。</LINE>
+	<LINE>  →お使いのメールアドレスによっては、サーバーの認証方式な</LINE>
+	<LINE>    どの設定が必要な場合があります。メールメニュー「設定」</LINE>
+	<LINE>    の「サーバー詳細設定」の設定内容を確認してください。設</LINE>
+	<LINE>    定が必要な項目などについて詳しくは、メールアドレスを入</LINE>
+	<LINE>    手した事業者から提供される資料などをご覧ください。</LINE>
+	<LINE>・空き容量不足により、途中でメール機能が強制終了した。</LINE>
+	<LINE>  →画面の指示に従って不要なコンテンツを削除してから、メー</LINE>
+	<LINE>    ル機能を起動し、やりなおしてください。</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="trouble_B_3.xml" LnkNum="18"/>
+
+    <TEXT  id="menu_item_0" group="menu_item" value="Q.18" />
+    <TEXT  id="menu_item_1" group="menu_item" value="" />
+    <TEXT  id="menu_item_2" group="menu_item" value="" />
+    <TEXT  id="menu_item_3" group="menu_item" value="" />
+    <TEXT  id="menu_item_4" group="menu_item" value="" />
+    <TEXT  id="menu_item_5" group="menu_item" value="" />
+
+</RESOURCE>

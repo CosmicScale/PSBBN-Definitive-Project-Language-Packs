@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド・用語解説(feega)　2003.5.7  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="200" z="0"  valign="center">
+	<LINE>feegaに対応したコンテンツ/サービスの購入を行います。</LINE>
+	<LINE>feegaを利用して購入できる有料コンテンツ/サービスの</LINE>
+	<LINE>料金の回収は、株式会社ソニーファイナンスインターナ</LINE>
+	<LINE>ショナルがコンテンツ/サービス提供元から受託して行い</LINE>
+	<LINE>ます。</LINE>
+	<LINE>コンテンツ/サービスを購入するときは、画面の指示に</LINE>
+	<LINE>従って操作してください。</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【ヒント】</LINE>
+	<LINE>コンテンツ/サービスを購入すると、画面およびメール</LINE>
+	<LINE>で、受付番号や共通問合せ番号が通知されます。</LINE>
+	<LINE>feegaカスタマーセンターへのお問い合わせに必要ですの</LINE>
+	<LINE>で、メモを取るなどして大切に保管してください。</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆購入するコンテンツ/サービスを選択する◆</LINE>
+	<LINE>購入可能なコンテンツ/サービスが一覧表示されます。</LINE>
+	<LINE>コンテンツ/サービスを選択する画面に、以下のいずれか</LINE>
+	<LINE>のアイコンが表示されます。</LINE>
+	<LINE>@@IMG src="../images/feegaicon.png" x="0" y="0" w="430" h="165"@@</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆コースを選択する◆</LINE>
+	<LINE>コンテンツ/サービスの有効期限や料金は、コースの選択</LINE>
+	<LINE>により決まります。</LINE>
+	<LINE>コースの種類には、継続コース、一定期間コースがありま</LINE>
+	<LINE>す。</LINE>
+	<LINE></LINE>
+	<LINE>・継続コース</LINE>
+	<LINE>  コンテンツ/サービスの利用状況にかかわらず、解約す</LINE>
+	<LINE>  るまで毎月一定額が引き落とされます。支払方法は</LINE>
+	<LINE>  クレジットカードのみで、feegaへクレジットカード</LINE>
+	<LINE>  情報の登録が必要です。</LINE>
+	<LINE>  購入した月は、購入日から月末まで無料となります。解</LINE>
+	<LINE>  約した月は、解約日にかかわらず1か月分の料金が発生</LINE>
+	<LINE>  します。同じ月に同じ継続コースの購入・解約を複数回</LINE>
+	<LINE>  行った場合は、1か月分の料金が発生します。</LINE>
+	<LINE>・一定期間コース</LINE>
+	<LINE>  決められた期間に応じて料金が引き落とされます。</LINE>
+	<LINE>  クレジットカードとウェブマネーを利用できます。</LINE>
+	<LINE>  有効期限を過ぎるとコンテンツ/サービスは利用できな</LINE>
+	<LINE>  くなりますが、一定期間中に同じコンテンツ/サービス</LINE>
+	<LINE>  を追加で購入することで、期間の延長が行えます。</LINE>
+	<LINE>  なお、一定期間コースは、一度購入すると解約できま</LINE>
+	<LINE>  せん。</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆サービスの利用履歴を見る◆</LINE>
+	<LINE>「サービスの利用明細確認」で、購入したコンテンツ/</LINE>
+	<LINE>サービスの利用履歴を確認することができます。</LINE>
+	<LINE></LINE>
+	<LINE>継続コースの場合、ご利用開始月は無料となるため、利用</LINE>
+	<LINE>履歴が確認できるのは、課金が開始された月の翌月からと</LINE>
+	<LINE>なります。また、当月ご利用分が当月末日付けで表示され</LINE>
+	<LINE>ます。</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆利用可能サービスを見る◆</LINE>
+	<LINE>「利用可能サービス一覧」で有効期限内の利用可能なコン</LINE>
+	<LINE>テンツ/サービスを確認することができます。</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="term_C_6.xml" LnkNum="2"/>
+
+    <TEXT  id="menu_item_03" group="menu_item"  value="コンテンツ/サービスを購入する" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  困ったときは　2003.4.11  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" scrollbar="true" skipline="1" width="380.0" visible="13" x="270" y="110" z="0" fontsize="13" >
+	<LINE>Q.13</LINE>
+	<LINE>  Je ne peux pas extraire de musique sur la chaîne musicale</LINE>
+	<LINE></LINE>
+	<LINE>R.13</LINE>
+	<LINE>・Le lecteur audio n'est pas correctement connecté ou il n'est</LINE>
+	<LINE>  pas allumé.</LINE>
+	<LINE>  →Vérifiez la connexion et l'alimentation du lecteur audio.</LINE>
+	<LINE>・Aucun support n'est inséré dans le lecteur audio.</LINE>
+	<LINE>  →Veuillez insérer un support inscriptible.</LINE>
+	<LINE>・Le support dans le lecteur audio est protégé en écriture.</LINE>
+	<LINE>  →Annulez le paramètre de protection en écriture du support.</LINE>
+	<LINE>・L'espace libre est insuffisant sur le support du lecteur audio.</LINE>
+	<LINE>  →Effacez les données inutiles sur le support. De plus, si vous</LINE>
+	<LINE>    utilisez un lecteur audio qui permet de remplacer les supports,</LINE>
+	<LINE>    comme un Net MD, remplacez le support par un qui a</LINE>
+	<LINE>    suffisamment d'espace libre.</LINE>
+	<LINE>・Vous avez dépassé le nombre d'extractions.</LINE>
+	<LINE>  →Dans le cas des données musicales qui n'ont pas de conditions</LINE>
+	<LINE>    d'utilisation, vous pouvez les extraire jusqu'à 3 fois.</LINE>
+	<LINE>・Le transfert de ce morceau est interdit.</LINE>
+	<LINE>  →Les morceaux dont le transfert est interdit ne peuvent pas</LINE>
+	<LINE>    être extraits.</LINE>
+	</TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="trouble_B_3.xml" LnkNum="13"/>
+
+    <TEXT  id="menu_item_0" group="menu_item" value="Q.13" />
+    <TEXT  id="menu_item_1" group="menu_item" value="" />
+    <TEXT  id="menu_item_2" group="menu_item" value="" />
+    <TEXT  id="menu_item_3" group="menu_item" value="" />
+    <TEXT  id="menu_item_4" group="menu_item" value="" />
+    <TEXT  id="menu_item_5" group="menu_item" value="" />
+
+</RESOURCE>

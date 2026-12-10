@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Wählen Sie im Hauptmenü den Punkt "Kanäle" aus, um</LINE>
+	<LINE>Inhalte wie Spiele oder Musik über den entsprechenden</LINE>
+	<LINE>Kanal zu starten.</LINE>
+	<LINE></LINE>
+	<LINE>Jeder Kanal besteht dabei aus folgenden Elementen:</LINE>
+	<LINE>(Verfügbare Elemente variieren je nach Kanal.)</LINE>
+	<LINE></LINE>
+	<LINE>◆Bibliothek</LINE>
+	<LINE>  Hier können Ihre Inhalte gestartet werden.</LINE>
+	<LINE>	Es stehen Ihnen folgende Möglichkeiten zur Verfügung:</LINE>
+	<LINE></LINE>
+	<LINE>  ・Bibliothek</LINE>
+	<LINE>    Unter diesem Punkt können auf dem PlayStation BB</LINE>
+	<LINE>    Adapter installierte Inhalte gestartet werden.</LINE>
+	<LINE></LINE>
+	<LINE>  ・Disc</LINE>
+	<LINE>    Unter diesem Punkt können PlayStation und PlayStation 2</LINE>
+	<LINE>    Discs, Musik-CDs und DVD Videos gestartet werden.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Tipps】</LINE>
+	<LINE>Wenn Sie die PlayStation 2 mit eingelegter Disc einschalten</LINE>
+	<LINE>wird diese automatisch gestartet.</LINE>
+	<LINE></LINE>
+	<LINE>  ・Externe Geräte</LINE>
+	<LINE>    Unter diesem Punkt können Sie Daten zwischen externen</LINE>
+	<LINE>    Geräten wie Digitalkameras und dem PlayStation BB Adapter</LINE>
+	<LINE>    übertragen. Die verfügbaren Geräte variieren je nach</LINE>
+	<LINE>    verwendetem Kanal.</LINE>
+	<LINE></LINE>
+	<LINE>◆Favoriten</LINE>
+	<LINE>    Alle als Favorit markierten Inhalte können hier gestartet werden.</LINE>
+	<LINE>    Wenn Sie auf dem PlayStation BB Adapter gespeicherte Inhalte</LINE>
+	<LINE>    zu den Favoriten hinzufügen, wird eine Verknüpfung zu diesen</LINE>
+	<LINE>    Inhalten erstellt. Dieser Vorgang verbraucht keinen freien</LINE>
+	<LINE>    Speicherplatz auf dem PlayStation BB Adapter.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_5.xml" LnkNum="1"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Kanäle nutzen" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2003.4.11  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Auf dem PlayStation BB Adapter gespeicherte Titel können</LINE>
+	<LINE>auf einen Audioplayer wie beispielsweise ein Net MD-kompatibles</LINE>
+	<LINE>Gerät (nachfolgend "Net MD" genannt) exportiert und danach</LINE>
+	<LINE>wiedergegeben werden. Sie können auch Titel von einem Audio-</LINE>
+	<LINE>player auf den PlayStation BB Adapter importieren.</LINE>
+	<LINE>Schließen Sie dazu einen kompatiblen Audioplayer an den</LINE>
+	<LINE>USB-Anschluss an der Vorderseite der PlayStation 2 an.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Hinweis】</LINE>
+	<LINE>・Bitte stellen Sie vor dem importieren/exportieren eines</LINE>
+	<LINE>  Titels sicher, dass Ihr Audioplayer:</LINE>
+	<LINE>  ・Eingeschaltet ist.</LINE>
+	<LINE>  ・Ein Speichermedium besitzt.</LINE>
+	<LINE>・Verbinden Sie nicht mehrere Audioplayer mit Ihrer</LINE>
+	<LINE>	PlayStation 2.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Exportieren◆</LINE>
+	<LINE>Wählen Sie das Album oder den Titel aus, den Sie aus Ihrer</LINE>
+	<LINE>Bibliothek oder Ihren Favoriten exportieren möchten und Drücken</LINE>
+	<LINE>Sie die △-Taste. Wählen Sie dann "Exportieren" im Optionsmenü</LINE>
+	<LINE>aus. Die Ausgewählten Titel werden nun in der Audioqualität</LINE>
+	<LINE>exportiert, die in den Einstellungen des Music Channels</LINE>
+	<LINE>ausgewählt wurde.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Hinweis】</LINE>
+	<LINE>・Wenn Sie viele Titel oder große Dateien exportieren, kann der</LINE>
+	<LINE>  Exportvorgang eine Weile dauern.</LINE>
+	<LINE>・Wenn beim exportieren aller Titel eines Albums ein Titel</LINE>
+	<LINE>  nicht exportiert werden kann, wird der Exportvorgang bei</LINE>
+	<LINE>  diesem Titel unterbrochen. Wenn Sie nach der Unterbrechung</LINE>
+	<LINE>  weitere Titel des Albums exportieren möchten, müssen Sie</LINE>
+	<LINE>	jeden Titel einzeln auswählen.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Importieren◆</LINE>
+	<LINE>Wählen Sie das Album oder den Titel aus, den Sie vom Audio-</LINE>
+	<LINE>player in Ihrer Bibliothek importieren möchten und Drücken</LINE>
+	<LINE>Sie die △-Taste. Wählen Sie dann "Importieren" im Optionsmenü</LINE>
+	<LINE>aus.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Hinweis】</LINE>
+	<LINE>・Titel, die von einem anderen PlayStation BB Adapter oder</LINE>
+	<LINE>  einem PC exportiert worden sind, können nicht importiert</LINE>
+	<LINE>	werden.</LINE>
+	<LINE>・Der Importvorgang kann nicht unterbrochen werden.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Tipps】</LINE>
+	<LINE>Informationen zu Audioplayern, die mit dem Music Channel</LINE>
+	<LINE>kompatibel sind, finden Sie auf unserer Website.</LINE>
+	<LINE>(http://www.playstation.jp/info/)</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_22.xml" LnkNum="5"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Titel importieren/exportieren" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

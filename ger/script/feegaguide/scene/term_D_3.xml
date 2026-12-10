@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド・用語解説(feega)　2003.5.7  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="false" width="346.0" visible="9" x="270" y="200" z="0" fontsize="12"  valign="center">
+	<LINE>"feega" ist ein accountbasierter Authentifizierungs- und</LINE>
+	<LINE>Zahlungsservice von Sony Finance International Co., Ltd.</LINE>
+	<LINE>Wenn Sie feega beitreten, können Sie Inhalte oder Dienste von</LINE>
+	<LINE>Spielen kaufen, die feega unterstützen. Sony Finance International</LINE>
+	<LINE>Inc. erhebt die Gebühren für bezahlte Inhalte und Dienste im</LINE>
+	<LINE>Auftrag der Anbieter.</LINE>
+	<LINE></LINE>
+	<LINE>"feega" und das feega-Logo sind eingetragene Marken von</LINE>
+	<LINE>Sony Finance International Inc. (Stand: Juni 2003).</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="term_C_3.xml" LnkNum="1"/>
+
+    <TEXT  id="menu_item_03" group="menu_item"  value="Was ist feega" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

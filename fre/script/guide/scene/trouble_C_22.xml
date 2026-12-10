@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  困ったときは　2004.5.28  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" scrollbar="true" skipline="1" width="380.0" visible="13" x="270" y="110" z="0" fontsize="13" >
+	<LINE>Q.26</LINE>
+	<LINE>  Si la situation ne s'améliore pas même après avoir effectué l'opération</LINE>
+	<LINE>  correspondant au symptôme, correspondant à Q.01, ou si aucun</LINE>
+	<LINE>  des symptômes ne s'applique</LINE>
+	<LINE></LINE>
+	<LINE>R.26</LINE>
+	<LINE>Dans le menu utilitaire, effectuez les opérations suivantes :</LINE>
+	<LINE></LINE>
+	<LINE>→Effectuez un diagnostic et une réparation à partir de "Diagnostic</LINE>
+	<LINE>  et réparation de l'unité PlayStation BB"</LINE>
+	<LINE></LINE>
+	<LINE>Les dossiers et données corrompus peuvent être supprimés</LINE>
+	<LINE>lors de la réparation.</LINE>
+	<LINE></LINE>
+	<LINE>Si le diagnostic et la réparation ne sont pas utiles</LINE>
+	<LINE>→Réinstallez à partir de "Installation de "PlayStation BB Navigator"".</LINE>
+	<LINE></LINE>
+	<LINE>La réinstallation de "PlayStation BB Navigator" ne supprime ni</LINE>
+	<LINE>ne modifie aucune donnée ou paramètre sauvegardé dans l'unité</LINE>
+	<LINE>"PlayStation BB".</LINE>
+	<LINE></LINE>
+	<LINE>Ça ne fonctionne toujours pas ?</LINE>
+	<LINE>→Initialisez à partir de "Initialiser l'unité "PlayStation BB"".</LINE>
+	<LINE></LINE>
+	<LINE>Si vous initialisez l'unité "PlayStation BB", toutes les données et</LINE>
+	<LINE>tous les logiciels sauvegardés dans l'unité "PlayStation BB" seront</LINE>
+	<LINE>supprimés.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0"@@【Veuillez noter】</LINE>
+	<LINE>Pour plus de détails sur les opérations du menu utilitaire et les</LINE>
+	<LINE>précautions, veuillez vous référer au manuel d'instructions de</LINE>
+	<LINE>"PlayStation BB Navigator".</LINE>
+	</TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="trouble_B_3.xml" LnkNum="26"/>
+
+    <TEXT  id="menu_item_0" group="menu_item" value="Q.26" />
+    <TEXT  id="menu_item_1" group="menu_item" value="" />
+    <TEXT  id="menu_item_2" group="menu_item" value="" />
+    <TEXT  id="menu_item_3" group="menu_item" value="" />
+    <TEXT  id="menu_item_4" group="menu_item" value="" />
+    <TEXT  id="menu_item_5" group="menu_item" value="" />
+
+</RESOURCE>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Lorsque vous démarrez la fonction Mail, une liste des e-mails</LINE>
+	<LINE>reçus s'affiche. Vous pouvez basculer entre les listes</LINE>
+	<LINE>d'e-mails envoyés, de brouillons et d'e-mails non envoyés</LINE>
+	<LINE>avec les touches fléchées gauche et droite.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆À propos des icônes de la liste◆</LINE>
+	<LINE>Les icônes suivantes sont affichées dans la liste d'e-mails :</LINE>
+	<LINE></LINE>
+	<LINE>@@IMG src="../images/mailicon.png" x="0" y="0" w="502" h="218"@@</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Conseils】</LINE>
+	<LINE>S'il y a 8 e-mails ou plus dans la liste, vous pouvez les faire</LINE>
+	<LINE>défiler tous en même temps.</LINE>
+	<LINE>・Touche R1 : Fait défiler de 7 e-mails vers le bas</LINE>
+	<LINE>・Touche L1 : Fait défiler de 7 e-mails vers le haut</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Trier les e-mails◆</LINE>
+	<LINE>Vous pouvez trier les e-mails de la liste. Vous pouvez définir</LINE>
+	<LINE>le critère de tri et l'ordre d'affichage (croissant ou décroissant).</LINE>
+	<LINE>Sélectionnez "Trier" dans le menu E-mail.</LINE>
+	</TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_43.xml" LnkNum="3"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Utiliser la liste des e-mails" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+    <LINE>Selecione "Disco" na "Coleção".</LINE>
+    <LINE>Na tela que lista as faixas do CD de Áudio, selecione</LINE>
+    <LINE>「●」(Gravar) no menu de operação no canto inferior direito</LINE>
+    <LINE>da tela.</LINE>
+    <LINE>Um novo álbum é criado na "Coleção" e todas as faixas do</LINE>
+    <LINE>CD de Áudio são salvas nele.</LINE>
+    <LINE></LINE>
+    <LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Atenção】</LINE>
+    <LINE>・Ao gravar um CD de Áudio pela primeira vez após</LINE>
+    <LINE>  instalar o "PlayStation BB Navigator", uma partição para</LINE>
+    <LINE>  o Canal de Música será criada no "PlayStation BB Unit"</LINE>
+    <LINE>  antes do início da gravação.</LINE>
+    <LINE>  Caso a criação falhe por falta de espaço livre, exclua</LINE>
+    <LINE>  jogos instalados no "PlayStation BB Unit" no Canal de</LINE>
+    <LINE>  Jogos para liberar espaço.</LINE>
+    <LINE>  Para mais informações sobre partições no "PlayStation BB</LINE>
+    <LINE>  Unit", consulte "Partição" no Glossário do Guia "PlayStation BB".</LINE>
+    <LINE>・Se o botão &btn_back; for pressionado durante a gravação, o processo</LINE>
+    <LINE>  será cancelado.</LINE>
+    <LINE>  Um novo álbum não será criado no "PlayStation BB Unit".</LINE>
+    <LINE></LINE>
+    <LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Configurando a Qualidade de Som para Exportação◆</LINE>
+    <LINE>Ao gravar um CD de Áudio no "PlayStation BB Unit", é</LINE>
+    <LINE>possível definir a qualidade de áudio (taxa de bits) das</LINE>
+    <LINE>músicas. A configuração definida aqui determinará a qualidade</LINE>
+    <LINE>de som das músicas exportadas para o reprodutor de áudio.</LINE>
+    <LINE>A taxa de bits é predefinida para 132kbps. Na tela principal da</LINE>
+    <LINE>"Coleção", selecione "Reprodutor de Áudio" no lado esquerdo da tela</LINE>
+    <LINE>e pressione o botão △. Selecione "Configurações" no menu de</LINE>
+    <LINE>Opções.</LINE>
+    <LINE></LINE>
+    <LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Atenção】</LINE>
+    <LINE>A taxa de bits das músicas gravadas no "PlayStation BB</LINE>
+    <LINE>Unit" não poderá ser alterada após a gravação.</LINE>
+    <LINE></LINE>
+    <LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Dicas】</LINE>
+    <LINE>・Músicas gravadas com taxa de bits mais alta para exportação</LINE>
+    <LINE>  terão qualidade de som superior às gravadas em taxas</LINE>
+    <LINE>  inferiores, mas o tamanho do arquivo será maior.</LINE>
+    <LINE>・Ao reproduzir no "PlayStation BB Unit", a qualidade de</LINE>
+    <LINE>  som das músicas é constante, independentemente da</LINE>
+    <LINE>  configuração da taxa de bits.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_22.xml" LnkNum="2"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value='Gravando CD de Áudio no "PlayStation BB Unit"' />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

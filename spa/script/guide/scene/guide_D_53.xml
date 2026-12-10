@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+    <SCRIPT id="dialogbox"   src="../dialogbox.amx"          type="binary/small" />
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+    <LINE>Puedes cambiar o verificar la configuración del sistema de "PlayStation 2".</LINE>
+    <LINE>Cuando "PlayStation BB Navigator" está instalado, se añaden "Entrada de</LINE>
+    <LINE>caracteres", "Teclado" y "Ratón" a los ajustes.</LINE>
+    <LINE></LINE>
+    <LINE>◆Configuración del sistema</LINE>
+    <LINE>・Información de versión</LINE>
+    <LINE>  Se muestra el nombre del modelo de la unidad principal de "PlayStation 2".</LINE>
+    <LINE>・Dirección MAC</LINE>
+    <LINE>  Muestra la dirección MAC asignada al conector NETWORK del adaptador</LINE>
+    <LINE>  de red dedicado de "PlayStation 2".</LINE>
+    <LINE>・Reproductor DVD</LINE>
+    <LINE>  Se muestra la versión del reproductor DVD dedicado de "PlayStation 2".</LINE>
+    <LINE>・PlayStation®Driver</LINE>
+    <LINE>  Se muestra la versión.</LINE>
+    <LINE>・Diagnosis</LINE>
+    <LINE>  Configura si se diagnostica automáticamente el disco para una</LINE>
+    <LINE>  reproducción óptima.</LINE>
+    <LINE></LINE>
+    <LINE>◆Fecha y hora</LINE>
+    <LINE>・Ajuste del reloj</LINE>
+    <LINE>  Configura la hora del reloj integrado en "PlayStation 2".</LINE>
+    <LINE>・Formato de hora</LINE>
+    <LINE>  Elige entre visualización de 12 horas o 24 horas.</LINE>
+    <LINE>・Fecha</LINE>
+    <LINE>  Selecciona el orden de visualización de la fecha.</LINE>
+    <LINE>・Horario de verano</LINE>
+    <LINE>  Selecciona "horario de verano" en algunas zonas extranjeras.</LINE>
+    <LINE>・Zona horaria</LINE>
+    <LINE>  Elige la zona horaria adecuada.</LINE>
+    <LINE></LINE>
+    <LINE>◆Pantalla</LINE>
+    <LINE>・Tamaño de pantalla</LINE>
+    <LINE>・Salida de vídeo por componentes</LINE>
+    <LINE>  Configura esto cuando conectes a un televisor con terminal de entrada de</LINE>
+    <LINE>  vídeo por componentes o terminal AV multi que soporte señales de salida</LINE>
+    <LINE>  de "PlayStation 2" usando un cable (se vende por separado). Para detalles,</LINE>
+    <LINE>  consulta el manual de instrucciones de "PlayStation 2".</LINE>
+    <LINE></LINE>
+    <LINE>◆Sonido</LINE>
+    <LINE>・Salida digital (óptica)</LINE>
+    <LINE>  Configura la salida del terminal DIGITAL OUT (OPTICAL) de "PlayStation 2".</LINE>
+    <LINE>  Selecciona "Activada" cuando conectes un dispositivo de audio con</LINE>
+    <LINE>  cable de conexión digital óptica.</LINE>
+    <LINE></LINE>
+    <LINE>◆Idioma</LINE>
+    <LINE>・Idioma</LINE>
+    <LINE>  Selecciona el idioma utilizado para la visualización en pantalla.</LINE>
+    <LINE></LINE>
+    <LINE>◆Entrada de caracteres</LINE>
+    <LINE>・Entrada japonesa</LINE>
+    <LINE>  Selecciona el método para introducir japonés con un teclado USB.</LINE>
+    <LINE>・Atajos de teclado</LINE>
+    <LINE>  Selecciona el método de atajos para entrada</LINE>
+	<LINE>  de caracteres con el teclado USB.</LINE>
+    <LINE></LINE>
+    <LINE>◆Teclado</LINE>
+    <LINE>・Tipo</LINE>
+    <LINE>  Configura el tipo de teclado USB.</LINE>
+    <LINE>・Tiempo de repetición</LINE>
+    <LINE>  Configura el tiempo desde que se presiona la tecla hasta que comienza la</LINE>
+    <LINE>  repetición.</LINE>
+    <LINE>・Velocidad de repetición</LINE>
+    <LINE>  Configura la velocidad de repetición de entrada mientras se mantiene la</LINE>
+    <LINE>  tecla presionada.</LINE>
+    <LINE></LINE>
+    <LINE>◆Ratón</LINE>
+    <LINE>・Tipo</LINE>
+    <LINE>  Configura el botón para seleccionar:</LINE>
+    <LINE>   ・Zurdo: seleccionar con el botón derecho</LINE>
+    <LINE>   ・Diestro: seleccionar con el botón izquierdo</LINE>
+    <LINE>・Velocidad del cursor</LINE>
+    <LINE>・Velocidad de doble clic</LINE>
+    <LINE></LINE>
+    <LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Consejo】</LINE>
+    <LINE>Dependiendo de la "PlayStation 2" que estés usando, pueden aparecer</LINE>
+    <LINE>elementos de configuración distintos a los anteriores. Para detalles acerca</LINE>
+    <LINE>de elementos de configuración distintos a los anteriores, consulta el</LINE>
+    <LINE>manual de instrucciones de "PlayStation 2".</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_53.xml" LnkNum="1"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Configuración del sistema" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

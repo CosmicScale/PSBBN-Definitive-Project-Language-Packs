@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Sie können die System-Einstellungen Ihrer PlayStation 2</LINE>
+	<LINE>Konsole ändern oder überprüfen.</LINE>
+	<LINE>Nachdem Sie den PlayStation BB Navigator installiert haben,</LINE>
+	<LINE>werden die Optionen "Zeicheneingabe", "Tastatur" und "Maus"</LINE>
+	<LINE>zu den Einstellungen hinzugefügt.</LINE>
+	<LINE></LINE>
+	<LINE>◆Grundeinstellungen</LINE>
+	<LINE>・Konsole</LINE>
+	<LINE>  Die Modellnummer Ihrer PlayStation 2 Konsole.</LINE>
+	<LINE>・MAC-Adresse</LINE>
+	<LINE>  Die MAC-Adresse, die Ihrem PlayStation BB Adapter</LINE>
+	<LINE>  zugewiesen ist.</LINE>
+	<LINE>・DVD-Spieler</LINE>
+	<LINE>  Die Version des dedizierten DVD-Players Ihrer</LINE>
+	<LINE>  PlayStation 2 Konsole.</LINE>
+	<LINE>・PlayStation®-Treiber</LINE>
+	<LINE>　Die Version des PlayStation®-Treibers.</LINE>
+	<LINE>・Diagnose</LINE>
+	<LINE>  Aktivieren Sie die Diagnosefunktion, falls Probleme</LINE>
+	<LINE>  beim lesen von Discs auftreten. Der Laser wird dann</LINE>
+	<LINE>	automatisch für eine optimale Nutzung eingestellt.</LINE>
+	<LINE></LINE>
+	<LINE>◆Datum und Uhrzeit</LINE>
+	<LINE>・Uhrzeit</LINE>
+	<LINE>  Stellen Sie die Uhrzeit der internen Uhr ein.</LINE>
+	<LINE>・Zeitdarstellung</LINE>
+	<LINE>  Wählen Sie zwischen einer 12- oder 24-Stunden Anzeige.</LINE>
+	<LINE>・Datumsdarstellung</LINE>
+	<LINE>  Wählen Sie die Anzeigereihenfolge des Datums.</LINE>
+	<LINE>・Winter/Sommerzeit</LINE>
+	<LINE>  Wählen Sie zwischen Winter- und Sommerzeit.</LINE>
+	<LINE>・Zeitzone</LINE>
+	<LINE>  Wählen Sie Ihre entsprechende Zeitzone aus.</LINE>
+	<LINE></LINE>
+	<LINE>◆Bildschirm</LINE>
+	<LINE>・Bildschirmgröße</LINE>
+	<LINE>・Komponenten-Videoausg.</LINE>
+	<LINE>  Falls Sie ein Komponenten- oder RGB-SCART Kabel</LINE>
+	<LINE>  (separat erhältlich) nutzen, um Ihre PlayStation 2 an</LINE>
+	<LINE>  einen Fernseher anzuschließen, ist es notwendig diese</LINE>
+	<LINE>  Option entsprechend einzustellen. Weitere Informationen</LINE>
+	<LINE>  finden Sie in der Bedienungsanleitung Ihrer PlayStation 2.</LINE>
+	<LINE></LINE>
+	<LINE>◆Audio</LINE>
+	<LINE>・DIGITAL OUT (Optical)</LINE>
+	<LINE>  Legt den Ausgang für den DIGITAL OUT (Optical)-Anschluss</LINE>
+	<LINE>  der PlayStation 2 fest. Aktivieren Sie diese Option, wenn</LINE>
+	<LINE>  Sie Lautsprecher oder ein anderes Audiogerät mit einem</LINE>
+	<LINE>	optischen Digitalanschlusskabel verwenden.</LINE>
+	<LINE></LINE>
+	<LINE>◆Sprache</LINE>
+	<LINE>・Sprache</LINE>
+	<LINE>  Wählen Sie die Sprache Ihrer Playstation 2 Konsole aus.</LINE>
+	<LINE></LINE>
+	<LINE>◆Zeicheneingabe</LINE>
+	<LINE>・Japanische Eingabeoptionen</LINE>
+	<LINE>  Wählen Sie die Methode zur Eingabe von japanischen Zeichen</LINE>
+	<LINE>  über eine USB-Tastatur.</LINE>
+	<LINE>・Tastenbelegung</LINE>
+	<LINE>  Wählen Sie die Tastenkombinationen zur Zeicheneingabe aus,</LINE>
+	<LINE>  die mit der USB-Tastatur verwendet werden sollen.</LINE>
+	<LINE></LINE>
+	<LINE>◆Tastatur</LINE>
+	<LINE>・Tastaturtyp</LINE>
+	<LINE>  Legt das Layout der verbundenen USB-Tastatur fest.</LINE>
+	<LINE>・Zeichenwiederh. Start</LINE>
+	<LINE>  Legt die Zeit fest, die zwischen dem Anschlag und der</LINE>
+	<LINE>  Wiederholung einer Taste liegt.</LINE>
+	<LINE>・Zeichenwiederh. Rate</LINE>
+	<LINE>  Legt fest, wie schnell Ihre Eingabe wiederholt wird,</LINE>
+	<LINE>	während die Taste gedrückt gehalten wird.</LINE>
+	<LINE></LINE>
+	<LINE>◆Maus</LINE>
+	<LINE>・Handeinstellung</LINE>
+	<LINE>  Wählen Sie zwischen:</LINE>
+	<LINE>   ・Linkshänder: Mit der rechten Taste bestätigen.</LINE>
+	<LINE>   ・Rechtshänder: Mit der linken Taste bestätigen.</LINE>
+	<LINE>・Zeigergeschwindigkeit</LINE>
+	<LINE>・Doppelklickgesch.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Tipps】</LINE>
+	<LINE>Abhängig von Ihrer PlayStation 2 werden möglicherweise andere</LINE>
+	<LINE>Einstellungsoptionen als die oben genannten angezeigt.</LINE>\
+	<LINE>Weitere Informationen zu anderen Einstellungsoptionen finden</LINE>
+	<LINE>Sie in der Bedienungsanleitung Ihrer PlayStation 2.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_53.xml" LnkNum="1"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="System-Einstellungen" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

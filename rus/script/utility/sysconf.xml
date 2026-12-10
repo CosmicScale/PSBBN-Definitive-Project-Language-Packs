@@ -1,0 +1,384 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+	<!-- スクリプト -->
+
+	<SCRIPT id="main" src="sysconf.amx" type="binary/small"/>
+	<SCRIPT id="focus" src="../parts/focus.amx" type="binary/small"/>
+	<SCRIPT id="scroll_bar" src="../parts/scroll_bar.amx" type="binary/small"/>
+	<SCRIPT id="clock_set" src="../parts/clock_set.amx" type="binary/small"/>
+	<SCRIPT id="list" src="menu/list.amx" type="binary/small"/>
+	<SCRIPT id="list2" src="menu/list2.amx" type="binary/small"/>
+	<SCRIPT id="window" src="menu/window.amx" type="binary/small"/>
+	<SCRIPT id="clock" src="menu/clock.amx" type="binary/small"/>
+	<SCRIPT id="title" src="menu/title.amx" type="binary/small"/>
+	<SCRIPT id="timezone" src="menu/timezone.amx" type="binary/small"/>
+
+	<!-- テクスチャ -->
+
+	<IMG id="sysconf_img_0" src="menu/texture/version.tm2"/>
+	<IMG id="sysconf_img_1" src="menu/texture/clock.tm2"/>
+	<IMG id="sysconf_img_2" src="menu/texture/screen.tm2"/>
+	<IMG id="sysconf_img_3" src="menu/texture/sound.tm2"/>
+	<IMG id="sysconf_img_4" src="menu/texture/language.tm2"/>
+	<IMG id="sysconf_img_5" src="menu/texture/input.tm2"/>
+	<IMG id="sysconf_img_6" src="menu/texture/keyboard.tm2"/>
+	<IMG id="sysconf_img_7" src="menu/texture/mouse.tm2"/>
+<!--	<IMG id="sysconf_img_8" src="menu/texture/parental.tm2"/> -->
+	<IMG id="sysconf_img_8" src="menu/texture/controller.tm2"/>
+	<IMG id="sysconf_img_9" src="menu/texture/pad.tm2"/>
+
+	<!-- リンク -->
+
+	<LINK id="bg" href="../common/bg.xml"/>
+	<LINK id="top" href="../top.xml"/>
+
+	<!-- システム設定タイトル -->
+
+	<TEXT id="sysconf" value="Конфигурация системы"/>
+
+	<!-- システム設定メニュー -->
+
+	<menu id="sysconf_menu">
+		<item value="О системе"/>
+		<item value="Настройка часов"/>
+		<item value="Настройка экрана"/>
+		<item value="Настройка звука"/>
+		<item value="Выбор языка"/>
+		<item value="Настройка ввода"/>
+		<item value="Настройка клавиатуры"/>
+		<item value="Настройка мыши"/>
+		<item value="Настройка пульта ДУ"/>
+		<item value="Контроллер"/>
+	</menu>
+
+	<!-- 本体メニュー -->
+
+	<menu id="sysconf_menu_0">
+		<item value="Консоль"/>
+		<item value="MAC-адрес"/>
+		<item value="Проигрыватель DVD"/>
+		<item value="Драйвер PlayStation®"/>
+		<item value="Диагностика"/>
+	</menu>
+
+	<menu id="sysconf_value_0_4">
+		<item value="Вкл"/>
+		<item value="Выкл"/>
+	</menu>
+
+	<!-- 日付/時間メニュー -->
+
+	<menu id="sysconf_menu_1">
+		<item value="Дата и время"/>
+		<item value="Формат времени"/>
+		<item value="Формат даты"/>
+		<item value="Перевод часов"/>
+		<item value="Часовой пояс"/>
+	</menu>
+
+	<menu id="sysconf_value_1_1">
+		<item value="12-часовой формат"/>
+		<item value="24-часовой формат"/>
+	</menu>
+
+	<menu id="sysconf_value_1_2">
+		<item value="ГГГГ/ММ/ДД"/>
+		<item value="ДД/ММ/ГГГГ"/>
+		<item value="ММ/ДД/ГГГГ"/>
+	</menu>
+
+	<menu id="sysconf_value_1_3">
+		<item value="Зимнее время"/>
+		<item value="Летнее время"/>
+	</menu>
+
+	<menu id="sysconf_value_1_4">
+		<item id="44"  value="Исландия"/>
+		<item id="48"  value="Ирландия"/>
+		<item id="10"  value="Азербайджан"/>
+		<item id="0"   value="Афганистан"/>
+		<item id="114" value="США - Аляска"/>
+		<item id="116" value="США - MST"/>
+		<item id="115" value="США - PST"/>
+		<item id="117" value="США - CST"/>
+		<item id="118" value="США - EST"/>
+		<item id="113" value="США - Гавайи"/>
+		<item id="111" value="ОАЭ"/>
+		<item id="2"   value="Алжир"/>
+		<item id="1"   value="Албания"/>
+		<item id="4"   value="Армения"/>
+		<item id="3"   value="Андорра"/>
+		<item id="112" value="Великобритания"/>
+		<item id="49"  value="Израиль"/>
+		<item id="50"  value="Италия"/>
+		<item id="47"  value="Ирак"/>
+		<item id="46"  value="Иран"/>
+		<item id="45"  value="Индия"/>
+		<item id="110" value="Украина"/>
+		<item id="119" value="Узбекистан"/>
+		<item id="31"  value="Египет"/>
+		<item id="32"  value="Эстония"/>
+		<item id="6"   value="Австралия - Аделаида"/>
+		<item id="7"   value="Австралия - Сидней"/>
+		<item id="5"   value="Австралия - Перт"/>
+		<item id="8"   value="Австралия - Лорд-Хау"/>
+		<item id="9"   value="Австрия"/>
+		<item id="77"  value="Оман"/>
+		<item id="73"  value="Нидерланды"/>
+		<item id="53"  value="Казахстан - Западный пояс"/>
+		<item id="54"  value="Казахстан - Центральный пояс"/>
+		<item id="55"  value="Казахстан - Восточный пояс"/>
+		<item id="18"  value="Канада - MST"/>
+		<item id="21"  value="Канада - AST"/>
+		<item id="19"  value="Канада - CST"/>
+		<item id="20"  value="Канада - EST"/>
+		<item id="22"  value="Канада - Ньюфаундленд"/>
+		<item id="17"  value="Канада - Юкон"/>
+		<item id="23"  value="Кабо-Верде"/>
+		<item id="127" value="Корея"/>
+		<item id="28"  value="Кипр"/>
+		<item id="39"  value="Греция"/>
+		<item id="57"  value="Кыргызстан"/>
+		<item id="56"  value="Кувейт"/>
+		<item id="42"  value="Гренландия - Иттоккортоормиит"/>
+		<item id="41"  value="Гренландия - Гренландия"/>
+		<item id="40"  value="Гренландия - Питуфик"/>
+		<item id="36"  value="Грузия"/>
+		<item id="27"  value="Хорватия"/>
+		<item id="99"  value="Саудовская Аравия"/>
+		<item id="97"  value="Самоа"/>
+		<item id="98"  value="Сан-Марино"/>
+		<item id="38"  value="Гибралтар"/>
+		<item id="107" value="Сирия"/>
+		<item id="125" value="Сингапур"/>
+		<item id="106" value="Швейцария"/>
+		<item id="105" value="Швеция"/>
+		<item id="103" value="Испания - Канарские острова"/>
+		<item id="104" value="Испания - Мадрид"/>
+		<item id="100" value="Словакия"/>
+		<item id="101" value="Словения"/>
+		<item id="122" value="Таиланд"/>
+		<item id="126" value="Тайвань"/>
+		<item id="29"  value="Чехия"/>
+		<item id="26"  value="Китай"/>
+		<item id="108" value="Тунис"/>
+		<item id="25"  value="Чили - Остров Пасхи"/>
+		<item id="24"  value="Чили - Сантьяго"/>
+		<item id="30"  value="Дания"/>
+		<item id="37"  value="Германия"/>
+		<item id="109" value="Турция"/>
+		<item id="71"  value="Намибия"/>
+		<item id="51"  value="Япония"/>
+		<item id="74"  value="Новая Каледония"/>
+		<item id="75"  value="Новая Зеландия"/>
+		<item id="72"  value="Непал"/>
+		<item id="76"  value="Норвегия"/>
+		<item id="11"  value="Бахрейн"/>
+		<item id="78"  value="Пакистан"/>
+		<item id="79"  value="Панама"/>
+		<item id="43"  value="Венгрия"/>
+		<item id="12"  value="Бангладеш"/>
+		<item id="33"  value="Фиджи"/>
+		<item id="34"  value="Финляндия"/>
+		<item id="83"  value="Пуэрто-Рико"/>
+		<item id="35"  value="Франция"/>
+		<item id="16"  value="Болгария"/>
+		<item id="120" value="Венесуэла"/>
+		<item id="13"  value="Беларусь"/>
+		<item id="14"  value="Бельгия"/>
+		<item id="80"  value="Польша"/>
+		<item id="15"  value="Босния и Герцеговина"/>
+		<item id="81"  value="Португалия - Азорские острова"/>
+		<item id="82"  value="Португалия - Лиссабон"/>
+		<item id="123" value="Гонконг"/>
+		<item id="63"  value="Македония"/>
+		<item id="64"  value="Мальта"/>
+		<item id="124" value="Малайзия"/>
+		<item id="68"  value="Мидуэй"/>
+		<item id="102" value="ЮАР"/>
+		<item id="66"  value="Мексика - Чиуауа"/>
+		<item id="65"  value="Мексика - Тихуана"/>
+		<item id="67"  value="Мексика - Мехико"/>
+		<item id="69"  value="Монако"/>
+		<item id="70"  value="Марокко"/>
+		<item id="121" value="Балканы"/>
+		<item id="52"  value="Иордания"/>
+		<item id="58"  value="Латвия"/>
+		<item id="61"  value="Литва"/>
+		<item id="60"  value="Лихтенштейн"/>
+		<item id="85"  value="Румыния"/>
+		<item id="62"  value="Люксембург"/>
+		<item id="59"  value="Ливан"/>
+		<item id="84"  value="Реюньон"/>
+		<item id="88"  value="Россия - Ижевск"/>
+		<item id="94"  value="Россия - Владивосток"/>
+		<item id="90"  value="Россия - Омск"/>
+		<item id="86"  value="Россия - Калининград"/>
+		<item id="91"  value="Россия - Норильск"/>
+		<item id="92"  value="Россия - Братск"/>
+		<item id="96"  value="Россия - Петропавловск-Камчатский"/>
+		<item id="89"  value="Россия - Пермь"/>
+		<item id="95"  value="Россия - Магадан"/>
+		<item id="87"  value="Россия - Москва"/>
+		<item id="93"  value="Россия - Якутск"/>
+	</menu>
+
+	<!-- 画面メニュー -->
+
+	<menu id="sysconf_menu_2">
+		<item value="Формат экрана"/>
+		<item value="Компонентный видеовыход"/>
+	</menu>
+
+	<menu id="sysconf_value_2_0">
+		<item value="4:3"/>
+		<item value="Полный экран"/>
+		<item value="16:9"/>
+	</menu>
+
+	<menu id="sysconf_value_2_1">
+		<item value="Y Cb/Pb Cr/Pr"/>
+		<item value="RGB"/>
+	</menu>
+
+	<!-- サウンドメニュー -->
+
+	<menu id="sysconf_menu_3">
+		<item value="Оптический выход"/>
+	</menu>
+
+	<menu id="sysconf_value_3_0">
+		<item value="Вкл"/>
+		<item value="Выкл"/>
+	</menu>
+
+	<!-- 言語メニュー -->
+
+	<menu id="sysconf_menu_4">
+		<item value="Язык"/>
+	</menu>
+	<!-- 2022: Тут ВНЕЗАПНО есть английский! Но я не видел XML файлы с ним. Ради интереса добавлю сюда еще один пункт. Скорее всего можно добавить как контейнер, но нужно смотреть разделы более внимательно. 
+	2026: обработка выбора языкового пакета должна быть в bnx файле, но в bn захардкодили путь до скриптов.-->
+	<menu id="sysconf_value_4_0">
+		<item value="Русский (by Pey, 2022-2023, 2026)"/>
+		<item value="English N/A"/>
+		<item value="Japanese N/A"/>
+	</menu>
+
+	<!-- 文字入力メニュー -->
+
+	<menu id="sysconf_menu_5">
+		<item value="Ввод иероглифов"/>
+		<item value="Привязка к клавишам"/>
+	</menu>
+
+	<menu id="sysconf_value_5_0">
+		<item value="Ромадзи"/>
+		<item value="Кана"/>
+	</menu>
+
+	<menu id="sysconf_value_5_1">
+		<item value="Тип/Настройка 1"/>
+		<item value="Тип/Настройка 2"/>
+	</menu>
+
+	<!-- キーボードメニュー -->
+
+	<menu id="sysconf_menu_6">
+		<item value="Тип"/>
+		<item value="Скорость печати"/>
+		<item value="Скорость при удержании"/>
+	</menu>
+
+	<menu id="sysconf_value_6_0">
+		<item value="Клавиатура JIS (Японская)"/>
+		<item value="Клавиатура QWERTY (Английская)"/>
+	</menu>
+
+	<menu id="sysconf_value_6_1">
+		<item value="Быстрая"/>
+		<item value="Средняя"/>
+		<item value="Медленная"/>
+	</menu>
+
+	<menu id="sysconf_value_6_2">
+		<item value="Быстрая"/>
+		<item value="Нормальная"/>
+		<item value="Медленная"/>
+	</menu>
+
+	<!-- マウスメニュー -->
+
+	<menu id="sysconf_menu_7">
+		<item value="Тип"/>
+		<item value="Скорость курсора"/>
+		<item value="Скорость двойного щелчка"/>
+	</menu>
+
+	<menu id="sysconf_value_7_0">
+		<item value="Для левой руки"/>
+		<item value="Для правой руки"/>
+	</menu>
+
+	<menu id="sysconf_value_7_1">
+		<item value="Медленная"/>
+		<item value="Средняя"/>
+		<item value="Быстрая"/>
+	</menu>
+
+	<menu id="sysconf_value_7_2">
+		<item value="Медленная"/>
+		<item value="Средняя"/>
+		<item value="Быстрая"/>
+	</menu>
+
+	<!-- パレンタルロックメニュー - родительский код -->
+<!--	<menu id="sysconf_menu_8">
+		<item value="Настройка родительского кода"/>
+		<item value="Запусить Web-браузер"/>
+	</menu>
+-->
+	<!-- リモコンメニュー -->
+
+	<menu id="sysconf_menu_8">
+		<item value="Фyнкция игpы"/>
+	</menu>
+
+	<menu id="sysconf_value_8_0">
+		<item value="Вкл"/>
+		<item value="Выкл"/>
+	</menu>
+
+	<!-- Controller Menu -->
+	<menu id="sysconf_menu_9">
+		<item value="Действие кнопки ○"/>
+	</menu>
+	<menu id="sysconf_value_9_0">
+		<item value="Ввод"/>
+		<item value="Назад"/>
+	</menu>
+
+	<!-- リモコンメニュー - меню пульта ДУ (хз что это) -->
+
+	<menu id="sysconf_menu_0_0">
+		<item value="Пульт ДУ"/>
+	</menu>
+
+	<menu id="sysconf_value_0_0_0">
+		<item value="Вкл"/>
+		<item value="Выкл"/>
+	</menu>
+
+	<!-- DVDプログレッシブ設定解除メニュー настройка для двд-видео -->
+
+	<menu id="sysconf_menu_0_2">
+		<item value="Компонентное DVD-Видео"/>
+	</menu>
+
+	<menu id="sysconf_value_0_2_0">
+		<item value="Выкл"/>
+		<item value="Вкл"/>
+	</menu>
+	<!-- RUS Translation by Pey, 2022-2023, 2026, based on jap scripts -->
+</RESOURCE>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  困ったときは　2004.5.28  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" scrollbar="true" skipline="1" width="380.0" visible="13" x="270" y="110" z="0" fontsize="13" >
+	<LINE>Q.19</LINE>
+	<LINE>  Sending e-mail fails</LINE>
+	<LINE></LINE>
+	<LINE>A.19</LINE>
+	<LINE>  →Check the contents of "Failed to send and receive mail".</LINE>
+	<LINE>・"POP before SMTP" or "SMTP AUTH" is set to "Yes" in the</LINE>
+	<LINE>  advanced server settings menu, but the mail service server</LINE>
+	<LINE>  you are using does not support POP before SMTP or SMTP</LINE>
+	<LINE>  AUTH.</LINE>
+	<LINE>  →If your mail service server does not support it, you cannot</LINE>
+	<LINE>    use POP before SMTP or SMTP AUTH.</LINE>
+	<LINE>・"SMTP AUTH" was set to "Yes" in the advanced server</LINE>
+	<LINE>  settings menu, but the SMTP AUTH user name and</LINE>
+	<LINE>  password settings are missing or incorrect.</LINE>
+	<LINE>  →If you set "SMTP AUTH" to "Yes", set the specified SMTP</LINE>
+	<LINE>    AUTH user name and password correctly.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="trouble_B_3.xml" LnkNum="19"/>
+
+    <TEXT  id="menu_item_0" group="menu_item" value="Q.19" />
+    <TEXT  id="menu_item_1" group="menu_item" value="" />
+    <TEXT  id="menu_item_2" group="menu_item" value="" />
+    <TEXT  id="menu_item_3" group="menu_item" value="" />
+    <TEXT  id="menu_item_4" group="menu_item" value="" />
+    <TEXT  id="menu_item_5" group="menu_item" value="" />
+
+</RESOURCE>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド・用語解説(feega)　2003.5.7  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="200" z="0" fontsize="12"  valign="center">
+	<LINE>Vásárolhatsz feega-kompatibilis tartalmakat</LINE>
+	<LINE>és szolgáltatásokat.</LINE>
+	<LINE>A fizetést a Sony Finance intézi a szolgáltató</LINE>
+	<LINE>helyett.</LINE>
+	<LINE>A vásárláshoz kövesd a képernyőn megjelenő</LINE>
+	<LINE>utasításokat.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Tippek】</LINE>
+	<LINE>A vásárlás után megkapod a nyugtaszámot és</LINE>
+	<LINE>a közös azonosítót (képernyőn és e-mailben).</LINE>
+	<LINE>Jegyezd fel, szükség lesz rá ügyintézésnél.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Tartalom kiválasztása◆</LINE>
+	<LINE>Itt látod a megvásárolható tartalmak listáját.</LINE>
+	<LINE>A választóképernyőn külön ikonok jelennek meg.</LINE>
+	<LINE></LINE>
+	<LINE>@@IMG src="../images/feegaicon.png" x="0" y="0" w="430" h="165"@@</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Csomag kiválasztása◆</LINE>
+	<LINE>A díj és az érvényesség a választott csomagtól függ.</LINE>
+	<LINE>Két típus van: előfizetéses és időszakos.</LINE>
+	<LINE></LINE>
+	<LINE>・Előfizetéses</LINE>
+	<LINE>  Havonta fix díj, lemondásig.</LINE>
+	<LINE>  Csak bankkártyával fizethető.</LINE>
+	<LINE>  A vásárlás hónapja a hónap végéig ingyenes.</LINE>
+	<LINE>  Lemondáskor is teljes hónap kerül számlázásra.</LINE>
+	<LINE></LINE>
+	<LINE>・Időszakos</LINE>
+	<LINE>  Meghatározott időre szól.</LINE>
+	<LINE>  Fizetés: bankkártya vagy WebMoney.</LINE>
+	<LINE>  Lejárat után nem használható.</LINE>
+	<LINE>  Nem mondható le vásárlás után.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Használati előzmények◆</LINE>
+	<LINE>A "Szolgáltatás adatai" menüben megnézheted.</LINE>
+	<LINE>Előfizetésnél a számlázás utáni hónaptól látszik.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Elérhető szolgáltatások◆</LINE>
+	<LINE>Az "Elérhető szolgáltatások" listában láthatod</LINE>
+	<LINE>a még érvényes tartalmakat.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="term_C_6.xml" LnkNum="2"/>
+
+    <TEXT  id="menu_item_03" group="menu_item"  value="Tartalmak és szolgáltatások vásárlása" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

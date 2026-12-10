@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2003.4.11  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="15" margin="5" valign="center">
+	<LINE>トップメニューの「チャンネル」から操作します。</LINE>
+	<LINE>好きなチャンネルを選んで、ゲームや音楽などのコンテンツを楽しむ</LINE>
+	<LINE>ことができます。</LINE>
+	<LINE></LINE>
+	<LINE>各チャンネルは、以下の項目で構成されています。</LINE>
+	<LINE>チャンネルによって、使用可能な項目は異なります。</LINE>
+	<LINE></LINE>
+	<LINE>◆コレクション</LINE>
+	<LINE>  コンテンツを楽しむことができます。「コレクション」内には、以</LINE>
+	<LINE>  下の項目があります。</LINE>
+	<LINE></LINE>
+	<LINE>  ・コレクション</LINE>
+	<LINE>    "PlayStation BB Unit"に保存されているコンテンツを楽し</LINE>
+	<LINE>    む項目です。</LINE>
+	<LINE></LINE>
+	<LINE>  ・ディスク</LINE>
+	<LINE>    "PlayStation 2"および"PlayStation"規格ディスクや音楽</LINE>
+	<LINE>    CD、DVDビデオを楽しむ項目です。</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【ヒント】</LINE>
+	<LINE>ディスクをセットした状態で"PlayStation 2"の電源を入れた場合</LINE>
+	<LINE>は、自動的にディスクが起動します。</LINE>
+	<LINE></LINE>
+	<LINE>  ・外部機器</LINE>
+	<LINE>    オーディオプレーヤーやデジタルカメラなどの外部機器と</LINE>
+	<LINE>    "PlayStation BB Unit"間で、データの転送を行う項目です。</LINE>
+	<LINE>    表示される項目名は、利用するチャンネルによって異なります。</LINE>
+	<LINE></LINE>
+	<LINE>◆お気に入り</LINE>
+	<LINE>    好きなコンテンツをまとめて楽しむことができます。</LINE>
+	<LINE>    "PlayStation BB Unit"に保存されているコンテンツを「お気</LINE>
+	<LINE>    に入り」に追加することで、そのコンテンツへのショートカット</LINE>
+	<LINE>    が作られます。</LINE>
+	<LINE>    この操作で、"PlayStation BB Unit"内の空き容量が消費さ</LINE>
+	<LINE>    れることはありません。</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_5.xml" LnkNum="1"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="チャンネルを楽しむ" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+	<TEXT id="msggame_warn_wait"	value='ゲームが起動するまでしばらくお待ち' />
+	<TEXT id="msggame_warn_wait2"	value='ください。' />
+	<TEXT id="msggame_warn_console_power"	value='PlayStation®2の電源を切らないでください。' />
+	<TEXT id="msggame_warn_console_disctray"	value='ディスクトレイを開けないでください。' />
+
+</RESOURCE>

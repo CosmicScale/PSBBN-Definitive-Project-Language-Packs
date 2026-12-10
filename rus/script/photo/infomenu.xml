@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+	<SCRIPT id="main" src="infomenu.amx" type="binary/small"/>
+
+	<SCRIPT id="general_menu" src="../parts/general_menu.amx" type="binary/small"/>
+	<SCRIPT id="info_item" src="../parts/info_item.amx" type="binary/small"/>
+	<SCRIPT id="info_thumb" src="../parts/info_thumb.amx" type="binary/small"/>
+	<SCRIPT id="scroll_bar" src="../parts/scroll_bar.amx" type="binary/small"/>
+	<SCRIPT id="focus" src="../parts/focus.amx" type="binary/small"/>
+	<SCRIPT id="progress_bar" src="../parts/progress_bar.amx" type="binary/small"/>
+	<SCRIPT id="progress_window" src="../parts/progress_window.amx" type="binary/small"/>
+	<SCRIPT id="confirm_ok" src="../parts/confirm_ok.amx" type="binary/small"/>
+	<SCRIPT id="confirm_d" src="../parts/confirm_d.amx" type="binary/small"/>
+	<SCRIPT id="confirm_yesno" src="../parts/confirm_yesno.amx" type="binary/small"/>
+	<SCRIPT id="window" src="../parts/window.amx" type="binary/small"/>
+
+	<TEXT id="INFO_ALBUM"	group="menu_title"  value="Подробнее"  subgroup="info_album_item" />
+	<TEXT id="INFO_THUMB"	group="menu_title"  value="Подробнее"  subgroup="info_thumb_item" />
+	<TEXT id="INFO_USBTMB"	group="menu_title"  value="Подробнее"  subgroup="info_usbtmb_item" />
+
+	<TEXT id="INFO_ALBUM_TITLE"	group="info_album_item" value="Имя альбома" edit="string"
+					retgroup="menu_title" retid="info_album" />
+	<TEXT id="INFO_ALBUM_SIZE"	group="info_album_item" value="Размер" edit="disable"
+					retgroup="menu_title" retid="info_album" />
+	<TEXT id="INFO_ALBUM_DATE"	group="info_album_item" value="Дата создания" edit="disable"
+					retgroup="menu_title" retid="info_album" />
+	<TEXT id="INFO_ALBUM_NUM"	group="info_album_item" value="Количество" edit="disable"
+					retgroup="menu_title" retid="info_album" />
+
+	<TEXT id="INFO_THUMB_NAME"	group="info_thumb_item" value="Имя фото" edit="string"
+					retgroup="menu_title" retid="info_thumb" />
+	<TEXT id="INFO_THUMB_TITLE"	group="info_thumb_item" value="Имя альбома" edit="disable"
+					retgroup="menu_title" retid="info_thumb" />
+	<TEXT id="INFO_THUMB_SIZE"	group="info_thumb_item" value="Размер" edit="disable"
+					retgroup="menu_title" retid="info_thumb" />
+	<TEXT id="INFO_THUMB_RESO"	group="info_thumb_item" value="Разрешение" edit="disable"
+					retgroup="menu_title" retid="info_thumb" />
+	<TEXT id="INFO_THUMB_TYPE"	group="info_thumb_item" value="Формат" edit="disable"
+					retgroup="menu_title" retid="info_thumb" />
+	<TEXT id="INFO_THUMB_DATE"	group="info_thumb_item" value="Дата создания" edit="disable"
+					retgroup="menu_title" retid="info_thumb" />
+
+	<TEXT id="INFO_USBTMB_NAME"	group="info_usbtmb_item" value="Имя фото" edit="disable"
+					retgroup="menu_title" retid="info_thumb" />
+	<TEXT id="INFO_USBTMB_SIZE"	group="info_usbtmb_item" value="Размер" edit="disable"
+					retgroup="menu_title" retid="info_thumb" />
+	<TEXT id="INFO_USBTMB_RESO"	group="info_usbtmb_item" value="Разрешение" edit="disable"
+					retgroup="menu_title" retid="info_thumb" />
+	<TEXT id="INFO_USBTMB_TYPE"	group="info_usbtmb_item" value="Формат" edit="disable"
+					retgroup="menu_title" retid="info_thumb" />
+
+	<TEXT id="text_USBMOUNT"	value="file:/mnt/storage0" />
+	<TEXT id="text_USBPSBB"		value="PSBB" />
+	<TEXT id="text_USBPHOTO"	value="PHOTO" />
+<!--Следующая строка была раскомменчена в англоскриптах-->
+	<TEXT id="msgutil_info_datatype"	value='Тип' />
+
+	<TEXT id="BMP" value="BMP" />	
+	<TEXT id="GIF" value="GIF" />	
+	<TEXT id="PNG" value="PNG" />	
+	<TEXT id="TIFF" value="TIFF" />	
+	<TEXT id="JPEG" value="JPEG" />	
+	<TEXT id="FMT_ERR" value="Неизвестный формат" />	
+
+  <TEXT id="msgphoto_input_fail_noname" value="Имя не введено." /> 
+  <TEXT id="msgphoto_input_fail_character" value="Используются неподдерживаемые символы." /> 
+  <TEXT id="msgphoto_input_fail_longname" value="Слишком длинное имя." /> 
+  <TEXT id="msgphoto_input_fail_none" value="Строка для ввода пустая." /> 
+  <TEXT id="msgphoto_input_fail_nochange" value="Нельзя изменить." /> 
+
+  <TEXT id="msgphoto_albuminfo_album" value="Альбом" /> 
+  <TEXT id="msgphoto_albuminfo_date" value="Дата создания" /> 
+  <TEXT id="msgphoto_albuminfo_time" value="Время" /> 
+  <TEXT id="msgphoto_albuminfo_filesize" value="Размер" /> 
+  <TEXT id="msgphoto_albuminfo_album_number" value="Количество" /> 
+  <TEXT id="msgphoto_photoinfo_pict" value="Фото" /> 
+  <TEXT id="msgphoto_photoinfo_album" value="Альбом" /> 
+  <TEXT id="msgphoto_photoinfo_data" value="Дата создания" /> 
+  <TEXT id="msgphoto_photoinfo_size" value="Размер" /> 
+  <TEXT id="msgphoto_photoinfo_resolution" value="Разрешение" /> 
+  <TEXT id="msgphoto_photoinfo_pixel" value="!Пиксели!" /> 
+  <TEXT id="msgphoto_photoinfo_fileform" value="Формат" /> 
+  <TEXT id="msgphoto_pict_form_bmp" value="BMP" /> 
+  <TEXT id="msgphoto_pict_form_gif" value="GIF" /> 
+  <TEXT id="msgphoto_pict_form_png" value="PNG" /> 
+  <TEXT id="msgphoto_pict_form_tiff" value="TIFF" /> 
+  <TEXT id="msgphoto_pict_form_jpeg" value="JPEG" /> 
+  <TEXT id="msgphoto_info_size_kbyte1" value="%d килобайт(а)" /> 
+  <TEXT id="msgphoto_info_size_kbyte2" value="%d,%03d килобайт(а)" /> 
+  <TEXT id="msgphoto_info_size_mbyte1" value="%d мегабайт(а)" /> 
+  <TEXT id="msgphoto_info_size_mbyte2" value="%d,%03d мегабайт(а)" /> 
+  <TEXT id="msgphoto_info_size_err" value="Неизвестный размер" /> 
+  <TEXT id="msgphoto_info_space" value="Объем" /> 
+  <TEXT id="msgphoto_info_freespace" value="Свободно" /> 
+  <TEXT id="msgphoto_info_freespace_kbyte1" value="Свободно %4d килобайт(а)" /> 
+  <TEXT id="msgphoto_info_freespace_kbyte2" value="Свободно%d,%03d килобайт(а)" /> 
+  <TEXT id="msgphoto_info_freespace_mbyte1" value="Свободно%4d мегабайт(а)" /> 
+  <TEXT id="msgphoto_info_freespace_mbyte2" value="Свободно%d,%03d мегабайт(а)" /> 
+  <TEXT id="msgphoto_info_pict_num" value="%d фото" /> 
+<!-- RUS Translation by Pey, 2022-2023, 2026, based on jap scripts -->
+</RESOURCE>

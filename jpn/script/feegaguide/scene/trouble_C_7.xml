@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  困ったときは(feega)　2003.4.22  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" scrollbar="true" skipline="1" width="380.0" visible="13" x="270" y="110" z="0"  >
+	<LINE>Q.05</LINE>
+	<LINE>  「feega」ホームページについて</LINE>
+	<LINE></LINE>
+	<LINE>A.05</LINE>
+	<LINE>  →feegaへの入会・退会、登録内容の確認・変更、</LINE>
+	<LINE>    およびサービスの解約は「feega」ホームページで</LINE>
+	<LINE>    行うこともできます。</LINE>
+	<LINE>    なお、退会、登録内容の確認・変更、およびサービス</LINE>
+	<LINE>    の解約を行うには、feega-IDとパスワードが必要</LINE>
+	<LINE>    です。</LINE>
+	<LINE></LINE>
+	<LINE>    「feega」ホームページ</LINE>
+	<LINE>    http://www.sonyfinance.co.jp/feega/</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0"@@    【ご注意】</LINE>
+	<LINE>    「feega」ホームページは、携帯電話からはアクセス</LINE>
+	<LINE>    できません。</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="trouble_B_3.xml" LnkNum="5"/>
+
+    <TEXT  id="menu_item_0" group="menu_item" value="Q.05" />
+    <TEXT  id="menu_item_1" group="menu_item" value="" />
+    <TEXT  id="menu_item_2" group="menu_item" value="" />
+    <TEXT  id="menu_item_3" group="menu_item" value="" />
+    <TEXT  id="menu_item_4" group="menu_item" value="" />
+    <TEXT  id="menu_item_5" group="menu_item" value="" />
+
+</RESOURCE>

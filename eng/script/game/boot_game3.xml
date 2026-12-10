@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+	<SCRIPT id="main" src="file:/opt0/bn/script/game/boot_game3.amx" type="binary/small"/>
+	<SCRIPT id="focus" src="file:/opt0/bn/script/parts/focus.amx" type="binary/small"/>
+	<SCRIPT id="confirm_d" src="file:/opt0/bn/script/parts/confirm_d.amx" type="binary/small"/>
+	<SCRIPT id="confirm_moment" src="file:/opt0/bn/script/parts/confirm_moment.amx" type="binary/small"/>
+	<SCRIPT id="scroll_bar" src="file:/opt0/bn/script/parts/scroll_bar.amx" type="binary/small"/>
+	<SCRIPT id="confirm_yesno2" src="file:/opt0/bn/script/game/confirm_yesno2.amx" type="binary/small"/>
+	<SCRIPT id="notice" src="file:/opt0/bn/script/game/notice.amx" type="binary/small"/>
+
+	<TEXT id="msggame_warn_wait"	value='Please wait for the game to start.' />
+	<TEXT id="msggame_warn_wait2"	value='' />
+	<TEXT id="msggame_warn_console_power"	value='Do not turn off the PlayStation®2.' />
+	<TEXT id="msggame_warn_console_disctray"	value='Do not open the disc tray.' />
+	<TEXT id="msggame_execdisc_loadingfail"	value='The disc could not be read.' />
+	<TEXT id="msggame_execdisc_insertdisc"	value='Please insert a disc.' />
+	<TEXT id="msggame_execdisc_wrongdisc"	value='The wrong disc is inserted.' />
+	<TEXT id="msggame_execdisc_nostart"	value='The game could not be started.' />
+	<TEXT id="msggame_execdisc_dataerr1"	value='This data is corrupted.' />
+	<TEXT id="msggame_execdisc_dataerr2"	value='Please delete it.' />
+	<TEXT id="msggame_execdisc_nodisc"	value='No disc is inserted.' />
+	<TEXT id="msggame_exechdd_fail_illigal"	value='Invalid data.' />
+	<TEXT id="msggame_exechdd_disc"	value='This game requires a disc to start.' />
+	<TEXT id="msggame_detecting_disc1"	value='Reading disc...' />
+	<TEXT id="msggame_detecting_disc2"	value='Please wait before trying to select' />
+	<TEXT id="msggame_detecting_disc3"	value='the game again.' />
+	<TEXT id="msggame_navimenu_game_notfound"	value='Game not found.' />
+
+	<TEXT id="msggame_notice_play"		value='Play' />
+	<TEXT id="msggame_notice_notplay"	value='Don&apos;t Play' />
+
+</RESOURCE>

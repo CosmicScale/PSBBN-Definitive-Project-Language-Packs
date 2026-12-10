@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE version="1.1" xmlns="http://www.scei.co.jp/bn/2002/" screen_w="640" screen_h="480" >
+	<SCRIPT id="main" src="download.amx" type="binary/small"/>
+	<SCRIPT id="focus" src="../parts/focus.amx" type="binary/small"/>
+	<SCRIPT id="window" src="../parts/window.amx" type="binary/small"/>
+	<SCRIPT id="confirm_err" src="../parts/confirm_err.amx" type="binary/small"/>
+	<SCRIPT id="confirm_ok" src="../parts/confirm_ok.amx" type="binary/small"/>
+	<SCRIPT id="confirm_d" src="../parts/confirm_d.amx" type="binary/small"/>
+	<SCRIPT id="confirm_yesno" src="../parts/confirm_yesno.amx" type="binary/small"/>
+	<SCRIPT id="progress_bar" src="../parts/progress_bar.amx" type="binary/small"/>
+
+	<LINK id="movie_player" href="../movie/pssmovie.xml" />
+	<LINK id="photo_viewer" href="../photo/slideshow.xml" />
+	<LINK id="music_player" href="../music/music_player.xml" />
+	
+	<TEXT id="text_download_error" value="No se pudo descargar." />
+	<TEXT id="text_dlabort_error" value="No se pudo cancelar la descarga." />
+
+	<TEXT id="text_download_no_space" value="No hay suficiente espacio libre para descargar. Elimine películas, imágenes o e-mails no deseados." />
+	<TEXT id="text_download_not_completed" value="Tiempo agotado.\n(%ERRORNO)" />
+	<TEXT id="msgcom_error_network_timeout" value="Tiempo agotado." />
+	
+	<TEXT id="msgisp_photo_warn_albumcnt_max" value="No se puede descargar porque la cantidad de álbumes en la colección del Canal de Fotos excede el límite.\n\nPor favor elimine álbumes innecesarios." />
+	<TEXT id="msgisp_photo_warn_datacnt_max" value="No se puede descargar.\n\nElimine las imágenes no deseadas de tu álbum de Canal de Fotos %ALBUM." />
+	<TEXT id="msgisp_movie_warn_albumcnt_max" value="No se puede descargar porque la cantidad de álbumes en la colección del Canal de Películas ha excedido el límite.\n\nPor favor elimine álbumes innecesarios." />
+	<TEXT id="msgisp_movie_warn_datacnt_max" value="No se puede descargar.\n\nPor favor elimine las películas no deseadas del álbum del Canal de Películas %ALBUM." />
+	<TEXT id="msgisp_music_warn_albumcnt_max" value="No se puede descargar porque la cantidad de álbumes en la colección del Canal de Música excede el límite.\n\nPor favor elimine álbumes innecesarios." />
+	<TEXT id="msgisp_music_warn_datacnt_max" value="No se puede descargar.\n\nElimine las imágenes no deseadas de tu álbum de Canal de Fotos %ALBUM." />
+	
+	<TEXT id="msgcom_error_http" value="Error HTTP " />
+	<TEXT id="msgcom_error_internal" value="Error Interno " />
+
+	<TEXT id="text_megabyte" value="MB" />
+	<TEXT id="text_kilobyte" value="KB" />
+	<TEXT id="text_download" value="Descargando..." />
+	<TEXT id="text_download_caution0" value="No apague la PlayStation®2" />
+	<TEXT id="text_download_caution1" value="o se desconecte de la red." />
+	<TEXT id="text_download_cdvd_caution0" value="No apague" />
+	<TEXT id="text_download_cdvd_caution1" value="la PlayStation®2." />
+	<TEXT id="text_lefttime" value="Quedan: " />
+	<TEXT id="text_hour" value="Hora" />
+	<TEXT id="text_minute" value="Minutos" />
+	<TEXT id="text_second" value="Segundos" />
+	<TEXT id="text_percent" value="％" />
+	<TEXT id="text_default_album_name" value="Descargar" />
+
+	<TEXT id="text_install_finished_movie_playnow">
+Descarga completada.
+
+La película ha sido añadida al álbum: "%ALBUM" en el Canal de Películas.
+
+¿Te gustaría reproducirla ahora?
+	</TEXT>
+	
+	
+	<TEXT id="text_install_finished_photo_playnow">
+Descarga completada.
+
+La imagen ha sido añadida al álbum: "%ALBUM" en el Canal de Fotos.
+
+¿Te gustaría verla ahora?
+	</TEXT>
+
+	<TEXT id="text_install_finished_music_playnow">
+Descarga completada.
+
+La pista ha sido añadida al álbum: "%ALBUM" en el Canal de Música.
+
+¿Te gustaría reproducirla ahora?
+	</TEXT>
+
+	<TEXT id="text_confirm_quit">
+¿Seguro que quieres cancelar la descarga?
+	</TEXT>
+
+	<TEXT id="text_yes" value="Sí" />
+	<TEXT id="text_no" value="No" />
+	<TEXT id="text_quit" value="Cancelar" />
+
+	<IMG id="default_icon_movie" src="../../data/tex/default_icon/Movie.tm2" />
+	<IMG id="default_icon_photo" src="../../data/tex/default_icon/Photo.tm2" />
+	<IMG id="default_icon_music" src="../../data/tex/default_icon/Music_Track.tm2" />
+	<IMG id="default_icon_other" src="../../data/tex/default_icon/Game_broken.tm2" />
+
+</RESOURCE>

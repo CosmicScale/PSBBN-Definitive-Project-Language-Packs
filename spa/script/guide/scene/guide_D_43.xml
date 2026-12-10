@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+    <SCRIPT id="dialogbox"   src="../dialogbox.amx"          type="binary/small" />
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+        <LINE>Puedes enviar y recibir correos electrónicos con "PlayStation 2".</LINE>
+        <LINE></LINE>
+        <LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Para empezar◆</LINE>
+        <LINE>Selecciona "Correo" desde el Menú Navegación y pulsa el botón &btn_enter;.</LINE>
+        <LINE></LINE>
+        <LINE>Al usar la función de correo por primera vez después de instalar</LINE>
+        <LINE>"PlayStation BB Navigator", aparecerá la pantalla de ajustes básicos.</LINE>
+        <LINE>Sigue las instrucciones en pantalla para configurarla.</LINE>
+        <LINE></LINE>
+        <LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Tenga en cuenta】</LINE>
+        <LINE>・Se requiere la siguiente información para configurar la función</LINE>
+        <LINE>  de correo.</LINE>
+        <LINE>  Configura esta información según los materiales proporcionados</LINE>
+        <LINE>  por el proveedor del que obtuviste la dirección de correo.</LINE>
+        <LINE>　・Dirección de correo electrónico</LINE>
+        <LINE>　・Servidor de correo saliente (SMTP)</LINE>
+        <LINE>　・Servidor de correo entrante (POP3)</LINE>
+        <LINE>　・Cuenta de correo</LINE>
+        <LINE>　・Contraseña</LINE>
+        <LINE>・Dependiendo de tu dirección de correo, además de los ajustes</LINE>
+        <LINE>  básicos, puede ser necesario configurar opciones como el método</LINE>
+        <LINE>  de autenticación del servidor usado para enviar y recibir correos.</LINE>
+        <LINE>  Estos ajustes se pueden hacer en "Ajustes avanzados del servidor"</LINE>
+        <LINE>  dentro de "Ajustes" en el Menú de correo. Para detalles acerca</LINE>
+        <LINE>  de los elementos que hay que configurar, consulta los materiales</LINE>
+        <LINE>  proporcionados por tu proveedor de correo.</LINE>
+        <LINE></LINE>
+        <LINE>◆Ajustes básicos◆</LINE>
+        <LINE>・Nombre</LINE>
+        <LINE>  Tu nombre visible.</LINE>
+        <LINE>・Dirección de correo electrónico</LINE>
+        <LINE>・Servidor de correo saliente (SMTP)</LINE>
+        <LINE>・Servidor de correo entrante (POP3)</LINE>
+        <LINE>・Cuenta de correo</LINE>
+        <LINE>  También conocida como "ID de usuario" o "nombre de usuario de correo".</LINE>
+        <LINE>  El nombre varía según la compañía que proporciona la dirección</LINE>
+        <LINE>  de correo.</LINE>
+        <LINE>・Contraseña</LINE>
+        <LINE></LINE>
+        <LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Consejo】</LINE>
+        <LINE>Puedes cambiar los ajustes básicos más tarde. Para detalles, consulta</LINE>
+        <LINE>"Ajustes" en "Función de correo" de esta Guía de operaciones.</LINE>
+        <LINE></LINE>
+        <LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Finalizar◆</LINE>
+        <LINE>Pulsa el botón SELECT para mostrar el Menú de correo, selecciona</LINE>
+        <LINE>"Salir" y pulsa el botón &btn_enter;. O pulsa el botón &btn_back; mientras se muestra</LINE>
+        <LINE>la lista de correos.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_43.xml" LnkNum="1"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Iniciar/Finalizar" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

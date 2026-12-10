@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  困ったときは　2004.5.28  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" scrollbar="true" skipline="1" width="380.0" visible="15" x="270" y="110" z="0" fontsize="13" >
+	<LINE>Q.18</LINE>
+	<LINE>  Невозможно отправить и получить эл. письмо</LINE>
+	<LINE></LINE>
+	<LINE>A.18</LINE>
+	<LINE>・В основных настройках есть ошибки или пропуски.</LINE>
+	<LINE>  →Проверьте данные в "Основных настройках" пункта "Настройки"</LINE>
+	<LINE>    в меню почтового клиета. Для данных, которые требуется ввести,</LINE>
+	<LINE>    обратитесь к вашему провайдеру, предоставляющий вам эл.</LINE>
+	<LINE>    почту.</LINE>
+	<LINE>・В настройках сервера есть ошибки или пропуски.</LINE>
+	<LINE>  →В зависимости от настроек вашего провайдера эл. почты</LINE>
+	<LINE>    вам требуется указать метод аутентификации. Проверьте данные</LINE>
+	<LINE>    в "Настройках сервера" пункта "Settings" меню почтового</LINE>
+	<LINE>    клиента.</LINE>
+	<LINE>    Для данных, которые требуется ввести, обратитесь к вашему</LINE>
+	<LINE>    провайдеру, предоставляющий вам эл. почту.</LINE>
+	<LINE>・Из-за нехватки свободного места почтовый клиент</LINE>
+	<LINE>  внезапно завершил работу.</LINE>
+	<LINE>  →Следуйте инструкциям на экране, чтобы удалить ненужные данные,</LINE>
+	<LINE>   затем попробуйте снова запустить почтовый клиент.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="trouble_B_3.xml" LnkNum="18"/>
+
+    <TEXT  id="menu_item_0" group="menu_item" value="Q.18" />
+    <TEXT  id="menu_item_1" group="menu_item" value="" />
+    <TEXT  id="menu_item_2" group="menu_item" value="" />
+    <TEXT  id="menu_item_3" group="menu_item" value="" />
+    <TEXT  id="menu_item_4" group="menu_item" value="" />
+    <TEXT  id="menu_item_5" group="menu_item" value="" />
+
+</RESOURCE>

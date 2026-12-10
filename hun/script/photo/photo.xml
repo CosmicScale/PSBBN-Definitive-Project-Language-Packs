@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+	<LINK id="bg" href="../common/bg.xml" />
+	<LINK id="Photo"	href="file:/opt0/bn/script/photo/pictview_photo.xml" />
+	<LINK id="infomenu_album" href="infomenu.xml" />
+	<LINK id="slideshow" href="slideshow.xml" />
+
+	<SCRIPT id="main" src="photo.amx" type="binary/small"/>
+	<SCRIPT id="photo_parts" src="photo_parts.amx" type="binary/small"/>
+	<SCRIPT id="photo_db" src="photo_db.amx" type="binary/small"/>
+	<SCRIPT id="usb_process" src="usb_process.amx" type="binary/small"/>
+	<SCRIPT id="menu_process" src="menu_process.amx" type="binary/small"/>
+	<SCRIPT id="full_screen" src="pictview_fullscreen.amx" type="binary/small"/>
+	<SCRIPT id="general_menu" src="../parts/general_menu.amx" type="binary/small"/>
+	<SCRIPT id="label_texture" src="../parts/label_texture.amx" type="binary/small"/>
+	<SCRIPT id="album_item" src="../parts/album_item.amx" type="binary/small"/>
+	<SCRIPT id="thumb_item" src="../parts/thumb_item.amx" type="binary/small"/>
+	<SCRIPT id="scroll_bar" src="../parts/scroll_bar.amx" type="binary/small"/>
+	<SCRIPT id="toolbar" src="../parts/toolbar.amx" type="binary/small"/>
+	<SCRIPT id="radio_button_v" src="../parts/radio_button_v.amx" type="binary/small"/>
+	<SCRIPT id="focus_box" src="../parts/focus_box.amx" type="binary/small"/>
+	<SCRIPT id="focus" src="../parts/focus.amx" type="binary/small"/>
+	<SCRIPT id="device_image" src="../parts/device_image.amx" type="binary/small"/>
+	<SCRIPT id="progress_bar" src="../parts/progress_bar.amx" type="binary/small"/>
+	<SCRIPT id="progress_window" src="progress_window.amx" type="binary/small"/>
+	<SCRIPT id="confirm_d" src="../parts/confirm_d.amx" type="binary/small"/>
+	<SCRIPT id="confirm_yesno" src="../parts/confirm_yesno.amx" type="binary/small"/>
+	<SCRIPT id="photo_grid" src="photo_grid.amx" type="binary/small"/>
+
+	<MENUGROUP id="CHANNEL-MENU" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="CH-TITLE" label="Csatorna menü" />
+	    <ITEM id="CH_RET" label="Csatornaválasztás" />
+	</MENUGROUP>
+	<MENUGROUP id="DEVICE_OPTION" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="DEVICE-TITLE" label="Beállítások" />
+	    <ITEM id="DEVOPT_CREATE" label="Album létrehozása" />
+	</MENUGROUP>
+	<MENUGROUP id="ALBUM_OPTION" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="ALBUMOPT-TITLE" label="Beállítások" />
+	    <ITEM id="ALBUMOPT_ADDFAV" label="Hozzáadás a kedvencekhez" />
+	    <ITEM id="ALBUMOPT_DELETE" label="Törlés" />
+	    <ITEM id="ALBUMOPT_INFO" label="Információ" />
+	</MENUGROUP>
+	<MENUGROUP id="ALBUM_FAVOPT" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="ALBUMOPT-TITLE" label="Beállítások" />
+	    <ITEM id="ALBUMOPT_INFO" label="Információ" />
+	</MENUGROUP>
+	<MENUGROUP id="ALBUM_USBOPT" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="ALBUMCAM-TITLE" label="Beállítások" />
+	    <ITEM id="ALBUMUSB_INFO" label="Információ" />
+	</MENUGROUP>
+	<MENUGROUP id="THUMB_OPTION" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="THUMBOPT_TITLE" label="Beállítások" />
+	    <ITEM id="THUMBOPT_ADDFAV" label="Hozzáadás a kedvencekhez" />
+	    <ITEM id="THUMBOPT_COPY" label="Másolás" />
+	    <ITEM id="THUMBOPT_MOVE" label="Áthelyezés" />
+	    <ITEM id="THUMBOPT_DELETE" label="Törlés" />
+	    <ITEM id="THUMBOPT_INFO" label="Információ" />
+	</MENUGROUP>
+	<MENUGROUP id="THUMB_FAVOPT" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="THUMBFAV_TITLE" label="Beállítások" />
+	    <ITEM id="THUMBFAV_DELETE" label="Törlés a kedvencekből" />
+	    <ITEM id="THUMBFAV_INFO" label="Információ" />
+	</MENUGROUP>
+	<MENUGROUP id="THUMB_USBOPT" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="THUMBUSB_TITLE" label="Beállítások" />
+	    <ITEM id="THUMBUSB_IMPORT" label="Átvitel" />
+	    <ITEM id="THUMBUSB_DELETE" label="Törlés" />
+	    <ITEM id="THUMBUSB_INFO" label="Információ" />
+	</MENUGROUP>
+
+        <IMG id="default_icon" src="../../data/tex/default_icon/Photo_Album.tm2" />
+	<IMG id="rec" src="texture/rec.tm2" />
+
+	<TEXT id="text_USBMOUNT"	value="file:/mnt/storage0" />
+	<TEXT id="text_USBCAMERA"	value="DCIM" />
+	<TEXT id="text_USBCAMPS2"	value="200MSPS2" />
+	<TEXT id="text_USBMSSONY"	value="MSSONY" />
+	<TEXT id="text_USBPSBB"		value="PSBB" />
+	<TEXT id="text_USBPHOTO"	value="PHOTO" />
+
+	<TEXT id="msgphoto_btn_enter"	value='Belépés' />
+	<TEXT id="msgphoto_btn_back"	value='Vissza' />
+	<TEXT id="msgphoto_btn_option"	value='Beállítások' />
+	<TEXT id="msgphoto_common_yes"	value='Igen' />
+	<TEXT id="msgphoto_common_no"	value='Nem' />
+	<TEXT id="msgphoto_common_cancel"	value='Mégse' />
+	<TEXT id="msgphoto_common_ok"	value='Rendben' />
+	<TEXT id="msgphoto_ch_photo"	value='Fotócsatorna' />
+	<TEXT id="msgphoto_menu_favorite"	value='Kedvencek' />
+	<TEXT id="msgphoto_menu_newcommer"	value='Újdonságok' />
+	<TEXT id="msgphoto_menu_library"	value='Gyűjtemény' />
+	<TEXT id="msgphoto_menu_camera"	value='Digitális kamera' />
+	<TEXT id="msgphoto_optmenu_pict_title_album"	value='Kedvenc' />
+	<TEXT id="msgphoto_optmenu_album_option"	value='Beállítások' />
+	<TEXT id="msgphoto_optmenu_album_delete"	value='Törlés' />
+	<TEXT id="msgphoto_optmenu_album_info"	value='Információ' />
+	<TEXT id="msgphoto_optmenu_pict_option"	value='Beállítások' />
+	<TEXT id="msgphoto_optmenu_pict_addfavorite"	value='Hozzáadás a kedvencekhez' />
+	<TEXT id="msgphoto_optmenu_pict_rotate"	value='Forgatás' />
+	<TEXT id="msgphoto_optmenu_pict_copy"	value='Másolás' />
+	<TEXT id="msgphoto_optmenu_pict_move"	value='Áthelyezés' />
+	<TEXT id="msgphoto_optmenu_pict_delete"	value='Törlés' />
+	<TEXT id="msgphoto_optmenu_pict_export"	value='Átvitel' />
+	<TEXT id="msgphoto_optmenu_pict_info"	value='Információ' />
+	<TEXT id="msgphoto_optmenu_camera_option"	value='Beállítások' />
+	<TEXT id="msgphoto_optmenu_camera_export"	value='Átvitel' />
+	<TEXT id="msgphoto_optmenu_camera_info"	value='Információ' />
+	<TEXT id="msgphoto_optmenu_delete_favorite"	value='Törlés a kedvencekből' />
+	<TEXT id="msgphoto_copy_select_devices"	value='Cél kiválasztása' />
+	<TEXT id="msgphoto_copy"	value='Másolás...' />
+	<TEXT id="msgphoto_copy_complete"	value='Másolás kész.' />
+	<TEXT id="msgphoto_copy_fail"	value='Másolás sikertelen.' />
+	<TEXT id="msgphoto_copy_warn_freespace"	value='Nincs elég szabad hely. Töröld a felesleges képeket a gyűjteményből.' />
+	<TEXT id="msgphoto_copy_warn_filemax"	value='Nem lehet másolni. Töröld a felesleges képeket a cél albumból' />
+	<TEXT id="msgphoto_move_select_devices"	value='Cél kiválasztása' />
+	<TEXT id="msgphoto_move"	value='Áthelyezés...' />
+	<TEXT id="msgphoto_move_complete"	value='Áthelyezés kész.' />
+	<TEXT id="msgphoto_move_fail"	value='Áthelyezés sikertelen..' />
+	<TEXT id="msgphoto_move_warn_filemax"	value='Nem lehet többet áthelyezni. Töröld a felesleges képeket a cél albumból.' />
+	<TEXT id="msgphoto_move_warn_nodevice"	value='Nincs cél.' />
+	<TEXT id="msgphoto_regpict_ask"	value='Cél kiválasztása' />
+	<TEXT id="msgphoto_regpict_add"	value='Hozzáadás...' />
+	<TEXT id="msgphoto_regpict_complete"	value='Hozzáadva a kedvencekhez.' />
+	<TEXT id="msgphoto_regpict_fail"	value='Hozzáadás sikertelen.' />
+	<TEXT id="msgphoto_regpict_max"	value='Nem lehet többet hozzáadni. Töröld a felesleges képeket a Kedvencekből.' />
+	<TEXT id="msgphoto_regpict_empty"	value='Nincs hozzáadható kép.' />
+	<TEXT id="msgphoto_album_make_title"	value='Album létrehozása' />
+	<TEXT id="msgphoto_album_make"	value='Album létrehozása...' />
+	<TEXT id="msgphoto_album_make_complete"	value='Album létrejött.' />
+	<TEXT id="msgphoto_album_make_fail"	value='Album létrehozása sikertelen.' />
+	<TEXT id="msgphoto_album_make_max"	value='Nem lehet több albumot létrehozni. Töröld a felesleges albumokat.' />
+	<TEXT id="msgphoto_album_new"	value='Új album' />
+	<TEXT id="msgphoto_album_name"	value='Album neve' />
+	<TEXT id="msgphoto_album_del_ask"	value='Törlöd az összes képet ebben az albumban?' />
+	<TEXT id="msgphoto_album_del_ask_entity"	value='Törlöd az albumot a PlayStation®BB egységről. A kedvencként jelölt képek is törlődnek.' />
+	<TEXT id="msgphoto_album_del_ask_entity2"	value='Biztos vagy benne?' />
+	<TEXT id="msgphoto_album_del"	value='Törlés...' />
+	<TEXT id="msgphoto_album_del_complete"	value='Törlés kész.' />
+	<TEXT id="msgphoto_album_del_fail"	value='Törlés sikertelen.' />
+	<TEXT id="msgphoto_pict_del_ask"	value='Törlöd a képet?' />
+	<TEXT id="msgphoto_pict_del_ask_entity"	value='Törlöd a képet a PlayStation®BB egységről. A kedvencekből is törlődik.' />
+	<TEXT id="msgphoto_pict_del_ask_entity2"	value='Biztos vagy benne?' />
+	<TEXT id="msgphoto_pict_del_ask_protect"	value='Védett képeket készülsz törölni..' />
+	<TEXT id="msgphoto_pict_del"	value='Törlés...' />
+	<TEXT id="msgphoto_pict_del_complete"	value='Törlés kész..' />
+	<TEXT id="msgphoto_pict_del_fail"	value='Törlés sikertelen.' />
+	<TEXT id="msgphoto_pict_del_favorite_ask"	value='Törlöd a kedvencekből?' />
+	<TEXT id="msgphoto_pict_checkinall_ask"	value='Átviszed az összes képet a gyűjteménybe?' />
+	<TEXT id="msgphoto_pict_send_device_list"	value='Cél kiválasztása' />
+	<TEXT id="msgphoto_pict_checkin"	value='Átvitel...' />
+	<TEXT id="msgphoto_pict_checkin_complete"	value='Átvitel kész' />
+	<TEXT id="msgphoto_pict_checkin_cannot"	value='Ez a kép nem vihető át.' />
+	<TEXT id="msgphoto_pict_checkin_cancel"	value='Átvitel megszakítva.' />
+	<TEXT id="msgphoto_pict_checkin_passing"	value='Az elsőig elkészült.' />
+	<TEXT id="msgphoto_pict_usb_nodevice"	value='Nincs cél.' />
+	<TEXT id="msgphoto_pict_usb_max"	value='Nem lehet többet átvinni. Töröld a felesleges képeket a cél albumból.' />
+	<TEXT id="msgphoto_pict_checkin_fail"	value='Átvitel sikertelen.' />
+	<TEXT id="msgphoto_pict_checkin_fail_possible"	value='Lehet, hogy a kép nem került át megfelelően' />
+	<TEXT id="msgphoto_pict_nospace"	value='Nincs elég szabad hely. Töröld a felesleges képeket a gyűjteményből.' />
+	<TEXT id="msgphoto_pict_warn_filemax"	value='Nem lehet átvinni, mert az albumok száma elérte a limitet. Töröld a felesleges albumokat.' />
+	<TEXT id="msgphoto_warn_usb_connect"	value='Ellenőrizd, hogy a digitális kamera megfelelően csatlakozik.' />
+	<TEXT id="msgphoto_pict_checkout_ask"	value='Átviszed a képet a digitális kamerára?' />
+	<TEXT id="msgphoto_pict_checkout_mswrite_disable"	value='A kamera adathordozója írásvédett lehet.' />
+	<TEXT id="msgphoto_pict_external_device_nospace"	value='Nincs elég szabad hely a kamera adathordozóján.' />
+	<TEXT id="msgphoto_usb_samedata"	value='Már létezik ilyen nevű kép a kamerán.' />
+	<TEXT id="msgphoto_pict_checkout_warn_string"	value='Az ilyen karaktereket tartalmazó képek nem vihetők át.' />
+	<TEXT id="msgphoto_usb_noms"	value='Nincs adathordozó a kamerában.' />
+	<TEXT id="msgphoto_pict_connecting"	value='Kapcsolat ellenőrzése...' />
+	<TEXT id="msgphoto_pict_finding"	value='Adatok betöltése...' />
+	<TEXT id="msgphoto_pict_none"	value='Nincs adat.' />
+	<TEXT id="msgphoto_pict_corrupt"	value='A kép sérült.' />
+	<TEXT id="msgphoto_pict_sizeerror_1"	value='A kép felbontása túl nagy a megjelenítéshez.' />
+	<TEXT id="msgphoto_pict_sizeerror_2"	value='' />
+	<TEXT id="msgphoto_pict_nosupport"	value='Ez a fájlformátum nem támogatott.' />
+	<TEXT id="msgphoto_warn_database"	value='A tartalomkezelési adatok sérültek. Javítsd ki.' />
+	<TEXT id="msgphoto_usb_nodevice"	value='Csatlakoztasd a' />
+	<TEXT id="msgphoto_usb_nodevice2"	value='kamerát és a kártyát' />
+	<TEXT id="msgphoto_warn_external_device_eject"	value='Ne húzd ki a digitális kamerát.' />
+	<TEXT id="msgphoto_warn_console_power"	value='Ne kapcsold ki a PlayStation®2-t.' />
+	<TEXT id="msgphoto_warn_wait"	value='Kérlek, várj.' />
+	<TEXT id="msgphoto_input_fail_noname" value='Nem adtál meg nevet.' /> 
+	<TEXT id="msgphoto_input_fail_character" value='Érvénytelen karaktereket tartalmaz.' /> 
+	<TEXT id="msgphoto_input_fail_longname" value='Túl hosszú név.' /> 
+	<TEXT id="msgphoto_input_fail_none" value='Nem adtál meg semmit.' /> 
+	<TEXT id="msgphoto_input_fail_nochange" value='Ez az elem nem módosítható.' /> 
+	<TEXT id="msgphoto_hddimport_copy_found2"	value='Talált tartalom.' />
+	<TEXT id="msgphoto_hddimport_copy_found1"	value='Hálózatról letöltve..' />
+	<TEXT id="msgphoto_hddimport_copy_ask1"	value='Beolvasod?' />
+	<TEXT id="msgphoto_hddimport_copy"	value='Beolvasás...' />
+	<TEXT id="msgphoto_hddimport_copy_complete"	value='Beolvasás kész.' />
+	<TEXT id="msgphoto_hddimport_copy_fail"	value='Beolvasás sikertelen.' />
+	<TEXT id="msgphoto_hddimport_title_album"	value='Letöltések' />
+	<TEXT id="msgphoto_albuminfo_album"	value='Album neve' />
+	<TEXT id="msgphoto_albuminfo_date"	value='Létrehozás dátuma' />
+	<TEXT id="msgphoto_albuminfo_time"	value='Létrehozás ideje' />
+	<TEXT id="msgphoto_albuminfo_filesize"	value='Méret' />
+	<TEXT id="msgphoto_albuminfo_album_number"	value='Képek száma' />
+	<TEXT id="msgphoto_photoinfo_pict"	value='Kép neve' />
+	<TEXT id="msgphoto_photoinfo_album"	value='Album neve' />
+	<TEXT id="msgphoto_photoinfo_data"	value='Létrehozás dátuma' />
+	<TEXT id="msgphoto_photoinfo_size"	value='Méret' />
+	<TEXT id="msgphoto_photoinfo_resolution"	value='Felbontás' />
+	<TEXT id="msgphoto_photoinfo_pixel"	value='Pixel' />
+	<TEXT id="msgphoto_photoinfo_fileform"	value='Fájltípus' />
+	<TEXT id="msgphoto_pict_form_bmp"	value='BMP' />
+	<TEXT id="msgphoto_pict_form_gif"	value='GIF' />
+	<TEXT id="msgphoto_pict_form_png"	value='PNG' />
+	<TEXT id="msgphoto_pict_form_tiff"	value='TIFF' />
+	<TEXT id="msgphoto_pict_form_jpeg"	value='JPEG' />
+	<TEXT id="msgphoto_info_size_kbyte1"	value='%d KB' />
+	<TEXT id="msgphoto_info_size_kbyte2"	value='%d,%03d KB' />
+	<TEXT id="msgphoto_info_size_mbyte1"	value='%d MB' />
+	<TEXT id="msgphoto_info_size_mbyte2"	value='%d,%03d MB' />
+	<TEXT id="msgphoto_info_size_err"	value='Hiba a méret lekérdezésekor' />
+	<TEXT id="msgphoto_info_space"	value='Tárhely' />
+	<TEXT id="msgphoto_info_freespace"	value='Szabad hely' />
+	<TEXT id="msgphoto_info_freespace_kbyte1"	value='Szabad hely%4d KB' />
+	<TEXT id="msgphoto_info_freespace_kbyte2"	value='Szabad hely%d,%03d KB' />
+	<TEXT id="msgphoto_info_freespace_mbyte1"	value='Szabad hely%4d MB' />
+	<TEXT id="msgphoto_info_freespace_mbyte2"	value='Szabad hely%d,%03d MB' />
+	<TEXT id="msgphoto_info_pict_num"	value='%d kép' />
+
+</RESOURCE>

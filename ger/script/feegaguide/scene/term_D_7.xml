@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド・用語解説(feega)　2003.5.7  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="200" z="0" fontsize="12"  valign="center">
+	<LINE>Sony Finance International Inc. erhebt im Auftrag</LINE>
+	<LINE>des Inhalts-/Dienstanbieters die Gebühren für</LINE>
+	<LINE>kostenpflichtige Inhalte/Dienste, die über</LINE>
+	<LINE>feega erworben werden können.</LINE>
+	<LINE>Bitte folgen Sie beim Kauf von Inhalten/</LINE>
+	<LINE>Dienstleistungen den Anweisungen auf</LINE>
+	<LINE>dem Bildschirm.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Tipps】</LINE>
+	<LINE>Beim Kauf von Inhalten oder Diensten werden Ihnen die</LINE>
+	<LINE>Rechnungs- und Vorgangsnummer auf dem Bildschirm sowie</LINE>
+	<LINE>per Email mitgeteilt. Bitte notieren und bewahren</LINE>
+	<LINE>Sie diese sorgfältig auf, da sie bei Anfragen an</LINE>
+	<LINE>den feega Kundensupport benötigt werden.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Verfügbare Inhalte/Dienste auswählen◆</LINE>
+	<LINE>Listet die zum Kauf verfügbaren Inhalte/Dienste auf.</LINE>
+	<LINE>Auf dem Bildschirm erscheint bei der Auswahl eines</LINE>
+	<LINE>Inhalts/Dienstes eines der folgenden Symbole:</LINE>
+	<LINE>@@IMG src="../images/feegaicon.png" x="0" y="0" w="430" h="165"@@</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Abonnementtyp auswählen◆</LINE>
+	<LINE>Ablaufdatum und Preis der Inhalte/Dienste hängen vom</LINE>
+	<LINE>gewählten Abonnementtyp ab. Zur Auswahl stehen</LINE>
+	<LINE>fortlaufende und befristete Abonnements.</LINE>
+	<LINE></LINE>
+	<LINE>・Fortlaufende Abonnements</LINE>
+	<LINE>  Unabhängig von der Nutzung der Inhalte/Dienste wird</LINE>
+	<LINE>  jeden Monat ein fester Betrag abgebucht, bis das</LINE>
+	<LINE>  Abonnement gekündigt wird. Die Zahlung kann nur</LINE>
+	<LINE>  per Kreditkarte erfolgen, weshalb Ihre Kreditkarten-</LINE>
+	<LINE>  daten bei feega registriert sein müssen. Der erste</LINE>
+	<LINE>  Monat ist vom Kaufdatum bis Monatsende kostenlos.</LINE>
+	<LINE>  Im Kündigungsmonat wird Ihnen der gesamte Monat in</LINE>
+	<LINE>  Rechnung gestellt, unabhängig vom Kündigungsdatum.</LINE>
+	<LINE>  Wenn Sie dasselbe Abonnement im gleichen Monat</LINE>
+	<LINE>  mehrfach kaufen, wird Ihnen der Monat nur einmal</LINE>
+	<LINE>	in Rechnung gestellt.</LINE>
+	<LINE>・Befristete Abonnements</LINE>
+	<LINE>  Die Gebühren werden für einen bestimmten Zeitraum</LINE>
+	<LINE>  abgebucht. Kreditkarten und WebMoney werden als</LINE>
+	<LINE>  Zahlungsmittel akzeptiert. Nach dem Ablaufdatum ist der</LINE>
+	<LINE>  Inhalt/Dienst nicht mehr verfügbar, eine Verlängerung</LINE>
+	<LINE>  ist durch den Kauf eines weiteren Abonnements jedoch</LINE>
+	<LINE>  möglich. Ein bereits erworbenes Abonnement kann nicht</LINE>
+	<LINE>  gekündigt werden.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Service-Nutzungsverlauf anzeigen◆</LINE>
+	<LINE>Sie können den Nutzungsverlauf gekaufter Inhalte/</LINE>
+	<LINE>Dienste unter dem Punkt "Details zur Dienstnutzung</LINE>
+	<LINE>anzeigen" einsehen.</LINE>
+	<LINE></LINE>
+	<LINE>Bei fortlaufenden Abonnements ist der erste Monat der</LINE>
+	<LINE>Nutzung kostenlos. Der Nutzungsverlauf eines Dienstes</LINE>
+	<LINE>ist daher erst ab dem Monat einsehbar, in dem die erste</LINE>
+	<LINE>Abrechnung gebucht wurde. Die Nutzung des laufenden</LINE>
+	<LINE>Monats wird erst am Monatsende angezeigt.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Verfügbare Dienste anzeigen◆</LINE>
+	<LINE>Unter "Liste verfügbarer Dienste" können Sie alle von</LINE>
+	<LINE>Ihnen gebuchten Inhalte/Dienste einsehen, die innerhalb</LINE>
+	<LINE>des Gültigkeitszeitraums liegen.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="term_C_6.xml" LnkNum="2"/>
+
+    <TEXT  id="menu_item_03" group="menu_item"  value="Inhalte/Dienste kaufen" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

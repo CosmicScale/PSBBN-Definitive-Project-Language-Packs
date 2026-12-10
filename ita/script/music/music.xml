@@ -1,0 +1,316 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+	<SCRIPT id="main" src="music.amx" type="binary/small"/>
+
+	<SCRIPT id="general_menu" src="../parts/general_menu.amx" type="binary/small"/>
+	<SCRIPT id="general_menu_item" src="../parts/general_menu_item.amx" type="binary/small"/>
+	<SCRIPT id="label_item" src="../parts/label_item.amx" type="binary/small"/>
+	<SCRIPT id="album_item" src="../parts/album_item.amx" type="binary/small"/>
+	<SCRIPT id="scroll_bar" src="../parts/scroll_bar.amx" type="binary/small"/>
+	<SCRIPT id="radio_button_v" src="../parts/radio_button_v.amx" type="binary/small"/>
+	<SCRIPT id="focus" src="../parts/focus.amx" type="binary/small"/>
+	<SCRIPT id="focus_box" src="../parts/focus_box.amx" type="binary/small"/>
+	<SCRIPT id="device_image" src="../parts/device_image.amx" type="binary/small"/>
+	<SCRIPT id="window" src="../parts/window.amx" type="binary/small"/>
+	<SCRIPT id="progress_bar" src="../parts/progress_bar.amx" type="binary/small"/>
+	<SCRIPT id="progress_window" src="progress_window.amx" type="binary/small"/>
+	<SCRIPT id="confirm_ok" src="../parts/confirm_ok.amx" type="binary/small"/>
+	<SCRIPT id="confirm_yesno" src="../parts/confirm_yesno.amx" type="binary/small"/>
+	<SCRIPT id="confirm_d" src="../parts/confirm_d.amx" type="binary/small"/>
+
+	<SCRIPT id="music_dialog" src="music_dialog.amx" type="binary/small"/>
+	<SCRIPT id="music_import" src="music_import.amx" type="binary/small"/>
+
+	<IMG id="default_icon" group="" src="../../data/test/tex/default_icon/Music_Album.tm2"/>
+	<IMG id="favorite_icon" group="" src="../../data/test/tex/default_icon/Favor_Album.tm2"/>
+	<IMG id="disc_icon" group="" src="../../data/test/tex/disc_icon.tm2"/>
+
+	<LINK id="bg" href="../common/bg.xml" />
+	<LINK id="top" href="file://opt0/bn/script/top.xml"/>
+	<LINK id="help" href="file://opt0/bn/script/help/help.xml"/>
+	<LINK id="manual" href="file://opt0/bn/script/help/help.xml"/>
+	<LINK id="info" href="file://opt0/bn/script/music/infomenu.xml"/>
+	<LINK id="player" href="file://opt0/bn/script/music/music_player.xml"/>
+
+
+	<TEXT id="text_CDLABEL" value="Disco" />
+	<TEXT id="text_PDLABEL" value="Lettore Audio" />
+
+	<TEXT id="text_YES"	value="Si" />
+	<TEXT id="text_NO"	value="No" />
+	<TEXT id="text_OK"	value="Ok" />
+	<TEXT id="text_CANCEL"	value="Annulla" />
+	<TEXT id="text_PERCENT"	value="%3d％" />
+
+	<TEXT id="color_name_0"	value="Blu" />
+	<TEXT id="color_name_1"	value="Verde" />
+	<TEXT id="color_name_2"	value="Giallo" />
+	<TEXT id="color_name_3"	value="Arrancione" />
+	<TEXT id="color_name_4"	value="Rosso" />
+	<TEXT id="color_name_5"	value="Rosa" />
+	<TEXT id="color_name_6"	value="Viola" />
+
+	<TEXT id="albummenu_favo"	group="album_menu" value="Preferiti" />
+	<TEXT id="albummenu_library"	group="album_menu" value="Raccolta" />
+	<TEXT id="albummenu_disc"	group="album_menu" value="Disco" />
+	<TEXT id="albummenu_pd"		group="album_menu" value="Lettore Audio" />
+
+
+	<MENUGROUP id="optmenu0" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="optmenu0_title" label="Opzioni" />
+	    <ITEM id="command_checkout" label="Check-Out" />
+	    <ITEM id="command_delete" label="Elimina" />
+	    <ITEM id="command_info" label="Informazioni" />
+	</MENUGROUP>
+
+	<MENUGROUP id="optmenu1" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="optmenu1_title" label="Opzioni" />
+	    <ITEM id="command_checkout" label="Check-Out" />
+	    <ITEM id="command_info" label="Informazioni" />
+	</MENUGROUP>
+
+	<MENUGROUP id="optmenu2" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="optmenu2_title" label="Opzioni" />
+	    <ITEM id="command_info" label="Informazioni" />
+	</MENUGROUP>
+
+	<MENUGROUP id="optmenu3" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="optmenu3_title" label="Opzioni" />
+	    <ITEM id="command_checkin" label="Check-in" />
+	    <ITEM id="command_delete" label="Elimina" />
+	    <ITEM id="command_info" label="Informazioni" />
+	</MENUGROUP>
+
+	<MENUGROUP id="optmenu4" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="optmenu4_title" label="Opzioni" />
+		<ITEM id="submenu_preference" label="Impostazioni" subgroup="optmenu5" />
+	</MENUGROUP>
+
+	<MENUGROUP id="optmenu5" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="optmenu5_title" label="Impostazioni" />
+		<ITEM id="submenu_quality" label="Qualità Registrazione" subgroup="optmenu6" />
+	</MENUGROUP>
+
+	<MENUGROUP id="optmenu6" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="optmenu6_title" label="Qualità Registrazione" />
+		<ITEM id="radio_quality_high" label="132 kbps" />
+		<ITEM id="radio_quality_norm" label="105 kbps" />
+		<ITEM id="radio_quality_low" label="66 kbps" />
+	</MENUGROUP>
+
+
+	<TEXT id="chmenu0" group="chmenu" subgroup="chmenu0" value="Canale" />
+	<TEXT id="chmenu_pref" group="chmenu0" value="Impostazioni" />
+	<TEXT id="chmenu_select" group="chmenu0" value="Canale" />
+
+	<TEXT id="optmenu0" group="optmenu" subgroup="optmenu0" value="Opzioni" />
+	<TEXT id="optmenu_checkout" group="optmenu0" value="Check-out" />
+	<TEXT id="optmenu_delete" group="optmenu0" value="Elimina" />
+	<TEXT id="optmenu_info" group="optmenu0" value="Informazioni" />
+
+	<TEXT id="optmenu1" group="optmenu" subgroup="optmenu1" value="Opzioni" />
+	<TEXT id="optmenu_checkout" group="optmenu1" value="Check-out" />
+	<TEXT id="optmenu_info" group="optmenu1" value="Informazioni" />
+
+	<TEXT id="optmenu2" group="optmenu" subgroup="optmenu2" value="Opzioni" />
+	<TEXT id="optmenu_info" group="optmenu2" value="Informazioni" />
+
+	<TEXT id="optmenu3" group="optmenu" subgroup="optmenu3" value="Opzioni" />
+	<TEXT id="optmenu_checkin" group="optmenu3" value="Check-in" />
+	<TEXT id="optmenu_delete" group="optmenu3" value="Elimina" />
+	<TEXT id="optmenu_info" group="optmenu3" value="Informazioni" />
+
+	<TEXT id="dialog_pref" group="chmenu_pref" value="Impostazioni" />
+	<TEXT id="pref_quality" group="dialog_pref" value="Recording Quality" />
+	<TEXT id="quality_high" group="pref_quality" value="132 kbps" />
+	<TEXT id="quality_norm" group="pref_quality" value="105 kbps" />
+	<TEXT id="quality_low" group="pref_quality" value="66 kbps" />
+
+	<TEXT id="msgmusic_btn_enter"	value='Invio' />
+	<TEXT id="msgmusic_btn_back"	value='Indietro' />
+	<TEXT id="msgmusic_btn_option"	value='Opzioni' />
+	<TEXT id="msgmusic_common_yes"	value='Sì' />
+	<TEXT id="msgmusic_common_no"	value='No' />
+	<TEXT id="msgmusic_common_cancel"	value='Annulla' />
+	<TEXT id="msgmusic_common_ok"	value='OK' />
+	<TEXT id="msgmusic_ch_music"	value='Canale Musica' />
+	<TEXT id="msgmusic_menu_favorite"	value='Preferiti' />
+	<TEXT id="MUSIC-PSBBNOW"	value='Info Nuovo Album' />
+	<TEXT id="msgmusic_menu_library"	value='Raccolta' />
+	<TEXT id="msgmusic_menu_cd"	value='Disco' />
+	<TEXT id="msgmusic_menu_pd"	value='Lettore Audio' />
+	<TEXT id="msgmusic_optmenut_library_favorite"	value='Preferiti' />
+	<TEXT id="msgmusic_settting"	value='Impostazioni' />
+	<TEXT id="msgmusic_settting_rec_quality"	value='Qualità Registrazione' />
+	<TEXT id="msgmusic_settting_rec_quality_high"	value='132 kbps' />
+	<TEXT id="msgmusic_settting_rec_quality_normal"	value='105 kbps' />
+	<TEXT id="msgmusic_settting_rec_quality_low"	value='66 kbps' />
+	<TEXT id="msgmusic_tracktop_shuffle"	value='Ord. Casuale' />
+	<TEXT id="msgmusic_tracktop_shuffle_on"	value='Attiva' />
+	<TEXT id="msgmusic_tracktop_shuffle_off"	value='Disattiva' />
+	<TEXT id="msgmusic_plymod_repeat"	value='Ripeti' />
+	<TEXT id="msgmusic_tracktop_shuffle_all"	value='Tutti' />
+	<TEXT id="msgmusic_tracktop_shuffle_single"	value='1' />
+	<TEXT id="msgmusic_optmenu_album_option"	value='Opzioni' />
+	<TEXT id="msgmusic_optmenu_album_checkout"	value='Check-Out' />
+	<TEXT id="msgmusic_optmenu_album_delete"	value='Elimina' />
+	<TEXT id="msgmusic_optmenu_album_info"	value='Informazioni' />
+	<TEXT id="msgmusic_optmenu_favorite_option"	value='Opzioni' />
+	<TEXT id="msgmusic_optmenu_favorite_checkout"	value='Check-Out' />
+	<TEXT id="msgmusic_optmenu_favorite_info"	value='Informazioni' />
+	<TEXT id="msgmusic_optmenu_cd_option"	value='Opzioni' />
+	<TEXT id="msgmusic_optmenu_cd_info"	value='Informazioni' />
+	<TEXT id="msgmusic_optmenu_pd_option"	value='Opzioni' />
+	<TEXT id="msgmusic_optmenu_pd_checkin"	value='Check-In' />
+	<TEXT id="msgmusic_optmenu_pd_info"	value='Informazioni' />
+	<TEXT id="msgmusic_optmenut_library_option"	value='Opzioni' />
+	<TEXT id="msgmusic_optmenut_library_addfavorite"	value='Aggiungi ai Preferiti' />
+	<TEXT id="msgmusic_optmenut_library_checkout"	value='Check-Out' />
+	<TEXT id="msgmusic_optmenut_library_delete"	value='Elimina' />
+	<TEXT id="msgmusic_optmenut_library_info"	value='Informazioni' />
+	<TEXT id="msgmusic_optmenut_tfavorite_option"	value='Opzioni' />
+	<TEXT id="msgmusic_optmenut_tfavorite_checkout"	value='Check-Out' />
+	<TEXT id="msgmusic_optmenut_tfavorite_delete"	value='Elimina dai Preferiti' />
+	<TEXT id="msgmusic_optmenut_tfavorite_info"	value='Informazioni' />
+	<TEXT id="msgmusic_optmenut_cdda_option"	value='Opzioni' />
+	<TEXT id="msgmusic_optmenut_cdda_info"	value='Informazioni' />
+	<TEXT id="msgmusic_optmenut_pd_option"	value='Opzioni' />
+	<TEXT id="msgmusic_optmenut_pd_checkin"	value='Check-In' />
+	<TEXT id="msgmusic_optmenut_pd_info"	value='Informazioni' />
+	<TEXT id="msgmusic_ainfo_audiocd"	value='CD Audio' />
+	<TEXT id="msgmusic_ainfo_album"	value='Nome Album' />
+	<TEXT id="msgmusic_ainfo_album_default"	value='Album' />
+	<TEXT id="msgmusic_ainfo_artist"	value='Artista' />
+	<TEXT id="msgmusic_ainfo_artist_default"	value='Sconosciuto' />
+	<TEXT id="msgmusic_ainfo_data"	value='Anno' />
+	<TEXT id="msgmusic_ainfo_genre"	value='Genere' />
+	<TEXT id="msgmusic_ainfo_time"	value='Durata' />
+	<TEXT id="msgmusic_ainfo_filesize"	value='Dimensione' />
+	<TEXT id="msgmusic_tinfo_album"	value='Nome Album' />
+	<TEXT id="msgmusic_tinfo_album_default"	value='Album' />
+	<TEXT id="msgmusic_tinfo_track"	value='Nome Traccia' />
+	<TEXT id="msgmusic_tinfo_track_default"	value='Traccia' />
+	<TEXT id="msgmusic_tinfo_artist"	value='Artista' />
+	<TEXT id="msgmusic_tinfo_artist_unknown" value='Sconosciuto' />
+	<TEXT id="msgmusic_tinfo_data"	value='Anno' />
+	<TEXT id="msgmusic_tinfo_genre"	value='Genere' />
+	<TEXT id="msgmusic_tinfo_time"	value='Durata' />
+	<TEXT id="msgmusic_tinfo_size"	value='Dimensione' />
+	<TEXT id="msgmusic_tinfo_size_MB"	value='%d MB' />
+	<TEXT id="msgmusic_tinfo_size_KB"	value='%d KB' />
+	<TEXT id="msgmusic_tinfo_size_fileformat"	value='Formato File' />
+	<TEXT id="msgmusic_tinfo_format_pcm"	value='PCM' />
+	<TEXT id="msgmusic_tinfo_format_lp2"	value='（LP2 Stereo）' />
+	<TEXT id="msgmusic_tinfo_format_lp4"	value='（LP4 Stereo）' />
+	<TEXT id="msgmusic_tinfo_format_mono"	value='（Mono）' />
+	<TEXT id="msgmusic_tinfo_format_stereo"	value='（Stereo）' />
+	<TEXT id="msgmusic_tinfo_format_atrac"	value='ATRAC3' />
+	<TEXT id="msgmusic_tinfo_filetype_atrac"	value='ATRAC' />
+	<TEXT id="msgmusic_tinfo_132k"	value='(132 kbps)' />
+	<TEXT id="msgmusic_tinfo_105k"	value='(105 kbps)' />
+	<TEXT id="msgmusic_tinfo_66k"	value='(66 kbps)' />
+	<TEXT id="msgmusic_tinfo_slash"	value='/' />
+	<TEXT id="msgmusic_info_playcnt"	value='Check-Out' />
+	<TEXT id="msgmusic_info_playcnt_n"	value='Tempo rimanente %d' />
+	<TEXT id="msgmusic_addalbum_ask"	value='Registra questo CD ?' />
+	<TEXT id="msgmusic_addalbum_recarea"	value='Riserva spazio per registrazione...' />
+	<TEXT id="msgmusic_addalbum_rec"	value='Registrazione...' />
+	<TEXT id="msgmusic_addalbum_percent"	value='%3d％' />
+	<TEXT id="msgmusic_addalbum_rec_cancel_complete"	value='La registrazione è stata annullata.' />
+	<TEXT id="msgmusic_addalbum_complete"	value='Registrazione completata.' />
+	<TEXT id="msgmusic_addalbum_fail"	value='Registrazione fallita.' />
+	<TEXT id="msgmusic_addalbum_recarea_full"	value='Non è stato possibile garantire lo spazio necessario per la registrazione. Elimina i giochi non necessari.' />
+	<TEXT id="msgmusic_addalbum_nospace"	value='Spazio libero insufficiente. Elimina le tracce indesiderate dalla tua raccolta.' />
+	<TEXT id="msgmusic_addalbum_warn_max"	value='La registrazione non è possibile perché il numero di album nella raccolta supera il limite massimo. Eliminare gli album non necessari.' />
+	<TEXT id="msgmusic_regtrack_ask"	value='Selezione destinazione' />
+	<TEXT id="msgmusic_regtrack_add"	value='Adding...' />
+	<TEXT id="msgmusic_regtrack_complete"	value='Aggiunto ai Preferiti.' />
+	<TEXT id="msgmusic_regtrack_fail"	value='Aggiunta fallita.' />
+	<TEXT id="msgmusic_regtrack_nospace"	value='Spazio libero insufficiente.' />
+	<TEXT id="msgmusic_regtrack_max"	value='Non è possibile aggiungere altro. Elimina le tracce indesiderate dai Preferiti.' />
+	<TEXT id="msgmusic_album_del_ask"	value='Sei sicuro di voler eliminare tutte le Tracce di questo Album ?' />
+	<TEXT id="msgmusic_album_del_ask_entity"	value='Eliminazione album dalla unità PlayStation®BB. Contemporaneamente verranno eliminate anche le tracce registrate come preferite.' />
+	<TEXT id="msgmusic_album_del_ask_entity2"	value='Sei sicuro ?' />
+	<TEXT id="msgmusic_album_del"	value='Eliminazione...' />
+	<TEXT id="msgmusic_album_del_complete"	value='Eliminazione completata.' />
+	<TEXT id="msgmusic_album_del_fail"	value='Eliminazione fallita.' />
+	<TEXT id="msgmusic_track_del_ask"	value='Eliminare Traccia ?' />
+	<TEXT id="msgmusic_track_del_ask_entity"	value='Eliminazione brano dalla unità PlayStation®BB. Contemporaneamente verranno eliminati anche i brani registrati come preferiti.' />
+	<TEXT id="msgmusic_track_del_ask_entity2"	value='Sei sicuro ?' />
+	<TEXT id="msgmusic_track_del"	value='Eliminazione...' />
+	<TEXT id="msgmusic_track_del_complete"	value='Eliminazione completata.' />
+	<TEXT id="msgmusic_track_del_fail"	value='Eliminazione fallita.' />
+	<TEXT id="msgmusic_track_warn_track_none"	value='Non ci sono tracce che possono essere eliminate.' />
+	<TEXT id="msgmusic_track_del_favorite_ask"	value='Eliminare dai Preferiti ?' />
+	<TEXT id="msgmusic_album_chkin_ask"	value='Check-in tutte le tracce ?' />
+	<TEXT id="msgmusic_album_chkin_cannot"	value='È possibile effettuare il Check-in solo delle Tracce estratte da questa unità PlayStation®BB.' />
+	<TEXT id="msgmusic_album_chkin"	value='Check-in...' />
+	<TEXT id="msgmusic_album_chkin_complete"	value='Check-in completato.' />
+	<TEXT id="msgmusic_album_chkin_fail_cinfonone"	value='Ci sono %d tracce che non è stato possibile fare il Check-in.' />
+	<TEXT id="msgmusic_album_chkin_fail"	value='Check-in fallito.' />
+	<TEXT id="msgmusic_album_chkin_fail_otherdev"	value='O la traccia non è stata estratta da questa unità PlayStation®BB oppure non è stato possibile trovare la traccia originale.' />
+	<TEXT id="msgmusic_album_chkin_track_none"	value='Nessuna traccia disponibile per il Check-in.' />
+	<TEXT id="msgmusic_track_chkin_ask"	value='Vuoi effettuare il Check-in della tua traccia ?' />
+	<TEXT id="msgmusic_track_chkin_cannot"	value='È possibile effettuare il Check-in solo delle tracce estratte da questa unità PlayStation®BB.'/>
+	<TEXT id="msgmusic_track_chkin"	value='Check-in...' />
+	<TEXT id="msgmusic_track_chkin_complete"	value='Check-in completato.' />
+	<TEXT id="msgmusic_track_chkin_fail"	value='Check-in fallito.' />
+	<TEXT id="msgmusic_track_chkin_fail_cinfonone"	value='O la traccia non è stata estratta da questa unità PlayStation®BB oppure non è stato possibile trovare la traccia originale.' />
+	<TEXT id="msgmusic_chkin_wdisable"	value='Il supporto nel lettore audio potrebbe essere protetto da scrittura.'/>
+	<TEXT id="msgmusic_album_chkout_ask"	value='Vuoi fare il Check-out di tutte le tracce ?' />
+	<TEXT id="msgmusic_album_chkout_announce_md"	value='Controlla il numero di Check-out delle tracce e la quantità di spazio libero sul lettore audio.' />
+	<TEXT id="msgmusic_album_chkout"	value='Check-out...' />
+	<TEXT id="msgmusic_album_chkout_complete"	value='Check-out completato.' />
+	<TEXT id="msgmusic_album_chkout_fail_cntlimit"	value='È stata trovata una traccia che ha superato il limite di checkout. Completate fino a %d tracce.' />
+	<TEXT id="msgmusic_album_chkout_fail"	value='Check-out fallito.' />
+	<TEXT id="msgmusic_album_chkout_fail_cntover"	value='Hai superato il limite di Check-out.' />
+	<TEXT id="msgmusic_chkout_fail_halfway"	value='Spazio libero insufficiente sul lettore audio. Completate fino a %d tracce.' />
+	<TEXT id="msgmusic_album_chkout_fail_trkcp_prohibit"	value='È stata trovata una traccia che non può fare il Check-out. Completate fino a %d tracce.' />
+	<TEXT id="msgmusic_album_chkout_prohibit"	value='Non ci sono tracce disponibili per il Check-out.' />
+	<TEXT id="msgmusic_track_chkout_ask"	value='Eseguire il Check-out della traccia ?' />
+	<TEXT id="msgmusic_track_chkout_announce_md"	value='Controlla il numero di Check-out delle tracce e la quantità di spazio libero sul lettore audio.'/>
+	<TEXT id="msgmusic_track_chkout"	value='Check-out...' />
+	<TEXT id="msgmusic_track_chkout_complete"	value='Check-out completato.' />
+	<TEXT id="msgmusic_track_chkout_fail"	value='Check-out fallito.' />
+	<TEXT id="msgmusic_track_chkout_fail_cntlimit"	value='Hai superato il limite di Check-out.' />
+	<TEXT id="msgmusic_track_chkout_prohibit"	value='Questa traccia non può essere sottoposta a Check-out.' />
+	<TEXT id="msgmusic_chkout_cancel"	value='Annullamento del Check-out...' />
+	<TEXT id="msgmusic_chkout_cancel_complete"	value='Check-out annullato.' />
+	<TEXT id="msgmusic_track_chkout_progress"	value='Completate fino a %d tracce.' />
+	<TEXT id="msgmusic_chkout_fail_wdisable"	value='Il supporto nel lettore audio potrebbe essere protetto da scrittura.'/>
+	<TEXT id="msgmusic_chkout_fail_space"	value='Spazio libero insufficiente sul lettore audio.' />
+	<TEXT id="msgmusic_device_connect_confirm"	value='Assicurati che il lettore audio sia collegato correttamente.' />
+	<TEXT id="msgmusic_icon_corrupt"	value='Dati corrotti.' />
+	<TEXT id="msgmusic_icon_notsupport"	value='Questi dati non sono supportati.' />
+	<TEXT id="msgmusic_notsupport"	value='Questo formato file non è supportato.' />
+	<TEXT id="msgmusic_album_getinfo"	value='Caricamento dati...' />
+	<TEXT id="msgmusic_album_none"	value='Nessun dato.' />
+	<TEXT id="msgmusic_album_corrupt"	value='Le informazioni di gestione dei contenuti sono danneggiate. Correggile.' />
+	<TEXT id="msgmusic_track_none"	value='Nessuna traccia.' />
+	<TEXT id="msgmusic_disc_reading"	value='Caricamento disco...' />
+	<TEXT id="msgmusic_disc_none"	value='Nessun disco.' />
+	<TEXT id="msgmusic_disc_notreading"	value='Questo disco non può essere riprodotto.'/>
+	<TEXT id="msgmusic_disc_wrong"	value='Disco sbagliato.' />
+	<TEXT id="msgmusic_usb_connect_confirm"	value='Verifica della connessione...' />
+	<TEXT id="msgmusic_usb_nodevice"	value='Lettore Audio' />
+	<TEXT id="msgmusic_usb_nodevice2"	value='non connesso.' />
+	<TEXT id="msgmusic_usb_insert1"	value='al lettore audio' />
+	<TEXT id="msgmusic_usb_insert2"	value='Inserisci il supporto.' />
+	<TEXT id="msgmusic_warn_external_device_eject"	value='Non scollegare il lettore audio.' />
+	<TEXT id="msgmusic_warn_console_power"	value='Non spegnere la PlayStation®2.' />
+	<TEXT id="msgmusic_warn_wait"	value='Attendere...' />
+	<TEXT id="msgmusic_warn_console_disctray"	value='Non aprire il vassoio del lettore.' />
+	<TEXT id="msgmusic_warn_unitwrong1"	value='Rilevato un errore nel contenuto dell&apos;unità PlayStation®BB.' />
+	<TEXT id="msgmusic_warn_unitwrong2"	value='Contattare il Centro Informazioni di Sony Computer Entertainment Inc.' />
+	<TEXT id="msgmusic_input_fail_noname"	value='Nessun nome inserito.' />
+	<TEXT id="msgmusic_input_fail_character"	value='Contiene caratteri che non possono essere utilizzati.' />
+	<TEXT id="msgmusic_input_fail_longname"	value='Nome troppo lungo.' />
+	<TEXT id="msgmusic_input_fail_none"	value='Nessun nome' />
+	<TEXT id="msgmusic_input_fail_nochange"	value='Questo elemento non può essere modificato.' />
+	<TEXT id="msgmusic_hddimport_copy_found1"	value='scaricato dalla rete' />
+	<TEXT id="msgmusic_hddimport_copy_found2"	value='Contenuto trovato.' />
+	<TEXT id="msgmusic_hddimport_copy_ask1"	value='Vuoi importare ?' />
+	<TEXT id="msgmusic_hddimport_copy"	value='Caricamento...' />
+	<TEXT id="msgmusic_hddimport_copy_complete"	value='Importazione completata.' />
+	<TEXT id="msgmusic_hddimport_copy_fail"	value='Importazione fallita.' />
+</RESOURCE>

@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+	<SCRIPT id="main" src="browser_infomenu.amx" type="binary/small"/>
+	<TEXT id="box" group="" value="■" />
+
+	<SCRIPT id="general_menu" src="../parts/general_menu.amx" type="binary/small"/>
+	<SCRIPT id="info_item" src="../parts/info_item.amx" type="binary/small"/>
+	<SCRIPT id="info_thumb" src="../parts/info_thumb.amx" type="binary/small"/>
+	<SCRIPT id="scroll_bar" src="../parts/scroll_bar.amx" type="binary/small"/>
+	<SCRIPT id="focus" src="../parts/focus.amx" type="binary/small"/>
+	<SCRIPT id="progress_bar" src="../parts/progress_bar.amx" type="binary/small"/>
+	<SCRIPT id="progress_window" src="../parts/progress_window.amx" type="binary/small"/>
+	<SCRIPT id="confirm_ok" src="../parts/confirm_ok.amx" type="binary/small"/>
+	<SCRIPT id="confirm_yesno" src="../parts/confirm_yesno.amx" type="binary/small"/>
+	<SCRIPT id="window" src="../parts/window.amx" type="binary/small"/>
+
+	<TEXT id="info_thumb"	group="menu_title"  value="Information" subgroup="info_thumb_item" />
+
+	<TEXT id="msgutil_devinfo_title"	group="fake_thumb_item" value="Titel" edit="disable"
+					retgroup="menu_title" retid="info_thumb" />
+	<TEXT id="msgutil_devinfo_location"	group="info_thumb_item" value="Speicherort" edit="disable"
+					retgroup="menu_title" retid="info_thumb" />
+	<TEXT id="msgutil_info_size"	group="info_thumb_item" value="Größe" edit="disable"
+					retgroup="menu_title" retid="info_thumb" />
+	<TEXT id="msgutil_info_date"	group="info_thumb_item" value="Zuletzt Mod." edit="disable"
+					retgroup="menu_title" retid="info_thumb" />
+	<TEXT id="msgutil_info_datatype"	group="info_thumb_item" value="Typ" edit="disable"
+					retgroup="menu_title" retid="info_thumb" />
+	<TEXT id="msgutil_info_ope"	group="info_thumb_item" value="Betriebsbed." edit="disable"
+					retgroup="menu_title" retid="info_thumb" />
+
+	<TEXT id="msgutil_btn_enter"	value='Eingabe'/>
+	<TEXT id="msgutil_btn_back"	value='Zurück'/>
+	<TEXT id="msgutil_btn_ver"	value='Optionen'/>
+	<TEXT id="msgutil_common_yes"	value='Ja'/>
+	<TEXT id="msgutil_common_no"	value='Nein'/>
+	<TEXT id="msgutil_common_cancel"	value='Abbrechen'/>
+	<TEXT id="msgutil_common_ok"	value='Ok'/>
+	<TEXT id="msgutil_topmenu_mcmanager"	value='Speicherdaten-Dienstprogramm'/>
+
+	<TEXT id="msgutil_savedata_menu_hdd"	value='Ordner'/>
+	<TEXT id="msgutil_savedata_menu_mc"	value='Memory Card'/>
+	<TEXT id="msgutil_savedata_chmenu_makefolder"	value='Neuer Ordner'/>
+	<TEXT id="msgutil_savedata_optmenuhdd_option"	value='Optionen'/>
+	<TEXT id="msgutil_savedata_optmenuhdd_delete"	value='Löschen'/>
+	<TEXT id="msgutil_savedata_optmenuhdd_info"	value='Informationen'/>
+	<TEXT id="msgutil_savedata_optmenumc_option"	value='Optionen'/>
+	<TEXT id="msgutil_savedata_optmenumc_copy"	value='Kopieren'/>
+	<TEXT id="msgutil_savedata_optmenumc_rename"	value='Umbenennen'/>
+	<TEXT id="msgutil_savedata_optmenumc_move"	value='Verschieben'/>
+	<TEXT id="msgutil_savedata_optmenumc_delete"	value='Löschen'/>
+	<TEXT id="msgutil_savedata_optmenumc_info"	value='Informationen'/>
+	<TEXT id="msgutil_savedata_optmenuvmc_option"	value='Optionen'/>
+	<TEXT id="msgutil_savedata_optmenuvmc_copy"	value='Kopieren'/>
+	<TEXT id="msgutil_savedata_optmenuvmc_move"	value='Verschieben'/>
+	<TEXT id="msgutil_savedata_optmenuvmc_delete"	value='Löschen'/>
+	<TEXT id="msgutil_savedata_optmenuvmc_info"	value='Informationen'/>
+
+	<TEXT id="msgutil_mcdel_wait"	value='Memory Card nicht entfernen.'/>
+	<TEXT id="msgutil_hddcopy_overwrite_wait"	value='Schalten Sie die PlayStation® 2 nicht aus.'/>
+	<TEXT id="msgutil_warn_wait"	value='Bitte warten.'/>
+	<TEXT id="msgutil_vmccopy_device_select"	value='Speicherzielort wählen'/>
+	<TEXT id="msgutil_vmccopy_ask"	value='Kopieren?'/>
+	<TEXT id="msgutil_vmccopy"	value='Kopiert...'/>
+	<TEXT id="msgutil_vmccopy_complete"	value='Kopieren abgeschlossen.'/>
+	<TEXT id="msgutil_vmccopy_fail"	value='Kopieren fehlgeschlagen.'/>
+	<TEXT id="msgutil_vmccopy_nospace"	value='Nicht genug freier Speicherplatz am Speicherzielort.'/>
+	<TEXT id="msgutil_vmccopy_nospace_delete"	value='Nicht genug freier Speicherplatz. Bitte löschen Sie unbenötigte Dateien.'/>
+	<TEXT id="msgutil_vmccopy_morefile"	value='Kopieren nicht möglich.'/>
+	<TEXT id="msgutil_mccopy_decision"	value='Speicherzielort wählen.'/>
+	<TEXT id="msgutil_mccopy_prohibit_"	value='Datei kann nicht kopiert werden.'/>
+	<TEXT id="msgutil_mccopy_overwrite"	value='Datei am Speicherzielort überschreiben?'/>
+	<TEXT id="msgutil_mccopy_prohibit_media"	value='Kopieren nach diesem Zielort nicht möglich.'/>
+	<TEXT id="msgutil_mcform_ask"	value='Zielgerät formatieren?'/>
+	<TEXT id="msgutil_mcform_wait"	value='Formatiert... '/>
+	<TEXT id="msgutil_mcform_fail"	value='Formatieren fehlgeschlagen. '/>
+	<TEXT id="msgutil_mcform_unform"	value='Memory Card nicht formatiert'/>
+	<TEXT id="msgutil_mcform_unform_ask"	value='Möchten Sie die Memory Card formatieren? '/>
+	<TEXT id="msgutil_mcform_unform_wait"	value='Formatiert...'/>
+	<TEXT id="msgutil_mcform_unform_complete"	value='Formatieren abgeschlossen.'/>
+	<TEXT id="msgutil_hddcopy_datamany"	value='Kopieren nicht möglich. Datei ist zu groß. '/>
+	<TEXT id="msgutil_hddcopy_longname"	value='Name der Datei ist zu lang.'/>
+	<TEXT id="msgutil_hddcopy_rename"	value='Bitte geben Sie einen anderen Namen ein.'/>
+	<TEXT id="msgutil_hddcopy_samedata"	value='Es existiert bereits eine Datei mit dem selben Namen am Speicherzielort.'/>
+	<TEXT id="msgutil_hddcopy_nodevice"	value='Kein Speichermedium verfügbar.'/>
+	<TEXT id="msgutil_hddcopy_error1"	value='%s ist beschädigt.'/>
+	<TEXT id="msgutil_hddcopy_error4"	value=''/>
+	<TEXT id="msgutil_hddcopy_error2"	value=''/>
+	<TEXT id="msgutil_hddcopy_error3"	value='Löschen Sie die Datei um fortzufahren.'/>
+	<TEXT id="msgutil_hddcopy_complete_prohibit"	value='Kopiergeschützte Dateien wurden nicht kopiert.  '/>
+	<TEXT id="msgutil_hddcopy_fail_media"	value='Kopieren auf dieses Speichermedium nicht möglich. '/>
+	<TEXT id="msgutil_hddcopy_overwrite_ask"	value='Datei am Speicherzielort überschreiben?  '/>
+	<TEXT id="msgutil_vmcmove_device_select"	value='Speicherzielort wählen'/>
+	<TEXT id="msgutil_vmcmove_ask"	value='Verschieben? '/>
+	<TEXT id="msgutil_vmcmove"	value='Verschiebt...  '/>
+	<TEXT id="msgutil_vmcmove_complete"	value='Verschieben abgeschlossen.'/>
+	<TEXT id="msgutil_vmcmove_fail"	value='Verschieben fehlgeschlagen.'/>
+	<TEXT id="msgutil_vmcmove_nospace"	value='Nicht genug freier Speicherplatz am Speicherzielort.'/>
+	<TEXT id="msgutil_vmcmove_morefile"	value='Es können keine weiteren Dateien verschoben werden.'/>
+	<TEXT id="msgutil_hddmove_datamany"	value='Verschieben nicht möglich. Datei ist zu groß.'/>
+	<TEXT id="msgutil_hddmove_rename"	value='Bitte geben Sie einen neuen Namen ein. '/>
+	<TEXT id="msgutil_hddmove_prohibit"	value='Diese Datei kann nicht verschoben werden. '/>
+	<TEXT id="msgutil_hddmove_prohibit_media"	value='Dieser Titel kann nicht verschoben werden.'/>
+	<TEXT id="msgutil_hddmove_nodevice"	value='Kein Speichermedium verfügbar.'/>
+	<TEXT id="msgutil_hddmove_overwrite_ask"	value='Datei am Speicherzielort überschreiben? '/>
+	<TEXT id="msgutil_hddmove_overwrite_form_ask"	value='Speicherzielort initialisieren? '/>
+	<TEXT id="msgutil_hddmove_overwrite_form_wait"	value='Speicherzielort wird initialisiert...'/>
+	<TEXT id="msgutil_vmcdel_ask"	value='Löschvorgang wirklich starten?'/>
+	<TEXT id="msgutil_vmcdel"	value='Löschvorgang läuft...'/>
+	<TEXT id="msgutil_vmcdel_complete"	value='Löschvorgang abgeschlossen.'/>
+	<TEXT id="msgutil_vmcdel_fail"	value='Löschvorgang fehlgeschlagen.'/>
+	<TEXT id="msgutil_mcdel_prohibit"	value='Dieser Titel kann nicht gelöscht werden.'/>
+	<TEXT id="msgutil_hddrename_input"	value='Bitte geben Sie einen Namen ein.'/>
+	<TEXT id="msgutil_hddrename_wait"	value='Datei wird umbenannt...'/>
+	<TEXT id="msgutil_hddrename_complete"	value='Datei umbenannt.'/>
+	<TEXT id="msgutil_hddrename_fail" value='Umbenennen fehlgeschlagen.'/>
+	<TEXT id="msgutil_hddrename_nodata"	value='Es wurde kein Name eingegeben.'/>
+	<TEXT id="msgutil_hddrename_samedata"	value='Es existiert bereits ein Ordner mit dem selben Namen.'/>
+	<TEXT id="msgutil_hddrename_illigaldata"	value='Name beinhaltet ungültige Zeichen.'/>
+	<TEXT id="msgutil_hddrename_samesysdata"	value='Systemdatei mit dem selben Namen existiert bereits.'/>
+	<TEXT id="msgutil_hdddelete1"	value='Alle in diesem Ordner befindlichen Titel'/>
+	<TEXT id="msgutil_hdddelete2"	value='werden gelöscht.'/>
+	<TEXT id="msgutil_hdddir_make_ask"	value='Ordner erstellen?'/>
+	<TEXT id="msgutil_hdddir_make_inputname"	value='Bitte geben Sie einen Namen für den Ordner ein.'/>
+	<TEXT id="msgutil_hdddir_make_wait"	value='Ordner wird erstellt...'/>
+	<TEXT id="msgutil_hdddir_make_complete"	value='Ordner erstellt.'/>
+	<TEXT id="msgutil_hdddir_make_fail"	value='Ordner konnte nicht erstellt werden.'/>
+	<TEXT id="msgutil_hdddir_make_max"	value='Es können keine weiteren Ordner erstellt werden. Bitte löschen Sie unbenötigte Ordner.'/>
+	<TEXT id="msgutil_hdddir_rename_prohibit"	value='Dieser Ordner kann nicht umbenannt werden.'/>
+	<TEXT id="msgutil_hdddir_delete_prohibit"	value='Dieser Ordner kann nicht gelöscht werden.'/>
+	<TEXT id="msgutil_hdddir_new"	value='Neuer Ordner %d'/>
+	<TEXT id="msgutil_hdddir_copy"	value='kopiere%d%s'/>
+	<TEXT id="msgutil_hdddir_delete_complete"	value='Ordner wurde gelöscht'/>
+	<TEXT id="msgutil_hdddir_delete_fail"	value='Ordner konnte nicht gelöscht werden.'/>
+	<TEXT id="msgutil_hdddir_nospace"	value='Nicht genug freier Speicherplatz um diesen Ordner zu erstellen.'/>
+	<TEXT id="msgutil_hdddir_foldername"	value='Ordnername'/>
+	<TEXT id="msgutil_hddform_wait"	value='Initialisiere...'/>
+<!-- -->
+	<TEXT id="msgutil_devinfo_title"	value='Titel'/>
+	<TEXT id="msgutil_devinfo_location"	value='Speichermedium'/>
+<!-- -->
+	<TEXT id="msgutil_devinfo_location_ps2"	value='PS2'/>
+	<TEXT id="msgutil_devinfo_location_mc"	value='Memory Card/'/>
+	<TEXT id="msgutil_devinfo_location_mcps2"	value='Memory Card (PS2)/'/>
+	<TEXT id="msgutil_devinfo_location_pocket"	value='PocketStation®/'/>
+	<TEXT id="msgutil_devinfo_location_vmc_e"	value='Interne Memory Card/'/>
+	<TEXT id="msgutil_devinfo_location1"	value='1'/>
+	<TEXT id="msgutil_devinfo_location2"	value='2'/>
+	<TEXT id="msgutil_devinfo_location1a"	value='1-A'/>
+	<TEXT id="msgutil_devinfo_location2a"	value='2-A'/>
+	<TEXT id="msgutil_devinfo_nodata"	value='Keine Daten'/>
+	<TEXT id="msgutil_devinfo_folder_none"	value='Keine Ordner.'/>
+	<TEXT id="msgutil_devinfo_mc_none1"	value='Memory Card'/>
+	<TEXT id="msgutil_devinfo_mc_none2"	value='nicht gefunden.'/>
+	<TEXT id="msgutil_devinfo_unformat"	value='uninitialisiert.'/>
+	<TEXT id="msgutil_devinfo_audiocd"	value='Musik CD'/>
+<!-- -->
+	<TEXT id="msgutil_info_size"	value='Dateigröße'/>
+<!-- -->
+	<TEXT id="msgutil_info_size_kbyte1"	value='%d KBytes'/>
+	<TEXT id="msgutil_info_size_kbyte2"	value='%d,%03d KBytes'/>
+	<TEXT id="msgutil_info_size_mbyte1"	value='%d MBytes'/>
+	<TEXT id="msgutil_info_size_mbyte2"	value='%d,%03d MBytes'/>
+	<TEXT id="msgutil_info_size_err"	value='Größe konnte nicht berechnet werden'/>
+	<TEXT id="msgutil_info_space"	value='Speicherplatz'/>
+	<TEXT id="msgutil_info_freespace"	value='Freier Speicher'/>
+	<TEXT id="msgutil_info_freespace_kbyte1"	value='Freier Speicher  %4d KBytes'/>
+	<TEXT id="msgutil_info_freespace_kbyte2"	value='Freier Speicher  %d,%03d KBytes'/>
+	<TEXT id="msgutil_info_freespace_mbyte1"	value='Freier Speicher  %4d MBytes'/>
+	<TEXT id="msgutil_info_freespace_mbyte2"	value='Freier Speicher  %d,%03d MBytes'/>
+	<TEXT id="msgutil_info_conting"	value='Berechne'/>
+<!-- -->
+	<TEXT id="msgutil_info_datatype"	value='Dateityp'/>
+<!-- -->
+	<TEXT id="msgutil_info_datatype_saveps1"	value='Speicherdatei (PlayStation®)'/>
+	<TEXT id="msgutil_info_datatype_saveps2"	value='Speicherdatei (PlayStation®2)'/>
+	<TEXT id="msgutil_info_datatype_pocket"	value='Anwendung (PocketStation®)'/>
+	<TEXT id="msgutil_info_datatype_setting"	value='Einstellungen (PlayStation®2)'/>
+	<TEXT id="msgutil_info_datatype_yourpsbb"	value='Your PlayStation®BB Navigator'/>
+	<TEXT id="msgutil_info_datatype_ps2software"	value='PlayStation®2 Software'/>
+	<TEXT id="msgutil_info_datatype_systemdrv_title"	value='Systemtreiber'/>
+	<TEXT id="msgutil_info_datatype_systemdrv"	value='Systemtreiber (PlayStation®2)'/>
+	<TEXT id="msgutil_info_datatype_systemdata"	value='Systemdatei'/>
+	<TEXT id="msgutil_info_datatype_unknown"	value='Unbekannt'/>
+	<TEXT id="msgutil_info_datatype_broken"	value='Beschädigte Datei'/>
+	<TEXT id="msgutil_info_datatype_general"	value='Datei'/>
+	<TEXT id="msgutil_info_datatype_picture"	value='Bilddatei'/>
+	<TEXT id="msgutil_info_datatype_movie"	value='Videodatei'/>
+	<TEXT id="msgutil_info_datatype_audio"	value='Musikdatei'/>
+	<TEXT id="msgutil_info_datatype_text"	value='Textdatei'/>
+	<TEXT id="msgutil_info_datatype_html"	value='HTML'/>
+<!-- -->
+	<TEXT id="msgutil_info_date"	value='Letzte Aktualisierung'/>
+<!-- -->
+	<TEXT id="msgutil_info_date_num1"	value='%04d/%02d/%02d  %2d:%02d:%02d'/>
+	<TEXT id="msgutil_info_date_bar1"	value='----/--/--  --:--:--'/>
+	<TEXT id="msgutil_info_date_num2"	value='%02d/%02d/%04d  %2d:%02d:%02d'/>
+	<TEXT id="msgutil_info_date_bar2"	value='--/--/----  --:--:--'/>
+	<TEXT id="msgutil_info_date_num3"	value='%02d/%02d/%04d  %2d:%02d:%02d'/>
+	<TEXT id="msgutil_info_date_bar3"	value='--/--/----  --:--:--'/>
+	<TEXT id="msgutil_info_date_num11"	value='%04d/%02d/%02d  %2d:%02d:%02d %s'/>
+	<TEXT id="msgutil_info_date_bar11"	value='----/--/-- --:--:-- --'/>
+	<TEXT id="msgutil_info_date_num12"	value='%02d/%02d/%04d  %2d:%02d:%02d %s'/>
+	<TEXT id="msgutil_info_date_bar12"	value='--/--/---- --:--:-- --'/>
+	<TEXT id="msgutil_info_date_num13"	value='%02d/%02d/%04d  %2d:%02d:%02d %s'/>
+	<TEXT id="msgutil_info_date_bar13"	value='--/--/---- --:--:-- --'/>
+<!-- -->
+	<TEXT id="msgutil_info_ope"	value='Dateischutz'/>
+<!-- -->
+	<TEXT id="msgutil_info_ope_none"	value='Keiner'/>
+	<TEXT id="msgutil_info_ope_copy_prohibit"	value='Kopiergeschützt'/>
+	<TEXT id="msgutil_info_ope_move_prohibit"	value='Verschiebgeschützt'/>
+	<TEXT id="msgutil_info_ope_delete_prohibit"	value='Löschgeschützt'/>
+	<TEXT id="msgutil_status_reading_data"	value='Lade Daten...'/>
+	<TEXT id="msgutil_status_reading_disc"	value='Lade Disc... '/>
+	<TEXT id="msgutil_status_loading"	value='Lädt...'/>
+	<TEXT id="msgutil_status_loading_fail"	value='Disc konnte nicht geladen werden.'/>
+	<TEXT id="msgutil_status_dvdplayer"	value='DVD Player'/>
+	<TEXT id="msgutil_status_dvdplayer_fail"	value='DVD Player konnte nicht gestartet werden.'/>
+
+	<TEXT id="msgutil_error_macadr"	value='Acquisition error'/>
+	<TEXT id="msgutil_error_hdd2"	value=''/>
+	<TEXT id="msgutil_error_hdd3"	value='Bitte starten Sie die PlayStation®2 neu.'/>
+	<TEXT id="msgutil_error_hdd1"	value='Es ist ein Fehler vorgefallen.'/>
+	<TEXT id="msgutil_error_fsck1" value='Es ist ein Fehler im PlayStation®BB Dateisystem des Adapters vorgefallen.'/>
+	<TEXT id="msgutil_error_fsck2" value=''/>
+	<TEXT id="msgutil_error_fsck3" value='Legen Sie die PlayStation®BB Navigator Disc ein und starten Sie "Diagnosis und Repair"'/>
+	<TEXT id="msgutil_error_fsck4" value=''/>
+	<TEXT id="msgutil_error_copy"	value='Verschieben nicht möglich. Datei ist zu groß.'/>
+	<TEXT id="msgutil_error_smart1"	value='Ihr PlayStation®BB Adapter / HDD ist defekt.'/>
+	<TEXT id="msgutil_error_smart2"	value=''/>
+
+
+	<TEXT id="msgutil_error_reinstall1"	value='Die PlayStation®BB installation des Adapters ist beschädigt'/>
+	<TEXT id="msgutil_error_reinstall2"	value=''/>
+	<TEXT id="msgutil_error_reinstall3"	value='Bitte installieren Sie PlayStation®BB über die Navigator Disc neu'/>
+	<TEXT id="msgutil_error_reinstall4"	value=''/>
+
+
+	<TEXT id="msgutil_error_data1"	value='Diese Datei ist beschädigt.'/>
+	<TEXT id="msgutil_error_data2"	value='Bitte löschen Sie diese Datei.'/>
+
+<!-- 以下追加分 /-->
+	<TEXT id="test_msgutil_info_copy_prohibit"	value='Kopieren und Verschieben dieser Datei nicht möglich'/>
+
+</RESOURCE>

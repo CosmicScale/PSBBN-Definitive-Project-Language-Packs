@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  困ったときは　2004.5.28  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" scrollbar="true" skipline="1" width="380.0" visible="15" x="270" y="110" z="0" fontsize="13" >
+	<LINE>Q.18</LINE>
+	<LINE>  Echec de l&apos;envoi/récéption des e-mail.</LINE>
+	<LINE></LINE>
+	<LINE>A.18</LINE>
+	<LINE>・Il y a des erreurs dans les paramètres de base.</LINE>
+	<LINE>  →Vérifiez les réglages dans "Paramètres" du</LINE>
+	<LINE>    menu e-mail. Pour plus d&apos;informations sur les champs à</LINE>
+	<LINE>    remplir, veuillez consulter le manuel de votre</LINE>
+	<LINE>    fournisseur d&apos;adresse e-mail.</LINE>
+	<LINE>・Il y a des oublis ou des erreurs</LINE>
+	<LINE>  dans le paramètrage du serveur.</LINE>
+	<LINE>  →En fonction de votre adresse e-mail, vous devez peut-être</LINE>
+	<LINE>   changer le mode d&apos;authentification du serveur. Vérifiez</LINE>
+	<LINE>    les paramètres avancés dans "Paramètres" du menu</LINE>
+	<LINE>    e-mail.</LINE>
+	<LINE>   Pour plus d&apos;informations sur les champs à remplir,</LINE>
+	<LINE>    veuillez consulter le manuel de votre fournisseur</LINE>
+	<LINE>     d&apos;adresse e-mail.</LINE>
+	<LINE>・Espace disque insuffisant pour utiliser</LINE>
+	<LINE>	la fonction e-mail.</LINE>
+	<LINE>  →Suivez les instructions à l&apos;écran pour effacer</LINE>
+	<LINE>   des données, puis relancez la fonction e-mail .</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="trouble_B_3.xml" LnkNum="18"/>
+
+    <TEXT  id="menu_item_0" group="menu_item" value="Q.18" />
+    <TEXT  id="menu_item_1" group="menu_item" value="" />
+    <TEXT  id="menu_item_2" group="menu_item" value="" />
+    <TEXT  id="menu_item_3" group="menu_item" value="" />
+    <TEXT  id="menu_item_4" group="menu_item" value="" />
+    <TEXT  id="menu_item_5" group="menu_item" value="" />
+
+</RESOURCE>

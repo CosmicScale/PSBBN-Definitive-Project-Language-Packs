@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Componi e Invia una Nuova e-mail◆</LINE>
+	<LINE>Seleziona "Scrivi messaggio" dal Menu e-Mail e premi il pulsante &btn_enter;.</LINE>
+	<LINE>Imposta la destinazione, l'oggetto e il corpo del messaggio. Una volta</LINE>
+	<LINE>completata l'e-mail, seleziona "Invia" e premi il pulsante &btn_enter;.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Rispondi/Inoltra◆</LINE>
+	<LINE>Seleziona un'e-mail e premi il pulsante △. Seleziona</LINE>
+	<LINE>"Rispondi" o "Inoltra" nel menu Opzioni.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Modifica e-mail◆</LINE>
+	<LINE>Per modificare un'e-mail salvata come bozza, seleziona l'e-mail</LINE>
+	<LINE>che desideri modificare dall'elenco delle bozze e premi il pulsante &btn_enter;.</LINE>
+	<LINE>Per modificare un'e-mail inviata o non inviata, seleziona l'e-mail</LINE>
+	<LINE>che desideri modificare e premi il pulsante △. Seleziona "Modifica"</LINE>
+	<LINE>nel menu Opzioni.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Invia e-mail Non Inviate◆</LINE>
+	<LINE>Le e-mail che non vengono inviate vengono salvate nell'elenco</LINE>
+	<LINE>delle e-mail non inviate. Per inviare un'e-mail non inviata,</LINE>
+	<LINE>selezionarla e premere il pulsante △. Selezionare "Invia" nel</LINE>
+	<LINE>menu Opzioni. È anche possibile inviare in batch le e-mail non</LINE>
+	<LINE>inviate. Selezionare "Invia/Ricevi" dal Menu e-Mail e premere</LINE>
+	<LINE>il pulsante &btn_enter;. Selezionare "Invia tutte le e-mail non inviate".</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Suggerimenti】</LINE>
+	<LINE>・Per specificare una destinazione dalla rubrica, selezionare il</LINE>
+	<LINE> campo in cui impostare la destinazione e premere il pulsante △.</LINE>
+	<LINE> Selezionare "Rubrica" ​​nel menu Opzioni.</LINE>
+	<LINE>・Se inserisci più indirizzi e-mail per il destinatario,</LINE>
+	<LINE> separali con virgole.</LINE>
+	<LINE>・Per salvare l'e-mail che stai modificando come bozza, premi il</LINE>
+	<LINE> pulsante &btn_back; nella schermata di creazione o modifica dell'e-mail.</LINE>
+	<LINE> Seleziona "Sì" nella schermata di conferma che ti chiede se desideri</LINE>
+	<LINE> interrompere l'operazione e premi il pulsante &btn_enter;. Quindi, seleziona</LINE>
+	<LINE> "Sì" nella schermata che ti chiede se desideri salvarla come bozza e</LINE>
+	<LINE> premi il pulsante &btn_enter;. L'e-mail verrà salvata nell'elenco Bozze.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_43.xml" LnkNum="4"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Scrivi/Invia e-mail" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

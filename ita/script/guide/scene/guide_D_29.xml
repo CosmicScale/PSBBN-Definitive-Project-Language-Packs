@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Collegare una fotocamera digitale alla porta USB sulla parte</LINE>
+	<LINE>anteriore della "PlayStation 2".</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Note】</LINE>
+	<LINE>・Prima di trasferire le immagini, assicurati che la tua</LINE>
+	<LINE> fotocamera digitale si trovi nelle seguenti condizioni:</LINE>
+	<LINE>  ・Accesa.</LINE>
+	<LINE>  ・Supporto scrivibile inserito.</LINE>
+	<LINE>・Depending on the image format, it may not be possible to</LINE>
+	<LINE>  transfer.</LINE>
+	<LINE>・Non collegare più fotocamere digitali alla "PlayStation 2".</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Trasferire immagini</LINE>
+	<LINE>da una fotocamera digitale◆</LINE>
+	<LINE>Selezionare "Fotocamera Digitale" in "Raccolta".</LINE>
+	<LINE>Selezionare「●」(Trasferisci) in basso a destra dello schermo</LINE>
+	<LINE>che visualizza un elenco di immagini sulla fotocamera.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Note】</LINE>
+	<LINE>・A seconda delle dimensioni e del numero di immagini, il</LINE>
+	<LINE> trasferimento potrebbe richiedere del tempo.</LINE>
+	<LINE>・Non è possibile trasferire le immagini dall'unità</LINE>
+	<LINE> "PlayStation BB" alla fotocamera digitale.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Suggerimenti】</LINE>
+	<LINE>Le fotocamere digitali che supportano Canale delle Foto sono</LINE>
+	<LINE>disponibili nella pagina di supporto del nostro sito web:</LINE>
+	<LINE>(http://www.playstation.jp/info/)</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_28.xml" LnkNum="2"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Trasferisci immagini" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

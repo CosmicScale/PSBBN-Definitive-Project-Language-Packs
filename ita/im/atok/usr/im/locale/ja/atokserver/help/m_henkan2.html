@@ -1,0 +1,313 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<html>
+<head>
+<META http-equiv="Content-Type" content="text/html; charset=Shift_JIS">
+<title>Funzioni utili per la conversione/conferma</title>
+</head>
+
+<body bgcolor="#ffffff" text="#000000" link="#0000bb" alink="#ff0000" vlink="#800080">
+<a name="top"></a>
+
+<table><tr>
+<td align="center" valign="top">
+<font size="+1" color="#0000bb"><b>Funzioni utili per la conversione/conferma</b></font>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td align="center" valign="top"><a href="index.html">
+<img src="to.gif" width="130" height="18" border="0" alt=""></a></td>
+</tr></table>
+
+<p>
+Introdurremo funzioni utili durante la conversione, come la conversione delle parole pronunciate e la riorganizzazione dell'ordine di visualizzazione dei candidati.
+</p>
+
+<a href="#narabekae"><img src="button3.gif" width="12" height="11" border="0" align="top" vspace="2" alt=""></ a>
+<a href="#narabekae">Ordina i candidati alla conversione</a><br>
+
+<a href="#joshi"><img src="button3.gif" width="12" height="11" border="0" align="top" vspace="2" alt=""></ a>
+<a href="#joshi">Convert properly even if input from particles</a><br>
+
+<a href="#hanashik"><img src="button3.gif" width="12" height="11" border="0" align="top" vspace="2" alt=""></ a>
+<a href="#hanashik">Convertire preferibilmente le parole pronunciate</a><br>
+
+<a href="#name"><img src="button3.gif" width="12" height="11" border="0" align="top" vspace="2" alt=""></ a>
+<a href="#name">Dare priorita alla conversione del nome e del toponimo</a><br>
+
+<a href="#mitoroku"><img src="button3.gif" width="12" height="11" border="0" align="top" vspace="2" alt=""></ a>
+<a href="#mitoroku">Convert unregistered words to hiragana one character at a time from the end</a><br>
+
+<a href="#sentou"><img src="button3.gif" width="12" height="11" border="0" align="top" vspace="2" alt=""></ a>
+<a href="#sentou">Determina la particella all'inizio di una clausola</a><br>
+
+<a href="#1moji"><img src="button3.gif" width="12" height="11" border="0" align="top" vspace="2" alt=""></ a>
+<a href="#1moji">Conferma solo il primo o l'ultimo carattere della frase convertita</a><br>
+
+<p>
+<img src="keisen.gif" width="100%" height="5" border="0" alt="">
+<p>
+
+<a name="narabekae"></a>
+<img src="button2.gif" width="12" height="11" border="0" align="top" alt="">
+<font size="+1"><b>Ordina i candidati alla conversione</b></font>
+<p>
+Quando si converte un nome che ha molti candidati alla conversione, la ricerca del candidato desiderato richiede molto tempo. <br>
+In questi casi, ordinando per prima o ultima lettera, i candidati che corrispondono alla prima o all'ultima lettera verranno visualizzati insieme, facilitando la ricerca. <br>
+<IMG SRC="sento.gif" ALT="" WIDTH="21" HEIGHT="23">Fare clic su [Ordina primo carattere] per ordinare in base al primo carattere,
+<IMG SRC="matubi.gif" ALT="" WIDTH="21" HEIGHT="23">Fare clic su [Ordina per ultimo carattere] per ordinare in base all'ultimo carattere. <br>
+La stessa funzione si ottiene premendo i tasti Ctrl+PagGiu o Ctrl+PagSu.
+</p>
+[Esempio]<br>
+Quando si digita "Yoshihiro"
+<ol>
+<li>Inserisci "Yoshihiro".
+<p>
+<li>Premi la barra spaziatrice, Maiusc+barra spaziatrice o il tasto Converti (candidato successivo) per convertire. <br>
+Premi la barra spaziatrice piu volte e apparira una finestra di suggerimento.
+<p>
+<li>Premere il tasto spazio per passare a "Yoshihiro" nella finestra dei candidati. <br>
+<img src="koho_yoshi1.gif" border="0" alt="">
+<p>
+<li><IMG SRC="sento.gif" ALT="" WIDTH="21" HEIGHT="23">Fare clic su [Ordina primo carattere]. <br>
+I suggerimenti vengono ordinati e le parole con la stessa lettera iniziale vengono visualizzate insieme. <br>
+<img src="koho_yoshi2.gif" border="0" alt="">
+<p>
+<li>Evidenziare "Yoshihiro" nella finestra dei candidati e premere il tasto Invio o Ctrl + M (anche).
+</ol>
+
+<p> <p>
+
+<table><tr>
+<td align="center" valign="top"><a href="#top">
+<img src="to_top.gif" width="16" height="18" border="0" align="bottom" alt="">
+<b>Inizio pagina</b></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td align="center" valign="top"><a href="index.html">
+<img src="to.gif" width="130" height="18" border="0" alt=""></a></td>
+</tr></table>
+
+<p><hr><p>
+
+<a name="joshi"></a>
+<img src="button2.gif" width="12" height="11" border="0" align="top" alt="">
+<font size="+1"><b>Convertire correttamente anche se l'input proviene da particelle</b></font>
+<p>
+Anche inserendo le frasi in piccole sezioni, e possibile convertirle correttamente. <br>
+Se si converte e si conferma la frase "Alps no Yama" come "Alps" e poi la si inserisce e la si converte come "Noyama", non diventera "Noyama", ma verra convertita correttamente come "Noyama".
+</p>
+
+<ol>
+<li>Fare clic su <IMG SRC="i_pr.gif" ALT="" WIDTH="20" HEIGHT="19">[Preferenze] nella tavolozza ATOK.
+<p>
+<li>Selezionare il foglio di input/conversione 2.
+<p>
+<li>Selezionare Si per la priorita di recupero delle particelle.
+<p>
+<li>Fare clic su OK.
+</ol>
+
+<p> <p>
+
+<table><tr>
+<td align="center" valign="top"><a href="#top">
+<img src="to_top.gif" width="16" height="18" border="0" align="bottom" alt="">
+<b>Inizio pagina</b></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td align="center" valign="top"><a href="index.html">
+<img src="to.gif" width="130" height="18" border="0" alt=""></a></td>
+</tr></table>
+
+<p><hr><p>
+
+<a name="hanashik"></a>
+<img src="button2.gif" width="12" height="11" border="0" align="top" alt="">
+<font size="+1"><b>Convertire preferibilmente le parole pronunciate</b></font>
+<p>
+Il linguaggio colloquiale, come le parole parlate, puo essere convertito preferibilmente. <br>
+E possibile convertire facilmente espressioni colloquiali come ``Ce l'ho fatta'', ``E grande'' e ``Diciamolo'', rendendolo comodo per la creazione di e-mail e comunicazioni via computer.
+</p>
+
+<ol>
+<li>Fare clic su <IMG SRC="i_pr.gif" ALT="" WIDTH="20" HEIGHT="19">[Preferenze] nella tavolozza ATOK.
+<p>
+<li>Seleziona il foglio di input/conversione 1.
+<p>
+<li>Seleziona di utilizzare prima lo stile colloquiale.
+<p>
+<li>Fai clic su OK.
+</ol>
+
+<p> <p>
+
+<table><tr>
+<td align="center" valign="top"><a href="#top">
+<img src="to_top.gif" width="16" height="18" border="0" align="bottom" alt="">
+<b>Inizio pagina</b></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td align="center" valign="top"><a href="index.html">
+<img src="to.gif" width="130" height="18" border="0" alt=""></a></td>
+</tr></table>
+
+<p><hr><p>
+
+<a name="name"></a>
+<img src="button2.gif" width="12" height="11" border="0" align="top" alt="">
+<font size="+1"><b>Dare priorita alla conversione dei nomi e dei toponimi</b></font>
+<p>
+Quando sono presenti piu candidati alla conversione, come un nome completo e un toponimo con la stessa lettura, e possibile convertire preferibilmente il nome completo o il toponimo. <br>
+Se si desidera creare un documento che includa una combinazione di nomi e toponimi, selezionare prima "Nomi propri".
+</p>
+
+<ol>
+<li>Fare clic su <IMG SRC="i_pr.gif" ALT="" WIDTH="20" HEIGHT="19">[Preferenze] nella tavolozza ATOK.
+<p>
+<li>Seleziona il foglio di input/conversione 1.
+<p>
+<li>Seleziona la parola composta in modalita di conversione Kanji.
+<p>
+<li>Seleziona Priorita nome nei dettagli di conversione delle parole composte. <br>
+Seleziona Priorita nome per dare priorita al nome, mentre seleziona Priorita nome per dare priorita al toponimo per dare priorita al toponimo.
+<p>
+<li>Fai clic su OK.
+</ol>
+
+<p> <p>
+
+<table><tr>
+<td align="center" valign="top"><a href="#top">
+<img src="to_top.gif" width="16" height="18" border="0" align="bottom" alt="">
+<b>Inizio pagina</b></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td align="center" valign="top"><a href="index.html">
+<img src="to.gif" width="130" height="18" border="0" alt=""></a></td>
+</tr></table>
+
+<p><hr><p>
+
+<a name="mitoroku"></a>
+<img src="button2.gif" width="12" height="11" border="0" align="top" alt="">
+<font size="+1"><b>Converti le parole non registrate in hiragana un carattere alla volta dalla fine</b></font>
+<p>
+Quando si converte in katakana usando il tasto F7 o Ctrl+I, premendo il tasto consecutivamente, e possibile convertire ogni carattere dalla fine della parola in hiragana. <br>
+Una volta confermata, la parte katakana verra appresa come parola nel dizionario e da ora in poi sara possibile convertirla semplicemente premendo il tasto spazio.
+
+</p>
+[Esempio]<br>
+Se inserisci "visita Aix-les-Bains"
+
+<ol>
+<li>Inserisci. <br>
+<img src="exreban1.gif" border="0" alt="">
+<li>Premi F7 o Ctrl+I. <br>
+<img src="exreban2.gif" border="0" alt="">
+<li>Premi di nuovo F7 o Ctrl+I. <br>
+<img src="exreban3.gif" border="0" alt="">
+<li>Digita "Chiedi". <br>
+<img src="exreban4.gif" border="0" alt="">
+<li>Premi la barra spaziatrice, Maiusc+barra spaziatrice o il tasto Converti (candidato successivo) per convertire. <br>
+<img src="exreban5.gif" border="0" alt="">
+<li>Premi Invio o Ctrl+M (anche) per confermare. <br>
+<img src="exreban6.gif" border="0" alt="">
+</ol>
+
+<p> <p>
+
+<table><tr>
+<td align="center" valign="top"><a href="#top">
+<img src="to_top.gif" width="16" height="18" border="0" align="bottom" alt="">
+<b>Inizio pagina</b></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td align="center" valign="top"><a href="index.html">
+<img src="to.gif" width="130" height="18" border="0" alt=""></a></td>
+</tr></table>
+
+<p><hr><p>
+
+<a name="sentou"></a>
+<img src="button2.gif" width="12" height="11" border="0" align="top" alt="">
+<font size="+1"><b>Determina la particella all'inizio della clausola</b></font>
+<p>
+Durante l'inserimento o la modifica della separazione delle proposizioni, e possibile confermare solo il primo carattere della parte non confermata premendo il tasto Maiusc + &darr;. <br>
+Questo e utile per determinare la particella all'inizio di una proposizione. <br>
+Se la frase e evidenziata durante la conversione, utilizzare il tasto Backspace o Ins per annullare la conversione prima di eseguirla.
+
+</p>
+[Esempio]<br>
+Quando si converte "La strada per il solito campo" in "La strada per la solita scuola di preparazione"
+
+<ol>
+<li>Inserisci. <br>
+<img src="juku1.gif" border="0" alt="">
+<p>
+<li>Premi la barra spaziatrice, Maiusc+barra spaziatrice o il tasto convert (candidato successivo) per convertire. <br>
+<img src="juku2.gif" border="0" alt="">
+<p>
+<li>Premi Ctrl+&darr; o Ctrl+N (Mi) per confermare "Sempre". <br>
+<img src="juku3.gif" border="0" alt="">
+<p>
+<li>Premi il tasto Backspace per annullare la conversione. <br>
+<img src="juku4.gif" border="0" alt="">
+<p>
+<li>Premi Maiusc+&darr; per confermare "no". <br>
+<img src="juku5.gif" border="0" alt="">
+<p>
+<li>Premi la barra spaziatrice, Maiusc+barra spaziatrice o il tasto convert (candidato successivo) per convertire. <br>
+<img src="juku6.gif" border="0" alt="">
+<p>
+<li>Premi Invio o Ctrl+M (anche) per confermare. <br>
+<img src="juku7.gif" border="0" alt="">
+</ol>
+
+<p> <p>
+
+<table><tr>
+<td align="center" valign="top"><a href="#top">
+<img src="to_top.gif" width="16" height="18" border="0" align="bottom" alt="">
+<b>Inizio pagina</b></a> </td>
+<td align="center" valign="top"><a href="index.html">
+<img src="to.gif" width="130" height="18" border="0" alt=""></a></td>
+</tr></table>
+
+<p><hr><p>
+
+<a name="1moji"></a>
+<img src="button2.gif" width="12" height="11" border="0" align="top" alt="">
+<font size="+1"><b>Confirm only the first or last character of the converted phrase</b></font>
+<p>
+E possibile confermare solo il primo o l'ultimo carattere della frase da convertire. <br>
+Confermare il primo carattere con il tasto Pag. Giu e l'ultimo carattere con il tasto Pag. Su. <br>
+E possibile inserire facilmente kanji difficili da convertire, come kanji con letture o nomi insoliti.
+</p>
+[Esempio]<br>
+Quando si inserisce "Nao"
+<ol>
+<li>Inserisci "nara".
+<br>
+<img src="nao1.gif" border="0" alt="">
+<p>
+<li>Premi la barra spaziatrice, Maiusc+barra spaziatrice o il tasto convert (candidato successivo) per convertire.
+<br>
+<img src="nao2.gif" border="0" alt="">
+<p>
+<li>Premi il tasto PagGiu per confermare "NA".
+<br>
+<img src="nao3.gif" border="0" alt="">
+<p>
+<li>Inserisci "center".
+<br>
+<img src="nao4.gif" border="0" alt="">
+<p>
+<li>Premi la barra spaziatrice, Maiusc+barra spaziatrice o il tasto convert (candidato successivo) per convertire.
+<br>
+<img src="nao5.gif" border="0" alt="">
+<p>
+<li>Premi il tasto PagSu per confermare "center".
+<br>
+<img src="nao6.gif" border="0" alt="">
+</ol>
+
+<p> <p>
+
+<table><tr>
+<td align="center" valign="top"><a href="#top">
+<img src="to_top.gif" width="16" height="18" border="0" align="bottom" alt="">
+<b>Inizio pagina</b></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td align="center" valign="top"><a href="index.html">
+<img src="to.gif" width="130" height="18" border="0" alt=""></a></td>
+</tr></table>
+
+</body>
+</html>

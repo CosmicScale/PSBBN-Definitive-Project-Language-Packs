@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+	<SCRIPT id="main" src="pssmovie.amx" type="binary/small"/>
+</RESOURCE>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE version="1.1" xmlns="http://www.scei.co.jp/bn/2002/" screen_w="640" screen_h="480">
+
+	<SCRIPT id="main" src="error.amx" type="binary/small"/>
+	<SCRIPT id="confirm_err" src="../parts/confirm_err.amx" type="binary/small"/>
+	<SCRIPT id="confirm_d" src="../parts/confirm_d.amx" type="binary/small"/>
+
+	<TEXT id="msgcom_error_read" value="ページの読み込みに失敗しました。\n(%ERRORNO)" />
+	<TEXT id="msgcom_error_reload" value="ページの再読み込みに失敗しました。\n(%ERRORNO)" />
+	<TEXT id="msgcom_error_description" value="ページの記述に間違いがあります。\n(%ERRORNO)" />
+	<TEXT id="msgcom_error_runtime" value="ページの表示中にエラーが発生しました。" />
+	<TEXT id="msgcom_error_old_version" value="PlayStation®BB Navigatorが最新では\nありません。\nページを表示するには、アップデートを行って\nください。\n(%ERRORNO)" />
+	<TEXT id="msgcom_error_network_connect_verify" value="ページの読み込みに失敗しました。\nイーサネットケーブルが正しく接続されていることを確認してください。\nその後、ネットワーク設定メニューの「確認・変更」から設定内容を確認し、ネットワークに接続してください。"/>
+	<TEXT id="msgcom_error_network_update" value="ページの読み込みに失敗しました。\nPlayStation®BB Navigatorのアップデートを行ってください。"/>
+
+	<TEXT id="msgcom_error_read_cancel" value="ページの読み込みが中断されました。" />
+	<TEXT id="msgcom_error_network_timeout" value="タイムアウトになりました。" />
+
+	<TEXT id="msgcom_error_http" value="HTTPエラー" />
+	<TEXT id="msgcom_error_system" value="システムエラー" />
+	<TEXT id="msgcom_error_internal" value="内部エラー" />
+
+    <TEXT id="text_error_solution-1006" value="ネットワークの設定が正しいか確認してください。" />
+
+</RESOURCE>

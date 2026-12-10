@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Wählen Sie den Punkt "Disc" in Ihrer Bibliothek.</LINE>
+	<LINE>Wählen Sie dann auf dem Bildschirm, der die Titelliste der</LINE>
+	<LINE>Audio-CD anzeigt, im Menü unten rechts「●」(Record) aus.</LINE>
+	<LINE>Es wird ein neues Album in der Bibliothek erstellt, in dem</LINE>
+	<LINE>alle Titel der Audio-CD gespeichert werden.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Hinweis】</LINE>
+	<LINE>・Wenn Sie nach der Installation des PlayStation BB Navigators</LINE>
+	<LINE>  zum ersten Mal eine Audio-CD importieren, wird vor Beginn des</LINE>
+	<LINE>  Imports eine Partition für den Music Channel auf dem PlayStation</LINE>
+	<LINE>  BB Adapter erstellt. Wenn die Erstellung aufgrund von</LINE>
+	<LINE>  zu wenig freiem Speicherplatz fehlschlägt, können Sie auf</LINE>
+	<LINE>  dem PlayStation BB Adapter installierte Spiele aus dem</LINE>
+	<LINE>  Spielekanal löschen, um Speicherplatz freizugeben.</LINE>
+	<LINE>  Weitere Informationen zu Partitionen auf dem PlayStation BB</LINE>
+	<LINE>  Adapter finden Sie unter dem Punkt "Partition" im</LINE>
+	<LINE>  Glossar des PlayStation BB Guides.</LINE>
+	<LINE>・Wenn Sie während des Imports die &btn_back;-Taste drücken, wird der</LINE>
+	<LINE>  Importvorgang abgebrochen. Auf dem PlayStation BB</LINE>
+	<LINE>  Adapter wird kein neues Album erstellt.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Audioqualität der zu exportierenden Titel ändern◆</LINE>
+	<LINE>Wenn Sie Titel von dem PlayStation BB Adapter auf einen</LINE>
+	<LINE>Audioplayer exportieren, können Sie die Audioqualität (Bitrate)</LINE>
+	<LINE>der verschiedenen Titel festlegen. Die Standartbitrate beträgt</LINE>
+	<LINE>dabei 132kbps.</LINE>
+	<LINE>Wählen Sie im Hauptmenü Ihrer Bibliothek links den Punkt</LINE>
+	<LINE>"Audioplayer" aus und drücken Sie die △-Taste. Die</LINE>
+	<LINE>Audioqualität kann im Optionsmenü unter den Einstellungen</LINE>
+	<LINE>geändert werden.</LINE>
+	<LINE></LINE>△
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Hinweis】</LINE>
+	<LINE>Die Bitrate eines auf einen Audioplayer exportierten Titels</LINE>
+	<LINE>kann nach der Übertragung nicht geändert werden.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Tipps】</LINE>
+	<LINE>・Mit einer höheren Bitrate exportierte Titel haben eine</LINE>
+	<LINE>  bessere Audioqualität als mit einer niedrigeren Bitrate</LINE>
+	<LINE>  exportierte Titel. Eine höhere Bitrate benötigt dabei</LINE>
+	<LINE>  jedoch mehr Speicherplatz.</LINE>
+	<LINE>・Die Audioqualität der auf dem PlayStation BB Adapter</LINE>
+	<LINE>  gespeicherten Titel wird durch die für den Exportvorgang</LINE>
+	<LINE>  ausgewählte Bitrate nicht beeinträchtigt.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_22.xml" LnkNum="2"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value='Audio-CDs auf den PSBB Adapter importieren' />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

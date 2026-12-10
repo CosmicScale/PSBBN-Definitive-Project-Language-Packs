@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Até 4 atalhos para jogos instalados no "PlayStation BB</LINE>
+	<LINE>Unit" podem ser adicionados ao Menu Navigator.</LINE>
+	<LINE>Jogos adicionados ao Menu Navigator podem ser iniciados de</LINE>
+	<LINE>qualquer lugar onde o Menu Navigator possa ser exibido.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Adicionando um Atalho◆</LINE>
+	<LINE>Adicione o atalho ao Menu Navigator a partir da "Coleção" na</LINE>
+	<LINE>"Coleção de Jogos".</LINE>
+	<LINE>Selecione o jogo que deseja jogar e pressione o botão △.</LINE>
+	<LINE>Selecione "Adicionar ao Menu Navigator" no menu de Opções.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Iniciar Jogo a Partir de um Atalho◆</LINE>
+	<LINE>Pressione o botão SELECT para exibir o Menu Navigator.</LINE>
+	<LINE>Selecione o jogo que deseja iniciar e pressione o botão &btn_enter;.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Removendo um Atalho◆</LINE>
+	<LINE>Selecione o atalho que deseja remover do Menu Navigator</LINE>
+	<LINE>e pressione o botão △. Selecione "Remover do Menu do</LINE>
+	<LINE>Navigator" no menu de Opções.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Atenção】</LINE>
+	<LINE>・Esta ação não exclui o jogo em si.</LINE>
+	<LINE>・Se o jogo tiver uma função de desinstalação, o atalho não</LINE>
+	<LINE>  será removido mesmo que o jogo cadastrado no Menu do</LINE>
+	<LINE>  Navigator seja desinstalado do "PlayStation BB Unit".</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_15.xml" LnkNum="5"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Adicionar um Atalho para o Jogo" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  困ったときは　2004.5.28  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+    <SCRIPT id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" scrollbar="true" skipline="1" width="380.0" visible="13" x="270" y="110" z="0" fontsize="13" >
+    <LINE>P.18</LINE>
+    <LINE>  Falla el envío y recepción de correo</LINE>
+    <LINE></LINE>
+    <LINE>R.18</LINE>
+    <LINE>・Hay omisiones o errores en el contenido de los ajustes básicos</LINE>
+    <LINE>  →Comprueba los ajustes en "Ajustes básicos" de "Ajustes" en el</LINE>
+    <LINE>   Menú de correo. Para detalles acerca del contenido que hay que</LINE>
+    <LINE>   configurar, consulta los materiales proporcionados por el proveedor</LINE>
+    <LINE>   de tu dirección de correo.</LINE>
+    <LINE>・Hay omisiones o errores en los ajustes detallados del servidor.</LINE>
+    <LINE>  →Dependiendo de tu dirección de correo, puede ser necesario</LINE>
+    <LINE>   configurar el método de autenticación del servidor. Comprueba</LINE>
+    <LINE>   los ajustes en "Ajustes avanzados del servidor" dentro de</LINE>
+    <LINE>   "Ajustes" en el Menú de correo.</LINE>
+    <LINE>   Para detalles acerca de los elementos que hay que configurar,</LINE>
+    <LINE>   consulta los materiales proporcionados por tu proveedor de correo.</LINE>
+    <LINE>・Debido a la falta de espacio libre, la función de correo se interrumpió</LINE>
+    <LINE>  forzosamente a mitad de camino.</LINE>
+    <LINE>  →Sigue las instrucciones en pantalla para eliminar contenido</LINE>
+    <LINE>   innecesario, luego inicia la función de correo e inténtalo de nuevo.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="trouble_B_3.xml" LnkNum="18"/>
+
+    <TEXT  id="menu_item_0" group="menu_item" value="P.18" />
+    <TEXT  id="menu_item_1" group="menu_item" value="" />
+    <TEXT  id="menu_item_2" group="menu_item" value="" />
+    <TEXT  id="menu_item_3" group="menu_item" value="" />
+    <TEXT  id="menu_item_4" group="menu_item" value="" />
+    <TEXT  id="menu_item_5" group="menu_item" value="" />
+
+</RESOURCE>

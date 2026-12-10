@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド・用語解説(feega)　2003.5.7  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="200" z="0" fontsize="12"  valign="center">
+	<LINE>Si prega di verificare i seguenti punti quando si utilizza feega:</LINE>
+	<LINE></LINE>
+	<LINE>・Se desideri utilizzare contenuti/servizi che non supportano</LINE>
+	<LINE> feega, contatta i fornitori di contenuti/servizi. Inoltre, quando</LINE>
+	<LINE> utilizzi software come giochi non compatibili con feega, consulta</LINE>
+	<LINE> il manuale di istruzioni di ciascun software.</LINE>
+	<LINE>・Prima di iscriversi, è necessario leggere i termini di</LINE>
+	<LINE> utilizzo di feega e le disposizioni sulla raccolta e l'utilizzo</LINE>
+	<LINE> dei dati personali e accettarli. È possibile verificare il</LINE>
+	<LINE> contenuto dei Termini di utilizzo di feega e delle Disposizioni</LINE>
+	<LINE> sulla raccolta e l'utilizzo dei dati personali in qualsiasi momento</LINE>
+	<LINE> cliccando su "Conferma Termini feega".</LINE>
+	<LINE>・feega utilizza la crittografia SSL per proteggere la tua privacy.</LINE>
+	<LINE> Il protocollo SSL (Secure Socket Layer) crittografa le informazioni</LINE>
+	<LINE> che inserisci, in modo che i tuoi dati personali non vengano divulgati</LINE>
+	<LINE> all'esterno e vengano inviati in modo sicuro.</LINE>
+	<LINE>・Si prega di gestire il proprio feega-ID e la password sotto la</LINE>
+	<LINE> propria responsabilità. Sony Computer Entertainment Inc. e</LINE>
+	<LINE> Sony Finance International Inc. non sono responsabili per eventuali</LINE>
+	<LINE> azioni intraprese utilizzando questo ID. Se il proprio feega-ID viene</LINE>
+	<LINE> utilizzato senza autorizzazione o se il proprio feega-ID e la password</LINE>
+	<LINE> vengono divulgati a terzi, si prega di contattare immediatamente il</LINE>
+	<LINE> centro clienti feega. </LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="term_C_3.xml" LnkNum="2"/>
+
+    <TEXT  id="menu_item_03" group="menu_item"  value="Note sull'utilizzo" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

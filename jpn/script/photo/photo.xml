@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+	<LINK id="bg" href="../common/bg.xml" />
+	<LINK id="Photo"	href="file:/opt0/bn/script/photo/pictview_photo.xml" />
+	<LINK id="infomenu_album" href="infomenu.xml" />
+	<LINK id="slideshow" href="slideshow.xml" />
+
+	<SCRIPT id="main" src="photo.amx" type="binary/small"/>
+	<SCRIPT id="photo_parts" src="photo_parts.amx" type="binary/small"/>
+	<SCRIPT id="photo_db" src="photo_db.amx" type="binary/small"/>
+	<SCRIPT id="usb_process" src="usb_process.amx" type="binary/small"/>
+	<SCRIPT id="menu_process" src="menu_process.amx" type="binary/small"/>
+	<SCRIPT id="full_screen" src="pictview_fullscreen.amx" type="binary/small"/>
+	<SCRIPT id="general_menu" src="../parts/general_menu.amx" type="binary/small"/>
+	<SCRIPT id="label_texture" src="../parts/label_texture.amx" type="binary/small"/>
+	<SCRIPT id="album_item" src="../parts/album_item.amx" type="binary/small"/>
+	<SCRIPT id="thumb_item" src="../parts/thumb_item.amx" type="binary/small"/>
+	<SCRIPT id="scroll_bar" src="../parts/scroll_bar.amx" type="binary/small"/>
+	<SCRIPT id="toolbar" src="../parts/toolbar.amx" type="binary/small"/>
+	<SCRIPT id="radio_button_v" src="../parts/radio_button_v.amx" type="binary/small"/>
+	<SCRIPT id="focus_box" src="../parts/focus_box.amx" type="binary/small"/>
+	<SCRIPT id="focus" src="../parts/focus.amx" type="binary/small"/>
+	<SCRIPT id="device_image" src="../parts/device_image.amx" type="binary/small"/>
+	<SCRIPT id="progress_bar" src="../parts/progress_bar.amx" type="binary/small"/>
+	<SCRIPT id="progress_window" src="progress_window.amx" type="binary/small"/>
+	<SCRIPT id="confirm_d" src="../parts/confirm_d.amx" type="binary/small"/>
+	<SCRIPT id="confirm_yesno" src="../parts/confirm_yesno.amx" type="binary/small"/>
+	<SCRIPT id="photo_grid" src="photo_grid.amx" type="binary/small"/>
+
+	<MENUGROUP id="CHANNEL-MENU" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="CH-TITLE" label="チャンネルメニュー" />
+	    <ITEM id="CH_RET" label="チャンネル選択" />
+	</MENUGROUP>
+	<MENUGROUP id="DEVICE_OPTION" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="DEVICE-TITLE" label="オプション" />
+	    <ITEM id="DEVOPT_CREATE" label="アルバムの作成" />
+	</MENUGROUP>
+	<MENUGROUP id="ALBUM_OPTION" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="ALBUMOPT-TITLE" label="オプション" />
+	    <ITEM id="ALBUMOPT_ADDFAV" label="お気に入りへ追加" />
+	    <ITEM id="ALBUMOPT_DELETE" label="削除" />
+	    <ITEM id="ALBUMOPT_INFO" label="情報" />
+	</MENUGROUP>
+	<MENUGROUP id="ALBUM_FAVOPT" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="ALBUMOPT-TITLE" label="オプション" />
+	    <ITEM id="ALBUMOPT_INFO" label="情報" />
+	</MENUGROUP>
+	<MENUGROUP id="ALBUM_USBOPT" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="ALBUMCAM-TITLE" label="オプション" />
+	    <ITEM id="ALBUMUSB_INFO" label="情報" />
+	</MENUGROUP>
+	<MENUGROUP id="THUMB_OPTION" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="THUMBOPT_TITLE" label="オプション" />
+	    <ITEM id="THUMBOPT_ADDFAV" label="お気に入りへ追加" />
+	    <ITEM id="THUMBOPT_COPY" label="コピー" />
+	    <ITEM id="THUMBOPT_MOVE" label="移動" />
+	    <ITEM id="THUMBOPT_DELETE" label="削除" />
+	    <ITEM id="THUMBOPT_INFO" label="情報" />
+	</MENUGROUP>
+	<MENUGROUP id="THUMB_FAVOPT" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="THUMBFAV_TITLE" label="オプション" />
+	    <ITEM id="THUMBFAV_DELETE" label="お気に入りから削除" />
+	    <ITEM id="THUMBFAV_INFO" label="情報" />
+	</MENUGROUP>
+	<MENUGROUP id="THUMB_USBOPT" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="THUMBUSB_TITLE" label="オプション" />
+	    <ITEM id="THUMBUSB_IMPORT" label="転送" />
+	    <ITEM id="THUMBUSB_DELETE" label="削除" />
+	    <ITEM id="THUMBUSB_INFO" label="情報" />
+	</MENUGROUP>
+
+        <IMG id="default_icon" src="../../data/tex/default_icon/Photo_Album.tm2" />
+	<IMG id="rec" src="texture/rec.tm2" />
+
+	<TEXT id="text_USBMOUNT"	value="file:/mnt/storage0" />
+	<TEXT id="text_USBCAMERA"	value="DCIM" />
+	<TEXT id="text_USBCAMPS2"	value="200MSPS2" />
+	<TEXT id="text_USBMSSONY"	value="MSSONY" />
+	<TEXT id="text_USBPSBB"		value="PSBB" />
+	<TEXT id="text_USBPHOTO"	value="PHOTO" />
+
+	<TEXT id="msgphoto_btn_enter"	value='決定' />
+	<TEXT id="msgphoto_btn_back"	value='戻る' />
+	<TEXT id="msgphoto_btn_option"	value='オプション' />
+	<TEXT id="msgphoto_common_yes"	value='はい' />
+	<TEXT id="msgphoto_common_no"	value='いいえ' />
+	<TEXT id="msgphoto_common_cancel"	value='中断' />
+	<TEXT id="msgphoto_common_ok"	value='OK' />
+	<TEXT id="msgphoto_ch_photo"	value='フォトチャンネル' />
+	<TEXT id="msgphoto_menu_favorite"	value='お気に入り' />
+	<TEXT id="msgphoto_menu_newcommer"	value='新着情報' />
+	<TEXT id="msgphoto_menu_library"	value='コレクション' />
+	<TEXT id="msgphoto_menu_camera"	value='デジタルカメラ' />
+	<TEXT id="msgphoto_optmenu_pict_title_album"	value='お気に入り' />
+	<TEXT id="msgphoto_optmenu_album_option"	value='オプション' />
+	<TEXT id="msgphoto_optmenu_album_delete"	value='削除' />
+	<TEXT id="msgphoto_optmenu_album_info"	value='情報' />
+	<TEXT id="msgphoto_optmenu_pict_option"	value='オプション' />
+	<TEXT id="msgphoto_optmenu_pict_addfavorite"	value='お気に入りへ追加' />
+	<TEXT id="msgphoto_optmenu_pict_rotate"	value='回転' />
+	<TEXT id="msgphoto_optmenu_pict_copy"	value='コピー' />
+	<TEXT id="msgphoto_optmenu_pict_move"	value='移動' />
+	<TEXT id="msgphoto_optmenu_pict_delete"	value='削除' />
+	<TEXT id="msgphoto_optmenu_pict_export"	value='転送' />
+	<TEXT id="msgphoto_optmenu_pict_info"	value='情報' />
+	<TEXT id="msgphoto_optmenu_camera_option"	value='オプション' />
+	<TEXT id="msgphoto_optmenu_camera_export"	value='転送' />
+	<TEXT id="msgphoto_optmenu_camera_info"	value='情報' />
+	<TEXT id="msgphoto_optmenu_delete_favorite"	value='お気に入りから削除' />
+	<TEXT id="msgphoto_copy_select_devices"	value='コピー先の選択' />
+	<TEXT id="msgphoto_copy"	value='コピー中です...' />
+	<TEXT id="msgphoto_copy_complete"	value='コピーが完了しました。' />
+	<TEXT id="msgphoto_copy_fail"	value='コピーに失敗しました。' />
+	<TEXT id="msgphoto_copy_warn_freespace"	value='空き容量が不足しています。コレクションから不要な画像を削除してください。' />
+	<TEXT id="msgphoto_copy_warn_filemax"	value='これ以上コピーできません。コピー先のアルバムから不要な画像を削除してください。' />
+	<TEXT id="msgphoto_move_select_devices"	value='移動先の選択' />
+	<TEXT id="msgphoto_move"	value='移動中です...' />
+	<TEXT id="msgphoto_move_complete"	value='移動が完了しました。' />
+	<TEXT id="msgphoto_move_fail"	value='移動に失敗しました。' />
+	<TEXT id="msgphoto_move_warn_filemax"	value='これ以上移動できません。移動先のアルバムから不要な画像を削除してください。' />
+	<TEXT id="msgphoto_move_warn_nodevice"	value='移動先がありません。' />
+	<TEXT id="msgphoto_regpict_ask"	value='追加先の選択' />
+	<TEXT id="msgphoto_regpict_add"	value='追加中です...' />
+	<TEXT id="msgphoto_regpict_complete"	value='追加が完了しました。' />
+	<TEXT id="msgphoto_regpict_fail"	value='追加に失敗しました。' />
+	<TEXT id="msgphoto_regpict_max"	value='これ以上追加できません。お気に入りから不要な画像を削除してください。' />
+	<TEXT id="msgphoto_regpict_empty"	value='追加する画像がありません。' />
+	<TEXT id="msgphoto_album_make_title"	value='アルバムの作成' />
+	<TEXT id="msgphoto_album_make"	value='アルバムの作成中です...' />
+	<TEXT id="msgphoto_album_make_complete"	value='アルバムの作成が完了しました。' />
+	<TEXT id="msgphoto_album_make_fail"	value='アルバムの作成に失敗しました。' />
+	<TEXT id="msgphoto_album_make_max"	value='これ以上アルバムを作成できません。不要なアルバムを削除してください。' />
+	<TEXT id="msgphoto_album_new"	value='新しいアルバム' />
+	<TEXT id="msgphoto_album_name"	value='アルバム名' />
+	<TEXT id="msgphoto_album_del_ask"	value='このアルバム内のすべての画像を削除しますか？' />
+	<TEXT id="msgphoto_album_del_ask_entity"	value='アルバムをPlayStation®BB Unitから削除します。お気に入りに登録した画像も同時に削除されます。' />
+	<TEXT id="msgphoto_album_del_ask_entity2"	value='よろしいですか？' />
+	<TEXT id="msgphoto_album_del"	value='削除中です...' />
+	<TEXT id="msgphoto_album_del_complete"	value='削除が完了しました｡' />
+	<TEXT id="msgphoto_album_del_fail"	value='削除に失敗しました｡' />
+	<TEXT id="msgphoto_pict_del_ask"	value='画像を削除しますか？' />
+	<TEXT id="msgphoto_pict_del_ask_entity"	value='画像をPlayStation®BB Unitから削除します。お気に入りに登録した画像も同時に削除されます。' />
+	<TEXT id="msgphoto_pict_del_ask_entity2"	value='よろしいですか？' />
+	<TEXT id="msgphoto_pict_del_ask_protect"	value='保護されている画像を削除しようとしています。' />
+	<TEXT id="msgphoto_pict_del"	value='削除中です...' />
+	<TEXT id="msgphoto_pict_del_complete"	value='削除が完了しました｡' />
+	<TEXT id="msgphoto_pict_del_fail"	value='削除に失敗しました｡' />
+	<TEXT id="msgphoto_pict_del_favorite_ask"	value='お気に入りから削除しますか？' />
+	<TEXT id="msgphoto_pict_checkinall_ask"	value='すべての画像をコレクションへ転送しますか？' />
+	<TEXT id="msgphoto_pict_send_device_list"	value='転送先の選択' />
+	<TEXT id="msgphoto_pict_checkin"	value='転送中です...' />
+	<TEXT id="msgphoto_pict_checkin_complete"	value='転送が完了しました｡' />
+	<TEXT id="msgphoto_pict_checkin_cannot"	value='この画像は転送できません｡' />
+	<TEXT id="msgphoto_pict_checkin_cancel"	value='転送が中断されました。' />
+	<TEXT id="msgphoto_pict_checkin_passing"	value='枚目まで完了しています。' />
+	<TEXT id="msgphoto_pict_usb_nodevice"	value='転送先がありません。' />
+	<TEXT id="msgphoto_pict_usb_max"	value='これ以上転送できません。転送先のアルバムから不要な画像を削除してください。' />
+	<TEXT id="msgphoto_pict_checkin_fail"	value='転送に失敗しました｡' />
+	<TEXT id="msgphoto_pict_checkin_fail_possible"	value='正しく画像を転送できなかった可能性があります。' />
+	<TEXT id="msgphoto_pict_nospace"	value='空き容量が不足しています。コレクションから不要な画像を削除してください。' />
+	<TEXT id="msgphoto_pict_warn_filemax"	value='コレクション内のアルバム枚数が上限を超えるため転送できません。不要なアルバムを削除してください。' />
+	<TEXT id="msgphoto_warn_usb_connect"	value='デジタルカメラが正しく接続されていることを確認してください。' />
+	<TEXT id="msgphoto_pict_checkout_ask"	value='画像をデジタルカメラへ転送しますか？' />
+	<TEXT id="msgphoto_pict_checkout_mswrite_disable"	value='デジタルカメラのメディアが書き込み禁止になっている可能性があります。' />
+	<TEXT id="msgphoto_pict_external_device_nospace"	value='デジタルカメラのメディアの空き容量が不足しています｡' />
+	<TEXT id="msgphoto_usb_samedata"	value='デジタルカメラに同じ名前の画像が存在します。' />
+	<TEXT id="msgphoto_pict_checkout_warn_string"	value='名前に以下の文字が含まれている画像は転送できません。' />
+	<TEXT id="msgphoto_usb_noms"	value='デジタルカメラにメディアが見つかりません。' />
+	<TEXT id="msgphoto_pict_connecting"	value='接続確認中...' />
+	<TEXT id="msgphoto_pict_finding"	value='データ読み込み中...' />
+	<TEXT id="msgphoto_pict_none"	value='データがありません。' />
+	<TEXT id="msgphoto_pict_corrupt"	value='画像が壊れています｡' />
+	<TEXT id="msgphoto_pict_sizeerror_1"	value='表示可能な解像度を' />
+	<TEXT id="msgphoto_pict_sizeerror_2"	value='超えています。' />
+	<TEXT id="msgphoto_pict_nosupport"	value='このファイル形式はサポートされていません｡' />
+	<TEXT id="msgphoto_warn_database"	value='コンテンツ管理情報が壊れています｡修復してください｡' />
+	<TEXT id="msgphoto_usb_nodevice"	value='デジタルカメラを接続し' />
+	<TEXT id="msgphoto_usb_nodevice2"	value='メディアを差し込んでください。' />
+	<TEXT id="msgphoto_warn_external_device_eject"	value='デジタルカメラを抜かないでください。' />
+	<TEXT id="msgphoto_warn_console_power"	value='PlayStation®2の電源を切らないでください。' />
+	<TEXT id="msgphoto_warn_wait"	value='しばらくお待ちください。' />
+	<TEXT id="msgphoto_input_fail_noname"	value='名前が入力されていません。' />
+	<TEXT id="msgphoto_input_fail_character"	value='使用できない文字が含まれています｡' />
+	<TEXT id="msgphoto_input_fail_longname"	value='名前が長すぎます｡' />
+	<TEXT id="msgphoto_input_fail_none"	value='名前がありません｡' />
+	<TEXT id="msgphoto_input_fail_nochange"	value='この項目は変更できません｡' />
+	<TEXT id="msgphoto_hddimport_copy_found2"	value='コンテンツが見つかりました。' />
+	<TEXT id="msgphoto_hddimport_copy_found1"	value='ネットワークからダウンロードした' />
+	<TEXT id="msgphoto_hddimport_copy_ask1"	value='取り込みますか？' />
+	<TEXT id="msgphoto_hddimport_copy"	value='取り込み中です...' />
+	<TEXT id="msgphoto_hddimport_copy_complete"	value='取り込みが完了しました。' />
+	<TEXT id="msgphoto_hddimport_copy_fail"	value='取り込みに失敗しました。' />
+	<TEXT id="msgphoto_hddimport_title_album"	value='ダウンロード' />
+	<TEXT id="msgphoto_albuminfo_album"	value='アルバム名' />
+	<TEXT id="msgphoto_albuminfo_date"	value='作成日時' />
+	<TEXT id="msgphoto_albuminfo_time"	value='時間' />
+	<TEXT id="msgphoto_albuminfo_filesize"	value='サイズ' />
+	<TEXT id="msgphoto_albuminfo_album_number"	value='枚数' />
+	<TEXT id="msgphoto_photoinfo_pict"	value='画像名' />
+	<TEXT id="msgphoto_photoinfo_album"	value='アルバム名' />
+	<TEXT id="msgphoto_photoinfo_data"	value='作成日時' />
+	<TEXT id="msgphoto_photoinfo_size"	value='サイズ' />
+	<TEXT id="msgphoto_photoinfo_resolution"	value='解像度' />
+	<TEXT id="msgphoto_photoinfo_pixel"	value='ピクセル' />
+	<TEXT id="msgphoto_photoinfo_fileform"	value='ファイル形式' />
+	<TEXT id="msgphoto_pict_form_bmp"	value='BMP' />
+	<TEXT id="msgphoto_pict_form_gif"	value='GIF' />
+	<TEXT id="msgphoto_pict_form_png"	value='PNG' />
+	<TEXT id="msgphoto_pict_form_tiff"	value='TIFF' />
+	<TEXT id="msgphoto_pict_form_jpeg"	value='JPEG' />
+	<TEXT id="msgphoto_info_size_kbyte1"	value='%dキロバイト' />
+	<TEXT id="msgphoto_info_size_kbyte2"	value='%d,%03dキロバイト' />
+	<TEXT id="msgphoto_info_size_mbyte1"	value='%dメガバイト' />
+	<TEXT id="msgphoto_info_size_mbyte2"	value='%d,%03dメガバイト' />
+	<TEXT id="msgphoto_info_size_err"	value='サイズ取得エラー' />
+	<TEXT id="msgphoto_info_space"	value='容量' />
+	<TEXT id="msgphoto_info_freespace"	value='空き容量' />
+	<TEXT id="msgphoto_info_freespace_kbyte1"	value='空き容量%4dキロバイト' />
+	<TEXT id="msgphoto_info_freespace_kbyte2"	value='空き容量%d,%03dキロバイト' />
+	<TEXT id="msgphoto_info_freespace_mbyte1"	value='空き容量%4dメガバイト' />
+	<TEXT id="msgphoto_info_freespace_mbyte2"	value='空き容量%d,%03dメガバイト' />
+	<TEXT id="msgphoto_info_pict_num"	value='%d枚' />
+
+</RESOURCE>

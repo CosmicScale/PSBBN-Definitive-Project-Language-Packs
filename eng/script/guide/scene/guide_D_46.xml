@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Compose and Send a New E-mail◆</LINE>
+	<LINE>Select "Compose Mail" from the E-mail Menu and press the &btn_enter;</LINE>
+	<LINE>button. Set the address, subject, and body. When the e-mail is</LINE>
+	<LINE>complete, select "Send" and press the &btn_enter; button.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Reply/Forward◆</LINE>
+	<LINE>Select an e-mail and press the △ button. Select "Reply" or</LINE>
+	<LINE>"Forward" in the Options menu.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Edit an E-mail◆</LINE>
+	<LINE>To edit an e-mail that has been saved as a draft, select the e-</LINE>
+	<LINE>mail you want to edit from the list of drafts and press the &btn_enter;</LINE>
+	<LINE>button.</LINE>
+	<LINE>To edit a sent or unsent e-mail, select the e-mail you want to</LINE>
+	<LINE>edit and press the △ button. Select "Edit" in the Options</LINE>
+	<LINE>menu.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Send Unsent E-mails◆</LINE>
+	<LINE>E-mails that fail to be sent are saved in the unsent e-mail list. </LINE>
+	<LINE>To send an unsent e-mail, select the e-mail and press the △ </LINE>
+	<LINE>button.</LINE>
+	<LINE>Select "Send" in the Options menu. You can also batch send</LINE>
+	<LINE>unsent e-mails. Select "Send/Receive" from the E-mail Menu</LINE>
+	<LINE>and press the &btn_enter; button. Select "Send all Unsent Mail".</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Tips】</LINE>
+	<LINE>・To select a recipient from the address book, highlight the</LINE>
+	<LINE>  address field and press the △ button. Select "Address Book"</LINE>
+	<LINE>  in the Options menu. </LINE>
+	<LINE>・If you enter multiple e-mail addresses for the recipient,</LINE>
+	<LINE>  separate them with commas.</LINE>
+	<LINE>・To save the e-mail you are editing as a draft, press the &btn_back;</LINE>
+	<LINE>  button on the mail creation or editing screen. Select "Yes" on</LINE>
+	<LINE>  the confirmation screen asking if you want to interrupt the</LINE>
+	<LINE>  operation, and press the &btn_enter; button. Next, select "Yes" on the </LINE>
+	<LINE>  screen asking if you want to save as a draft, and press the &btn_enter;</LINE>
+	<LINE>  button. The e-mail will be saved to your Drafts list.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_43.xml" LnkNum="4"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Write/Send E-mails" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

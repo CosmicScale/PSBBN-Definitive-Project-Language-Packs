@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  困ったときは　2004.5.28  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../qa.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" scrollbar="true" width="380.0" visible="13" x="270" y="100" z="0" fontsize="13" value="4;3;3;5;4;3;4;4;3;4;4;3;3;4;4;3;4;3;3;3;4;4;3;5;3;13;" >
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.01</LINE>
+	<LINE>  Le jeu installé sur l'unité "PlayStation BB" ne peut pas être</LINE>
+	<LINE>  démarré</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.02</LINE>
+	<LINE>  Impossible de se connecter au réseau, impossible de mettre à jour</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.03</LINE>
+	<LINE>  Impossible de parcourir le contenu sur le réseau</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.04</LINE>
+	<LINE>  Un message indiquant que "l'espace libre est insuffisant" s'affiche,</LINE>
+	<LINE>  et vous ne pouvez pas télécharger ou installer de contenu, ou</LINE>
+	<LINE>  démarrer la fonction Courrier</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.05</LINE>
+	<LINE>  Je reçois un message "erreur d'authentification DNAS" ou</LINE>
+	<LINE>  "échec de l'obtention des informations du serveur"</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.06</LINE>
+	<LINE>  Le message "Échec de l'authentification DNAS" s'affiche</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.07</LINE>
+	<LINE>  Je ne connais pas l'adresse IP ou l'adresse DNS utilisée pour</LINE>
+	<LINE>  la connexion réseau</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.08</LINE>
+	<LINE>  "Erreur d'acquisition" est affiché pour "Adresse MAC" dans</LINE>
+	<LINE>  "Paramètres du périphérique" du menu des paramètres système.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.09</LINE>
+	<LINE>  Je ne peux pas voir le contenu tel que les albums ou les jeux</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.10</LINE>
+	<LINE>  La réponse peut être retardée pour les opérations de</LINE>
+	<LINE>  "PlayStation BB Navigator"</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.11</LINE>
+	<LINE>  Le périphérique externe connecté au port USB n'est pas</LINE>
+	<LINE>  reconnu</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.12</LINE>
+	<LINE>  Impossible de lire le morceau sélectionné sur la chaîne musicale</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.13</LINE>
+	<LINE>  Je ne peux pas extraire de musique sur la chaîne musicale</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.14</LINE>
+	<LINE>  Le nombre d'extractions restantes pour un morceau n'est pas</LINE>
+	<LINE>  affiché sur la chaîne musicale</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.15</LINE>
+	<LINE>  Les noms des morceaux extraits sur la chaîne musicale ne sont</LINE>
+	<LINE>  pas enregistrés sur le MD (lors de l'utilisation de Net MD)</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.16</LINE>
+	<LINE>  Je ne peux pas enregistrer de musique sur la chaîne musicale</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.17</LINE>
+	<LINE>  J'ai enregistré un morceau sur ma chaîne musicale, mais le nombre</LINE>
+	<LINE>  d'extractions restantes n'augmente pas</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.18</LINE>
+	<LINE>  L'envoi et la réception d'e-mails échouent</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.19</LINE>
+	<LINE>  L'envoi d'e-mails échoue</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.20</LINE>
+	<LINE>  La date affichée dans la liste des e-mails reçus est incorrecte</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.21</LINE>
+	<LINE>  Le message "Veuillez configurer votre e-mail" s'affiche sur la</LINE>
+	<LINE>  chaîne d'un créateur de logiciels de jeux, etc.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.22</LINE>
+	<LINE>  Lors du démarrage de "PlayStation BB Navigator", un message</LINE>
+	<LINE>  indiquant qu'une date non prise en charge a été définie" s'affiche</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.23</LINE>
+	<LINE>  Le disque "PlayStation BB Navigator" ne démarre pas</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.24</LINE>
+	<LINE>  Un message indiquant que "l'unité PlayStation BB est</LINE>
+	<LINE>  défectueuse" s'affiche lors du démarrage du disque dans</LINE>
+	<LINE>  "PlayStation BB Navigator".</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.25</LINE>
+	<LINE>  Corruption du disque "PlayStation BB Navigator"</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.26</LINE>
+	<LINE>  Si la situation ne s'améliore pas même après avoir effectué l'opération</LINE>
+	<LINE>  correspondant au symptôme, correspondant à Q.01, ou si aucun</LINE>
+	<LINE>  des symptômes ne s'applique</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	</TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="support_top.xml" LnkNum="1"/>
+    <LINK id="ln_1"   href="trouble_C_3.xml" />
+    <LINK id="ln_2"   href="trouble_C_4.xml" />
+    <LINK id="ln_3"   href="trouble_C_5.xml" />
+    <LINK id="ln_4"   href="trouble_C_6.xml" />
+    <LINK id="ln_5"   href="trouble_C_7.xml" />
+    <LINK id="ln_6"   href="trouble_C_8.xml" />
+    <LINK id="ln_7"   href="trouble_C_9.xml" />
+    <LINK id="ln_8"   href="trouble_C_10.xml" />
+    <LINK id="ln_9"   href="trouble_C_11.xml" />
+    <LINK id="ln_10"   href="trouble_C_12.xml" />
+    <LINK id="ln_11"   href="trouble_C_13.xml" />
+    <LINK id="ln_12"   href="trouble_C_23.xml" />
+    <LINK id="ln_13"   href="trouble_C_24.xml" />
+    <LINK id="ln_14"   href="trouble_C_25.xml" />
+    <LINK id="ln_15"   href="trouble_C_26.xml" />
+    <LINK id="ln_16"   href="trouble_C_27.xml" />
+    <LINK id="ln_17"   href="trouble_C_28.xml" />
+    <LINK id="ln_18"   href="trouble_C_14.xml" />
+    <LINK id="ln_19"   href="trouble_C_15.xml" />
+    <LINK id="ln_20"   href="trouble_C_16.xml" />
+    <LINK id="ln_21"   href="trouble_C_17.xml" />
+    <LINK id="ln_22"   href="trouble_C_18.xml" />
+    <LINK id="ln_23"   href="trouble_C_19.xml" />
+    <LINK id="ln_24"   href="trouble_C_20.xml" />
+    <LINK id="ln_25"   href="trouble_C_21.xml" />
+    <LINK id="ln_26"   href="trouble_C_22.xml" />
+	<TEXT  id="menu_item_0" group="menu_item" value="Dépannage" />
+    <TEXT  id="menu_item_1" group="menu_item" value="" />
+    <TEXT  id="menu_item_2" group="menu_item" value="" />
+    <TEXT  id="menu_item_3" group="menu_item" value="" />
+    <TEXT  id="menu_item_4" group="menu_item" value="" />
+    <TEXT  id="menu_item_5" group="menu_item" value="" />
+
+</RESOURCE>

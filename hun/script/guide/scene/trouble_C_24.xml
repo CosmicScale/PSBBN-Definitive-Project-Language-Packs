@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  困ったときは　2003.4.11  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" scrollbar="true" skipline="1" width="380.0" visible="13" x="270" y="110" z="0" fontsize="13" >
+	<LINE>Q.13</LINE>
+	<LINE>  Nem tudok zenét kivinni a Zenecsatornán</LINE>
+	<LINE></LINE>
+	<LINE>A.13</LINE>
+	<LINE>・Az audiolejátszó nincs megfelelően csatlakoztatva, vagy</LINE>
+	<LINE>  nincs bekapcsolva..</LINE>
+	<LINE>  →Ellenőrizd a csatlakozást és az áramellátást.</LINE>
+	<LINE>・Nincs behelyezve hordozó az audiolejátszóba.</LINE>
+	<LINE>  →Helyezz be írható médiát.</LINE>
+	<LINE>・A médium írásvédett.</LINE>
+	<LINE>  →Kapcsold ki az írásvédelmet a médián.</LINE>
+	<LINE>・Nincs elegendő szabad hely a médiumon az audiolejátszóban.</LINE>
+	<LINE>  →Töröld a fölösleges adatokat a médiáról. Ha olyan</LINE>
+	<LINE>    lejátszót használsz, amelynél cserélhető a média (pl. Net MD),</LINE>
+	<LINE>    cseréld olyanra, amelyen van elegendő szabad hely.</LINE>
+	<LINE>・Már túllépted a kivihetőségek számát.</LINE>
+	<LINE>  →Azokat a zenéket, amelyekhez nincsenek felhasználási</LINE>
+	<LINE>    feltételek rendelve, legfeljebb 3 alkalommal lehet kivinni.</LINE>
+	<LINE>・Ez a szám nem vihető ki.</LINE>
+	<LINE>  →Azok a zeneszámok, amelyek átvitele tilos, nem vehetők ki.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="trouble_B_3.xml" LnkNum="13"/>
+
+    <TEXT  id="menu_item_0" group="menu_item" value="Q.13" />
+    <TEXT  id="menu_item_1" group="menu_item" value="" />
+    <TEXT  id="menu_item_2" group="menu_item" value="" />
+    <TEXT  id="menu_item_3" group="menu_item" value="" />
+    <TEXT  id="menu_item_4" group="menu_item" value="" />
+    <TEXT  id="menu_item_5" group="menu_item" value="" />
+
+</RESOURCE>

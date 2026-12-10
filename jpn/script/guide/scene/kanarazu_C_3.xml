@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  必ずお読みください　2003.4.14  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="15" margin="5" valign="center">
+	<LINE>"PlayStation BB Navigator"(以下、「本製品」といいます)には</LINE>
+	<LINE>複数の独立したソフトウェアが含まれており、個々のソフトウェア</LINE>
+	<LINE>は、それぞれ著作権者や使用許諾条件が異なっています。</LINE>
+	<LINE>必ず以下をお読みください。</LINE>
+	<LINE></LINE>
+	<LINE>1)ソフトウェアおよびデータに関する全ての権利は(株)ソニー・</LINE>
+	<LINE>  コンピュータエンタテインメントまたはそれぞれの権利者が留保</LINE>
+	<LINE>  しています。</LINE>
+	<LINE>2)お客様は、個人的な使用のために、本製品を1台の </LINE>
+	<LINE>  "PlayStation BB Unit"に1部のみ複製(インストール)することが</LINE>
+	<LINE>  できます。</LINE>
+	<LINE>3)本製品のご使用にあたっては、著作権法その他関連の法律を遵守し</LINE>
+	<LINE>  てください。</LINE>
+	<LINE>4)本製品を権利者の許諾を得ることなく解析することはできません。</LINE>
+	<LINE>5)本製品につき、"PlayStation BB Navigator"のディスクや取扱説明書</LINE>
+	<LINE>　に物理的な欠陥があった場合には、無料で交換させていただきます。</LINE>
+	<LINE>6)前条の場合を除き、当社およびそれぞれの権利者は本製品につき、</LINE>
+	<LINE>  有用性、特定目的への適合性、本製品に収録されたソフトウェアに</LINE>
+	<LINE>  バグが無いことを含め、一切の保証をいたしません。</LINE>
+	<LINE>7)お客様が本製品を使用したことまたは本製品の瑕疵(かし)によって</LINE>
+	<LINE>  お客様に生じた損害に関する当社の責任は、当社に故意または重大</LINE>
+	<LINE>  な過失がある場合を除き、本製品の価格を上限とし、当社の責によ</LINE>
+	<LINE>  りお客様に現実に生じた直接且つ通常の損害に限定されるものとし</LINE>
+	<LINE>  ます。</LINE>
+	<LINE>8)本製品の仕様は、改良のため予告なく変更されることがありま</LINE>
+	<LINE>  す。</LINE>
+	<LINE>9)今後当社より提供される本製品のアップデート版についても、特に</LINE>
+	<LINE>  記載の無い限り本契約が適用されるものとします。</LINE>
+	<LINE>10)アップデート版が提供された場合には速やかにアップデートを</LINE>
+	<LINE>   行ってください。アップデートを行わない場合、機能の全部また</LINE>
+	<LINE>   は一部が使えなくなることがあります。</LINE>
+	<LINE>11)本契約の一部条項が法律によって無効となった場合でも、当該条</LINE>
+	<LINE>   項以外は有効に存続するものとします。</LINE>
+	<LINE>12)本契約に関する一切の紛争に関しては、東京地方裁判所を管轄裁</LINE>
+	<LINE>   判所とします。</LINE>
+	<LINE>13)本製品内のソフトウェアに別途個別の規定がある場合、かかる個</LINE>
+	<LINE>   別規定は本契約の規定に優先するものとします。注1)</LINE>
+	<LINE></LINE>
+	<LINE>注1)個別規定については"PlayStation BB Navigator"のディスク内</LINE>
+	<LINE>　　 該当ファイルまたは(株)ソニー･コンピュータエンタテインメント</LINE>
+	<LINE>     オフィシャルホームページ内(http://www.scei.co.jp/bn/)等で</LINE>
+	<LINE>     ご確認ください。</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="kanarazu_B_3.xml" LnkNum="1"/>
+
+    <TEXT  id="menu_item_01" group="menu_item"  value='"PlayStation BB Navigator"使用許諾条件について' />
+    <TEXT  id="menu_item_02" group="menu_item"  value="" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

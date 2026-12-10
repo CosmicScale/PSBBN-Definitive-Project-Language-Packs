@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  困ったときは　2004.5.28  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" scrollbar="true" skipline="1" width="380.0" visible="13" x="270" y="110" z="0" fontsize="13" >
+	<LINE>Q.26</LINE>
+	<LINE>  If the situation does not improve even after performing the</LINE>
+	<LINE>  operation corresponding to the symptom, corresponding to</LINE>
+	<LINE>  Q.01, or if none of the symptoms apply</LINE>
+	<LINE></LINE>
+	<LINE>A.26</LINE>
+	<LINE>From the utility menu, perform the following operations:</LINE>
+	<LINE></LINE>
+	<LINE>→Perform diagnosis and repair from "Diagnosis and repair of</LINE>
+	<LINE> "PlayStation BB Unit""</LINE>
+	<LINE></LINE>
+	<LINE>Corrupted folders and data may be deleted during the repair.</LINE>
+	<LINE></LINE>
+	<LINE>If diagnostic and repair does not help</LINE>
+	<LINE>→Re-install from "Installing "PlayStation BB Navigator"".</LINE>
+	<LINE></LINE>
+	<LINE>Reinstalling "PlayStation BB Navigator" will not delete or</LINE>
+	<LINE>change any data or settings saved in "PlayStation BB Unit".</LINE>
+	<LINE></LINE>
+	<LINE>Still not working?</LINE>
+	<LINE>→Initialize from "Initialize "PlayStation BB Unit"".</LINE>
+	<LINE></LINE>
+	<LINE>If you initialize the "PlayStation BB Unit", all data and</LINE>
+	<LINE>software saved in the "PlayStation BB Unit" will be deleted.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0"@@【Please Note】</LINE>
+	<LINE>For details on utility menu operations and precautions, please</LINE>
+	<LINE>refer to the "PlayStation BB Navigator" instruction manual.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="trouble_B_3.xml" LnkNum="26"/>
+
+    <TEXT  id="menu_item_0" group="menu_item" value="Q.26" />
+    <TEXT  id="menu_item_1" group="menu_item" value="" />
+    <TEXT  id="menu_item_2" group="menu_item" value="" />
+    <TEXT  id="menu_item_3" group="menu_item" value="" />
+    <TEXT  id="menu_item_4" group="menu_item" value="" />
+    <TEXT  id="menu_item_5" group="menu_item" value="" />
+
+</RESOURCE>

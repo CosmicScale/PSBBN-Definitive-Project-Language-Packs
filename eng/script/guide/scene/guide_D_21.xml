@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>You can change settings for "PlayStation" format discs. </LINE>
+	<LINE>Insert the "PlayStation" disc in the disc tray on the</LINE>
+	<LINE>front of the "PlayStation 2". On the screen showing </LINE>
+	<LINE>"Collection" and "Disc" on the left, select "Disc" and press</LINE>
+	<LINE>the △ button.</LINE>
+	<LINE>From the options menu, you can adjust the following settings:</LINE>
+	<LINE></LINE>
+	<LINE>◆Disk Read Speed</LINE>
+	<LINE>  ・Standard: Load discs at normal speed.</LINE>
+	<LINE>  ・Fast: Load discs at high speed. Depending on the</LINE>
+	<LINE>    software, you may not see improved results, or</LINE>
+	<LINE>    it may not be compatible with fast loading. In that</LINE>
+	<LINE>    case, select "Standard".</LINE>
+	<LINE></LINE>
+	<LINE>◆Texture Mapping</LINE>
+	<LINE>  ・Standard: Display as normal.</LINE>
+	<LINE>  ・Smooth: Displays with reduced roughness in on-screen</LINE>
+	<LINE>    images. Depending on the software, you may not see</LINE>
+	<LINE>    improved results, or the picture may not display</LINE>
+	<LINE>    properly. In that case, select "Standard".</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Please Note】</LINE>
+	<LINE>"PlayStation" Driver will automatically return to the default</LINE>
+	<LINE>settings in the following cases:</LINE>
+	<LINE>・Putting "PlayStation 2" in standby mode.</LINE>
+	<LINE>・Shutting down the "PlayStation 2".</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_15.xml" LnkNum="7"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value='Configure the "PlayStation" Driver"' />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

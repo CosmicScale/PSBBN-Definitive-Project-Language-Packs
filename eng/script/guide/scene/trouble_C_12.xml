@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  困ったときは　2004.5.28  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" scrollbar="false" width="380.0" visible="11" x="270" y="110" z="0" fontsize="13" >
+	<LINE>Q.10</LINE>
+	<LINE>  The "PlayStation BB Navigator" is slow to respond.</LINE>
+	<LINE></LINE>
+	<LINE>A.10</LINE>
+	<LINE>・The console has been left untouched for more than 20</LINE>
+	<LINE>  minutes</LINE>
+	<LINE>  →If you leave the "PlayStation BB Unit" idle for more</LINE>
+	<LINE>    than 20 minutes after startup, it may enter standby</LINE>
+	<LINE>    mode.</LINE>
+	<LINE>    Resuming operation from standby can temporarily cause</LINE>
+	<LINE>    slower responses.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="trouble_B_3.xml" LnkNum="10"/>
+
+    <TEXT  id="menu_item_0" group="menu_item" value="Q.10" />
+    <TEXT  id="menu_item_1" group="menu_item" value="" />
+    <TEXT  id="menu_item_2" group="menu_item" value="" />
+    <TEXT  id="menu_item_3" group="menu_item" value="" />
+    <TEXT  id="menu_item_4" group="menu_item" value="" />
+    <TEXT  id="menu_item_5" group="menu_item" value="" />
+
+</RESOURCE>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド・用語解説(feega)　2003.5.7  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="200" z="0" fontsize="12"  valign="center">
+	<LINE>La feega-ID y contraseña pueden guardarse en el</LINE>
+	<LINE>"Sistema PlayStation BB" y la Memory Card (8MB)</LINE>
+	<LINE>dedicada de "PlayStation 2".</LINE>
+	<LINE>Una vez guardado, no será necesario introducir tu</LINE>
+	<LINE>feega-ID y contraseña al usar contenido/servicios.</LINE>
+	<LINE>La feega-ID y contraseña se guardan bajo</LINE>
+	<LINE>la información de feega-ID.</LINE>
+	<LINE>También puede comprobar, cambiar, y eliminar feega-IDs</LINE>
+	<LINE>y contraseñas guardadas.</LINE>
+	<LINE>Seleccione "Guardar feega-ID y Contraseña" en el menú de feega.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Tenga en cuenta】</LINE>
+	<LINE>・Solo se puede guardar un conjunto de feega-ID y contraseña</LINE>
+	<LINE>  en el "Sistema PlayStation BB" y la Memory Card (8MB)</LINE>
+	<LINE>  dedicada de "PlayStation 2". Dependiendo del</LINE>
+	<LINE>  contenido/servicio, es posible que puedas usar cualquiera de ellos,</LINE>
+	<LINE>  el "Sistema PlayStation BB" o la Memory Card (8MB)</LINE>
+	<LINE>  dedicada de "PlayStation 2".</LINE>
+	<LINE>・El "Sistema PlayStation BB" y las Memory Cards (8MB)</LINE>
+	<LINE>  dedicadas de "PlayStation 2" requieren al menos 25KB</LINE>
+	<LINE>  de espacio libre.</LINE>
+	<LINE>・Antes de guardar, asegúrese de que el "Sistema PlayStation BB"</LINE>
+	<LINE>  está conectado y la Memory Card (8MB) dedicada</LINE>
+	<LINE>  de "PlayStation 2" está insertada en la ranura 1 o 2.</LINE>
+	<LINE></LINE>
+	<LINE>◆Guardar como Nuevo</LINE>
+	<LINE>La Feega-ID y contraseña pueden guardarse.</LINE>
+	<LINE>Incluso si seleccionó "No" para "¿Desea guardar su</LINE>
+	<LINE>feega-ID y contraseña?"</LINE>
+	<LINE></LINE>
+	<LINE>◆Confirmar/Cambiar</LINE>
+	<LINE>Puede verificar y cambiar el feega-ID y contraseña</LINE>
+	<LINE>guardados.</LINE>
+	<LINE></LINE>
+	<LINE>◆Eliminar</LINE>
+	<LINE>El feega-ID y contraseña guardados se pueden eliminar.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Tenga en cuenta】</LINE>
+	<LINE>・Eliminar el feega-ID y contraseña guardados no</LINE>
+	<LINE>  significa haberse dado de baja de feega. También,</LINE>
+	<LINE>  el contenido/servicios en uso no se cancelarán. Cuando</LINE>
+	<LINE>  cancele, por favor consulte "Cancelación de contenidos/</LINE>
+	<LINE>  Servicios" en esta guía de feega.</LINE>
+	<LINE>・Para proteger su información personal, solo puede</LINE>
+	<LINE>  verificar y cambiar su feega-ID y contraseña en la</LINE>
+	<LINE>  "PlayStation 2" donde se guardó.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="term_C_6.xml" LnkNum="3"/>
+
+    <TEXT  id="menu_item_03" group="menu_item"  value="Guardar feega-ID y Contraseña" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

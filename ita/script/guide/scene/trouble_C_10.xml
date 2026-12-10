@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  困ったときは　2004.5.28  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" scrollbar="false" width="380.0" visible="13" x="270" y="110" z="0" fontsize="13" >
+	<LINE>Domanda. 08</LINE>
+	<LINE>Nel menu delle impostazioni di sistema in "Impostazioni dispositivo"</LINE>
+	<LINE>viene visualizzato "Errore di acquisizione" per "Indirizzo MAC".</LINE>
+	<LINE></LINE>
+	<LINE>Risposta. 08</LINE>
+	<LINE>→L'adattatore di rete dedicato per "PlayStation 2"</LINE>
+	<LINE> potrebbe non funzionare correttamente. Contattare</LINE>
+	<LINE> il Centro Informazioni.</LINE>
+	<LINE></LINE>
+	<LINE>@@ACTION number="1"@@Clicca qui per Informazioni di contatto</LINE>
+    </TEXTAREA>
+
+    <!-- ダイアログ -->
+	<ACTION number="1" group="dialogbox" src="../images/info_d.png" close="Chiudi"/>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="trouble_B_3.xml" LnkNum="8"/>
+
+    <TEXT  id="menu_item_0" group="menu_item" value="Domanda. 08" />
+    <TEXT  id="menu_item_1" group="menu_item" value="" />
+    <TEXT  id="menu_item_2" group="menu_item" value="" />
+    <TEXT  id="menu_item_3" group="menu_item" value="" />
+    <TEXT  id="menu_item_4" group="menu_item" value="" />
+    <TEXT  id="menu_item_5" group="menu_item" value="" />
+
+</RESOURCE>

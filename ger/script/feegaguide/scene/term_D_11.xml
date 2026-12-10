@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド・用語解説(feega)　2003.5.7  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="false" width="346.0" visible="13" x="270" y="200" z="0" fontsize="12"  valign="center">
+	<LINE>Sie können ihre feega Mitgliedschaft kündigen, indem</LINE>
+	<LINE>Sie im feega Menü den Punkt "feega Mitgliedschaft</LINE>
+	<LINE>kündigen" auswählen. Nach der Kündigung können Sie</LINE>
+	<LINE>keine mit feega kompatiblen Inhalte oder Dienste</LINE>
+	<LINE>mehr nutzen.</LINE>
+    <LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Hinweis】</LINE>
+	<LINE>Wenn Sie Ihre Mitgliedschaft kündigen, verlieren</LINE>
+	<LINE>alle von Ihnen erworbenen Inhalte oder Dienste ihre</LINE>
+	<LINE>Gültigkeit, auch wenn deren Laufzeit noch nicht</LINE>
+	<LINE>abgelaufen ist. Alle Inhalte oder Dienste, die</LINE>
+	<LINE>Sie im Rahmen eines fortlaufenden Abonnements</LINE>
+    <LINE>nutzen, werden automatisch gekündigt.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="term_C_6.xml" LnkNum="6"/>
+
+    <TEXT  id="menu_item_03" group="menu_item"  value="feega Mitgliedschaft kündigen" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

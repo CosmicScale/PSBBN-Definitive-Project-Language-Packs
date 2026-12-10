@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド・用語解説(feega)　2003.5.7  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="200" z="0" fontsize="12"  valign="center">
+	<LINE>Registra i tuoi dati cliente e completa la procedura di</LINE>
+	<LINE>iscrizione a feega.  L'iscrizione a feega, l'utilizzo dei</LINE>
+	<LINE>servizi base e la quota associativa annuale sono gratuiti.</LINE>
+	<LINE>Ti verrà addebitato un costo per ogni contenuto/servizio</LINE>
+	<LINE>acquistato.</LINE>
+	<LINE>Seleziona "Unisciti a feega" nel menu feega. </LINE>
+	<LINE>Impostare le informazioni del cliente seguendo le</LINE>
+	<LINE>istruzioni visualizzate sullo schermo.</LINE>
+	<LINE>Registrando i dati della tua carta di credito elimini la</LINE>
+	<LINE>necessità di inserirli ogni volta che acquisti contenuti/servizi.</LINE>
+	<LINE>Puoi iscriverti senza registrarti.</LINE>
+	<LINE>Una volta completata la registrazione delle informazioni</LINE>
+	<LINE>del cliente, feega-ID e Common Inquiry Number verranno</LINE>
+	<LINE>notificati sullo schermo e via e-mail.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Note】</LINE>
+	<LINE>Quando si immette la password, tenere presente i</LINE>
+	<LINE>seguenti punti:</LINE>
+	<LINE>・Ti preghiamo di gestire la tua password in modo</LINE>
+	<LINE> appropriato per evitare di rivelarla ad altri.</LINE>
+	<LINE>・Non utilizzare come password numeri facilmente indovinabili</LINE>
+	<LINE> da terzi. (Esempio: nome completo o parziale, cognome,</LINE>
+	<LINE> indirizzo e-mail, ecc.)</LINE>
+	<LINE>・Ti consigliamo di cambiare regolarmente la tua password.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Suggerimenti】</LINE>
+	<LINE>・A seconda della carta di credito, potrebbe essere necessario</LINE>
+	<LINE> inserire il codice di sicurezza al momento della registrazione</LINE>
+	<LINE> dei dati della carta di credito. Il codice di sicurezza è</LINE>
+	<LINE> costituito dalle tre cifre a destra del numero di 7 o 19 cifre,</LINE>
+	<LINE> nell'area della firma sul retro della carta di credito.</LINE>
+	<LINE>・Si prega di annotare il proprio feega-ID e la password e</LINE>
+	<LINE> di conservarli in un luogo sicuro. Inoltre, il Numero di</LINE>
+	<LINE> Richiesta Comune (CNI) comunicato contestualmente al numero</LINE>
+	<LINE> di feega-ID è necessario per le richieste al Centro Clienti</LINE>
+	<LINE> feega.  È possibile verificare il Numero di Richiesta Comune</LINE>
+	<LINE> (CNI) nella sezione "Conferma/Modifica dettagli di</LINE>
+	<LINE> registrazione feega".</LINE>
+	<LINE>・L'feega-ID e la password possono essere salvati sulla</LINE>
+	<LINE> "PlayStation BB Unit" o sulla Memory Card dedicata</LINE>
+	<LINE> "PlayStation 2" (8 MB). Per maggiori informazioni,</LINE>
+	<LINE> consultare la sezione "Salvare l'feega-ID e la password"</LINE>
+	<LINE> in questa guida a feega. </LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="term_C_6.xml" LnkNum="1"/>
+
+    <TEXT  id="menu_item_03" group="menu_item"  value="Unisciti a feega" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

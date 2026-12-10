@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Jusqu'à 4 raccourcis vers des jeux installés sur l'unité PlayStation BB"</LINE>
+	<LINE>peuvent être ajoutés au menu Navigateur.</LINE>
+	<LINE>Les jeux ajoutés au menu Navigateur peuvent être lancés depuis</LINE>
+	<LINE>n'importe où le menu Navigateur peut être affiché.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Ajouter un raccourci◆</LINE>
+	<LINE>Ajoutez le raccourci au menu Navigateur depuis "Bibliothèque" dans</LINE>
+	<LINE>la "Bibliothèque de jeux".</LINE>
+	<LINE>Sélectionnez le jeu auquel vous voulez jouer et appuyez sur la touche △.</LINE>
+	<LINE>Sélectionnez "Ajouter au menu Navigateur" dans le menu Options.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Lancer un jeu depuis un raccourci◆</LINE>
+	<LINE>Appuyez sur la touche SELECT pour afficher le menu Navigateur.</LINE>
+	<LINE>Sélectionnez le jeu que vous souhaitez lancer et appuyez sur la touche &btn_enter;.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Supprimer un raccourci◆</LINE>
+	<LINE>Sélectionnez le raccourci que vous souhaitez supprimer du menu Navigateur</LINE>
+	<LINE>et appuyez sur la touche △. Sélectionnez "Supprimer du menu Navigateur"</LINE>
+	<LINE>dans le menu Options.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Veuillez noter】</LINE>
+	<LINE>・Cette action ne supprime pas le jeu lui-même.</LINE>
+	<LINE>・Si le jeu a une fonction de désinstallation, le raccourci ne sera pas</LINE>
+	<LINE>  supprimé même si le jeu enregistré dans le menu Navigateur</LINE>
+	<LINE>  est désinstallé de l'unité PlayStation BB".</LINE>
+	</TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_15.xml" LnkNum="5"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Ajouter un raccourci au jeu" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

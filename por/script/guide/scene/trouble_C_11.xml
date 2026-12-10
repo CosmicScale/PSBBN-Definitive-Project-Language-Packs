@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  困ったときは　2004.5.28  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" scrollbar="true" skipline="1" width="380.0" visible="13" x="270" y="110" z="0" fontsize="13" >
+	<LINE>P.09</LINE>
+    <LINE>  Não consigo visualizar conteúdos como álbuns ou jogos</LINE>
+	<LINE></LINE>
+	<LINE>R.09</LINE>
+	<LINE>・O "PlayStation BB Navigator" apresentou uma falha ao exibir o conteúdo.</LINE>
+	<LINE>  →Reinicie o sistema. Se isso não resolver o problema, realize o</LINE>
+	<LINE>    diagnóstico e o reparo em "Diagnóstico e Reparo do</LINE>
+	<LINE>    'PlayStation BB Unit'" no menu de utilitários.</LINE>
+	<LINE>    Se o problema persistir, as informações que gerenciam o</LINE>
+	<LINE>    conteúdo armazenado no "PlayStation BB Unit" podem estar</LINE>
+	<LINE>    corrompidas.</LINE>
+	<LINE>    Por favor, entre em contato com a Central de Informações.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0"@@【Atenção】</LINE>
+	<LINE>Para detalhes sobre as operações e precauções do menu de utilitários,</LINE>
+	<LINE>consulte o manual de instruções do "PlayStation BB Navigator".</LINE>
+	<LINE></LINE>
+	<LINE>@@ACTION number="1"@@Clique aqui para informações de contato</LINE>
+    </TEXTAREA>
+
+    <!-- ダイアログ -->
+	<ACTION number="1" group="dialogbox" src="../images/info_d.png" close="Fechar"/>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="trouble_B_3.xml" LnkNum="9"/>
+
+    <TEXT  id="menu_item_0" group="menu_item" value="P.09" />
+    <TEXT  id="menu_item_1" group="menu_item" value="" />
+    <TEXT  id="menu_item_2" group="menu_item" value="" />
+    <TEXT  id="menu_item_3" group="menu_item" value="" />
+    <TEXT  id="menu_item_4" group="menu_item" value="" />
+    <TEXT  id="menu_item_5" group="menu_item" value="" />
+
+</RESOURCE>

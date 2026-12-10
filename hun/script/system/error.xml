@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE version="1.1" xmlns="http://www.scei.co.jp/bn/2002/" screen_w="640" screen_h="480">
+
+	<SCRIPT id="main" src="error.amx" type="binary/small"/>
+	<SCRIPT id="confirm_err" src="../parts/confirm_err.amx" type="binary/small"/>
+	<SCRIPT id="confirm_d" src="../parts/confirm_d.amx" type="binary/small"/>
+
+	<TEXT id="msgcom_error_read" value="Nem sikerült betölteni az oldalt.\n(%ERRORNO)" />
+	<TEXT id="msgcom_error_reload" value="Az oldal újratöltése nem sikerült.\n(%ERRORNO)" />
+	<TEXT id="msgcom_error_description" value="Hiba van az oldal leírásában.\n(%ERRORNO)" />
+	<TEXT id="msgcom_error_runtime" value="Hiba történt az oldal megjelenítésekor." />
+	<TEXT id="msgcom_error_old_version" value="PlayStation®BB Navigátor nem a legújabb.\nKérlek, frissítsd az oldal megtekintéséhez.\n(%ERRORNO)" />
+	<TEXT id="msgcom_error_network_connect_verify" value="Nem sikerült betölteni az oldalt.\nGyőződj meg arról, hogy a hálózati kábel megfelelően van csatlakoztatva.\nEzt követően ellenőrizd a beállításokat a hálózati beállítások menü Ellenőrzés/Módosítás menüpontjában, és csatlakozz a hálózathoz."/>
+	<TEXT id="msgcom_error_network_update" value="Nem sikerült betölteni az oldalt.\nKérlek frissítsd a PlayStation®BB Navigátort."/>
+
+	<TEXT id="msgcom_error_read_cancel" value="Az oldal betöltése megszakadt." />
+	<TEXT id="msgcom_error_network_timeout" value="Időtúllépés." />
+
+	<TEXT id="msgcom_error_http" value="HTTP hiba" />
+	<TEXT id="msgcom_error_system" value="Rendszer hiba" />
+	<TEXT id="msgcom_error_internal" value="Belső hiba" />
+
+    <TEXT id="text_error_solution-1006" value="Győződj meg arról, hogy a hálózati beállítások helyesek." />
+
+</RESOURCE>

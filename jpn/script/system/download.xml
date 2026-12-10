@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE version="1.1" xmlns="http://www.scei.co.jp/bn/2002/" screen_w="640" screen_h="480" >
+	<SCRIPT id="main" src="download.amx" type="binary/small"/>
+	<SCRIPT id="focus" src="../parts/focus.amx" type="binary/small"/>
+	<SCRIPT id="window" src="../parts/window.amx" type="binary/small"/>
+	<SCRIPT id="confirm_err" src="../parts/confirm_err.amx" type="binary/small"/>
+	<SCRIPT id="confirm_ok" src="../parts/confirm_ok.amx" type="binary/small"/>
+	<SCRIPT id="confirm_d" src="../parts/confirm_d.amx" type="binary/small"/>
+	<SCRIPT id="confirm_yesno" src="../parts/confirm_yesno.amx" type="binary/small"/>
+	<SCRIPT id="progress_bar" src="../parts/progress_bar.amx" type="binary/small"/>
+
+	<LINK id="movie_player" href="../movie/pssmovie.xml" />
+	<LINK id="photo_viewer" href="../photo/slideshow.xml" />
+	<LINK id="music_player" href="../music/music_player.xml" />
+	
+	<TEXT id="text_download_error" value="ダウンロードに失敗しました。" />
+	<TEXT id="text_dlabort_error" value="ダウンロードの中断に失敗しました。" />
+
+	<TEXT id="text_download_no_space" value="ダウンロードするための空き容量が不足しています。不要なムービー、画像、またはメールを削除してください。" />
+	<TEXT id="text_download_not_completed" value="タイムアウトになりました。\n(%ERRORNO)" />
+	<TEXT id="msgcom_error_network_timeout" value="タイムアウトになりました。" />
+	
+	<TEXT id="msgisp_photo_warn_albumcnt_max" value="フォトチャンネルのコレクション内のアルバム枚数が上限を超えるためダウンロードできません。\n不要なアルバムを削除してください。" />
+	<TEXT id="msgisp_photo_warn_datacnt_max" value="これ以上ダウンロードできません。\nフォトチャンネルのアルバム『%ALBUM』から不要な画像を削除してください。" />
+	<TEXT id="msgisp_movie_warn_albumcnt_max" value="ムービーチャンネルのコレクション内のアルバム枚数が上限を超えるためダウンロードできません。\n不要なアルバムを削除してください。" />
+	<TEXT id="msgisp_movie_warn_datacnt_max" value="これ以上ダウンロードできません。\nムービーチャンネルのアルバム『%ALBUM』から不要なムービーを削除してください。" />
+	<TEXT id="msgisp_music_warn_albumcnt_max" value="ミュージックチャンネルのコレクション内のアルバム枚数が上限を超えるためダウンロードできません。\n不要なアルバムを削除してください。" />
+	<TEXT id="msgisp_music_warn_datacnt_max" value="これ以上ダウンロードできません。\nミュージックチャンネルのアルバム『%ALBUM』から不要な画像を削除してください。" />
+	
+	<TEXT id="msgcom_error_http" value="HTTPエラー " />
+	<TEXT id="msgcom_error_internal" value="内部エラー " />
+
+	<TEXT id="text_megabyte" value="メガバイト" />
+	<TEXT id="text_kilobyte" value="キロバイト" />
+	<TEXT id="text_download" value="をダウンロード中です..." />
+	<TEXT id="text_download_caution0" value="PlayStation®2の電源、ネットワークの" />
+	<TEXT id="text_download_caution1" value="接続を切らないでください。" />
+	<TEXT id="text_download_cdvd_caution0" value="PlayStation®2の電源を" />
+	<TEXT id="text_download_cdvd_caution1" value="切らないでください。" />
+	<TEXT id="text_lefttime" value="あと" />
+	<TEXT id="text_hour" value="時間" />
+	<TEXT id="text_minute" value="分" />
+	<TEXT id="text_second" value="秒" />
+	<TEXT id="text_percent" value="％" />
+	<TEXT id="text_default_album_name" value="ダウンロード" />
+
+	<TEXT id="text_install_finished_movie_playnow">
+ダウンロードが完了しました。
+ムービーチャンネルのアルバム『%ALBUM』に登録されました。
+今すぐ再生しますか？
+	</TEXT>
+	
+	
+	<TEXT id="text_install_finished_photo_playnow">
+ダウンロードが完了しました。
+フォトチャンネルのアルバム『%ALBUM』に登録されました。
+今すぐ見ますか？
+	</TEXT>
+
+	<TEXT id="text_install_finished_music_playnow">
+ダウンロードが完了しました。
+ミュージックチャンネルのアルバム『%ALBUM』に登録されました。
+今すぐ再生しますか？
+	</TEXT>
+
+	<TEXT id="text_confirm_quit">
+のダウンロードを中断しますか？
+	</TEXT>
+
+	<TEXT id="text_yes" value="はい" />
+	<TEXT id="text_no" value="いいえ" />
+	<TEXT id="text_quit" value="中断" />
+
+	<IMG id="default_icon_movie" src="../../data/tex/default_icon/Movie.tm2" />
+	<IMG id="default_icon_photo" src="../../data/tex/default_icon/Photo.tm2" />
+	<IMG id="default_icon_music" src="../../data/tex/default_icon/Music_Track.tm2" />
+	<IMG id="default_icon_other" src="../../data/tex/default_icon/Game_broken.tm2" />
+
+</RESOURCE>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  困ったときは　2004.5.28  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" scrollbar="true" skipline="1" width="380.0" visible="13" x="270" y="110" z="0" fontsize="13" >
+	<LINE>Q.09</LINE>
+	<LINE>  Nem látod a tartalmakat, például az albumokat vagy a játékokat</LINE>
+	<LINE></LINE>
+	<LINE>A.09</LINE>
+	<LINE>・A "PlayStation BB Navigátor" nem jeleníti meg a tartalmakat.</LINE>
+	<LINE>  →Indítsd újra a rendszert. Ha ez nem oldja meg a problémát,</LINE>
+	<LINE>    futtasd a "Diagnosztika és javítás a PlayStation BB Egység-hez"</LINE>
+	<LINE>    lehetőséget a segédprogram menüben.</LINE>
+	<LINE>    Ha a probléma továbbra is fennáll, előfordulhat,</LINE>
+	<LINE>    hogy a "PlayStation BB Egység"-en tárolt tartalmak</LINE>
+	<LINE>    kezeléséhez szükséges adatok sérültek.</LINE>
+	<LINE>    Vedd fel a kapcsolatot az Információs központtal.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0"@@【Figyelem】</LINE>
+	<LINE>A segédprogram menü használatának részleteihez és az</LINE>
+	<LINE>óvintézkedésekhez lásd a "PlayStation BB Navigátor"</LINE>
+	<LINE>használati útmutatóját.</LINE>
+	<LINE></LINE>
+	<LINE>@@ACTION number="1"@@Kattints ide az elérhetőségekhez</LINE>
+    </TEXTAREA>
+
+    <!-- ダイアログ -->
+	<ACTION number="1" group="dialogbox" src="../images/info_d.png" close="Bezár"/>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="trouble_B_3.xml" LnkNum="9"/>
+
+    <TEXT  id="menu_item_0" group="menu_item" value="Q.09" />
+    <TEXT  id="menu_item_1" group="menu_item" value="" />
+    <TEXT  id="menu_item_2" group="menu_item" value="" />
+    <TEXT  id="menu_item_3" group="menu_item" value="" />
+    <TEXT  id="menu_item_4" group="menu_item" value="" />
+    <TEXT  id="menu_item_5" group="menu_item" value="" />
+
+</RESOURCE>

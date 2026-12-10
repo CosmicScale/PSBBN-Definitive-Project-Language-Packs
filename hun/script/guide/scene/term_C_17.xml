@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  用語解説　2004 5.28  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="200" z="0" fontsize="13" valign="center">
+	<LINE>A logikailag felosztott lemez egy részét jelenti.</LINE>
+	<LINE></LINE>
+	<LINE>A "PlayStation BB Navigátor" esetében ez azt a</LINE>
+	<LINE>területet jelenti, ahol a "PlayStation BB Egység"-en</LINE>
+	<LINE>az egyes csatornák által használt adatok</LINE>
+	<LINE>(tartalmak) tárolódnak.</LINE>
+	<LINE></LINE>
+	<LINE>@@IMG src="../images/partitionA.png" x="0" y="0" w="474" h="436"@@</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE>Minden csatorna a saját, külön partícióján</LINE>
+	<LINE>kezeli a tartalmait.</LINE>
+	<LINE>A tartalom számára fenntartott partíciók mérete nem bővíthető,</LINE>
+	<LINE>ezért ha egy partíció szabad helye elfogy, nem lehet több</LINE>
+	<LINE>tartalmat menteni rá.</LINE>
+	<LINE>Ha új tartalmat szeretnél menteni, töröld a felesleges elemeket</LINE>
+	<LINE>annak a csatornának a "Gyűjtemény" részéből, amelynek a tárhelyét</LINE>
+	<LINE>fel szeretnéd szabadítani.</LINE>
+	<LINE></LINE>
+	<LINE>@@IMG src="../images/partitionB.png" x="0" y="0" w="403" h="195"@@</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Megjegyzés】</LINE>
+	<LINE>A "Kedvencek" elemeinek törlése nem szabadít fel tárhelyet.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="term_B_3.xml" LnkNum="19"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Partíció" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

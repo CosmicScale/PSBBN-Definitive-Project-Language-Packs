@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Select "Channels" from the Top Menu.</LINE>
+	<LINE>You can select your favorite channel and enjoy content such</LINE>
+	<LINE>as movies and music. </LINE>
+	<LINE></LINE>
+	<LINE>Each channel consists of the following items.</LINE>
+	<LINE>Available items differ depending on the channel.</LINE>
+	<LINE></LINE>
+	<LINE>◆Collection</LINE>
+	<LINE>    This option lets you enjoy content stored on the</LINE>
+	<LINE>    "PlayStation BB Unit".</LINE>
+	<LINE></LINE>
+	<LINE>  ・Disc</LINE>
+	<LINE>    This option lets you enjoy "PlayStation 2" and</LINE>
+	<LINE>    "PlayStation" format discs, music CDs, and DVD videos.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Tips】</LINE>
+	<LINE>If you turn on the "PlayStation 2" with a disc inserted, the disc</LINE>
+	<LINE>will start automatically.</LINE>
+	<LINE></LINE>
+	<LINE>  ・External Device</LINE>
+	<LINE>    This item transfers data between an external device such as</LINE>
+	<LINE>    a digital camera and the "PlayStation BB Unit".</LINE>
+	<LINE>    The displayed item names differ depending on the channel</LINE>
+	<LINE>    used.</LINE>
+	<LINE></LINE>
+	<LINE>◆Favorites</LINE>
+	<LINE>    Enjoy all your favorite content together.</LINE>
+	<LINE>    By adding content stored on the "PlayStation BB Unit" to</LINE>
+	<LINE>    "Favorites", a shortcut to that content is created.</LINE>
+	<LINE>    This operation does not consume space on the</LINE>
+	<LINE>    "PlayStation BB Unit".</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_5.xml" LnkNum="1"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Enjoy the Channels" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

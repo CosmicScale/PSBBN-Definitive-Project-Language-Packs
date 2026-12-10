@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+    <SCRIPT id="dialogbox"   src="../dialogbox.amx"          type="binary/small" />
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+    <LINE>Puedes cambiar o verificar los ajustes básicos para usar la función</LINE>
+    <LINE>de correo, los ajustes relacionados con la creación de correos y los</LINE>
+    <LINE>ajustes del servidor.</LINE>
+    <LINE>Selecciona "Ajustes" en el Menú de correo.</LINE>
+    <LINE></LINE>
+    <LINE>◆Ajustes de recepción</LINE>
+    <LINE>・Comprobar correo</LINE>
+    <LINE>  Configura el momento en que se comprueba automáticamente si hay</LINE>
+    <LINE>  nuevos correos en el servidor. Si hay correo nuevo, se mostrará un</LINE>
+    <LINE>  icono en la parte superior derecha de la pantalla para notificarte.</LINE>
+    <LINE>・Sonido de notificación</LINE>
+    <LINE>  Configura si se notifica con sonido cuando llega correo nuevo al</LINE>
+    <LINE>  servidor.</LINE>
+    <LINE>・Límite de tamaño de correo</LINE>
+    <LINE>  Solo se pueden recibir correos con un tamaño inferior al establecido.</LINE>
+    <LINE></LINE>
+    <LINE>◆Ajustes de redacción</LINE>
+    <LINE>・Firma</LINE>
+    <LINE>  Configura una firma que se añade automáticamente a los correos salientes.</LINE>
+    <LINE>  También puedes crear tu propio contenido que quieras añadir como firma.</LINE>
+    <LINE>・Citar mensaje original</LINE>
+    <LINE>  Configura si los correos de respuesta incluyen</LINE>
+	<LINE>  el cuerpo del correo original.</LINE>
+    <LINE></LINE>
+    <LINE>◆Ajustes avanzados del servidor</LINE>
+    <LINE>・Método de autenticación</LINE>
+    <LINE>  Configura cuando quieras enviar y recibir correo usando APOP.</LINE>
+    <LINE>・Mantener correo entrante en el servidor</LINE>
+    <LINE>  Configura si dejar los correos recibidos en el servidor.</LINE>
+    <LINE>・Número de puerto SMTP</LINE>
+    <LINE>・Número de puerto POP3</LINE>
+    <LINE>・POP antes de SMTP</LINE>
+    <LINE>・SMTP AUTH</LINE>
+    <LINE>　　・Nombre de usuario SMTP AUTH</LINE>
+    <LINE>　　・Contraseña</LINE>
+    <LINE></LINE>
+    <LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Consejo】</LINE>
+    <LINE>Por defecto, el número de puerto SMTP está configurado en 25 y</LINE>
+    <LINE>el número de puerto POP3 en 110.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_43.xml" LnkNum="6"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Cambiar ajustes" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

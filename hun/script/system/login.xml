@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<RESOURCE version="1.1" xmlns="http://www.scei.co.jp/bn/2002/" screen_w="640" screen_h="480" >
+	<SCRIPT id="main" src="login.amx" type="binary/small"/>
+	<SCRIPT id="focus" src="../parts/focus.amx" type="binary/small"/>
+	<SCRIPT id="edit_box" src="../parts/edit_box.amx" type="binary/small"/>
+	<SCRIPT id="check_box" src="../parts/check_box.amx" type="binary/small"/>
+	<SCRIPT id="window" src="../parts/window.amx" type="binary/small"/>
+	<SCRIPT id="button" src="../parts/button.amx" type="binary/small"/>
+
+	<TEXT id="text_title" value="Kérlek, add meg felhasználói azonosítót (ID) és jelszót." />
+	<TEXT id="text_id" value="Felhasználói azonosító (ID)" />
+	<TEXT id="text_pass" value="Jelszó" />
+	<TEXT id="text_save" value="Mentés" />
+	<TEXT id="megcom_common_ok" value="Rendben" />
+	<TEXT id="megcom_common_cancel" value="Mégse" />
+	<TEXT id="msgcom_error_certification_fail" value="A hitelesítés nem sikerült.\n\nHiba van a bevitelben." />
+
+</RESOURCE>

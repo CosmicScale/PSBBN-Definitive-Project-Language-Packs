@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  困ったときは　2003.4.11  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" scrollbar="true" skipline="1" width="380.0" visible="13" x="270" y="110" z="0" fontsize="13" >
+<LINE>P.13</LINE>
+    <LINE>  Não consigo exportar músicas do Canal de Música</LINE>
+    <LINE></LINE>
+    <LINE>R.13</LINE>
+    <LINE>・O reprodutor de áudio não está conectado corretamente ou o</LINE>
+    <LINE>  aparelho não está ligado.</LINE>
+    <LINE>  →Verifique a conexão e a alimentação do reprodutor de áudio.</LINE>
+    <LINE>・Nenhuma mídia está inserida no reprodutor de áudio.</LINE>
+    <LINE>  →Por favor, insira uma mídia gravável.</LINE>
+    <LINE>・A mídia no reprodutor de áudio está protegida contra gravação.</LINE>
+    <LINE>  →Desative a proteção contra gravação da mídia.</LINE>
+    <LINE>・Não há espaço livre suficiente na mídia do reprodutor de</LINE>
+    <LINE>  áudio.</LINE>
+    <LINE>  →Exclua dados desnecessários na mídia. Além disso, se utilizar</LINE>
+    <LINE>    um reprodutor de áudio que permita substituir mídias,</LINE>
+    <LINE>    como o Net MD, utilize uma mídia que possua</LINE>
+    <LINE>    espaço livre suficiente.</LINE>
+    <LINE>・O limite de exportações foi excedido.</LINE>
+    <LINE>  →Em músicas que não possuem condições de uso</LINE>
+    <LINE>    adicionais, é possível exportar até 3 vezes.</LINE>
+    <LINE>・Esta faixa não pode ser exportada.</LINE>
+    <LINE>  →Faixas com exportação proibida não podem ser</LINE>
+    <LINE>    exportadas.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="trouble_B_3.xml" LnkNum="13"/>
+
+    <TEXT  id="menu_item_0" group="menu_item" value="P.13" />
+    <TEXT  id="menu_item_1" group="menu_item" value="" />
+    <TEXT  id="menu_item_2" group="menu_item" value="" />
+    <TEXT  id="menu_item_3" group="menu_item" value="" />
+    <TEXT  id="menu_item_4" group="menu_item" value="" />
+    <TEXT  id="menu_item_5" group="menu_item" value="" />
+
+</RESOURCE>

@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド・用語解説(feega)　2003.5.7  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="200" z="0" fontsize="12"  valign="center">
+	<LINE>Purchase content/services compatible with feega.</LINE>
+	<LINE>Sony Finance International Co. Ltd. will collect fees for</LINE>
+	<LINE>paid content/services that can be purchased using</LINE>
+	<LINE>feega on behalf of the content/service provider.</LINE>
+	<LINE>When purchasing content/services, follow the on-</LINE>
+	<LINE>screen instructions.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Tips】</LINE>
+	<LINE>When you purchase content/services, you will be</LINE>
+	<LINE>notified of the receipt number and common inquiry</LINE>
+	<LINE>number on the screen and by e-mail. It is necessary for</LINE>
+	<LINE>inquiries to the feega customer center, so please make</LINE>
+	<LINE>a note of it and keep it in a safe place.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Select Content/Services to Purchase◆</LINE>
+	<LINE>Lists the content/services available for purchase.</LINE>
+	<LINE>One of the following icons will be displayed on the</LINE>
+	<LINE>content/service selection screen.</LINE>
+	<LINE>@@IMG src="../images/feegaicon.png" x="0" y="0" w="430" h="165"@@</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Choose a Course◆</LINE>
+	<LINE>Content/service expiration and fees are determined by</LINE>
+	<LINE>course selection.</LINE>
+	<LINE>Course types include continuous courses and fixed-</LINE>
+	<LINE>term courses.</LINE>
+	<LINE></LINE>
+	<LINE>・Continuous Course</LINE>
+	<LINE>  A fixed amount will be debited every month until you</LINE>
+	<LINE>  cancel, regardless of how you use the content/service.</LINE>
+	<LINE>  The only payment method is credit card, and you need</LINE>
+	<LINE>  to register your credit card information with feega.</LINE>
+	<LINE>  The purchased month is free from the date of</LINE>
+	<LINE>  purchase until the end of the month. You will be</LINE>
+	<LINE>  charged for the full month regardless of the</LINE>
+	<LINE>  cancellation date. If you purchase or cancel the same</LINE>
+	<LINE>  continuous course multiple times in the same month,</LINE>
+	<LINE>  you will be charged for the full month.</LINE>
+	<LINE>・Fixed Term Course</LINE>
+	<LINE>  The fee will be deducted according to the set period.</LINE>
+	<LINE>  Credit cards and WebMoney are accepted.</LINE>
+	<LINE>  Contents/services cannot be used after the expiration</LINE>
+	<LINE>  date, but you can extend the period by purchasing the</LINE>
+	<LINE>  same content/services during the specified period.</LINE>
+	<LINE>  Once purchased, fixed-term courses cannot be</LINE>
+	<LINE>  canceled.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆View Service Usage History◆</LINE>
+	<LINE>You can check the usage history of purchased content/</LINE>
+	<LINE>services in "Confirm Service Usage Details".</LINE>
+	<LINE></LINE>
+	<LINE>In the case of the continuous course, the usage start</LINE>
+	<LINE>month is free of charge, so the usage history can be</LINE>
+	<LINE>checked from the month following the month in which</LINE>
+	<LINE>billing started. In addition, the amount used for the</LINE>
+	<LINE>current month will be displayed as of the last day of the</LINE>
+	<LINE>current month.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆See Available Services◆</LINE>
+	<LINE>You can check available content/services within the</LINE>
+	<LINE>expiration date in the "Available Services List".</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="term_C_6.xml" LnkNum="2"/>
+
+    <TEXT  id="menu_item_03" group="menu_item"  value="Purchase Content/Services" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

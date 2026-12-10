@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  必ずお読みください　2003.5.1  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+    <LINE>Restrições de proteção de direitos autorais (OpenMG X)</LINE>
+    <LINE></LINE>
+    <LINE>O Canal de Música utiliza a tecnologia de proteção de direitos</LINE>
+    <LINE>autorais "OpenMG X", desenvolvida pela Sony Corporation, como</LINE>
+    <LINE>um mecanismo de segurança para conteúdos musicais. Para gerenciar</LINE>
+    <LINE>músicas protegidas no "PlayStation 2", o OpenMG X utiliza</LINE>
+    <LINE>tecnologia avançada de criptografia em conformidade com as normas SDMI.</LINE>
+    <LINE>Considere as seguintes</LINE>
+    <LINE>restrições ao usar este serviço.</LINE>
+    <LINE></LINE>
+    <LINE>・Músicas salvas no "PlayStation BB Unit" através do Canal</LINE>
+    <LINE>　de Música não podem ser reproduzidas, mesmo se forem copiadas</LINE>
+    <LINE>　para outro "PlayStation 2".</LINE>
+    <LINE></LINE>
+    <LINE>・Músicas exportadas de um "PlayStation 2" para um</LINE>
+    <LINE>  dispositivo ou mídia externa não podem ser reproduzidas,</LINE>
+    <LINE>  mesmo se forem copiadas para outro "PlayStation 2".</LINE>
+    <LINE></LINE>
+    <LINE>・Músicas exportadas para um dispositivo ou mídia externa</LINE>
+    <LINE>  só podem ser importadas de volta para o "PlayStation 2" original.</LINE>
+    <LINE></LINE>
+    <LINE>・Sobre as regras de uso: Caso regras de uso sejam adicionadas</LINE>
+    <LINE>　aos dados pelo detentor dos direitos ou pelo provedor do</LINE>
+    <LINE>　serviço, apenas operações que atendam a essas regras serão</LINE>
+    <LINE>  permitidas. No caso de músicas como CDs que não possuem</LINE>
+    <LINE>  condições de uso anexadas, apenas operações de acordo com as</LINE>
+    <LINE>  Regras Básicas SDMI (Regras de Uso Padrão) são possíveis.</LINE>
+    <LINE>  De acordo com esta regra básica, "o número de exportações de</LINE>
+    <LINE>  cada música é limitado a 3".</LINE>
+    <LINE></LINE>
+    <LINE>・Músicas que não podem ser processadas pelo Canal de Música</LINE>
+    <LINE>  devido às normas SDMI: o Canal de Música não pode processar</LINE>
+    <LINE>  músicas com sinais de proibição de cópia embutidos.</LINE>
+    <LINE></LINE>
+    <LINE>・Atualização do Canal de Música: O Canal de Música baseia-se</LINE>
+    <LINE>  nas normas SDMI atuais. Se esta regra mudar no futuro, alguns</LINE>
+    <LINE>  recursos do Canal de Música poderão ficar indisponíveis. Nesse</LINE>
+    <LINE>  caso, uma atualização será disponibilizada.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="kanarazu_B_3.xml" LnkNum="6"/>
+
+    <TEXT  id="menu_item_01" group="menu_item"  value="Restrições por proteção de direitos autorais" />
+    <TEXT  id="menu_item_02" group="menu_item"  value="" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

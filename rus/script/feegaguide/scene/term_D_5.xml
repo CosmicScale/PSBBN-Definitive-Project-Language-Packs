@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド・用語解説(feega)　2003.5.7  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="200" z="0" fontsize="12"  valign="center">
+	<LINE>Перед использованием feega, пожалуйста, проверьте следующее.</LINE>
+	<LINE>Когда используете feega, "PlayStation 2" должна быть</LINE>
+	<LINE>подключена к интернету.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Ваш адрес электронной почты◆</LINE>
+	<LINE>Адрес электронной почты требуется для регистрации</LINE>
+	<LINE>и получения рассылаемой информации. Вы можете</LINE>
+	<LINE>использовать эл. почту мобильного оператора,</LINE> <!--чзх, mobile phone e-mail - это что за хтонь?-->
+	<LINE>но из-за возможных устанавливаемых ограничений</LINE> <!--звучит так, будто это почта на домене опсоса-->
+	<LINE>со стороны оператора, вы можете не получить информацию.</LINE>
+	<LINE>Пожалуйста, при возможности не используйте почту моб. операторов.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Кредитная карта или WebMoney(KDDI)◆</LINE> <!--НЕТ, НЕ ТОТ ВЕБМАНИ-->
+	<LINE>・Кредитная карта</LINE>
+	<LINE>  На июнь 2003, принимаются карты следующих платежных систем:</LINE>
+	<LINE>  Master, VISA, JCB, Diners</LINE>
+	<LINE>・WebMoney(KDDI)</LINE> <!--Interest moment: there's russian WebMoney (Transfer), which (If I read correctly) not connected with WebMoney from AU, but both appeared in 1998, lol-->
+	<LINE>  WebMoney(KDDI) - это предоплаченные карты,</LINE> <!--That's why I add KDDI in the end.-->
+	<LINE>  используемые для оплаты в сети Интернет.</LINE> <!--But for 2003 WebMoney KDDI used points, like russian sister. Huh-->
+	<LINE>  Вы можете приобрести их в любом ближайшем магазине</LINE>
+	<LINE>  (Компьютерный, игровой, конбини и др.)</LINE>
+	<LINE>  Курс WebMoney(KDDI): 1 балл (point) = 1 йена (yen). </LINE>
+	<LINE></LINE>
+	<LINE>  Для получение информации о WebMoney(KDDI), пожалуйста,</LINE>
+	<LINE>  посетите официальный сайт.</LINE>
+	<LINE>      Официальный сайт WebMoney(KDDI):</LINE>
+	<LINE>      http://www.webmoney.ne.jp/</LINE>
+	<LINE></LINE>
+	<LINE>  Если у вас возникли вопросы о WebMoney(KDDI), пожалуйста,</LINE>
+	<LINE>  свяжитесь с поддержкой WebMoney(KDDI). </LINE>
+	<LINE>      Служба поддержки WebMoney(KDDI):</LINE>
+	<LINE>      Бесплатный номер:  0120-364-033</LINE>
+	<LINE>      Часы приема: 10:00-18:00</LINE>
+	<LINE>      (за исключением выходных и праздников)</LINE>
+	<LINE>      Адрес эл. почты: support@webmoney.ne.jp</LINE>
+	<LINE></LINE>
+	<LINE>      WebMoney Issuer</LINE>
+	<LINE>      WebMoney Co. Ltd.</LINE>
+	<LINE>      Head Office 2-24-9 Kamiosaki, Shinagawa-ku,</LINE>
+	<LINE>      Tokyo</LINE>
+	<LINE></LINE>
+	<LINE>  Ответы по эл. почты могут приходить с задержкой.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Настройки маршрутизатора◆</LINE>
+	<LINE>Пожалуйста, выполните настройку роутера через "PlayStation BB</LINE>
+	<LINE>Navigator", если требуется. Требуемый сетевой порт</LINE>
+	<LINE>для feega: 14020. Если возникают ошибки подключения,</LINE>
+	<LINE>пожалуйста, настройте проброс порта 14020 на роутере.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Совет】</LINE>
+	<LINE>Для удобства настройки роутера вы можете использовать</LINE>
+	<LINE>ваш компьютер. Для информации изучите руководство</LINE>
+	<LINE>пользователя вашего маршрутизатора.</LINE>
+	<LINE></LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="term_C_3.xml" LnkNum="3"/>
+
+    <TEXT  id="menu_item_03" group="menu_item"  value="Подготовка к использованию" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

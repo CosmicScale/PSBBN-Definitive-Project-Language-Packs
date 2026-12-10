@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE version="1.1" xmlns="http://www.scei.co.jp/bn/2002/" screen_w="640" screen_h="480" >
+	<SCRIPT id="main" src="download.amx" type="binary/small"/>
+	<SCRIPT id="focus" src="../parts/focus.amx" type="binary/small"/>
+	<SCRIPT id="window" src="../parts/window.amx" type="binary/small"/>
+	<SCRIPT id="confirm_err" src="../parts/confirm_err.amx" type="binary/small"/>
+	<SCRIPT id="confirm_ok" src="../parts/confirm_ok.amx" type="binary/small"/>
+	<SCRIPT id="confirm_d" src="../parts/confirm_d.amx" type="binary/small"/>
+	<SCRIPT id="confirm_yesno" src="../parts/confirm_yesno.amx" type="binary/small"/>
+	<SCRIPT id="progress_bar" src="../parts/progress_bar.amx" type="binary/small"/>
+
+	<LINK id="movie_player" href="../movie/pssmovie.xml" />
+	<LINK id="photo_viewer" href="../photo/slideshow.xml" />
+	<LINK id="music_player" href="../music/music_player.xml" />
+	
+	<TEXT id="text_download_error" value="Download failed." />
+	<TEXT id="text_dlabort_error" value="Failed to cancel the download." />
+
+	<TEXT id="text_download_no_space" value="Cannot download due to insufficient free space.\nPlease delete some videos, images or e-mails." />
+	<TEXT id="text_download_not_completed" value="Connection timed out.\n(%ERRORNO)" />
+	<TEXT id="msgcom_error_network_timeout" value="Network connection has timed out." />
+	
+	<TEXT id="msgisp_photo_warn_albumcnt_max" value="Cannot download because the number of albums in the Photo Channel collection exceeds the limit.\nPlease delete some albums." />
+	<TEXT id="msgisp_photo_warn_datacnt_max" value="Cannot download any more images.\nPlease delete some images from the Photo Channel album &quot;%ALBUM&quot;." />
+	<TEXT id="msgisp_movie_warn_albumcnt_max" value="Cannot download because the number of albums in the Movie Channel collection exceeds the limit.\nPlease delete some albums." />
+	<TEXT id="msgisp_movie_warn_datacnt_max" value="Cannot download any more videos.\nPlease delete some videos from the Movie Channel album &quot;%ALBUM&quot;." />
+	<TEXT id="msgisp_music_warn_albumcnt_max" value="Cannot download because the number of albums in the Music Channel collection exceeds the limit.\nPlease delete some albums." />
+	<TEXT id="msgisp_music_warn_datacnt_max" value="Cannot download any more tracks.\nPlease delete some tracks from the Music Channel album &quot;%ALBUM&quot;." />
+	
+	<TEXT id="msgcom_error_http" value="HTTP Error " />
+	<TEXT id="msgcom_error_internal" value="Internal Error " />
+
+	<TEXT id="text_megabyte" value="MB" />
+	<TEXT id="text_kilobyte" value="KB" />
+	<TEXT id="text_download" value="Downloading..." />
+	<TEXT id="text_download_caution0" value="Do not turn off the PlayStation®2" />
+	<TEXT id="text_download_caution1" value="or disconnect from the network." />
+	<TEXT id="text_download_cdvd_caution0" value="" />
+	<TEXT id="text_download_cdvd_caution1" value="Do not turn off the PlayStation®2." />
+	<TEXT id="text_lefttime" value="Remaining:" />
+	<TEXT id="text_hour" value="Hour(s)" />
+	<TEXT id="text_minute" value="Minute(s)" />
+	<TEXT id="text_second" value="Second(s)" />
+	<TEXT id="text_percent" value="％" />
+	<TEXT id="text_default_album_name" value="Downloads" />
+
+	<TEXT id="text_install_finished_movie_playnow">
+Download completed.
+
+The video has been added to the album &quot;%ALBUM&quot; in the Movie Channel.
+
+Would you like to play it now?
+	</TEXT>
+	
+	
+	<TEXT id="text_install_finished_photo_playnow">
+Download completed.
+
+The image has been added to the album &quot;%ALBUM&quot; in the Photo Channel.
+
+Would you like to view it now?
+	</TEXT>
+
+	<TEXT id="text_install_finished_music_playnow">
+Download completed.
+
+The track has been added to the album &quot;%ALBUM&quot; in the Music Channel.
+
+Would you like to play it now?
+	</TEXT>
+
+	<TEXT id="text_confirm_quit">
+Cancel the download.
+
+Are you sure?
+	</TEXT>
+
+	<TEXT id="text_yes" value="Yes" />
+	<TEXT id="text_no" value="No" />
+	<TEXT id="text_quit" value="Cancel" />
+
+	<IMG id="default_icon_movie" src="../../data/tex/default_icon/Movie.tm2" />
+	<IMG id="default_icon_photo" src="../../data/tex/default_icon/Photo.tm2" />
+	<IMG id="default_icon_music" src="../../data/tex/default_icon/Music_Track.tm2" />
+	<IMG id="default_icon_other" src="../../data/tex/default_icon/Game_broken.tm2" />
+
+</RESOURCE>

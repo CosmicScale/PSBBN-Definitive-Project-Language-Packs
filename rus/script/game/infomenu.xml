@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+	<SCRIPT id="main" src="infomenu.amx" type="binary/small"/>
+
+	<SCRIPT id="general_menu" src="../parts/general_menu.amx" type="binary/small"/>
+	<SCRIPT id="info_item" src="../parts/info_item.amx" type="binary/small"/>
+	<SCRIPT id="info_thumb" src="../parts/info_thumb.amx" type="binary/small"/>
+	<SCRIPT id="scroll_bar" src="../parts/scroll_bar.amx" type="binary/small"/>
+	<SCRIPT id="focus" src="../parts/focus.amx" type="binary/small"/>
+	<SCRIPT id="progress_bar" src="../parts/progress_bar.amx" type="binary/small"/>
+	<SCRIPT id="progress_window" src="../parts/progress_window.amx" type="binary/small"/>
+	<SCRIPT id="confirm_ok" src="../parts/confirm_ok.amx" type="binary/small"/>
+	<SCRIPT id="confirm_yesno" src="../parts/confirm_yesno.amx" type="binary/small"/>
+	<SCRIPT id="window" src="../parts/window.amx" type="binary/small"/>
+
+	<IMG id="default_icon" group="" src="../../data/tex/default_icon/Game.tm2"/>
+	<IMG id="broken_icon" group="" src="../../data/tex/default_icon/Game_broken.tm2"/>
+	<IMG id="disc_icon" group="" src="../../data/tex/disc_icon.tm2"/>
+	<IMG id="violence_icon" src="../../data/tex/guro.tm2" />
+
+	<TEXT id="info"	group="menu_title"  value="Подробнее"  subgroup="info_item" />
+
+	<TEXT id="INFO_TITLE"	group="info_item" value="Название" edit="disable"
+					retgroup="menu_title" retid="info" />
+	<TEXT id="INFO_COPY"	group="info_item" value="Издатель" edit="disable"
+					retgroup="menu_title" retid="info" />
+	<TEXT id="INFO_NAME"	group="info_item" value="Код продукта" edit="disable"
+					retgroup="menu_title" retid="info" />
+	<TEXT id="INFO_TYPE"	group="info_item" value="Тип" edit="disable"
+					retgroup="menu_title" retid="info" />
+	<TEXT id="INFO_DATE"	group="info_item" value="День создания" edit="disable"
+					retgroup="menu_title" retid="info" />
+	<TEXT id="INFO_SIZE"	group="info_item" value="Размер" edit="disable"
+					retgroup="menu_title" retid="info" />
+
+	<TEXT id="msggame_btn_enter"	value='Ввод' />
+	<TEXT id="msggame_btn_back"	value='Назад' />
+	<TEXT id="msggame_btn_option"	value='Опции' />
+	<TEXT id="msggame_btn_display"	value='Канал' />	<!--Перепутали display и channel?-->
+	<TEXT id="msggame_btn_channel"	value='Дисплей' />
+	<TEXT id="msggame_btn_r1"	value='R1' />
+	<TEXT id="msggame_btn_l1"	value='L1' />
+	<TEXT id="msggame_btn_xy"	value='X/Y' />
+	<TEXT id="msggame_common_yes"	value='Да' />
+	<TEXT id="msggame_common_no"	value='Нет' />
+	<TEXT id="msggame_common_cancel"	value='Отмена' />
+	<TEXT id="msggame_common_ok"	value='ОК' />
+	<TEXT id="msggame_unknown"	value='Неизвестно' />
+	<TEXT id="msggame_ch_game"	value='Игровой канал' />
+	<TEXT id="GAME-FAVORITE"	value='Мои избранные игры' />
+	<TEXT id="GAME-COLLECTION"	value='PlayStation®Now!' />
+	<TEXT id="msggame_chtop_library"	value='Коллекция' />
+	<TEXT id="msggame_chtop_psdisc"	value='Диск' />
+	<TEXT id="msggame_chtop_ps1disc"	value='PlayStation®' />
+	<TEXT id="msggame_chtop_ps2disc"	value='PlayStation®2' />
+	<TEXT id="msggame_optmenu_option"	value='Опции' />
+	<TEXT id="msggame_optmenu_manual"	value='Инструкция' />
+	<TEXT id="msggame_optmenu_info"	value='Подробнее' />
+	<TEXT id="msggame_optmenu_delete"	value='Удалить' />
+	<TEXT id="msggame_info_info"	value='Подробнее' />
+	<TEXT id="msggame_info_type"	value='Тип' />
+	<TEXT id="msggame_info_size"	value='Размер' />
+	<TEXT id="msggame_info_title"	value='Название' />
+	<TEXT id="msggame_info_publisher"	value='Издатель' />
+	<TEXT id="msggame_info_installdate"	value='Дата установки' />
+	<TEXT id="msggame_info_number"	value='Код продукта' />
+	<TEXT id="msggame_info_corrupted"	value='Поврежденные данные' />
+	<TEXT id="msggame_info_size_mega1"	value='%d Мегабайт' />
+	<TEXT id="msggame_info_size_mega2"	value='%d,%03d Мегабайт' />
+	<TEXT id="msggame_type_ps1"	value='Приложение PlayStation®' />
+	<TEXT id="msggame_type_ps2"	value='Приложение PlayStation®2' />
+	<TEXT id="msggame_del_ask"	value='Эти данные будут удалены для использования в PlayStation®BB Unit.' />
+	<TEXT id="msggame_del_ask2"	value='Вы не сможете их использовать после удаления.' />
+	<TEXT id="msggame_del_ask3"	value='Продолжить?' />
+	<TEXT id="msggame_del_ask_corrupted"	value='Вы уверены, что хотите удалить поврежденные данные?' />
+	<TEXT id="msggame_del"	value='Идет удаление...' />
+	<TEXT id="msggame_del_complete"	value='Данные удалены.' />
+	<TEXT id="msggame_del_fail"	value='Ошибка при удалении.' />
+	<TEXT id="msggame_reading_data"	value='Идет загрузка...' />
+	<TEXT id="msggame_error_nodata"	value='Данные отсутствуют.' />
+	<TEXT id="msggame_reading_disc"	value='Идет загрузка...' />
+	<TEXT id="msggame_error_nodisc"	value='Диск отсутствует.' />
+	<TEXT id="msggame_error_notplaydisc"	value='Этот диск нельзя запустить.' />
+	<TEXT id="msggame_warn_wait"	value='Пожалуйста, подождите.' />
+	<TEXT id="msggame_warn_wait2"	value='Идет запуск игры.' />
+	<TEXT id="msggame_warn_console_power"	value='Не выключайте систему PlayStation®2.' />
+	<TEXT id="msggame_warn_console_disctray"	value='Не открывайте лоток дисковода.' />
+	<TEXT id="msggame_input_fail_noname"	value='Строка для ввода пустая.' />
+	<TEXT id="msggame_execdisc_loadingfail"	value='Ошибка чтения диска.' />
+	<TEXT id="msggame_execdisc_insertdisc"	value='Вставьте диск.' />
+	<TEXT id="msggame_execdisc_wrongdisc"	value='Неправильный диск.' />
+	<TEXT id="msggame_execdisc_nostart"	value='Эту игру нельзя запустить.' />
+	<TEXT id="msggame_execdisc_dataerr1"	value='Возникли проблемы с данными.' />
+	<TEXT id="msggame_execdisc_dataerr2"	value='Пожалуйста, удалите их.' />
+	<TEXT id="msggame_execdisc_nodisc"	value='Диск отсутствует.' />
+	<TEXT id="msggame_exechdd_fail_count"	value='Количество запусков истекло.' />
+	<TEXT id="msggame_exechdd_fail_date"	value='Время запуска истекло.' />
+	<TEXT id="msggame_exechdd_fail_broken"	value='Информация о содержимом повреждена, пожалуйста, исправьте.' />
+	<TEXT id="msggame_exechdd_fail_illigal"	value='Некорректные данные' />
+	<TEXT id="msggame_exechdd_vmcwarning"	value='Внимание! Сохранения этой игры будут записаны на Виртуальную Карту Памяти (VMC), а не на физическую Карту Памяти (MC).' />
+	<TEXT id="msggame_exechdd_disc"	value='Для запуска нужно вставить диск в дисковод.' />
+	<TEXT id="msggame_exechdd_dnas"	value='Ошибка при аутентификации DNAS.' />
+	<TEXT id="msggame_nosize"	value='Не удалось получить размер.' />
+	<TEXT id="msggame_manual_waittime"	value='Пожалуйста, подождите.' />
+	<TEXT id="msggame_notice_play"	value='#Играть' />
+	<TEXT id="msggame_notice_notplay"	value='#Не играть' />
+	<TEXT id="msggame_del_cannot"	value='#Эту игру нельзя удалить.' />
+	<TEXT id="msggame_execdisc_abnormal"	value='#Возникли проблемы с игрой.' />
+	<TEXT id="msggame_exechdd"	value='#Вы хотите запустить?' />
+	<TEXT id="msggame_exechdd_starting"	value='#Идет запуск...' />
+	<TEXT id="msggame_exechdd_fail_start"	value='#Ошибка при запуске.' />
+	<TEXT id="msggame_exechdd_fail_exec"	value='#Невозможно запустить.' />
+	<TEXT id="msggame_exechdd_vmcwarning_save"	value='#Сохранения этой игры будут записаны на Виртуальную Карту Памяти (VMC), а не на физическую Карту Памяти (MC).' />
+	<TEXT id="msggame_exechdd_region_fail"	value='#Другой регион.' />
+	<TEXT id="msggame_execdisc_loading"	value='#Идет загрузка...' />
+	<TEXT id="msggame_error_unknown"	value='#Неизвестная ошибка' />
+	<TEXT id="msggame_error_unknown_disc"	value='#Неизвестный диск' />
+	<!-- RUS Translation by Pey, 2022-2023, based on jap scripts -->
+</RESOURCE>

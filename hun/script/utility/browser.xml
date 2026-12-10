@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+	<SCRIPT id="main" src="browser.amx" type="binary/small"/>
+	<SCRIPT id="general_menu" src="../parts/general_menu.amx" type="binary/small"/>
+	<SCRIPT id="label_item" src="../parts/label_item.amx" type="binary/small"/>
+	<SCRIPT id="label_texutre" src="../parts/label_texture.amx" type="binary/small"/>
+	<SCRIPT id="album_item" src="../parts/album_item.amx" type="binary/small"/>
+	<SCRIPT id="scroll_bar" src="../parts/scroll_bar.amx" type="binary/small"/>
+	<SCRIPT id="radio_button_v" src="../parts/radio_button_v.amx" type="binary/small"/>
+	<SCRIPT id="focus" src="../parts/focus.amx" type="binary/small"/>
+	<SCRIPT id="focus_box" src="../parts/focus_box.amx" type="binary/small"/>
+	<SCRIPT id="device_image" src="../parts/device_image.amx" type="binary/small"/>
+
+	<SCRIPT id="progress_bar" src="../parts/progress_bar.amx" type="binary/small"/>
+	<SCRIPT id="progress_window" src="../parts/progress_window.amx" type="binary/small"/>
+	<SCRIPT id="confirm_ok" src="../parts/confirm_d.amx" type="binary/small"/>
+	<SCRIPT id="confirm_yesno" src="../parts/confirm_yesno.amx" type="binary/small"/>
+	<SCRIPT id="window" src="../parts/window.amx" type="binary/small"/>
+
+	<LINK id="bg" href="../common/bg.xml" />
+
+	<TEXT id="browsermenu_hddfolder"	group="browser_menu_old" value="Mappa" />
+	<TEXT id="browsermenu_memorycard"	group="browser_menu_old" value="Memóriakártya" />
+<!--	FIRST VER -->
+	<TEXT id="browsermenu_virtulmc"		group="browser_menu_old" value="Virtuális memóriakártya" />
+<!--/-->
+
+s	<TEXT id="msgutil_savedata_menu_hdd"	group="browser_menu" value='Mappa'/>
+	<TEXT id="msgutil_savedata_menu_mc"		group="browser_menu" value='Memóriakártya'/>
+<!--	FIRST VER -->
+	<TEXT id="msgutil_savedata_menu_vmc"	group="browser_menu" value='Virtuális memóriakártya'/>
+<!--/-->
+
+	<MENUGROUP id="channel_menu" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="channel_menu" label="Lehetőségek" />
+	    <ITEM id="gnewfolder" label="Új mappa létrhozása" />
+	</MENUGROUP>
+
+	<MENUGROUP id="option_menu" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="option_menu" label="Lehetőségek" />
+	    <ITEM id="ccopy" label="Másolás" />
+	    <ITEM id="crename" label="Átnevezés" />
+	    <ITEM id="cdelete" label="Törlés" />
+	</MENUGROUP>
+
+	<TEXT id="msgutil_btn_enter"	value='Belépés'/>
+	<TEXT id="msgutil_btn_back"	value='Vissza'/>
+	<TEXT id="msgutil_btn_ver"	value='Lehetőségek'/>
+	<TEXT id="msgutil_common_yes"	value='Igen'/>
+	<TEXT id="msgutil_common_no"	value='Nem'/>
+	<TEXT id="msgutil_common_cancel"	value='Megszakítás'/>
+	<TEXT id="msgutil_common_ok"	value='Rendben'/>
+	<TEXT id="msgutil_topmenu_mcmanager"	value='Mentések kezelése'/>
+
+	<TEXT id="msgutil_savedata_menu_hdd"	value='Mappa'/>
+	<TEXT id="msgutil_savedata_menu_mc"	value='Memóriakártya'/>
+	<TEXT id="msgutil_savedata_chmenu_makefolder"	value='Új mappa létrehozása'/>
+	<TEXT id="msgutil_savedata_optmenuhdd_option"	value='Lehetőségek'/>
+	<TEXT id="msgutil_savedata_optmenuhdd_delete"	value='Törlés'/>
+	<TEXT id="msgutil_savedata_optmenuhdd_info"	value='Információ'/>
+	<TEXT id="msgutil_savedata_optmenumc_option"	value='Lehetőségek'/>
+	<TEXT id="msgutil_savedata_optmenumc_copy"	value='Másolás'/>
+	<TEXT id="msgutil_savedata_optmenumc_rename"	value='Átnevezés'/>
+	<TEXT id="msgutil_savedata_optmenumc_move"	value='Áthelyezés'/>
+	<TEXT id="msgutil_savedata_optmenumc_delete"	value='Törlés'/>
+	<TEXT id="msgutil_savedata_optmenumc_info"	value='Információ'/>
+	<TEXT id="msgutil_savedata_optmenuvmc_option"	value='Lehetőségek'/>
+	<TEXT id="msgutil_savedata_optmenuvmc_copy"	value='Másolás'/>
+	<TEXT id="msgutil_savedata_optmenuvmc_move"	value='Áthelyezés'/>
+	<TEXT id="msgutil_savedata_optmenuvmc_delete"	value='Törlés'/>
+	<TEXT id="msgutil_savedata_optmenuvmc_info"	value='Információ'/>
+
+	<TEXT id="msgutil_mcdel_wait"	value='Ne vedd ki a Memóriakártyát.'/>
+	<TEXT id="msgutil_hddcopy_overwrite_wait"	value='Ne kapcsold ki a PlayStation® 2-t.'/>
+	<TEXT id="msgutil_warn_wait"	value='Kérlek, várj.'/>
+	<TEXT id="msgutil_vmccopy_device_select"	value='Válaszd ki a célhelyet.'/>
+	<TEXT id="msgutil_vmccopy_ask"	value='Másoljuk?'/>
+	<TEXT id="msgutil_vmccopy"	value='Másolás folyamatban...'/>
+	<TEXT id="msgutil_vmccopy_complete"	value='A másolás kész.'/>
+	<TEXT id="msgutil_vmccopy_fail"	value='A másolás sikertelen.'/>
+	<TEXT id="msgutil_vmccopy_nospace"	value='Nincs elég szabad hely a célhelyen.'/>
+	<TEXT id="msgutil_vmccopy_nospace_delete"	value='Nincs elég szabad hely. Törölj felesleges adatokat.'/>
+	<TEXT id="msgutil_vmccopy_morefile"	value='További másolás nem lehetséges.'/>
+	<TEXT id="msgutil_mccopy_decision"	value='Válaszd ki a célhelyet.'/>
+	<TEXT id="msgutil_mccopy_prohibit_"	value='Ezt az adatot nem lehet másolni.'/>
+	<TEXT id="msgutil_mccopy_overwrite"	value='Felülírjuk a célhelyen lévő adatot?'/>
+	<TEXT id="msgutil_mccopy_prohibit_media"	value='Erre a médiára nem lehet másolni..'/>
+	<TEXT id="msgutil_mcform_ask"	value='Formázzuk a céleszközt?'/>
+	<TEXT id="msgutil_mcform_wait"	value='Formázás...'/>
+	<TEXT id="msgutil_mcform_fail"	value='A formázás sikertelen.'/>
+	<TEXT id="msgutil_mcform_unform"	value='A Memóriakártya nincs formázva'/>
+	<TEXT id="msgutil_mcform_unform_ask"	value='Szeretnéd formázni?'/>
+	<TEXT id="msgutil_mcform_unform_wait"	value='Formázás...'/>
+	<TEXT id="msgutil_mcform_unform_complete"	value='A formázás kész.'/>
+	<TEXT id="msgutil_hddcopy_datamany"	value='Túl sok adat van másoláshoz.'/>
+	<TEXT id="msgutil_hddcopy_longname"	value='Túl hosszú a név.'/>
+	<TEXT id="msgutil_hddcopy_rename"	value='Adj egy másik nevet.'/>
+	<TEXT id="msgutil_hddcopy_samedata"	value='Már létezik adat ezzel a névvel.'/>
+	<TEXT id="msgutil_hddcopy_nodevice"	value='Nincs megadva célhely.'/>
+	<TEXT id="msgutil_hddcopy_error1"	value='%s'/>
+	<TEXT id="msgutil_hddcopy_error4"	value='eltávolítandó.'/>
+	<TEXT id="msgutil_hddcopy_error2"	value='hiba történt.'/>
+	<TEXT id="msgutil_hddcopy_error3"	value='a folytatáshoz.'/>
+	<TEXT id="msgutil_hddcopy_complete_prohibit"	value='A másolásvédett adat nem lett másolva.'/>
+	<TEXT id="msgutil_hddcopy_fail_media"	value='Erre a médiára nem lehet másolni.'/>
+	<TEXT id="msgutil_hddcopy_overwrite_ask"	value='Felülírjuk a célhelyen lévő adatot?'/>
+	<TEXT id="msgutil_vmcmove_device_select"	value='Válaszd ki a célt'/>
+	<TEXT id="msgutil_vmcmove_ask"	value='Áthelyezzük?'/>
+	<TEXT id="msgutil_vmcmove"	value='Áthelyezés...'/>
+	<TEXT id="msgutil_vmcmove_complete"	value='Áthelyezés kész.'/>
+	<TEXT id="msgutil_vmcmove_fail"	value='Az áthelyezés sikertelen.'/>
+	<TEXT id="msgutil_vmcmove_nospace"	value='Nincs elég szabad hely a célhelyen.'/>
+	<TEXT id="msgutil_vmcmove_morefile"	value='Több fájlt nem tudsz áthelyezni.'/>
+	<TEXT id="msgutil_hddmove_datamany"	value='Túl sok adat van áthelyezéshez.'/>
+	<TEXT id="msgutil_hddmove_rename"	value='Adj meg új nevet.'/>
+	<TEXT id="msgutil_hddmove_prohibit"	value='Ezt az adatot nem lehet áthelyezni.'/>
+	<TEXT id="msgutil_hddmove_prohibit_media"	value='Ezt a médiát nem lehet áthelyezni.'/>
+	<TEXT id="msgutil_hddmove_nodevice"	value='Nincs célhely.'/>
+	<TEXT id="msgutil_hddmove_overwrite_ask"	value='Felülírjam az adatokat célhelyen?'/>
+	<TEXT id="msgutil_hddmove_overwrite_form_ask"	value='Előkészítsem a célhelyet?'/>
+	<TEXT id="msgutil_hddmove_overwrite_form_wait"	value='Célhely előkészítése...'/>
+	<TEXT id="msgutil_vmcdel_ask"	value='Törlöd?'/>
+	<TEXT id="msgutil_vmcdel"	value='Törlés...'/>
+	<TEXT id="msgutil_vmcdel_complete"	value='Törlés kész.'/>
+	<TEXT id="msgutil_vmcdel_fail"	value='A törlés nem sikerült.'/>
+	<TEXT id="msgutil_mcdel_prohibit"	value='Ezt az adatot nem lehet törölni.'/>
+	<TEXT id="msgutil_hddrename_input"	value='Kérlek adj nevet.'/>
+	<TEXT id="msgutil_hddrename_wait"	value='Átnevezés...'/>
+	<TEXT id="msgutil_hddrename_complete"	value='Átnevezés kész.'/>
+	<TEXT id="msgutil_hddrename_fail" value='Az átnevezés nem sikerült.'/>
+	<TEXT id="msgutil_hddrename_nodata"	value='Nem adtál meg nevet.'/>
+	<TEXT id="msgutil_hddrename_samedata"	value='Már van ilyen nevű mappa.'/>
+	<TEXT id="msgutil_hddrename_illigaldata"	value='A név nem megengedett karaktereket tartalmaz.'/>
+	<TEXT id="msgutil_hddrename_samesysdata"	value='Már van ilyen nevű rendszeradat.'/>
+	<TEXT id="msgutil_hdddelete1"	value='Minden adat ebben a mappában'/>
+	<TEXT id="msgutil_hdddelete2"	value='törlésre kerül.'/>
+	<TEXT id="msgutil_hdddir_make_ask"	value='Mappát készítsünk?'/>
+	<TEXT id="msgutil_hdddir_make_inputname"	value='Adj nevet a mappának.'/>
+	<TEXT id="msgutil_hdddir_make_wait"	value='Mappa létrehozása...'/>
+	<TEXT id="msgutil_hdddir_make_complete"	value='Mappa létrehozva.'/>
+	<TEXT id="msgutil_hdddir_make_fail"	value='Nem sikerült létrehozni a mappát.'/>
+	<TEXT id="msgutil_hdddir_make_max"	value='Nem lehet több mappát létrehozni. Törölj felesleges mappákat.'/>
+	<TEXT id="msgutil_hdddir_rename_prohibit"	value='Ezt a mappát nem lehet átnevezni.'/>
+	<TEXT id="msgutil_hdddir_delete_prohibit"	value='Ezt a mappát nem lehet törölni.'/>
+	<TEXT id="msgutil_hdddir_new"	value='Új mappa %d'/>
+	<TEXT id="msgutil_hdddir_copy"	value='Másolás%d%s'/>
+	<TEXT id="msgutil_hdddir_delete_complete"	value='Mappa törölve.'/>
+	<TEXT id="msgutil_hdddir_delete_fail"	value='Nem sikerült törölni a mappát.'/>
+	<TEXT id="msgutil_hdddir_nospace"	value='Nincs elég hely a mappa létrehozásához.'/>
+	<TEXT id="msgutil_hdddir_foldername"	value='Mappa neve'/>
+	<TEXT id="msgutil_hddform_wait"	value='Előkészítés...'/>
+<!-- -->
+	<TEXT id="msgutil_devinfo_title"	value='Név'/>
+	<TEXT id="msgutil_devinfo_location"	value='Hely'/>
+<!-- -->
+	<TEXT id="msgutil_devinfo_location_ps2"	value='PS2'/>
+	<TEXT id="msgutil_devinfo_location_mc"	value='Memóriakártya/'/>
+	<TEXT id="msgutil_devinfo_location_mcps2"	value='Memóriakártya (PS2)/'/>
+	<TEXT id="msgutil_devinfo_location_pocket"	value='PocketStation®/'/>
+	<TEXT id="msgutil_devinfo_location_vmc_e"	value='Virtuális Memóriakártya/'/>
+	<TEXT id="msgutil_devinfo_location1"	value='1'/>
+	<TEXT id="msgutil_devinfo_location2"	value='2'/>
+	<TEXT id="msgutil_devinfo_location1a"	value='1-A'/>
+	<TEXT id="msgutil_devinfo_location2a"	value='2-A'/>
+	<TEXT id="msgutil_devinfo_nodata"	value='Nincs adat.'/>
+	<TEXT id="msgutil_devinfo_folder_none"	value='Nincs mappa.'/>
+	<TEXT id="msgutil_devinfo_mc_none1"	value='Memóriakártya'/>
+	<TEXT id="msgutil_devinfo_mc_none2"	value='nem található.'/>
+	<TEXT id="msgutil_devinfo_unformat"	value='nincs előkészítve.'/>
+	<TEXT id="msgutil_devinfo_audiocd"	value='Zenei CD'/>
+<!-- -->
+	<TEXT id="msgutil_info_size"	value='Size'/>
+<!-- -->
+	<TEXT id="msgutil_info_size_kbyte1"	value='%d KB'/>
+	<TEXT id="msgutil_info_size_kbyte2"	value='%d,%03d KB'/>
+	<TEXT id="msgutil_info_size_mbyte1"	value='%d MB'/>
+	<TEXT id="msgutil_info_size_mbyte2"	value='%d,%03d MB'/>
+	<TEXT id="msgutil_info_size_err"	value='A méret lekérése nem sikerült'/>
+	<TEXT id="msgutil_info_space"	value='Teljes méret'/>
+	<TEXT id="msgutil_info_freespace"	value='Szabad hely'/>
+	<TEXT id="msgutil_info_freespace_kbyte1"	value='Free Space  %4d KB'/>
+	<TEXT id="msgutil_info_freespace_kbyte2"	value='Free Space  %d,%03d KB'/>
+	<TEXT id="msgutil_info_freespace_mbyte1"	value='Free Space  %4d MB'/>
+	<TEXT id="msgutil_info_freespace_mbyte2"	value='Free space  %d,%03d MB'/>
+	<TEXT id="msgutil_info_conting"	value='Számolás...'/>
+<!-- -->
+	<TEXT id="msgutil_info_datatype"	value='Típus'/>
+<!-- -->
+	<TEXT id="msgutil_info_datatype_saveps1"	value='Mentett adat (PlayStation®)'/>
+	<TEXT id="msgutil_info_datatype_saveps2"	value='Mentett adat (PlayStation®2)'/>
+	<TEXT id="msgutil_info_datatype_pocket"	value='Alkalmazás (PocketStation®)'/>
+	<TEXT id="msgutil_info_datatype_setting"	value='Beállításfájl (PlayStation®2)'/>
+	<TEXT id="msgutil_info_datatype_yourpsbb"	value='Saját PlayStation®BB Navigátor'/>
+	<TEXT id="msgutil_info_datatype_ps2software"	value='PlayStation®2 rendszer szoftver'/>
+	<TEXT id="msgutil_info_datatype_systemdrv_title"	value='Rendszermeghajtó'/>
+	<TEXT id="msgutil_info_datatype_systemdrv"	value='Rendszermeghajtó (PlayStation®2)'/>
+	<TEXT id="msgutil_info_datatype_systemdata"	value='Rendszeradat'/>
+	<TEXT id="msgutil_info_datatype_unknown"	value='Ismeretlen'/>
+	<TEXT id="msgutil_info_datatype_broken"	value='Sérült adat'/>
+	<TEXT id="msgutil_info_datatype_general"	value='Általános adat'/>
+	<TEXT id="msgutil_info_datatype_picture"	value='Képadat'/>
+	<TEXT id="msgutil_info_datatype_movie"	value='Videóadat'/>
+	<TEXT id="msgutil_info_datatype_audio"	value='Zeneadat'/>
+	<TEXT id="msgutil_info_datatype_text"	value='Szöveges adat'/>
+	<TEXT id="msgutil_info_datatype_html"	value='HTML'/>
+<!-- -->
+	<TEXT id="msgutil_info_date"	value='Módosítás dátuma'/>
+<!-- -->
+	<TEXT id="msgutil_info_date_num1"	value='%04d/%02d/%02d  %2d:%02d:%02d'/>
+	<TEXT id="msgutil_info_date_bar1"	value='----/--/--  --:--:--'/>
+	<TEXT id="msgutil_info_date_num2"	value='%02d/%02d/%04d  %2d:%02d:%02d'/>
+	<TEXT id="msgutil_info_date_bar2"	value='--/--/----  --:--:--'/>
+	<TEXT id="msgutil_info_date_num3"	value='%02d/%02d/%04d  %2d:%02d:%02d'/>
+	<TEXT id="msgutil_info_date_bar3"	value='--/--/----  --:--:--'/>
+	<TEXT id="msgutil_info_date_num11"	value='%04d/%02d/%02d  %2d:%02d:%02d %s'/>
+	<TEXT id="msgutil_info_date_bar11"	value='----/--/-- --:--:-- --'/>
+	<TEXT id="msgutil_info_date_num12"	value='%02d/%02d/%04d  %2d:%02d:%02d %s'/>
+	<TEXT id="msgutil_info_date_bar12"	value='--/--/---- --:--:-- --'/>
+	<TEXT id="msgutil_info_date_num13"	value='%02d/%02d/%04d  %2d:%02d:%02d %s'/>
+	<TEXT id="msgutil_info_date_bar13"	value='--/--/---- --:--:-- --'/>
+<!-- -->
+	<TEXT id="msgutil_info_ope"	value='Fájlvédelem'/>
+<!-- -->
+	<TEXT id="msgutil_info_ope_none"	value='Nincs'/>
+	<TEXT id="msgutil_info_ope_copy_prohibit"	value='Másolás tiltva'/>
+	<TEXT id="msgutil_info_ope_move_prohibit"	value='Áthelyezés tiltva'/>
+	<TEXT id="msgutil_info_ope_delete_prohibit"	value='Törlés tiltva'/>
+	<TEXT id="msgutil_status_reading_data"	value='Adatok betöltése...'/>
+	<TEXT id="msgutil_status_reading_disc"	value='Lemez betöltése...'/>
+	<TEXT id="msgutil_status_loading"	value='Betöltés...'/>
+	<TEXT id="msgutil_status_loading_fail"	value='Nem sikerült betölteni a lemezt.'/>
+	<TEXT id="msgutil_status_dvdplayer"	value='DVD lejátszó'/>
+	<TEXT id="msgutil_status_dvdplayer_fail"	value='A DVD lejátszó nem indult el.'/>
+
+	<TEXT id="msgutil_error_macadr"	value='Hiba történt az adatok lekérésekor'/>
+	<TEXT id="msgutil_error_hdd2"	value='Hiba történt.'/>
+	<TEXT id="msgutil_error_hdd3"	value='Indítsd újra a rendszert.'/>
+	<TEXT id="msgutil_error_hdd1"	value='Hiba történt a művelet közben'/>
+	<TEXT id="msgutil_error_fsck1" value='Probléma van a'/>
+	<TEXT id="msgutil_error_fsck2" value='PlayStation®BB Egység tartalmával.'/>
+	<TEXT id="msgutil_error_fsck3" value='Indítsd el a "Diagnosztika és'/>
+	<TEXT id="msgutil_error_fsck4" value='javítás" funkciót a PlayStation®BB Navigator lemezről.'/>
+	<TEXT id="msgutil_error_copy"	value='Túl sok adat a másoláshoz.'/>
+	<TEXT id="msgutil_error_smart1"	value='A PlayStation®BB Egység meghibásodott.'/>
+	<TEXT id="msgutil_error_smart2"	value=''/>
+
+
+	<TEXT id="msgutil_error_reinstall1"	value='Probléma van a'/>
+	<TEXT id="msgutil_error_reinstall2"	value='PlayStation®BB Egység tartalmával.'/>
+	<TEXT id="msgutil_error_reinstall3"	value='Kérlek, telepítsd újra a'/>
+	<TEXT id="msgutil_error_reinstall4"	value='PlayStation®BB Navigátor lemezről.'/>
+
+
+	<TEXT id="msgutil_error_data1"	value='Hiba van ebben az adatban.'/>
+	<TEXT id="msgutil_error_data2"	value='Kérlek, töröld.'/>
+
+	<LINK id="thumbnail"	href="browser_thumb.xml" />
+	<LINK id="Back"			href="../top.xml" />
+
+<!-- 以下追加分 /-->
+	<TEXT id="msgutil_hddcopy_new"	value = "Másolás" />
+
+</RESOURCE>

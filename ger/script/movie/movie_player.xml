@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+	<SCRIPT id="main" src="movie_player.amx" type="binary/small"/>
+
+	<SCRIPT id="general_menu" src="../parts/general_menu.amx" type="binary/small"/>
+	<SCRIPT id="label_item" src="../parts/label_item.amx" type="binary/small"/>
+	<SCRIPT id="album_item" src="../parts/album_item.amx" type="binary/small"/>
+	<SCRIPT id="thumb_item" src="thumb_item.amx" type="binary/small"/>
+	<SCRIPT id="scroll_bar" src="../parts/scroll_bar.amx" type="binary/small"/>
+	<SCRIPT id="radio_button_v" src="../parts/radio_button_v.amx" type="binary/small"/>
+	<SCRIPT id="toolbar" src="../parts/toolbar.amx" type="binary/small"/>
+	<SCRIPT id="focus" src="../parts/focus.amx" type="binary/small"/>
+	<SCRIPT id="focus_box" src="../parts/focus_box.amx" type="binary/small"/>
+	<SCRIPT id="progress_bar" src="../parts/progress_bar.amx" type="binary/small"/>
+	<SCRIPT id="confirm_ok" src="../parts/confirm_ok.amx" type="binary/small"/>
+	<SCRIPT id="confirm_yesno" src="../parts/confirm_yesno.amx" type="binary/small"/>
+	<SCRIPT id="confirm_d" src="../parts/confirm_d.amx" type="binary/small"/>
+	<SCRIPT id="progress_window" src="progress_window.amx" type="binary/small"/>
+	<SCRIPT id="window" src="../parts/window.amx" type="binary/small"/>
+	<SCRIPT id="edit_box" src="../parts/edit_box.amx" type="binary/small"/>
+	<SCRIPT id="device_image" src="../parts/device_image.amx" type="binary/small"/>
+	<SCRIPT id="movie_dialog" src="movie_dialog.amx" type="binary/small"/>
+
+	<IMG id="default_icon" group="" src="../../data/tex/default_icon/Movie.tm2"/>
+
+	<LINK id="bg" href="../common/bg.xml" />
+	<LINK id="movie" href="file://opt0/bn/script/movie/movie.xml"/>
+	<LINK id="top" href="../top.xml"/>
+	<LINK id="help" href="../help/help.xml"/>
+	<LINK id="info" href="../bn/info.xml"/>
+	<LINK id="infomenu" href="infomenu.xml" />
+	<LINK id="movie_player" href="movie_player.xml" />
+
+	<MENUGROUP id="optmenu1" datatype="xml" menutype="label" menustyle="right" >
+		<TITLE id="optmenu1_title" label="Optionen" />
+		<ITEM id="optmenu_fav" label="Zu Favoriten hinzufügen" />
+		<ITEM id="optmenu_move" label="Verschieben" />
+		<ITEM id="optmenu_delete" label="Löschen" />
+		<ITEM id="optmenu_info" label="Informationen" />
+	</MENUGROUP>
+
+	<MENUGROUP id="optmenu3" datatype="xml" menutype="label" menustyle="right" >
+		<TITLE id="optmenu3_title" label="Optionen" />
+		<ITEM id="optmenu_delete" label="Aus Favoriten entfernen" />
+		<ITEM id="optmenu_info" label="Informationen/Eigenschaften" />
+	</MENUGROUP>
+
+	<MENUGROUP id="optmenu_favorite" datatype="xml" menutype="label" menustyle="right" >
+		<TITLE id="optmenu_favorite_title" label="Zielort auswählen" />
+	</MENUGROUP>
+
+	<MENUGROUP id="optmenu_move" datatype="xml" menutype="label" menustyle="right" >
+		<TITLE id="optmenu_move_title" label="Zielort auswählen" />
+	</MENUGROUP>
+
+	<TEXT id="msgmovie_menu_hdd" group="albummenu" value='Bibliothek' />
+	<TEXT id="msgmovie_menu_dvd" group="albummenu" value='Disc' />
+	<TEXT id="msgmovie_menu_fav" group="albummenu" value='Favoriten' />
+	<TEXT id="msgmovie_favalbum"	value='Favorit' />
+	<TEXT id="msgmovie_libalbum"	value='Album' />
+	<TEXT id="msgmovie_albumname"	value='Albumtitel' />
+	<TEXT id="msgmovie_album_del_ask"	value='Album löschen?' />
+	<TEXT id="msgmovie_album_del_ask_entity" value="Album wird vom PlayStation®BB Adapter gelöscht. Zu Favoriten hinzugefügte Videos werden auch aus den Favoriten gelöscht." />
+	<TEXT id="msgmovie_album_del" value="Löschvorgang..." /> 
+	<TEXT id="msgmovie_album_del_complete" value="Löschvorgang abgeschlossen." /> 
+	<TEXT id="msgmovie_album_del_fail" value="Löschvorgang fehlgeschlagen." /> 
+	<TEXT id="msgmovie_regmovie_empty" value="Kein Video zum hinzufügen ausgewählt." /> 
+	<TEXT id="msgmovie_move_noalbum"	value='Kein Zielort ausgewählt.' />
+
+	<TEXT id="msgmovie_btn_enter"	value='Eingabe' />
+	<TEXT id="msgmovie_btn_back"	value='Zurück' />
+	<TEXT id="msgmovie_btn_option"	value='Optionen' />
+	<TEXT id="msgmovie_btn_display"	value='Channel' />
+	<TEXT id="msgmovie_common_yes"	value='Ja' />
+	<TEXT id="msgmovie_common_no"	value='Nein' />
+	<TEXT id="msgmovie_common_cancel"	value='Abbrechen' />
+	<TEXT id="msgmovie_common_ok"	value='OK' />
+	<TEXT id="msgmovie_ch_movie"	value='Movie Channel' />
+	<TEXT id="MOVIE-FAVORITE"	value='Favoriten' />
+	<TEXT id="MOVIE-NEWCOMMER"	value='Neu' />
+	<TEXT id="msgmovie_menu_hdd"	value='Bibliothek' />
+	<TEXT id="msgmovie_menu_dvd"	value='Disc' />
+	<TEXT id="msgmovie_menuhdd_option"	value='Optionen' />
+	<TEXT id="msgmovie_menuhdd_add_favorite"	value='Zu Favoriten hinzufügen' />
+	<TEXT id="msgmovie_menuhdd_move"	value='Verschieben' />
+	<TEXT id="msgmovie_menuhdd_delete"	value='Löschen' />
+	<TEXT id="msgmovie_menuhdd_info"	value='Informationen' />
+	<TEXT id="msgmovie_movie_del_ask"	value='Video löschen?' />
+	<TEXT id="msgmovie_movie_del_ask_entity"	value='Video wird vom PlayStation®BB Adapter gelöscht. Falls das Video zu den Favoriten hinzugefügt wurde, wird es auch aus den Favoriten gelöscht.' />
+	<TEXT id="msgmovie_movie_del_ask_entity2"	value='Sind Sie sicher?' />
+	<TEXT id="msgmovie_movie_del_ask_wrong"	value='Beschädigte Datei wirklich löschen?' />
+	<TEXT id="msgmovie_movie_del"	value='Löschvorgang läuft...' />
+	<TEXT id="msgmovie_movie_del_complete"	value='Löschvorgang abgeschlossen.' />
+	<TEXT id="msgmovie_movie_del_fail"	value='Löschvorgang fehlgeschlagen.' />
+	<TEXT id="msgmovie_movie_del_cannot"	value='Video kann nicht gelöscht werden.' />
+	<TEXT id="msgmovie_album_del_ask"	value='Album löschen?' />
+	<TEXT id="msgmovie_album_del_ask_entity1"	value='Album wird vom PlayStation®BB Adapter gelöscht. Zu Favoriten hinzugefügte Videos werden auch aus den Favoriten gelöscht.' />
+	<TEXT id="msgmovie_album_del_ask_entity2"	value='Sind Sie sicher?' />
+	<TEXT id="msgmovie_album_del"	value='Löschvorgang...' />
+	<TEXT id="msgmovie_album_del_complete"	value='Löschvorgang abgeschlossen.' />
+	<TEXT id="msgmovie_album_del_fail"	value='Löschvorgang fehlgeschlagen.' />
+	<TEXT id="msgmovie_move_title"	value='Zielort auswählen' />
+	<TEXT id="msgmovie_move_ask"	value='Verschieben?' />
+	<TEXT id="msgmovie_move"	value='Datei wird verschoben...' />
+	<TEXT id="msgmovie_move_complete"	value='Datei wurde verschoben.' />
+	<TEXT id="msgmovie_move_fail"	value='Die Datei konnte nicht verschoben werden.' />
+	<TEXT id="msgmovie_move_fail_max"	value='Verschieben nicht möglich. Entfernen Sie Videos aus dem gewählten Album.' />
+	<TEXT id="msgmovie_move_nodevice"	value='Kein Speichermedium verfügbar.' />
+	<TEXT id="msgmovie_add_title"	value='Zielort auswählen' />
+	<TEXT id="msgmovie_add"	value='Video wird hinzugefügt...' />
+	<TEXT id="msgmovie_add_complete"	value='Video zu Favoriten hinzugefügt.' />
+	<TEXT id="msgmovie_add_fail"	value='Hinzufügen fehlgeschlagen.' />
+	<TEXT id="msgmovie_add_warn_filemax"	value='Hinzufügen nicht möglich.\nEntfernen Sie Videos aus den Favoriten und versuchen Sie es erneut.' />
+	<TEXT id="msgmovie_add_warn_data_none"	value='Kein Video zum hinzufügen ausgewählt.' />
+	<TEXT id="msgmovie_add_album_title"	value='Album erstellen ' />
+	<TEXT id="msgmovie_add_album"	value='Erstelle Album...' />
+	<TEXT id="msgmovie_add_album_complete"	value='Album erstellt.' />
+	<TEXT id="msgmovie_add_album_fail"	value='Es konnte kein Album erstellt werden.               ' />
+	<TEXT id="msgmovie_add_album_fail_max"	value='Es können keine weiteren Alben erstellt werden. Löschen Sie Alben um weitere zu erstellen.' />
+	<TEXT id="msgmovie_add_album_new"	value='Neues Album ' />
+	<TEXT id="msgmovie_hdd_reading"	value='Daten werden geladen... ' />
+	<TEXT id="msgmovie_hdd_none"	value='Keine Daten' />
+	<TEXT id="msgmovie_hdd_none_album"	value='Keine Daten' />
+	<TEXT id="msgmovie_hdd_corrupt"	value='Beschädigte Videodatei gefunden.' />
+	<TEXT id="msgmovie_hdd_nosupport"	value='Dieses Format wird nicht unterstützt. ' />
+	<TEXT id="msgmovie_execdisc_dataerr1"	value='Fehler beim laden der Datei.' />
+	<TEXT id="msgmovie_execdisc_dataerr2"	value='Bitte löschen Sie diese Datei.' />
+	<TEXT id="msgmovie_dvd_reading"	value='Lese Disc...' />
+	<TEXT id="msgmovie_dvd_none"	value='Keine Disc.' />
+	<TEXT id="msgmovie_dvd_error"	value='Disc nicht lesbar.' />
+	<TEXT id="msgmovie_dvd_notplay"	value='Kein DVD-Video.' />
+	<TEXT id="msgmovie_dvd_noboot"	value='DVD Player nicht startbar.' />
+	<TEXT id="msgmovie_warn_wait"	value='Video wird gestartet. Bitte warten...' />
+	<TEXT id="msgmovie_warn_wait2"	value='' />
+	<TEXT id="msgmovie_warn_console_power"	value='Schalten Sie die PlayStation®2 nicht aus und öffnen Sie nicht das Disc Laufwerk.' />
+	<TEXT id="msgmovie_warn_console_disctray"	value='' />
+	<TEXT id="msgmovie_input_fail_noname"	value='Kein Name eingegeben.' />
+	<TEXT id="msgmovie_input_trackname"	value='Videoinformationen eingeben.' />
+	<TEXT id="msgmovie_input_movie_name"	value='Dateiname eingeben.' />
+	<TEXT id="msgmovie_input_fail_charcter"	value='Eingabe beinhaltet ungültige Zeichen.' />
+	<TEXT id="msgmovie_input_fail_longname"	value='Der eingegebene Name ist zu lang' />
+	<TEXT id="msgmovie_input_fail_none"	value='Es wurde kein Name eingegben.' />
+	<TEXT id="msgmovie_input_fail_nochange"	value='Diese Information kann nicht geändert werden.' />
+	<TEXT id="msgmovie_hddimport_copy_found1"	value='Aus dem Netzwerk heruntergeladen.' />
+	<TEXT id="msgmovie_hddimport_copy_found2"	value='Inhalt gefunden.' />
+	<TEXT id="msgmovie_hddimport_copy_ask1"	value='Möchten Sie dieses Video importieren?' />
+	<TEXT id="msgmovie_hddimport_copy"	value='Datei wird Importiert...' />
+	<TEXT id="msgmovie_hddimport_copy_complete"	value='Import abgeschlossen.' />
+	<TEXT id="msgmovie_hddimport_copy_fail"	value='Import fehlgeschlagen.' />
+	<TEXT id="msgmovie_dev_dvdvideo"	value='DVD Video' />
+	<TEXT id="msgmovie_dev_dvdplayer"	value='DVD Spieler' />
+	<TEXT id="msgmovie_add_ask"	value='# Zu Favoriten hinzufügen?' />
+	<TEXT id="msgmovie_add_album_ask"	value='# Möchten Sie ein Album erstellen?' />
+	<TEXT id="msgmovie_del_favorite_ask"	value='Video aus Favoriten entfernen?' />
+</RESOURCE>

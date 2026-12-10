@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Вы можете вводить символы, используя клавиатуру, отображаемую</LINE>
+	<LINE>на экране. Используйте Аналоговый контроллер (DUALSHOCK 2)</LINE>
+	<LINE>для управления экранной клавиатурой. </LINE>
+	<LINE>Раскладка клавиатуры и действия с ней указаны ниже:</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE>@@IMG src="../images/SW_KBD_A.png" x="0" y="0" w="498" h="419"@@</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE>・Основные действия при использовании Аналогового контроллера</LINE>
+	<LINE> (DUALSHOCK 2):</LINE>
+	<LINE>@@IMG src="../images/SW_KBD_B_&btn_enter_name;.png" x="0" y="0" w="502" h="608"@@</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE>◆Ввод символов (Хирагана)</LINE>
+	<LINE>Выберите строку или окно ввода текста и нажмите</LINE>
+	<LINE>кнопку &btn_enter; для отображения экранной клавиатуры.</LINE>
+	<LINE>Выберите символ кнопками направлений и нажмите кнопку &btn_enter;.</LINE>
+	<LINE>После ввода символов нажмите кнопку START для подтверждения.</LINE>
+	<LINE>Для конвертации введите символы и нажмите кнопку △.</LINE>
+	<LINE>Выберите корректный кандзи и нажмите кнопку &btn_enter;.</LINE>
+	<LINE>После ввода символом нажмите кнопку START.</LINE>
+	<LINE>Экранная клавиатура закроется.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Совет】</LINE>
+	<LINE>・Если вы ввели не тот символ нажмите кнопку □ (удалить</LINE>
+	<LINE>  символ до курсора) или комбинацию кнопок R1 + □</LINE>
+	<LINE>  (удалить символ после курсора) для удаления символов,</LINE>
+	<LINE>  и затем введите корректный символ.</LINE>
+	<LINE>・Если требуется ввести катакану, латиницу, цифры или символы,</LINE>
+	<LINE>  то нажмите кнопку SELECT для переключения раскладки.</LINE>
+	<LINE>・Если требуется ввести кандзи, отсутствующий в списке</LINE>
+	<LINE>  конвертации, то вы можете его выбрать из списка,</LINE> <!--??-->
+	<LINE>  выбрав значок 「☆」.</LINE> <!--??-->
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Внимание!】</LINE>
+	<LINE>・Если символы окрашены в красный, то их нельзя конвертировать.</LINE>
+	<LINE>・При использовании USB-клавиатуры, экранная клавиатура</LINE>
+	<LINE>  отображаться не будет. Если же вы хотите видеть экранную</LINE>
+	<LINE>  клавиатуру, то нажмите кнопку &btn_enter; в строке или окне ввода текста.</LINE>
+	<LINE>・Метод работы экранной клавиатуры отличается при настройке</LINE>
+	<LINE>  маршрутизатора в сетевых настройках.</LINE>
+	<LINE>  Для подробной информации о работе экранной клавиатуры</LINE>
+	<LINE>  при настройке маршрутизатора, изучите "Настройки сети"</LINE>
+	<LINE>  во вкладке "Конфигурация системы" данного руководства.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_8.xml" LnkNum="2"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Экранная клавиатура" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

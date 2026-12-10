@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  必ずお読みください　2004.5.28  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>"PlayStation BB Navigator" (hereinafter referred to as "this</LINE>
+	<LINE>product") contains multiple independent software, and each</LINE>
+	<LINE>software has different copyright holders and licensing</LINE>
+	<LINE>conditions. Be sure to read the following.</LINE>
+	<LINE></LINE>
+	<LINE>1) All rights regarding software and data are reserved by Sony</LINE>
+	<LINE>   Computer Entertainment Inc. or their respective right</LINE>
+	<LINE>   holders.</LINE>
+	<LINE>2) You may make only one copy (installation) of this product</LINE>
+	<LINE>   on a single "PlayStation 2" dedicated hard disk drive for</LINE>
+	<LINE>   your personal use.</LINE>
+	<LINE>3) Observe the copyright law and other related laws when</LINE>
+	<LINE>   using this product.</LINE>
+	<LINE>4) This product cannot be analyzed without permission from</LINE>
+	<LINE>   the right holder.</LINE>
+	<LINE>5) If there is a physical defect with the "PlayStation BB</LINE>
+	<LINE>   Navigator" disc or instruction manual for this product, we will</LINE>
+	<LINE>   replace it free of charge.</LINE>
+	<LINE>6) Except in the case of the preceding article, neither our</LINE>
+	<LINE>   company nor the respective right holders make any</LINE>
+	<LINE>   guarantees regarding this product, including usefulness,</LINE>
+	<LINE>   suitability for a particular purpose, and the absence of bugs</LINE>
+	<LINE>   in the software recorded in this product.</LINE>
+	<LINE>7) Our liability for damages incurred by the customer due to</LINE>
+	<LINE>   the use of this product by the customer or due to a defect</LINE>
+	<LINE>   in this product shall not exceed the price of this product,</LINE>
+	<LINE>   except in the case of intentional or gross negligence on our</LINE>
+	<LINE>   part and shall be limited to direct and ordinary damages</LINE>
+	<LINE>   actually caused to the customer due to our responsibility.</LINE>
+	<LINE>8) The specifications of this product are subject to change</LINE>
+	<LINE>   without notice for improvement.</LINE>
+	<LINE>9) Unless otherwise specified, this Agreement shall also apply</LINE>
+	<LINE>   to updated versions of this product that will be provided by</LINE>
+	<LINE>   our company in the future.</LINE>
+	<LINE>10) Please update immediately when an updated version is</LINE>
+	<LINE>    provided. If you do not update, you may not be able to use</LINE>
+	<LINE>    all or part of the functions.</LINE>
+	<LINE>11) Even if some provisions of this agreement are invalidated</LINE>
+	<LINE>    by law, the provisions other than those provisions shall</LINE>
+	<LINE>    remain valid.</LINE>
+	<LINE>12) The Tokyo District Court shall have jurisdiction over all</LINE>
+	<LINE>    disputes relating to this agreement.</LINE>
+	<LINE>13) If there are separate provisions for the software in this</LINE>
+	<LINE>    product, such separate provisions shall take precedence</LINE>
+	<LINE>    over the provisions of this agreement.</LINE>
+	<LINE></LINE>
+	<LINE>Note 1) For individual regulations, please check the</LINE>
+	<LINE>corresponding file on the "PlayStation BB Navigator" disc or</LINE>
+	<LINE>on the Sony Computer Entertainment Inc. official website</LINE>
+	<LINE>(http://www.scei.co.jp/bn/), etc.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="kanarazu_B_3.xml" LnkNum="1"/>
+
+    <TEXT  id="menu_item_01" group="menu_item"  value='"PlayStation BB Navigator" License Terms' />
+    <TEXT  id="menu_item_02" group="menu_item"  value="" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

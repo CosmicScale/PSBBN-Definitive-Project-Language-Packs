@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Vous pouvez saisir des caractères à l'aide du clavier affiché à l'écran</LINE>
+	<LINE>(clavier virtuel). Utilisez une manette analogique (DUALSHOCK 2)</LINE>
+	<LINE>pour utiliser le clavier virtuel.</LINE>
+	<LINE>L'affichage et le fonctionnement de base du clavier virtuel</LINE>
+	<LINE>sont les suivants :</LINE>
+	<LINE></LINE>
+	<LINE>@@IMG src="../images/SW_KBD_A.png" x="0" y="0" w="498" h="419"@@</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE>・Liste des opérations de la manette analogique (DUALSHOCK 2) :</LINE>
+	<LINE>@@IMG src="../images/SW_KBD_B_&btn_enter_name;.png" x="0" y="0" w="502" h="608"@@</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE>◆Saisir des caractères (pour la saisie en hiragana)</LINE>
+	<LINE>Sélectionnez l'élément de saisie de caractères et appuyez sur la</LINE>
+	<LINE>touche &btn_enter; pour afficher le clavier virtuel.</LINE>
+	<LINE>Pour saisir des caractères, sélectionnez un caractère (touche)</LINE>
+	<LINE>avec les touches fléchées et appuyez sur la touche &btn_enter;. Appuyez sur la</LINE>
+	<LINE>touche START pour confirmer. Pour convertir, saisissez les caractères</LINE>
+	<LINE>et appuyez sur la touche △. Sélectionnez le bon kanji et appuyez sur</LINE>
+	<LINE>la touche &btn_enter;. Après avoir saisi les caractères, appuyez sur la touche</LINE>
+	<LINE>START. Le clavier virtuel se ferme.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Conseils】</LINE>
+	<LINE>・Si vous faites une erreur, utilisez la touche □ (pour supprimer le</LINE>
+	<LINE>  caractère immédiatement avant le curseur) ou la touche R1 + □</LINE>
+	<LINE>  (pour supprimer le caractère immédiatement après le curseur)</LINE>
+	<LINE>  pour supprimer le caractère, puis saisissez le bon caractère.</LINE>
+	<LINE>・Pour saisir des katakana, l'alphabet, des chiffres et des symboles,</LINE>
+	<LINE>  appuyez sur la touche SELECT pour changer de touche.</LINE>
+	<LINE>・Les kanji non affichés dans la liste des candidats de conversion peuvent</LINE>
+	<LINE>  être sélectionnés dans la liste des touches「☆」.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Veuillez noter】</LINE>
+	<LINE>・Si le type de caractère est affiché en rouge, il ne peut pas être</LINE>
+	<LINE>  converti.</LINE>
+	<LINE>・Lorsque vous tapez des caractères avec le clavier USB, le clavier</LINE>
+	<LINE>  virtuel disparaît. Si vous souhaitez l'afficher à nouveau,</LINE>
+	<LINE>  appuyez sur la touche &btn_enter; sur l'écran de saisie de caractères.</LINE>
+	<LINE>・La méthode de fonctionnement du clavier virtuel est</LINE>
+	<LINE>  différente uniquement pour les paramètres du routeur dans les</LINE>
+	<LINE>  Paramètres réseau. Pour plus de détails sur le fonctionnement du</LINE>
+	<LINE>  clavier virtuel lors de la configuration du routeur, consultez</LINE>
+	<LINE>  "Paramètres réseau" dans "Configuration du système" dans ce Guide</LINE>
+	<LINE>  d'utilisation.</LINE>
+	</TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_8.xml" LnkNum="2"/>
+
+	<TEXT  id="menu_item_02" group="menu_item"  value="Clavier à l'écran" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

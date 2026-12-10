@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  必ずお読みください　2004.5.28  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>"PlayStation BB Navigator" (далее обозначается как "данный</LINE>
+	<LINE>продукт") содержит разное независимое ПО, и каждое ПО</LINE>
+	<LINE>имеет разного правообладателей и разные лицензионные условия.</LINE>
+	<LINE>Обязательно ознакомьтесь со следующей информацией.</LINE>
+	<LINE></LINE>
+	<LINE>1) Все права на программное обеспечение и данные принадлежат</LINE>
+	<LINE>   Sony Computer Entertainment Inc. или их соответствующим</LINE>
+	<LINE>   правообладателям.</LINE>
+	<LINE>2) Вы можете создать только одну копию (установка) данного</LINE>
+	<LINE>   продукта на один носитель информации (жесткий диск)</LINE>
+	<LINE>   на "PlayStation 2" для личного пользования.</LINE>
+	<LINE>3) Соблюдайте закон об авторском праве и другие соответствующие</LINE>
+	<LINE>   при использовании данного продукта.</LINE>
+	<LINE>4) Анализ (реверс-инжиринг) данного продукта запрещен без разрешения</LINE>
+	<LINE>   правообладателя.</LINE> <!--Лол-->
+	<LINE>5) При обнаружении физического недостатка диска "PlayStation BB</LINE>
+	<LINE>   Navigator" и/или руководства пользователя данного продукта, будет</LINE>
+	<LINE>   произведена замена правообладателем без взымания стоимости.</LINE>
+	<LINE>6) За исключением случаев, описанных в предыдущей статье, ни наша</LINE>
+	<LINE>   компания, ни соответствующие правообладатели не предоставляют никаких</LINE>
+	<LINE>   гарантий в отношении данного продукта, включая его полезность,</LINE>
+	<LINE>   пригодность для конкретной цели и отсутствие ошибок</LINE>
+	<LINE>   в программном обеспечении, содержащемся в данном продукте.</LINE>
+	<LINE>7) Наша ответственность за ущерб, понесенный покупателем в результате</LINE>
+	<LINE>   использования данного продукта покупателем или из-за дефекта</LINE>
+	<LINE>   данного продукта, не должна превышать цену данного продукта,</LINE>
+	<LINE>   за исключением случаев умышленной или грубой неосторожности</LINE>
+	<LINE>   с нашей стороны, и ограничивается прямым и обычным ущербом,</LINE>
+	<LINE>   фактически причиненным покупателю по нашей вине.</LINE>
+	<LINE>8) Характеристики данного продукта могут быть изменены</LINE>
+	<LINE>   без предварительного уведомления в целях улучшения.</LINE>
+	<LINE>9) Если не указано иное, настоящее Соглашение также распространяется</LINE>
+	<LINE>   на обновленные версии данного продукта, которые будут предоставлены</LINE>
+	<LINE>   нашей компанией в будущем.</LINE>
+	<LINE>10) Пожалуйста, обновите программу сразу же, как только будет доступна</LINE>
+	<LINE>    новая версия. Если вы не обновите программу, вы можете потерять</LINE>
+	<LINE>    возможность использовать все или часть функций.</LINE>
+	<LINE>11) Даже если некоторые положения настоящего соглашения будут</LINE>
+	<LINE>    признаны недействительными законом, положения, отличные</LINE>
+	<LINE>    от этих положений, остаются в силе.</LINE>
+	<LINE>12) Окружной суд Токио обладает юрисдикцией в отношении всех</LINE>
+	<LINE>    споров, касающихся настоящего соглашения.</LINE> <!--Лолx2-->
+	<LINE>13) Если в данном продукте имеются отдельные положения, касающиеся</LINE>
+	<LINE>    программного обеспечения, такие отдельные положения имеют приоритет</LINE>
+	<LINE>    над положениями настоящего соглашения.</LINE>
+	<LINE></LINE>
+	<LINE>Примечание 1) С индивидуальными правилами можно ознакомиться</LINE>
+	<LINE>в соответствующем файле на диске "PlayStation BB Navigator" или</LINE>
+	<LINE>на официальном сайте Sony Computer Entertainment Inc.</LINE>
+	<LINE>(http://www.scei.co.jp/bn/), etc.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="kanarazu_B_3.xml" LnkNum="1"/>
+
+    <TEXT  id="menu_item_01" group="menu_item"  value='Лицензионное соглашение "PlayStation BB Navigator"' />
+    <TEXT  id="menu_item_02" group="menu_item"  value="" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

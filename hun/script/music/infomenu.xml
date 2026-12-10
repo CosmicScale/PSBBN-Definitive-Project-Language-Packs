@@ -1,0 +1,325 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+	<SCRIPT id="main" src="infomenu.amx" type="binary/small"/>
+
+	<SCRIPT id="general_menu" src="../parts/general_menu.amx" type="binary/small"/>
+	<SCRIPT id="info_item" src="../parts/info_item.amx" type="binary/small"/>
+	<SCRIPT id="info_thumb" src="../parts/info_thumb.amx" type="binary/small"/>
+
+	<SCRIPT id="label_item" src="../parts/label_item.amx" type="binary/small"/>
+	<SCRIPT id="album_item" src="../parts/album_item.amx" type="binary/small"/>
+	<SCRIPT id="scroll_bar" src="../parts/scroll_bar.amx" type="binary/small"/>
+	<SCRIPT id="confirm_d" src="../parts/confirm_d.amx" type="binary/small"/>
+	<SCRIPT id="focus" src="../parts/focus.amx" type="binary/small"/>
+
+	<IMG id="default_icon_album" group="" src="../../data/test/tex/default_icon/Music_Album.tm2"/>
+	<IMG id="default_icon_track" group="" src="../../data/test/tex/default_icon/Music_Track.tm2"/>
+
+	<TEXT id="album_info"	group="menu_title"  value="Információ"  subgroup="album_info_item" />
+
+	<TEXT id="info_albumname" group="album_info_item" value="Album Cím" clickable="on" edit="string"
+				retgroup="menu_title" retid="album_info" />
+	<TEXT id="info_artist" group="album_info_item" value="Előadó" clickable="on" edit="string"
+				retgroup="menu_title" retid="album_info" />
+	<TEXT id="info_year" group="album_info_item" value="Év" clickable="on"
+				retgroup="menu_title" retid="album_info" />
+	<TEXT id="info_genre" group="album_info_item" value="Műfaj" clickable="on"
+				retgroup="menu_title" retid="album_info" />
+	<TEXT id="info_length" group="album_info_item" value="Időtartam" clickable="on"
+				retgroup="menu_title" retid="album_info" />
+	<TEXT id="info_datasize" group="album_info_item" value="Méret" clickable="on"
+				retgroup="menu_title" retid="album_info" />
+
+	<TEXT id="album_info_editalbum"	group="menu_title"  value="Információ"  subgroup="album_info_editalbum_item" />
+
+	<TEXT id="info_albumname" group="album_info_editalbum_item" value="Album Cím" clickable="on" edit="string"
+				retgroup="menu_title" retid="album_info" />
+	<TEXT id="info_artist" group="album_info_editalbum_item" value="Előadó" clickable="on"
+				retgroup="menu_title" retid="album_info" />
+	<TEXT id="info_year" group="album_info_editalbum_item" value="Év" clickable="on"
+				retgroup="menu_title" retid="album_info" />
+	<TEXT id="info_genre" group="album_info_editalbum_item" value="Műfaj" clickable="on"
+				retgroup="menu_title" retid="album_info" />
+	<TEXT id="info_length" group="album_info_editalbum_item" value="Időtartam" clickable="on"
+				retgroup="menu_title" retid="album_info" />
+	<TEXT id="info_datasize" group="album_info_editalbum_item" value="Méret" clickable="on"
+				retgroup="menu_title" retid="album_info" />
+
+	<TEXT id="album_info_noedit"	group="menu_title"  value="Információ"  subgroup="album_info_noedit_item" />
+
+	<TEXT id="info_albumname" group="album_info_noedit_item" value="Album Cím" clickable="on"
+				retgroup="menu_title" retid="album_info" />
+	<TEXT id="info_artist" group="album_info_noedit_item" value="Előadó" clickable="on"
+				retgroup="menu_title" retid="album_info" />
+	<TEXT id="info_year" group="album_info_noedit_item" value="Év" clickable="on"
+				retgroup="menu_title" retid="album_info" />
+	<TEXT id="info_genre" group="album_info_noedit_item" value="Műfaj" clickable="on"
+				retgroup="menu_title" retid="album_info" />
+	<TEXT id="info_length" group="album_info_noedit_item" value="Időtartam" clickable="on"
+				retgroup="menu_title" retid="album_info" />
+	<TEXT id="info_datasize" group="album_info_noedit_item" value="Méret" clickable="on"
+				retgroup="menu_title" retid="album_info" />
+
+	<TEXT id="track_info"	group="menu_title"  value="Információ"  subgroup="track_info_item" />
+
+	<TEXT id="info_songname" group="track_info_item" value="Szám Cím" clickable="on" edit="string"
+				retgroup="menu_title" retid="track_info" />
+	<TEXT id="info_albumname" group="track_info_item" value="Album Cím" clickable="on"
+				retgroup="menu_title" retid="track_info" />
+	<TEXT id="info_artist" group="track_info_item" value="Előadó" clickable="on"
+				retgroup="menu_title" retid="track_info" />
+	<TEXT id="info_year" group="track_info_item" value="Év" clickable="on"
+				retgroup="menu_title" retid="track_info" />
+	<TEXT id="info_genre" group="track_info_item" value="Műfaj" clickable="on"
+				retgroup="menu_title" retid="track_info" />
+	<TEXT id="info_checkout" group="track_info_item" value="Kivitel" clickable="on"
+				retgroup="menu_title" retid="track_info" />
+	<TEXT id="info_length" group="track_info_item" value="Időtartam" clickable="on"
+				retgroup="menu_title" retid="track_info" />
+	<TEXT id="info_datasize" group="track_info_item" value="Méret" clickable="on"
+				retgroup="menu_title" retid="track_info" />
+	<TEXT id="info_format" group="track_info_item" value="File Formátum" clickable="on"
+				retgroup="menu_title" retid="track_info" />
+<!--
+	<TEXT id="info_quality" group="track_info_item" value="Sound Quality" clickable="on"
+				retgroup="menu_title" retid="track_info" />
+-->
+
+	<TEXT id="track_info_editalbum"	group="menu_title"  value="Információ"  subgroup="track_info_editalbum_item" />
+
+	<TEXT id="info_songname" group="track_info_editalbum_item" value="Szám Cím" clickable="on"
+				retgroup="menu_title" retid="track_info" />
+	<TEXT id="info_albumname" group="track_info_editalbum_item" value="Album Cím" clickable="on"
+				retgroup="menu_title" retid="track_info" />
+	<TEXT id="info_artist" group="track_info_editalbum_item" value="Előadó" clickable="on"
+				retgroup="menu_title" retid="track_info" />
+	<TEXT id="info_year" group="track_info_editalbum_item" value="Év" clickable="on"
+				retgroup="menu_title" retid="track_info" />
+	<TEXT id="info_genre" group="track_info_editalbum_item" value="Műfaj" clickable="on"
+				retgroup="menu_title" retid="track_info" />
+	<TEXT id="info_checkout" group="track_info_editalbum_item" value="Kivitel" clickable="on"
+				retgroup="menu_title" retid="track_info" />
+	<TEXT id="info_length" group="track_info_editalbum_item" value="Időtartam" clickable="on"
+				retgroup="menu_title" retid="track_info" />
+	<TEXT id="info_datasize" group="track_info_editalbum_item" value="Méret" clickable="on"
+				retgroup="menu_title" retid="track_info" />
+	<TEXT id="info_format" group="track_info_editalbum_item" value="File Formátum" clickable="on"
+				retgroup="menu_title" retid="track_info" />
+<!--
+	<TEXT id="info_quality" group="track_info_editalbum_item" value="Sound Quality" clickable="on"
+				retgroup="menu_title" retid="track_info" />
+-->
+
+	<TEXT id="track_info_noedit"	group="menu_title"  value="Információ"  subgroup="track_info_noedit_item" />
+
+	<TEXT id="info_songname" group="track_info_noedit_item" value="Szám Cím" clickable="on"
+				retgroup="menu_title" retid="track_info" />
+	<TEXT id="info_albumname" group="track_info_noedit_item" value="Album Cím" clickable="on"
+				retgroup="menu_title" retid="track_info" />
+	<TEXT id="info_artist" group="track_info_noedit_item" value="Előadó" clickable="on"
+				retgroup="menu_title" retid="track_info" />
+	<TEXT id="info_year" group="track_info_noedit_item" value="Év" clickable="on"
+				retgroup="menu_title" retid="track_info" />
+	<TEXT id="info_genre" group="track_info_noedit_item" value="Műfaj" clickable="on"
+				retgroup="menu_title" retid="track_info" />
+	<TEXT id="info_checkout" group="track_info_noedit_item" value="Kivitel" clickable="on"
+				retgroup="menu_title" retid="track_info" />
+	<TEXT id="info_length" group="track_info_noedit_item" value="Időtartam" clickable="on"
+				retgroup="menu_title" retid="track_info" />
+	<TEXT id="info_datasize" group="track_info_noedit_item" value="Méret" clickable="on"
+				retgroup="menu_title" retid="track_info" />
+	<TEXT id="info_format" group="track_info_noedit_item" value="File Formátum" clickable="on"
+				retgroup="menu_title" retid="track_info" />
+<!--
+	<TEXT id="info_quality" group="track_info_noedit_item" value="Sound Quality" clickable="on"
+				retgroup="menu_title" retid="track_info" />
+-->
+
+	<TEXT id="msgmusic_btn_enter"	value='Belép' />
+	<TEXT id="msgmusic_btn_back"	value='Vissza' />
+	<TEXT id="msgmusic_btn_option"	value='Lehetőségek' />
+	<TEXT id="msgmusic_common_yes"	value='Igen' />
+	<TEXT id="msgmusic_common_no"	value='Nem' />
+	<TEXT id="msgmusic_common_cancel"	value='Mégse' />
+	<TEXT id="msgmusic_common_ok"	value='Rendben' />
+	<TEXT id="msgmusic_ch_music"	value='Zenecsatorna' />
+	<TEXT id="msgmusic_menu_favorite"	value='Kedvencek' />
+	<TEXT id="MUSIC-PSBBNOW"	value='Új Album Információ' />
+	<TEXT id="msgmusic_menu_library"	value='Gyűjtemény' />
+	<TEXT id="msgmusic_menu_cd"	value='Lemez' />
+	<TEXT id="msgmusic_menu_pd"	value='Zene Lejátszó' />
+	<TEXT id="msgmusic_optmenut_library_favorite"	value='Kedvencek' />
+	<TEXT id="msgmusic_settting"	value='Beállítások' />
+	<TEXT id="msgmusic_settting_rec_quality"	value='Felvételi minőség' />
+	<TEXT id="msgmusic_settting_rec_quality_high"	value='132 kbps' />
+	<TEXT id="msgmusic_settting_rec_quality_normal"	value='105 kbps' />
+	<TEXT id="msgmusic_settting_rec_quality_low"	value='66 kbps' />
+	<TEXT id="msgmusic_tracktop_shuffle"	value='Keverés' />
+	<TEXT id="msgmusic_tracktop_shuffle_on"	value='Be' />
+	<TEXT id="msgmusic_tracktop_shuffle_off"	value='Ki' />
+	<TEXT id="msgmusic_plymod_repeat"	value='Ismétlés' />
+	<TEXT id="msgmusic_tracktop_shuffle_all"	value='Mind' />
+	<TEXT id="msgmusic_tracktop_shuffle_single"	value='1' />
+	<TEXT id="msgmusic_optmenu_album_option"	value='Lehetőségek' />
+	<TEXT id="msgmusic_optmenu_album_checkout"	value='Kivitel' />
+	<TEXT id="msgmusic_optmenu_album_delete"	value='Törlés' />
+	<TEXT id="msgmusic_optmenu_album_info"	value='Információk' />
+	<TEXT id="msgmusic_optmenu_favorite_option"	value='Lehetőségek' />
+	<TEXT id="msgmusic_optmenu_favorite_checkout"	value='Kivitel' />
+	<TEXT id="msgmusic_optmenu_favorite_info"	value='Információ' />
+	<TEXT id="msgmusic_optmenu_cd_option"	value='Lehetőségek' />
+	<TEXT id="msgmusic_optmenu_cd_info"	value='Információ' />
+	<TEXT id="msgmusic_optmenu_pd_option"	value='Lehetőségek' />
+	<TEXT id="msgmusic_optmenu_pd_checkin"	value='Bevitel' />
+	<TEXT id="msgmusic_optmenu_pd_info"	value='Információ' />
+	<TEXT id="msgmusic_optmenut_library_option"	value='Lehetőségek' />
+	<TEXT id="msgmusic_optmenut_library_addfavorite"	value='Hozzáadás a kedvencekhez' />
+	<TEXT id="msgmusic_optmenut_library_checkout"	value='Kivitel' />
+	<TEXT id="msgmusic_optmenut_library_delete"	value='Törlés' />
+	<TEXT id="msgmusic_optmenut_library_info"	value='Információ' />
+	<TEXT id="msgmusic_optmenut_tfavorite_option"	value='Lehetőségek' />
+	<TEXT id="msgmusic_optmenut_tfavorite_checkout"	value='Kivitel' />
+	<TEXT id="msgmusic_optmenut_tfavorite_delete"	value='Törlés a kedvencekből' />
+	<TEXT id="msgmusic_optmenut_tfavorite_info"	value='Információ' />
+	<TEXT id="msgmusic_optmenut_cdda_option"	value='Lehetőségek' />
+	<TEXT id="msgmusic_optmenut_cdda_info"	value='Információ' />
+	<TEXT id="msgmusic_optmenut_pd_option"	value='Lehetőségek' />
+	<TEXT id="msgmusic_optmenut_pd_checkin"	value='Bevitel' />
+	<TEXT id="msgmusic_optmenut_pd_info"	value='Információ' />
+	<TEXT id="msgmusic_ainfo_audiocd"	value='Hang CD' />
+	<TEXT id="msgmusic_ainfo_album"	value='Album Cím' />
+	<TEXT id="msgmusic_ainfo_album_default"	value='Album' />
+	<TEXT id="msgmusic_ainfo_artist"	value='Előadó' />
+	<TEXT id="msgmusic_ainfo_artist_default"	value='Ismeretlen' />
+	<TEXT id="msgmusic_ainfo_data"	value='Év' />
+	<TEXT id="msgmusic_ainfo_genre"	value='Műfaj' />
+	<TEXT id="msgmusic_ainfo_time"	value='Időtartam' />
+	<TEXT id="msgmusic_ainfo_filesize"	value='Méret' />
+	<TEXT id="msgmusic_tinfo_album"	value='Album Cím' />
+	<TEXT id="msgmusic_tinfo_album_default"	value='Album' />
+	<TEXT id="msgmusic_tinfo_track"	value='Szám Cím' />
+	<TEXT id="msgmusic_tinfo_track_default"	value='Szám' />
+	<TEXT id="msgmusic_tinfo_artist"	value='Előadó' />
+	<TEXT id="msgmusic_tinfo_artist_unknown" value='Ismeretlen' />
+	<TEXT id="msgmusic_tinfo_data"	value='Év' />
+	<TEXT id="msgmusic_tinfo_genre"	value='Műfaj' />
+	<TEXT id="msgmusic_tinfo_time"	value='Időtartam' />
+	<TEXT id="msgmusic_tinfo_size"	value='Méret' />
+	<TEXT id="msgmusic_tinfo_size_MB"	value='%d MB' />
+	<TEXT id="msgmusic_tinfo_size_KB"	value='%d KB' />
+	<TEXT id="msgmusic_tinfo_size_fileformat"	value='File Formátum' />
+	<TEXT id="msgmusic_tinfo_format_pcm"	value='PCM' />
+	<TEXT id="msgmusic_tinfo_format_lp2"	value='（LP2 Stereo）' />
+	<TEXT id="msgmusic_tinfo_format_lp4"	value='（LP4 Stereo）' />
+	<TEXT id="msgmusic_tinfo_format_mono"	value='（Mono）' />
+	<TEXT id="msgmusic_tinfo_format_stereo"	value='（Stereo）' />
+	<TEXT id="msgmusic_tinfo_format_atrac"	value='ATRAC3' />
+	<TEXT id="msgmusic_tinfo_filetype_atrac"	value='ATRAC' />
+	<TEXT id="msgmusic_tinfo_132k"	value='(132 kbps)' />
+	<TEXT id="msgmusic_tinfo_105k"	value='(105 kbps)' />
+	<TEXT id="msgmusic_tinfo_66k"	value='(66 kbps)' />
+	<TEXT id="msgmusic_tinfo_slash"	value='/' />
+	<TEXT id="msgmusic_info_playcnt"	value='Kivitel' />
+	<TEXT id="msgmusic_info_playcnt_n"	value='%d Hátralévő idő(k)' />
+	<TEXT id="msgmusic_addalbum_ask"	value='Felveszed ezt a CD-t?' />
+	<TEXT id="msgmusic_addalbum_recarea"	value='Tárhelyfoglalás felvételhez...' />
+	<TEXT id="msgmusic_addalbum_rec"	value='Felvétel...' />
+	<TEXT id="msgmusic_addalbum_percent"	value='%3d％' />
+	<TEXT id="msgmusic_addalbum_rec_cancel_complete"	value='A felvétel megszakadt.' />
+	<TEXT id="msgmusic_addalbum_complete"	value='Felvétel kész.' />
+	<TEXT id="msgmusic_addalbum_fail"	value='A rögzítés nem sikerült.' />
+	<TEXT id="msgmusic_addalbum_recarea_full"	value='A felvételhez szükséges tárhely nem biztosítható. Töröld a felesleges játékokat.' />
+	<TEXT id="msgmusic_addalbum_nospace"	value='Nincs elég szabad hely. Töröld a nem kívánt zeneszámokat a gyűjteményből.' />
+	<TEXT id="msgmusic_addalbum_warn_max"	value='A felvétel nem lehetséges, mert a gyűjteményben lévő albumok száma meghaladja a felső korlátot. Töröld a felesleges albumokat.' />
+	<TEXT id="msgmusic_regtrack_ask"	value='Cél kiválasztása' />
+	<TEXT id="msgmusic_regtrack_add"	value='Hozzáadás...' />
+	<TEXT id="msgmusic_regtrack_complete"	value='Hozzáadva a kedvencekhez.' />
+	<TEXT id="msgmusic_regtrack_fail"	value='Hozzáadás sikertelen.' />
+	<TEXT id="msgmusic_regtrack_nospace"	value='Nincs elég szabad hely.' />
+	<TEXT id="msgmusic_regtrack_max"	value='Több nem adható hozzá. Töröld a nem kívánt számokat a Kedvencek közül.' />
+	<TEXT id="msgmusic_album_del_ask"	value='Biztosan törölni szeretnéd az összes számot ebből az albumból?' />
+	<TEXT id="msgmusic_album_del_ask_entity"	value='Az album törlése a PlayStation®BB egységről. A kedvencként regisztrált zeneszámok is törlődnek ezzel egyidejűleg.' />
+	<TEXT id="msgmusic_album_del_ask_entity2"	value='Biztos vagy benne?' />
+	<TEXT id="msgmusic_album_del"	value='Törlés...' />
+	<TEXT id="msgmusic_album_del_complete"	value='Törlés kész.' />
+	<TEXT id="msgmusic_album_del_fail"	value='Nem sikerült törölni.' />
+	<TEXT id="msgmusic_track_del_ask"	value='Törlöd a számot?' />
+	<TEXT id="msgmusic_track_del_ask_entity"	value='A szám törlése a PlayStation®BB egységről. A kedvencként regisztrált zeneszámok is törlődnek ezzel egyidejűleg.' />
+	<TEXT id="msgmusic_track_del_ask_entity2"	value='Biztos vagy benne?' />
+	<TEXT id="msgmusic_track_del"	value='Törlés...' />
+	<TEXT id="msgmusic_track_del_complete"	value='Törlés kész.' />
+	<TEXT id="msgmusic_track_del_fail"	value='Nem sikerült törölni.' />
+	<TEXT id="msgmusic_track_warn_track_none"	value='Nincsenek törölhető számok.' />
+	<TEXT id="msgmusic_track_del_favorite_ask"	value='Törlöd a kedvencek közül?' />
+	<TEXT id="msgmusic_album_chkin_ask"	value='Minden számot beadsz?' />
+	<TEXT id="msgmusic_album_chkin_cannot"	value='Csak erröl a PlayStation®BB egységről kivett számok vihetők be.' />
+	<TEXT id="msgmusic_album_chkin"	value='Bevitel...' />
+	<TEXT id="msgmusic_album_chkin_complete"	value='A Bevitel befejeződött.' />
+	<TEXT id="msgmusic_album_chkin_fail_cinfonone"	value='%d számot nem sikerült bevinni.' />
+	<TEXT id="msgmusic_album_chkin_fail"	value='Sikertelen bevitel.' />
+	<TEXT id="msgmusic_album_chkin_fail_otherdev"	value='Vagy a számot nem vitted ki erröl a PlayStation®BB egységről, vagy az eredeti szám nem található.' />
+	<TEXT id="msgmusic_album_chkin_track_none"	value='Nincs elérhető szám a bevitelhez.' />
+	<TEXT id="msgmusic_track_chkin_ask"	value='Szeretnéd bevinni a számod?' />
+	<TEXT id="msgmusic_track_chkin_cannot"	value='Csak az erröl a PlayStation®BB egységről kivett számok adhatók be.' />
+	<TEXT id="msgmusic_track_chkin"	value='Csak az erröl a PlayStation®BB egységről kikölcsönzött számok akkreditálhatók...' />
+	<TEXT id="msgmusic_track_chkin_complete"	value='A bevitel befejeződött.' />
+	<TEXT id="msgmusic_track_chkin_fail"	value='Sikertelen bevitel.' />
+	<TEXT id="msgmusic_track_chkin_fail_cinfonone"	value='Vagy a számot nem vették ki erröl a PlayStation®BB egységről, vagy az eredeti szám nem található.' />
+	<TEXT id="msgmusic_chkin_wdisable"	value='Az audiolejátszóban lévő média írásvédett lehet.' />
+	<TEXT id="msgmusic_album_chkout_ask"	value='Kiviszed az összes számot?' />
+	<TEXT id="msgmusic_album_chkout_announce_md"	value='Ellenőrizd a kivitt zeneszámok számát és a szabad tárhely mennyiségét az audiolejátszón.' />
+	<TEXT id="msgmusic_album_chkout"	value='Kivitel...' />
+	<TEXT id="msgmusic_album_chkout_complete"	value='A kivitel befejeződött.' />
+	<TEXT id="msgmusic_album_chkout_fail_cntlimit"	value='Egy szám túllépte a kiviteli korlátot. Legfeljebb %d szám került kivitelre.' />
+	<TEXT id="msgmusic_album_chkout_fail"	value='Nem sikerült kivinni.' />
+	<TEXT id="msgmusic_album_chkout_fail_cntover"	value='Túllépted a kiviteli korlátot.' />
+	<TEXT id="msgmusic_chkout_fail_halfway"	value='Nincs elég szabad hely a zenelejátszón. Legfeljebb %d szám készült el.' />
+	<TEXT id="msgmusic_album_chkout_fail_trkcp_prohibit"	value='Egy számot találtam, amelyet nem lehet letölteni. Legfeljebb %d szám készült el.' />
+	<TEXT id="msgmusic_album_chkout_prohibit"	value='Nincsenek elérheö számok a kivitelhez.' />
+	<TEXT id="msgmusic_track_chkout_ask"	value='Kiveszed a számot?' />
+	<TEXT id="msgmusic_track_chkout_announce_md"	value='Ellenőrizd a kivitt zeneszámok számát és a szabad tárhely mennyiségét az audiolejátszón.' />
+	<TEXT id="msgmusic_track_chkout"	value='Kivitel...' />
+	<TEXT id="msgmusic_track_chkout_complete"	value='A kivitel befejeződött.' />
+	<TEXT id="msgmusic_track_chkout_fail"	value='Nem sikerült kivinni.' />
+	<TEXT id="msgmusic_track_chkout_fail_cntlimit"	value='Túllépted a kiviteli korlátot.' />
+	<TEXT id="msgmusic_track_chkout_prohibit"	value='Ez a szám nem vihető ki.' />
+	<TEXT id="msgmusic_chkout_cancel"	value='A kivitel megszakítása folyamatban van...' />
+	<TEXT id="msgmusic_chkout_cancel_complete"	value='Kivitel megszakítva.' />
+	<TEXT id="msgmusic_track_chkout_progress"	value='Legfeljebb %d számot vittél ki.' />
+	<TEXT id="msgmusic_chkout_fail_wdisable"	value='Az audiolejátszóban lévő média írásvédett lehet.' />
+	<TEXT id="msgmusic_chkout_fail_space"	value='Nincs elég szabad hely a zenelejátszón.' />
+	<TEXT id="msgmusic_device_connect_confirm"	value='Győződj meg arról, hogy az audiolejátszó megfelelően van csatlakoztatva.' />
+	<TEXT id="msgmusic_icon_corrupt"	value='Az adatok sérültek.' />
+	<TEXT id="msgmusic_icon_notsupport"	value='Ez az adat nem támogatott.' />
+	<TEXT id="msgmusic_notsupport"	value='Ez a fájlformátum nem támogatott.' />
+	<TEXT id="msgmusic_album_getinfo"	value='Adatok betöltése...' />
+	<TEXT id="msgmusic_album_none"	value='Nincs adat.' />
+	<TEXT id="msgmusic_album_corrupt"	value='A tartalomkezelési információk sérültek. Kérlek javítsd ki.' />
+	<TEXT id="msgmusic_track_none"	value='Nincsenek számok.' />
+	<TEXT id="msgmusic_disc_reading"	value='Lemez betöltése...' />
+	<TEXT id="msgmusic_disc_none"	value='Nincs lemez.' />
+	<TEXT id="msgmusic_disc_notreading"	value='Ez a lemez nem játszható le.' />
+	<TEXT id="msgmusic_disc_wrong"	value='Hibás lemez.' />
+	<TEXT id="msgmusic_usb_connect_confirm"	value='Csatlakozás ellenőrzése...' />
+	<TEXT id="msgmusic_usb_nodevice"	value='Hanglejátszó' />
+	<TEXT id="msgmusic_usb_nodevice2"	value='nincs csatlakoztatva.' />
+	<TEXT id="msgmusic_usb_insert1"	value='a Hanglejátszóhoz' />
+	<TEXT id="msgmusic_usb_insert2"	value='Kérlek, helyezd be az adathordozót.' />
+	<TEXT id="msgmusic_warn_external_device_eject"	value='Ne húzd ki a hanglejátszót.' />
+	<TEXT id="msgmusic_warn_console_power"	value='Ne kapcsold ki a PlayStation®2-t.' />
+	<TEXT id="msgmusic_warn_wait"	value='Kérlek várj.' />
+	<TEXT id="msgmusic_warn_console_disctray"	value='Ne nyisd ki a lemeztálcát.' />
+	<TEXT id="msgmusic_warn_unitwrong1"	value='Hiba van a PlayStation®BB egység tartalmában.' />
+	<TEXT id="msgmusic_warn_unitwrong2"	value='Kérlek, vedd fel a kapcsolatot a Sony Computer Entertainment Inc. információs központjával.' />
+	<TEXT id="msgmusic_input_fail_noname"	value='Nincs név megadva.' />
+	<TEXT id="msgmusic_input_fail_character"	value='Nem használható karaktereket tartalmaz.' />
+	<TEXT id="msgmusic_input_fail_longname"	value='A név túl hosszú.' />
+	<TEXT id="msgmusic_input_fail_none"	value='Nincs név' />
+	<TEXT id="msgmusic_input_fail_nochange"	value='Ez az elem nem módosítható.' />
+	<TEXT id="msgmusic_hddimport_copy_found1"	value='letöltve a hálózatról' />
+	<TEXT id="msgmusic_hddimport_copy_found2"	value='Tartalom található.' />
+	<TEXT id="msgmusic_hddimport_copy_ask1"	value='Akarod beolvasni?' />
+	<TEXT id="msgmusic_hddimport_copy"	value='Betöltés...' />
+	<TEXT id="msgmusic_hddimport_copy_complete"	value='Az beolvasás befejeződött.' />
+	<TEXT id="msgmusic_hddimport_copy_fail"	value='Az beolvasás sikertelen.' />
+</RESOURCE>

@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>You can enter characters using the keyboard displayed on the</LINE>
+	<LINE>screen (on-screen keyboard). Use an Analog Controller</LINE>
+	<LINE>(DUALSHOCK 2) to operate the on-screen keyboard. </LINE>
+	<LINE>The basic display and operation of the on-screen keyboard</LINE>
+	<LINE>are as follows:</LINE>
+	<LINE></LINE>
+	<LINE>@@IMG src="../images/SW_KBD_A.png" x="0" y="0" w="498" h="419"@@</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE>・Analog Controller (DUALSHOCK 2) operation list:</LINE>
+	<LINE>@@IMG src="../images/SW_KBD_B_&btn_enter_name;.png" x="0" y="0" w="502" h="608"@@</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE>◆Enter characters (for hiragana input)</LINE>
+	<LINE>Select a text field and press the &btn_enter; button to display the</LINE>
+	<LINE>on-screen keyboard.</LINE>
+	<LINE>To enter characters, select a character (key) with the arrow</LINE>
+	<LINE>buttons and press the &btn_enter; button. Press the START button to</LINE>
+	<LINE>confirm. To convert, enter the characters and press the △ </LINE>
+	<LINE>button. Select the correct kanji and press the &btn_enter; button. when</LINE>
+	<LINE>done, press the START button to close the on-screen keyboard.</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Tips】</LINE>
+	<LINE>・If you make a mistake, use the □ button (delete the</LINE>
+	<LINE>  character immediately before the cursor) or the R1 button + □</LINE>
+	<LINE>  button (delete the character immediately after the cursor)</LINE>
+	<LINE>  to delete the character, and then enter the correct</LINE>
+	<LINE>  character.</LINE>
+	<LINE>・To enter katakana, alphabet, numbers and symbols, press</LINE>
+	<LINE>  the SELECT button to switch the keyboard. </LINE>
+	<LINE>・Kanji not displayed in the list of conversion candidates can</LINE>
+	<LINE>  be selected from the list of「☆」keys.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Please Note】</LINE>
+	<LINE>・If the character type is displayed in red, it cannot be</LINE>
+	<LINE>  converted.</LINE>
+	<LINE>・When you type characters with the USB keyboard, the on-</LINE>
+	<LINE>  screen keyboard disappears. If you want to display the on-</LINE>
+	<LINE>  screen keyboard again, press the &btn_enter; button on the text field.</LINE>
+	<LINE>・The on-screen keyboard works differently only when configuring</LINE>
+	<LINE>  the router in the network settings. For detailed instructions on</LINE>
+	<LINE>  using the on-screen keyboard during router setup, see "Network</LINE>
+	<LINE>  Settings" under "Configuration Settings" in this guide.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_8.xml" LnkNum="2"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="On-Screen Keyboard" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

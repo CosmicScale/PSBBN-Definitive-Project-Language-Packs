@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  困ったときは　2004.5.28  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" scrollbar="true" skipline="1" width="380.0" visible="15" x="270" y="110" z="0" fontsize="13" >
+	<LINE>Domanda. 18</LINE>
+	<LINE>L'invio e la ricezione di e-mail non riescono</LINE>
+	<LINE></LINE>
+	<LINE>Risposta. 18</LINE>
+	<LINE>・Ci sono omissioni o errori nel contenuto delle impostazioni</LINE>
+	<LINE> di base.</LINE>
+	<LINE>→Verificare le impostazioni in "Impostazioni di base" di</LINE>
+	<LINE> "Impostazioni" nel Menu e-Mail. Per i dettagli sui contenuti da</LINE>
+	<LINE> impostare, fare riferimento al materiale fornito dall'operatore</LINE>
+	<LINE> commerciale da cui è stato ottenuto l'indirizzo e-mail.</LINE>
+	<LINE>・Ci sono omissioni o errori nelle impostazioni dettagliate</LINE>
+	<LINE> del server.</LINE>
+	<LINE>→A seconda del tuo indirizzo e-mail, potrebbe essere necessario</LINE>
+	<LINE> impostare il metodo di autenticazione del server. Controlla le</LINE>
+	<LINE> impostazioni in "Impostazioni avanzate del server" sotto</LINE>
+	<LINE> "Impostazioni" nel Menu e-Mail.</LINE>
+	<LINE> Per i dettagli sugli elementi che devono essere impostati,</LINE>
+	<LINE> fare riferimento al materiale fornito dall'operatore commerciale</LINE>
+	<LINE> da cui hai ottenuto il tuo indirizzo e-mail.</LINE>
+	<LINE>・A causa della mancanza di spazio libero, la Posta Elettronica</LINE>
+	<LINE> è stata interrotta forzatamente durante il trasferimento.</LINE>
+	<LINE>→Seguire le istruzioni sullo schermo per eliminare i contenuti</LINE>
+	<LINE> non necessari, quindi avviare la Posta Elettronica e riprovare.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="trouble_B_3.xml" LnkNum="18"/>
+
+    <TEXT  id="menu_item_0" group="menu_item" value="Domanda. 18" />
+    <TEXT  id="menu_item_1" group="menu_item" value="" />
+    <TEXT  id="menu_item_2" group="menu_item" value="" />
+    <TEXT  id="menu_item_3" group="menu_item" value="" />
+    <TEXT  id="menu_item_4" group="menu_item" value="" />
+    <TEXT  id="menu_item_5" group="menu_item" value="" />
+
+</RESOURCE>

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE version="1.1" xmlns="http://www.scei.co.jp/bn/2002/" screen_w="640" screen_h="480" >
+	<SCRIPT id="main" src="download.amx" type="binary/small"/>
+	<SCRIPT id="focus" src="../parts/focus.amx" type="binary/small"/>
+	<SCRIPT id="window" src="../parts/window.amx" type="binary/small"/>
+	<SCRIPT id="confirm_err" src="../parts/confirm_err.amx" type="binary/small"/>
+	<SCRIPT id="confirm_ok" src="../parts/confirm_ok.amx" type="binary/small"/>
+	<SCRIPT id="confirm_d" src="../parts/confirm_d.amx" type="binary/small"/>
+	<SCRIPT id="confirm_yesno" src="../parts/confirm_yesno.amx" type="binary/small"/>
+	<SCRIPT id="progress_bar" src="../parts/progress_bar.amx" type="binary/small"/>
+
+	<LINK id="movie_player" href="../movie/pssmovie.xml" />
+	<LINK id="photo_viewer" href="../photo/slideshow.xml" />
+	<LINK id="music_player" href="../music/music_player.xml" />
+	
+	<TEXT id="text_download_error" value="Échec du téléchargement." />
+	<TEXT id="text_dlabort_error" value="Échec de l'annulation du téléchargement." />
+
+	<TEXT id="text_download_no_space" value="Espace libre insuffisant pour le téléchargement. Veuillez libérer de l'espace disque." />
+	<TEXT id="text_download_not_completed" value="Délai d'attente dépassé.\n(%ERRORNO)" />
+	<TEXT id="msgcom_error_network_timeout" value="Délai d'attente dépassé." />
+	
+	<TEXT id="msgisp_photo_warn_albumcnt_max" value="Téléchargement impossible, car le nombre d'albums dans la collection du Chaîne Photo a dépassé la limite.\n\nVeuillez supprimer les albums inutiles." />
+	<TEXT id="msgisp_photo_warn_datacnt_max" value="Téléchargement impossible.\n\nVeuillez supprimer les images indésirables de votre album du Chaîne Photo %ALBUM." />
+	<TEXT id="msgisp_movie_warn_albumcnt_max" value="Téléchargement impossible, car le nombre d'albums dans la collection du Chaîne Vidéo a dépassé la limite.\n\nVeuillez supprimer les albums inutiles." />
+	<TEXT id="msgisp_movie_warn_datacnt_max" value="Téléchargement impossible.\n\nVeuillez supprimer les films indésirables de l'album du Chaîne Vidéo %ALBUM." />
+	<TEXT id="msgisp_music_warn_albumcnt_max" value="Téléchargement impossible, car le nombre d'albums dans la collection du Chaîne Musique a dépassé la limite.\n\nVeuillez supprimer les albums inutiles." />
+	<TEXT id="msgisp_music_warn_datacnt_max" value="Téléchargement impossible.\n\nVeuillez supprimer les musiques indésirables de votre album du Chaîne Musique %ALBUM." />
+
+	<TEXT id="msgcom_error_http" value="Erreur HTTP" />
+	<TEXT id="msgcom_error_internal" value="Erreur interne" />
+
+	<TEXT id="text_megabyte" value="Mo" />
+	<TEXT id="text_kilobyte" value="Ko" />
+	<TEXT id="text_download" value="Téléchargement en cours..." />
+	<TEXT id="text_download_caution0" value="Veuillez ne pas éteindre le système PlayStation®2" />
+	<TEXT id="text_download_caution1" value="ni vous déconnecter du réseau." />
+	<TEXT id="text_download_cdvd_caution0" value="Ne pas éteindre" />
+	<TEXT id="text_download_cdvd_caution1" value="le système PlayStation®2." />
+	<TEXT id="text_lefttime" value="Temps restant : " />
+	<TEXT id="text_hour" value="Heure" />
+	<TEXT id="text_minute" value="Minutes" />
+	<TEXT id="text_second" value="Secondes" />
+	<TEXT id="text_percent" value="％" />
+	<TEXT id="text_default_album_name" value="Téléchargement" />
+
+	<TEXT id="text_install_finished_movie_playnow">
+Téléchargement terminé.
+
+Le film a été ajouté à l'album : "%ALBUM" dans la Chaîne Vidéo.
+
+Souhaitez-vous le lire maintenant ?
+	</TEXT>
+	
+	
+	<TEXT id="text_install_finished_photo_playnow">
+Téléchargement terminé.
+
+La photo a été ajoutée à l'album : "%ALBUM" dans la Chaîne Photo.
+
+Souhaitez-vous la voir maintenant ?
+	</TEXT>
+
+	<TEXT id="text_install_finished_music_playnow">
+Téléchargement terminé.
+
+La piste a été ajoutée à l'album : "%ALBUM" dans la Chaîne Musique.
+
+Souhaitez-vous l'écouter maintenant ?
+	</TEXT>
+
+	<TEXT id="text_confirm_quit">
+Êtes-vous sûr de vouloir annuler le téléchargement ?
+	</TEXT>
+
+	<TEXT id="text_yes" value="Oui" />
+	<TEXT id="text_no" value="Non" />
+	<TEXT id="text_quit" value="Annuler" />
+
+	<IMG id="default_icon_movie" src="../../data/tex/default_icon/Movie.tm2" />
+	<IMG id="default_icon_photo" src="../../data/tex/default_icon/Photo.tm2" />
+	<IMG id="default_icon_music" src="../../data/tex/default_icon/Music_Track.tm2" />
+	<IMG id="default_icon_other" src="../../data/tex/default_icon/Game_broken.tm2" />
+
+</RESOURCE>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+	<SCRIPT id="main" src="psbbdisc.amx" type="binary/small"/>
+	<SCRIPT id="focus" src="../parts/focus.amx" type="binary/small"/>
+	<SCRIPT id="confirm_err" src="../parts/confirm_err.amx" type="binary/small"/>
+	<SCRIPT id="confirm_d" src="../parts/confirm_d.amx" type="binary/small"/>
+	<SCRIPT id="confirm_moment" src="../parts/confirm_moment.amx" type="binary/small"/>
+
+	<TEXT id="msggame_error_nodisc"	value='No disc is inserted.' />
+	<TEXT id="msggame_error_notplaydisc"	value='This disc cannot be played.' />
+	<TEXT id="msggame_warn_wait"	value='Please wait for the game to start.' />
+	<TEXT id="msggame_warn_wait2"	value='' />
+	<TEXT id="msggame_warn_console_power"	value='Do not turn off the PlayStation®2.' />
+	<TEXT id="msggame_warn_console_disctray"	value='Do not open the disc tray.' />
+	<TEXT id="msggame_input_fail_noname"	value='No title has been entered.' />
+	<TEXT id="msggame_execdisc_loadingfail"	value='The disc could not be read.' />
+	<TEXT id="msggame_execdisc_insertdisc"	value='Please insert a disc.' />
+	<TEXT id="msggame_execdisc_wrongdisc"	value='The wrong disc is inserted.' />
+
+	<TEXT id="msgmovie_dvd_none"	value='No disc is inserted.' />
+	<TEXT id="msgmovie_dvd_error"	value='The disc could not be read.' />
+	<TEXT id="msgmovie_dvd_notplay"	value='This disc cannot be played.' />
+	<TEXT id="msgmovie_dvd_noboot"	value='The DVD Player could not be started.' />
+	<TEXT id="msgmovie_warn_wait"	value='Please wait for the movie to start.' />
+	<TEXT id="msgmovie_warn_wait2"	value='' />
+	<TEXT id="msgmovie_warn_console_power"	value='Do not turn off the PlayStation®2.' />
+	<TEXT id="msgmovie_warn_console_disctray"	value='Do not open the disc tray.' />
+
+	<TEXT id="msgtop_localdisk_nodisc">
+No disc is inserted.
+	</TEXT>
+
+	<TEXT id="text_error_not_psbbdisc">
+The wrong disc is inserted.
+
+Please insert a PlayStation®BB disc.
+	</TEXT>
+
+	<TEXT id="text_error_unknown">
+An error occurred while reading the disc.
+(%ERRORNO)
+	</TEXT>
+
+	<LINK id="top" href="../top.xml" />
+
+</RESOURCE>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド・用語解説(feega)　2003.5.7  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="false" width="346.0" visible="14" x="270" y="200" z="0" fontsize="12"  valign="center">
+	<LINE>Informações do cartão de crédito usadas para pagamento. Se</LINE>
+	<LINE>você comprar um Plano Contínuo, precisará cadastrar as</LINE>
+	<LINE>informações do seu cartão de crédito no feega. A Sony Finance</LINE>
+	<LINE>International Co. Ltd. confirmará com a administradora do</LINE>
+	<LINE>cartão de crédito se o cartão cadastrado é válido ou</LINE>
+	<LINE>inválido no momento do cadastro e em intervalos regulares</LINE>
+	<LINE>após o cadastro.</LINE>
+	<LINE>Se o cartão de crédito cadastrado for considerado inválido enquanto</LINE>
+	<LINE>você estiver usando o Plano Contínuo, seu uso do</LINE>
+	<LINE>Conteúdo/Serviços do Plano Contínuo será</LINE>
+	<LINE>suspenso até que você cadastre outro cartão de crédito válido.</LINE>
+	<LINE>Além disso, você pode verificar/alterar as informações do seu</LINE>
+	<LINE>cartão de crédito a qualquer momento selecionando "Verificar/</LINE>
+	<LINE>Alterar Detalhes do Cadastro feega" no menu feega.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="term_C_12.xml" LnkNum="5"/>
+
+    <TEXT  id="menu_item_03" group="menu_item"  value="Informações do Cartão de Crédito" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

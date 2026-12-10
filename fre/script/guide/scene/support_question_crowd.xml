@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+	<SCRIPT	id="main"	src="../text_nofocus.amx"		type="binary/small"/>
+	<SCRIPT	id="focus"	src="../common/focus.amx"		type="binary/small"/>
+	<SCRIPT	id="scroll_bar"	src="../common/scroll_bar.amx"	type="binary/small"/>
+	<SCRIPT	id="textarea"	src="../common/textarea.amx"	type="binary/small"/>
+   	<SCRIPT	id="dialogbox"	src="../dialogbox.amx"		type="binary/small" />
+
+	<TEXTAREA id="textvalue" skipline="2" scrollbar="false" width="346.0" visible="12" x="82" y="100" z="0" align="left">
+			<LINE>     　　　　　   Lun Mar Mer Jeu Ven Sam Dim</LINE>
+			<LINE>10:00～12:00　△  △  ○  ○  ○  △  ○</LINE>
+			<LINE>12:00～14:00　△  △  ○  ○  ○  △  ○</LINE>
+			<LINE>14:00～16:00　△  ○  ◎  ◎  ◎  ○  ○</LINE>
+			<LINE>16:00～17:00　△  △  ○  ○  ○  ○  ○</LINE>
+			<LINE>17:00～18:00　○  ○  ◎  ◎  ◎  ○  ○</LINE>
+			<LINE></LINE>
+			<LINE>◎・・・Meilleur moment pour se connecter</LINE>
+			<LINE>○・・・Période légèrement fréquentée</LINE>
+			<LINE>△・・・Période de forte affluence</LINE>
+			<LINE></LINE>
+			<LINE>※Ce tableau de fréquentation n'est qu'un guide.</LINE>
+	</TEXTAREA>
+
+	<!-- リンク -->
+	<LINK	id="ln_back"			href="support_question.xml" LnkNum ="1" />
+	
+	<!-- Ringに記述するラベル、MAX 3行 -->
+	<TEXT	id="menu_item_2"	group="menu_item"	value="Situation d'affluence au comptoir"  />
+	
+</RESOURCE>

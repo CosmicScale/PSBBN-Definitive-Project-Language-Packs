@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Подключите цифровую камеру к "PlayStation 2", используя</LINE>
+	<LINE>USB порт на передней панели.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Внимание!】</LINE>
+	<LINE>・Перед передачей изображений убедитесь в работоспособности</LINE>
+	<LINE>  и подготовьте вашу цифровую камеру:</LINE>
+	<LINE>  ・Камера включена.</LINE>
+	<LINE>  ・В камеру воткнут носитель с изображениями.</LINE>
+	<LINE>・Снимки могут быть не переданы, если используется</LINE>
+	<LINE>  несовместимый формат изображений.</LINE>
+	<LINE>・Не подключайте несколько цифровых камер к "PlayStation 2". </LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Перенос снимков с цифровой камеры◆</LINE>
+	<LINE>Выберите пункт "Цифровая камера" в "Коллекции".</LINE>		<!--BTW, можно передавать снимки с обычной USB-флешки, главное - правильно назвать директории-->
+	<LINE>Выберите кнопку 「●」(Перенести) в правом нижнем углу экрана,</LINE>
+	<LINE>где отображены изображения, сохраненные на вашей камере.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Внимание!】</LINE>
+	<LINE>・В зависимости от размера или количества изображений, перенос</LINE>
+	<LINE>  может занять некоторе время. </LINE>
+	<LINE>・Изображения, сохраненные на "PlayStation BB Unit",</LINE>
+	<LINE>  нельзя перенести обратно на цифровую камеру.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Совет】</LINE>
+	<LINE>Список цифровых камер, совместимые с фото каналом</LINE>
+	<LINE>"PlayStation BB Unit" указан на сайте:</LINE>
+	<LINE>(http://www.playstation.jp/info/)</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_28.xml" LnkNum="2"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Перенос изображения" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

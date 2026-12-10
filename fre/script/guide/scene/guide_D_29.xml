@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Connectez un appareil photo numérique au port USB sur le devant</LINE>
+	<LINE>de la "PlayStation 2".</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Veuillez noter】</LINE>
+	<LINE>・Avant de transférer des images, assurez-vous que votre appareil</LINE>
+	<LINE>  photo numérique est dans les conditions suivantes :</LINE>
+	<LINE>  ・Allumé.</LINE>
+	<LINE>  ・Média inscriptible inséré.</LINE>
+	<LINE>・Selon le format de l'image, le transfert peut ne pas être possible.</LINE>
+	<LINE>・Ne connectez pas plusieurs appareils photo numériques à la</LINE>
+	<LINE>  "PlayStation 2".</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Transférer des images d'un appareil photo numérique◆</LINE>
+	<LINE>Sélectionnez "Appareil photo" dans "Bibliothèque".</LINE>
+	<LINE>Sélectionnez "●" (Transférer) en bas à droite de l'écran qui</LINE>
+	<LINE>affiche la liste des images sur l'appareil photo.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Veuillez noter】</LINE>
+	<LINE>・Selon la taille et le nombre d'images, le transfert peut prendre</LINE>
+	<LINE>  un certain temps.</LINE>
+	<LINE>・Les images ne peuvent pas être transférées de l'unité</LINE>
+	<LINE>  "PlayStation BB" vers l'appareil photo numérique.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Conseils】</LINE>
+	<LINE>Les appareils photo numériques compatibles avec la Chaîne Photo</LINE>
+	<LINE>peuvent être trouvés sur la page de support de notre site web :</LINE>
+	<LINE>(http://www.playstation.jp/info/)</LINE>
+	</TEXTAREA>
+	
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_28.xml" LnkNum="2"/>
+
+	<TEXT  id="menu_item_02" group="menu_item"  value="Transférer des images" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+    <SCRIPT id="dialogbox"   src="../dialogbox.amx"          type="binary/small" />
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+    <LINE>Al iniciar la función de correo, se muestra una lista de correos recibidos.</LINE>
+    <LINE>Puedes cambiar entre las listas de enviados, borradores y no enviados</LINE>
+    <LINE>con las teclas de flecha izquierda y derecha.</LINE>
+    <LINE></LINE>
+    <LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Acerca de los iconos de la lista◆</LINE>
+    <LINE>En la lista de correos se muestran los siguientes iconos:</LINE>
+    <LINE></LINE>
+    <LINE>@@IMG src="../images/mailicon.png" x="0" y="0" w="502" h="218"@@</LINE>
+    <LINE></LINE>
+    <LINE></LINE>
+    <LINE></LINE>
+    <LINE></LINE>
+    <LINE></LINE>
+    <LINE></LINE>
+    <LINE></LINE>
+    <LINE></LINE>
+    <LINE></LINE>
+    <LINE></LINE>
+    <LINE></LINE>
+    <LINE></LINE>
+    <LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Consejo】</LINE>
+    <LINE>Si hay 8 o más correos en la lista, puedes desplazarte por todos</LINE>
+    <LINE>a la vez.</LINE>
+    <LINE>・Botón R1: Desplazar hacia abajo 7 correos</LINE>
+    <LINE>・Botón L1: Desplazar hacia arriba 7 correos</LINE>
+    <LINE></LINE>
+    <LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Ordenar correos◆</LINE>
+    <LINE>Puedes ordenar los correos de la lista. Puedes establecer el criterio</LINE>
+    <LINE>de ordenación y el orden de visualización (ascendente o descendente).</LINE>
+    <LINE>Selecciona "Ordenar" en el Menú de correo.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_43.xml" LnkNum="3"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Usar lista de correos" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

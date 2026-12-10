@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE version="1.1" xmlns="http://www.scei.co.jp/bn/2002/" screen_w="640" screen_h="480" >
+	<SCRIPT id="main" src="cdl.amx" type="binary/small"/>
+	<SCRIPT id="focus" src="../parts/focus.amx" type="binary/small"/>
+	<SCRIPT id="window" src="../parts/window.amx" type="binary/small"/>
+	<SCRIPT id="confirm_err" src="../parts/confirm_err.amx" type="binary/small"/>
+	<SCRIPT id="confirm_ok" src="../parts/confirm_ok.amx" type="binary/small"/>
+	<SCRIPT id="confirm_d" src="../parts/confirm_d.amx" type="binary/small"/>
+	<SCRIPT id="confirm_yesno" src="../parts/confirm_yesno.amx" type="binary/small"/>
+	<SCRIPT id="confirm_moment" src="../parts/confirm_moment.amx" type="binary/small"/>
+	<SCRIPT id="progress_bar" src="../parts/progress_bar.amx" type="binary/small"/>
+	<SCRIPT id="scroll_bar" src="../parts/scroll_bar.amx" type="binary/small"/>
+	<SCRIPT id="confirm_yesno2" src="../game/confirm_yesno2.amx" type="binary/small"/>
+	<SCRIPT id="notice" src="../game/notice.amx" type="binary/small"/>
+
+	<TEXT id="text_inst_check_samever" value="Ugyanezek az adatok már léteznek. Nem kell telepítened." />
+	<TEXT id="text_inst_check_lowver" value="Ugyanezen adatok újabb verziója már létezik.\n Nem kell telepítened." />
+	<TEXT id="text_inst_check_nospc_dl" value="Nincs elég szabad hely a letöltéshez." />
+	<TEXT id="text_inst_check_nospc_pat" value="Nincs elég szabad hely a telepítéshez. \nKérlek, töröld a felesleges játékokat." />
+	<TEXT id="text_inst_check_nospc_inst" value="Nincs elég szabad hely a telepítéshez." />
+
+	<TEXT id="text_inst_check_unknown" value="Hiba történt a letöltés elökészítése során." />
+
+	<TEXT id="text_download_error" value="Nem sikerült letölteni." />
+	<TEXT id="text_install_error" value="Nem sikerült telepíteni." />
+	<TEXT id="text_auth_error" value='DNAS Hitelesítési hiba.' />
+	<TEXT id="text_dlabort_error" value="Nem sikerült megszakítani a letöltést." />
+
+	<TEXT id="text_download_not_completed" value="Időtúllépés.\n(%ERRORNO)" />
+	<TEXT id="msgcom_error_network_timeout" value="Időtúllépés.." />
+
+	<TEXT id="text_error_type_download" value="Letöltési hiba " />
+	<TEXT id="text_error_type_install" value="Telepítési hiba " />
+	<TEXT id="msgcom_error_http" value="HTTP hiba " />
+	<TEXT id="msgcom_error_internal" value="Belső hiba " />
+	<TEXT id="msgcom_error_dnas" value='"DNAS" Hitelesítési hiba' />
+
+	<TEXT id="text_megabyte" value="MB" />
+	<TEXT id="text_kilobyte" value="KB" />
+	<TEXT id="text_download" value="Letöltés" />
+
+	<TEXT id="text_download_caution0" value="Kérlek, ne kapcsold ki a PlayStation® 2-t" />
+	<TEXT id="text_download_caution1" value="vagy hálózati kapcsolatot." />
+	<TEXT id="text_lefttime" value="Bal" />
+	<TEXT id="text_hour" value="Óra" />
+	<TEXT id="text_minute" value="Perc" />
+	<TEXT id="text_second" value="Másodperc" />
+	<TEXT id="text_percent" value="％" />
+
+	<TEXT id="text_install" value="Telepítés....." />
+	<TEXT id="text_install_caution0" value="Kérlek, ne kapcsold ki a" />
+	<TEXT id="text_install_caution1" value="a PlayStation® 2-t." />
+
+	<TEXT id="text_install_finished_game_playnow" value="A telepítés befejeződött.\nA játékcsatornáról indíthatod.\n\nSzeretnél most játszani?" />
+	<TEXT id="text_install_finished_movie_playnow" value="A telepítés befejeződött.\nLejátszhatod a Film Csatornáról.\n\nSzeretnéd most megnézni?" />
+	<TEXT id="text_install_finished" value="A telepítés befejeződött." />
+	<TEXT id="text_confirm_quit" value="Leállítsam a letöltését\n%TITLE?" />
+
+	<TEXT id="text_yes" value="Igen" />
+	<TEXT id="text_no" value="Nem" />
+	<TEXT id="text_quit" value="Mégse" />
+
+	<TEXT id="msggame_exechdd_disc"	value='A játék indításához lemez szükséges.' />
+	<TEXT id="msggame_execdisc_insertdisc"	value='Kérlek, helyezz be egy lemezt.' />
+
+	<TEXT id="msggame_detecting_disc1"	value='Lemez betöltése.' />
+	<TEXT id="msggame_detecting_disc2"	value='Kérlek, válaszd ki újra a játékot' />
+	<TEXT id="msggame_detecting_disc3"	value='egy idő után.' />
+
+	<TEXT id="msggame_execdisc_wrongdisc"	value='Hibás lemez' />
+
+	<TEXT id="msggame_warn_wait"	value='Kérlek, várj amíg' />
+	<TEXT id="msggame_warn_wait2"	value='indul a játék.' />
+	<TEXT id="msggame_warn_console_power"	value='ne kapcsold ki a PlayStation® 2-t.'/>
+	<TEXT id="msggame_warn_console_disctray"	value='Ne nyisd ki a lemeztálcát.' />
+	<TEXT id="msggame_execdisc_dataerr1"	value='Az adatok sérültek' />
+	<TEXT id="msggame_execdisc_dataerr2"	value='Kérlek, töröld.' />
+
+	<TEXT id="msggame_execdisc_nostart"	value='Ezt a játékot nem lehet elindítani.' />
+
+	<TEXT id="msggame_notice_play"		value='Lejátszás' />
+	<TEXT id="msggame_notice_notplay"	value='Ne játszd le' />
+	<TEXT id="msggame_execdisc_loadingfail"	value='Nem sikerült beolvasni a lemezt.' />
+
+</RESOURCE>

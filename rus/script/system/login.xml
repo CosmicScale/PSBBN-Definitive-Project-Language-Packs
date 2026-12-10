@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<RESOURCE version="1.1" xmlns="http://www.scei.co.jp/bn/2002/" screen_w="640" screen_h="480" >
+	<SCRIPT id="main" src="login.amx" type="binary/small"/>
+	<SCRIPT id="focus" src="../parts/focus.amx" type="binary/small"/>
+	<SCRIPT id="edit_box" src="../parts/edit_box.amx" type="binary/small"/>
+	<SCRIPT id="check_box" src="../parts/check_box.amx" type="binary/small"/>
+	<SCRIPT id="window" src="../parts/window.amx" type="binary/small"/>
+	<SCRIPT id="button" src="../parts/button.amx" type="binary/small"/>
+
+	<TEXT id="text_title" value="Пожалуйста, введите ваш логин (ID) и пароль." />
+	<TEXT id="text_id" value="Логин (ID)" />
+	<TEXT id="text_pass" value="Пароль" />
+	<TEXT id="text_save" value="Сохранить" />
+	<TEXT id="megcom_common_ok" value="ОК" />
+	<TEXT id="megcom_common_cancel" value="Отменить" />
+	<TEXT id="msgcom_error_certification_fail" value="Введен некорректный логин (ID) и/или пароль." />
+<!-- RUS Translation by Pey, 2022-2023, based on jap scripts -->
+</RESOURCE>

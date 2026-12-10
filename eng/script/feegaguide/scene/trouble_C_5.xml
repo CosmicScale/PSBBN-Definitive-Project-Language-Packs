@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  困ったときは(feega)　2003.4.22  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" scrollbar="true" skipline="1" width="380.0" visible="13" x="270" y="110" z="0" fontsize="12"  >
+	<LINE>Q.03</LINE>
+	<LINE>  Inquiries about feega, service purchase procedures</LINE>
+	<LINE>  (if Q.01 and Q.02 do not apply)</LINE>
+	<LINE></LINE>
+	<LINE>A.03</LINE>
+	<LINE>  → Please contact the feega customer center.</LINE>
+	<LINE></LINE>
+	<LINE>    feega Customer Center</LINE>
+	<LINE>    ◆Inquiries by phone</LINE>
+	<LINE>     TEL 045-650-2386 10:00～18:00 (open year-round)</LINE>
+	<LINE>    ※Please have your feega-ID, Common Inquiry</LINE>
+	<LINE>     Number, Receipt Number, and details of the error</LINE>
+	<LINE>     displayed at hand.</LINE>
+	<LINE></LINE>
+	<LINE>    ◆Inquiries by e-mail</LINE>
+	<LINE>     E-mail address feega@sfi.sony.co.jp</LINE>
+	<LINE>     Be sure to include the common inquiry number, name,</LINE>
+	<LINE>     contact information (home or mobile phone number),</LINE>
+	<LINE>     and e-mail address.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0"@@    【Please Note】</LINE>
+	<LINE>    ・We are unable to respond to inquiries about game</LINE>
+	<LINE>      content or "PlayStation 2".</LINE>
+	<LINE>    ・If you forget your feega-ID and password, please</LINE>
+	<LINE>      be sure to contact us by phone, not by e-mail.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="trouble_B_3.xml" LnkNum="3"/>
+
+    <TEXT  id="menu_item_0" group="menu_item" value="Q.03" />
+    <TEXT  id="menu_item_1" group="menu_item" value="" />
+    <TEXT  id="menu_item_2" group="menu_item" value="" />
+    <TEXT  id="menu_item_3" group="menu_item" value="" />
+    <TEXT  id="menu_item_4" group="menu_item" value="" />
+    <TEXT  id="menu_item_5" group="menu_item" value="" />
+
+</RESOURCE>

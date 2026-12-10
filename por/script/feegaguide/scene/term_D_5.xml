@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド・用語解説(feega)　2003.5.7  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="200" z="0" fontsize="12"  valign="center">
+	<LINE>Antes de usar o feega, verifique os seguintes pontos.</LINE>
+	<LINE>Ao usar o feega, o "PlayStation 2" deve estar conectado à</LINE>
+	<LINE>rede com antecedência.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Prepare Seu Endereço de E-mail◆</LINE>
+	<LINE>Um endereço de e-mail é necessário para que possamos notificá-lo</LINE>
+	<LINE>sobre seu cadastro e outras informações. Você também pode</LINE>
+	<LINE>cadastrar com o e-mail do seu celular, mas devido</LINE>
+	<LINE>a restrições no número de caracteres ou</LINE>
+	<LINE>recebimento, pode não ser notificado corretamente. Por favor</LINE>
+	<LINE>não use o e-mail do seu celular se possível.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Prepare um Cartão de Crédito ou WebMoney◆</LINE>
+	<LINE>・Cartão de Crédito</LINE>
+	<LINE>  Em junho de 2003, cartões com logotipos VISA, Master, JCB,</LINE>
+	<LINE>  e Diners são aceitos.</LINE>
+	<LINE>・WebMoney</LINE>
+	<LINE>  WebMoney é dinheiro eletrônico pré-pago que pode ser</LINE>
+	<LINE>  facilmente usado para pagamentos na Internet.</LINE>
+	<LINE>  Você pode comprá-lo em lojas de conveniência, lojas de</LINE>
+	<LINE>  computador, lojas de jogos, etc. perto de você. WebMoney é</LINE>
+	<LINE>  1 ponto = 1 iene.</LINE>
+	<LINE></LINE>
+	<LINE>  Para mais informações sobre WebMoney, visite a</LINE>
+	<LINE>  Página Inicial do WebMoney.</LINE>
+	<LINE>      Página inicial do WebMoney</LINE>
+	<LINE>      http://www.webmoney.ne.jp/</LINE>
+	<LINE></LINE>
+	<LINE>  Se você tiver dúvidas sobre WebMoney, entre em</LINE>
+	<LINE>  contato com o Suporte ao Usuário WebMoney. </LINE>
+	<LINE>      Suporte ao Usuário WebMoney</LINE>
+	<LINE>      Discagem gratuita  0120-364-033</LINE>
+	<LINE>      Horário de atendimento Dias úteis 10:00-18:00</LINE>
+	<LINE>      (exceto fins de semana e feriados)</LINE>
+	<LINE>      Endereço de e-mail support@webmoney.ne.jp</LINE>
+	<LINE></LINE>
+	<LINE>      Emissor WebMoney</LINE>
+	<LINE>      WebMoney Co. Ltd.</LINE>
+	<LINE>      Sede 2-24-9 Kamiosaki, Shinagawa-ku,</LINE>
+	<LINE>      Tóquio</LINE>
+	<LINE></LINE>
+	<LINE>  Incapaz de responder a consultas por e-mail imediatamente.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Sobre Configurações do Roteador◆</LINE>
+	<LINE>Por favor, faça as configurações do roteador no "PlayStation BB</LINE>
+	<LINE>Navigator" se necessário. O número da porta usada pelo feega</LINE>
+	<LINE>é 14020. Se você não conseguir conectar à rede, configure</LINE>
+	<LINE>seu roteador para passar pela porta 14020.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Dicas】</LINE>
+	<LINE>Ao configurar as definições do roteador, você pode precisar</LINE>
+	<LINE>configurar a partir do seu computador. Para detalhes,</LINE>
+	<LINE>consulte o manual de instruções fornecido com seu</LINE>
+	<LINE>dispositivo de comunicação.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="term_C_3.xml" LnkNum="3"/>
+
+    <TEXT  id="menu_item_03" group="menu_item"  value="Preparação Antes do Uso" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

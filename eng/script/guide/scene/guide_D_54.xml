@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Perform network settings and connection test for</LINE>
+	<LINE>"PlayStation 2".</LINE>
+	<LINE>In order to fully enjoy the functions of "PlayStation BB</LINE>
+	<LINE>Navigator", be sure to make settings, connect to the network,</LINE>
+	<LINE>and always use the latest version.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Set Up Network Connection◆</LINE>
+	<LINE>If you skipped the network setup when first launching the</LINE>
+	<LINE>"PlayStation BB Navigator" after installation, you can</LINE>
+	<LINE>configure it later from this option.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Please Note】</LINE>
+	<LINE>・Follow the instructions provided by your Internet service</LINE>
+	<LINE>  provider when configuring network settings.</LINE>
+	<LINE>・Depending on the software (such as network-enabled games),</LINE>
+	<LINE>  network settings may need to be configured within the</LINE>
+	<LINE>  software itself. For details, refer to the software’s manual.</LINE>
+	<LINE>・Router settings are stored on the router. If you want to</LINE>
+	<LINE>  check or change the contents, use the router setting screen.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆About Router Settings◆</LINE>
+	<LINE>If necessary, you can configure your router using the "PlayStation</LINE>
+	<LINE>BB Navigator". For details on settings, refer to the instruction</LINE>
+	<LINE>manual for your device and the information provided by your</LINE>
+	<LINE>Internet Service Provider.</LINE>
+	<LINE>To exit the router settings sreen, select "Exit" from the "File"</LINE>
+	<LINE>menu in the upper-left corner, then press the &btn_enter; button.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Please Note】</LINE>
+	<LINE>Port numbers mainly used by "PlayStation BB Navigator" are</LINE>
+	<LINE>80, 443, 8080. Some software such as games that use the</LINE>
+	<LINE>network may require a dedicated port number. For details,</LINE>
+	<LINE>please refer to the software’s manual.</LINE>
+	<LINE></LINE>
+	<LINE>◆About character input in router settings</LINE>
+	<LINE>Operate the on-screen keyboard with an Analog Controller</LINE>
+	<LINE>(DUALSHOCK 2)</LINE>
+	<LINE></LINE>
+	<LINE>・Analog Controller (DUALSHOCK 2)</LINE>
+	<LINE>@@IMG src="../images/router_controller_&btn_enter_name;.png" x="0" y="0" w="502" h="169"@@</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE>・On-screen keyboard</LINE>
+	<LINE>@@IMG src="../images/router_SW_KBD.png" x="0" y="0" w="502" h="240"@@</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Tips】</LINE>
+	<LINE>You can also use a USB mouse. Click the on-screen keyboard</LINE>
+	<LINE>keys using the USB mouse.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Test Network Connection◆</LINE>
+	<LINE>You can perform a connection test to check whether the network</LINE>
+	<LINE>connection is working properly.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Please Note】</LINE>
+	<LINE>If the network is congested, the connection test may fail.</LINE>
+	<LINE>If this happens, try again later.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_53.xml" LnkNum="2"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Network Settings" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

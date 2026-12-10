@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+    <SCRIPT id="dialogbox"   src="../dialogbox.amx"          type="binary/small" />
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="false" width="346.0" visible="12" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+    <LINE>Puedes consultar y editar la información de álbumes y pistas desde</LINE>
+    <LINE>"Información" en el menú de Opciones.</LINE>
+    <LINE></LINE>
+    <LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Consejo】</LINE>
+    <LINE>・Una vez que transfieres al reproductor una pista, también podrás ver el</LINE>
+    <LINE>  tamaño de los datos al hacer la transferencia. Se muestra después de "/"</LINE>
+    <LINE>  en la columna "Tamaño".</LINE>
+    <LINE>・Al consultar la información de una pista transferida reproductor Net MD,</LINE>
+    <LINE>  el formato de archivo se muestra de la siguiente manera según la tasa de</LINE>
+    <LINE>  bits establecida al grabar en el "Sistema PlayStation BB":</LINE>
+    <LINE>  ・ATRAC3 (LP2 Stereo): Cuando se establece en 132 kbps o 105 kbps.</LINE>
+    <LINE>  ・ATRAC3 (LP4 Stereo): Cuando se establece en 66 kbps.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_22.xml" LnkNum="6"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Consultar/Editar información" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

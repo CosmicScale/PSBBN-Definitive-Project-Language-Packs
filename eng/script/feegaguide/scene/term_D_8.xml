@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド・用語解説(feega)　2003.5.7  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="200" z="0" fontsize="12"  valign="center">
+	<LINE>The feega-ID and password can be saved on the</LINE>
+	<LINE>"PlayStation BB Unit" and "PlayStation 2" dedicated</LINE>
+	<LINE>Memory Card (8MB).</LINE>
+	<LINE>Once saved, you will no longer need to enter your</LINE>
+	<LINE>feega-ID and password when using content/services.</LINE>
+	<LINE>The feega-ID and password are saved under the name</LINE>
+	<LINE>feega-ID information.</LINE>
+	<LINE>You can also check, change, and delete saved feega-</LINE>
+	<LINE>IDs and passwords.</LINE>
+	<LINE>Select "Save feega-ID and Password" in the feega menu.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Please Note】</LINE>
+	<LINE>・Only one set of feega-ID and password can be saved</LINE>
+	<LINE>  on the "PlayStation BB Unit" and "PlayStation 2"</LINE>
+	<LINE>  dedicated Memory Cards (8MB). Depending on the</LINE>
+	<LINE>  content/service, you may only be able to use either</LINE>
+	<LINE>  the "PlayStation BB Unit" or the "PlayStation 2" dedicated</LINE>
+	<LINE>  Memory Card (8MB).</LINE>
+	<LINE>・"PlayStation BB Unit" and "PlayStation 2" dedicated</LINE>
+	<LINE>  Memory Cards (8MB) require at least 25KB of free</LINE>
+	<LINE>  space.</LINE>
+	<LINE>・Before saving, make sure that the "PlayStation BB</LINE>
+	<LINE>  Unit" is connected and the "PlayStation 2" dedicated</LINE>
+	<LINE>  Memory Card (8MB) is inserted into slot 1 or 2.</LINE>
+	<LINE></LINE>
+	<LINE>◆Save as New</LINE>
+	<LINE>Feega-ID and password can be saved.</LINE>
+	<LINE>Even if you selected "No" for "Do you want to save your</LINE>
+	<LINE>feega-ID and password?"</LINE>
+	<LINE></LINE>
+	<LINE>◆Confirm/Change</LINE>
+	<LINE>You can check and change the saved feega-ID and</LINE>
+	<LINE>password.</LINE>
+	<LINE></LINE>
+	<LINE>◆Delete</LINE>
+	<LINE>Saved feega-ID and password can be deleted.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Please Note】</LINE>
+	<LINE>・Deleting the saved feega-ID and password does not</LINE>
+	<LINE>  mean you have unsubscribed from feega. Also,</LINE>
+	<LINE>  content/services in use will not be canceled. When</LINE>
+	<LINE>  canceling, please refer to "Canceling Contents/</LINE>
+	<LINE>  Services" in this feega guide.</LINE>
+	<LINE>・To protect your personal information, you can only</LINE>
+	<LINE>  check and change your feega-ID and password on the</LINE>
+	<LINE>  "PlayStation 2" you saved it on.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="term_C_6.xml" LnkNum="3"/>
+
+    <TEXT  id="menu_item_03" group="menu_item"  value="Save feega-ID and Password" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

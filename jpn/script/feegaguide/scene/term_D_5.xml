@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド・用語解説(feega)　2003.5.7  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="200" z="0"  valign="center">
+	<LINE>feegaご利用前の準備として、次の点をご確認ください。</LINE>
+	<LINE>feegaを利用するときは、あらかじめ"PlayStation 2"</LINE>
+	<LINE>がネットワークに接続されている必要があります。</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆メールアドレスを用意する◆</LINE>
+	<LINE>登録内容やその他の情報を通知するための、メールアドレ</LINE>
+	<LINE>スが必要です。携帯電話のメールアドレスでも登録可能で</LINE>
+	<LINE>すが、文字数制限や受信制限等により正しく通知されない</LINE>
+	<LINE>場合があります。できるだけ携帯電話のメールアドレスは</LINE>
+	<LINE>使用しないでください。</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆クレジットカードまたはウェブマネーを用意する◆</LINE>
+	<LINE>・クレジットカード</LINE>
+	<LINE>  2003年6月現在、VISA、Master、JCB、Diners</LINE>
+	<LINE>  の各ロゴマークが入ったクレジットカードを使用できま</LINE>
+	<LINE>  す。</LINE>
+	<LINE>・ウェブマネー</LINE>
+	<LINE>  ウェブマネーは、簡単にインターネット上の支払いに利</LINE>
+	<LINE>  用できるプリペイド型電子マネーです。</LINE>
+	<LINE>  お近くのコンビニエンスストア、パソコンショップ、</LINE>
+	<LINE>  ゲームショップなどでお買い求めいただけます。</LINE>
+	<LINE>  ウェブマネーは、1Point=1円です。</LINE>
+	<LINE></LINE>
+	<LINE>  ウェブマネーについて詳しくは、ウェブマネーホーム</LINE>
+	<LINE>  ページをご覧ください。</LINE>
+	<LINE>      ウェブマネーホームページ</LINE>
+	<LINE>      http://www.webmoney.ne.jp/</LINE>
+	<LINE></LINE>
+	<LINE>  ウェブマネーについての不明点は、ウェブマネーユー</LINE>
+	<LINE>  ザーサポートへお問い合わせください。</LINE>
+	<LINE>      ウェブマネーユーザーサポート</LINE>
+	<LINE>      フリーダイヤル  0120-364-033</LINE>
+	<LINE>      受付時間  平日10:00～18:00(土日祝日を除く)</LINE>
+	<LINE>      メールアドレス  support@webmoney.ne.jp</LINE>
+	<LINE></LINE>
+	<LINE>      ウェブマネー発行元</LINE>
+	<LINE>      株式会社ウェブマネー</LINE>
+	<LINE>      本社 東京都品川区上大崎2丁目24番9号</LINE>
+	<LINE></LINE>
+	<LINE>  メールによるお問い合わせにはすぐに返答できないこと</LINE>
+	<LINE>  もあります。</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆ルータ設定について◆</LINE>
+	<LINE>必要に応じて"PlayStation BB Navigator"からルータ</LINE>
+	<LINE>設定をしてください。feegaで使用するポート番号は、</LINE>
+	<LINE>14020です。ネットワークに接続できないときは、14020</LINE>
+	<LINE>のポートを通過させるようにルータ設定をしてください。</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【ヒント】</LINE>
+	<LINE>ルータ設定をするときに、コンピュータからの設定が必要</LINE>
+	<LINE>になる場合があります。詳しくは、お使いの通信機器に付</LINE>
+	<LINE>属の取扱説明書をご覧ください。</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="term_C_3.xml" LnkNum="3"/>
+
+    <TEXT  id="menu_item_03" group="menu_item"  value="ご利用前の準備" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Assicurati di passare alla modalità standby seguendo i passaggi</LINE>
+	<LINE>indicati di seguito, quindi spegni l'alimentazione tramite</LINE>
+	<LINE>l'interruttore MAIN POWER sul retro della console</LINE>
+	<LINE>"PlayStation 2".</LINE>
+	<LINE></LINE>
+	<LINE>・Per l'unità "PlayStation BB" (tipo EXPANSION BAY), verificare che</LINE>
+	<LINE> la spia di accesso all'HDD all'interno del foro di ventilazione</LINE>
+	<LINE> sulla parte anteriore dell'unità principale "PlayStation 2" non</LINE>
+	<LINE> lampeggi, quindi premere una volta il pulsante ON/STANDBY/RESET</LINE>
+	<LINE> sulla parte anteriore dell'unità principale "PlayStation 2".</LINE>
+	<LINE> La spia di accensione/standby sulla parte anteriore dell'unità</LINE>
+	<LINE> "PlayStation 2" si illumina in rosso, a indicare che l'unità è in</LINE>
+	<LINE> modalità standby. Se ancora non entra in modalità standby, tenere</LINE>
+	<LINE> premuto il pulsante per un po'.</LINE>
+	<LINE></LINE>
+	<LINE>・Per l'unità "PlayStation BB" (tipo ESTERNO), verificare che la spia</LINE>
+	<LINE> di accesso al disco rigido dell'unità "PlayStation BB" non lampeggi</LINE>
+	<LINE> e premere il tasto ON/STANDBY/RESET sulla parte anteriore della</LINE>
+	<LINE> "PlayStation 2" per un po'. La spia di accensione/standby sulla</LINE>
+	<LINE> parte anteriore della "PlayStation 2" si illumina di rosso, a</LINE>
+	<LINE> indicare che l'unità è in modalità standby.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Note】</LINE>
+	<LINE>Non spegnere improvvisamente l'alimentazione tramite l'interruttore</LINE>
+	<LINE>MAIN POWER sul retro della "PlayStation 2". Ciò potrebbe causare</LINE>
+	<LINE>malfunzionamenti dell'unità "PlayStation BB" o causare danni o</LINE>
+	<LINE>perdite di dati salvati o software.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_8.xml" LnkNum="7"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value='Spegnere la "PlayStation 2"' />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

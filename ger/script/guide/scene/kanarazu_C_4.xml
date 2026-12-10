@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  必ずお読みください　2004.5.28  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>In diesem PlayStation BB Guide werden die dedizierte</LINE>
+	<LINE>PlayStation 2 Festplatte und der dedizierte Netzwerkadapter</LINE>
+	<LINE>zusammenfassend als "PlayStation BB Adapter" bezeichnet.</LINE>
+	<LINE></LINE>
+	<LINE>・Bitte beachten Sie bei der Nutzung dieses Produkts an die</LINE>
+	<LINE>  Lizenzbedingungen des PlayStation BB Navigators. Sie können</LINE>
+	<LINE>  diese in diesem Guide oder auf der Rückseite der Verpackung</LINE>
+	<LINE>  des PlayStation BB Navigators einsehen.</LINE>
+	<LINE>・Erstellen Sie bitte eine Kopie aller Daten, die auf einer</LINE>
+	<LINE>  PlayStation 2 Memory Card (8MB) oder Memory Card gespeichert</LINE>
+	<LINE>  werden können, um eine Beschädigung oder ein Verlust von</LINE>
+	<LINE>	Daten zu vermeiden.</LINE>
+	<LINE>・Ohne die Genehmigung des Rechteinhabers ist es untersagt,</LINE>
+	<LINE>　den PlayStation BB Navigator (einschließlich Bedienungs-</LINE>
+	<LINE>　anleitungen usw.) und die darin enthaltenen urheberrechtlich</LINE>
+	<LINE>　geschützten Werke ganz oder teilweise zu reproduzieren,</LINE>
+	<LINE>　modifizieren, verbreiten, öffentlich vorzuführen oder</LINE>
+	<LINE>　übertragen (einschließlich im Rundfunk, Kabelrundfunk und</LINE>
+	<LINE>  Internet) oder die öffentlich übertragenen Werke</LINE>
+	<LINE>  öffentlich zu kommunizieren oder zu verleihen.</LINE>
+	<LINE>・Sollten Daten verloren gehen oder beschädigt werden, können</LINE>
+	<LINE>  diese nicht wiederhergestellt oder repariert werden. Sony</LINE>
+	<LINE>  übernimmt keine Verantwortung für eventuell auftretende</LINE>
+	<LINE>	Datenverluste oder -schäden.</LINE>
+	<LINE>・Sofern nicht anderweitig von uns genehmigt oder ein Haftungs-</LINE>
+	<LINE>  ausschluss gesetzlich ausgeschlossen ist, übernimmt Sony</LINE>
+	<LINE>  keine Haftung für Schäden oder Kosten, die dem Nutzer</LINE>
+	<LINE>  entstehen.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="kanarazu_B_3.xml" LnkNum="2"/>
+
+    <TEXT  id="menu_item_01" group="menu_item"  value="Nutzungshinweise" />
+    <TEXT  id="menu_item_02" group="menu_item"  value="" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Выполните настройки сети и проверьтве подключение</LINE>
+	<LINE>вашей "PlayStation 2" к Интернету.</LINE>
+	<LINE>Для получения всех возможностей "PlayStation BB Navigator"</LINE>
+	<LINE>убедитесь, что все настроено, система подключена к Интернету</LINE>
+	<LINE>и используется последняя версия "PlayStation BB Navigator".</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Подтверждение и изменение◆</LINE>
+	<LINE>Вы можете проверить и изменить настройки, которые указали ранее.</LINE>
+	<LINE>Если вы хотите удалить настройки сети, которые указали</LINE>
+	<LINE>при первом запуске "PlayStation BB Navigator" и указать</LINE>
+	<LINE>их позднее, воспользуйтесь данным пунктом.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Внимание!】</LINE>
+	<LINE>・Выполните настройку сети так, как указано в вашем</LINE>
+	<LINE>  договоре с Интернет-провайдером.</LINE>
+	<LINE>・В зависимости от приложений, которые используют доступ</LINE>
+	<LINE>  в интернет (напр. игра), возможно, вам потребуется</LINE>
+	<LINE>  выполнить настройки сети внутри приложения.</LINE>
+	<LINE>  Для этого, пожалуйста, изучите руководство</LINE>
+	<LINE>  пользователя для данного приложения.</LINE>
+	<LINE>・Настройки маршрутизатора сохраняются на самом маршрутизаторе.</LINE>
+	<LINE>  Если вы хотите изменить настройки маршрутизатора,</LINE>
+	<LINE>  то воспользуйтесь экраном настройки маршрутизатора.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Настройка марщрутизатора◆</LINE>
+	<LINE>Вы можете настроить маршрутизатор, используя "PlayStation</LINE>
+	<LINE>BB Navigator". Для подробной информации изучите руководство</LINE>
+	<LINE>пользователя маршрутизатора и информацию, предоставленную вашим</LINE>
+	<LINE>Интернет-провайдером.</LINE>
+	<LINE>Для того, чтобы закончить настройки маршрутизатора, нажмите</LINE>
+	<LINE>пункт "File" (Файл) в верхнем левом углу экрана настройки маршрутизатора. </LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Внимание!】</LINE>
+	<LINE>"PlayStation BB Navigator" использует следующие сетевые порты:</LINE>
+	<LINE>80, 443, 8080. Некоторые приложения (напр. игры) могут использовать</LINE>
+	<LINE>свой сетевой порт. Для подробной информации, пожалуйста, изучите</LINE>
+	<LINE>руководство пользователя для данного приложения. </LINE>
+	<LINE></LINE>
+	<LINE>◆Управление на экране настройки маршрузитора</LINE>
+	<LINE>Используйте экранную клавиатуру, управляя при помощи</LINE>
+	<LINE>Аналогового контроллера (DUALSHOCK 2)</LINE>
+	<LINE></LINE>
+	<LINE>・Аналоговый контроллер (DUALSHOCK 2)</LINE>
+	<LINE>@@IMG src="../images/router_controller_&btn_enter_name;.png" x="0" y="0" w="502" h="169"@@</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE>・Экранная клавиатура</LINE>
+	<LINE>@@IMG src="../images/router_SW_KBD.png" x="0" y="0" w="502" h="240"@@</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Совет】</LINE>
+	<LINE>На экране настройки маршрутизатора вы также можете использовать</LINE>
+	<LINE>USB-мышь. Используя мышь нажимайте на символы экранной клавиатуры.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Проверка соединения◆</LINE>
+	<LINE>Вы можете выполнить проверку соединения, чтобы убедиться,</LINE>
+	<LINE>что сеть доступна</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Внимание!】</LINE>
+	<LINE>Проверка может завершиться ошибкой, если линия занята.</LINE> <!--Ну вы знаете, те самые *модемные* линии на ETH100 в Японии. Хотя, возможно, ADSL?-->
+	<LINE>Подождите некоторое время и повторите снова.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_53.xml" LnkNum="2"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Настройки сети" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  必ずお読みください　2004.5.28  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>"PlayStation BB Navigator" (di seguito denominato "questo prodotto")</LINE>
+	<LINE>contiene più software indipendenti, ognuno dei quali è soggetto a</LINE>
+	<LINE>diversi titolari di copyright e condizioni di licenza. Si prega di</LINE>
+	<LINE>leggere attentamente quanto segue.</LINE>
+	<LINE></LINE>
+	<LINE>1) Tutti i diritti relativi a software e dati sono riservati a</LINE>
+	<LINE>   Sony Computer Entertainment Inc. o ai rispettivi titolari</LINE>
+	<LINE>   dei diritti.</LINE>
+	<LINE>2) È possibile effettuare una sola copia (installazione) di</LINE>
+	<LINE>   questo prodotto su un singolo hard disk dedicato "PlayStation 2"</LINE>
+	<LINE>   per uso personale.</LINE>
+	<LINE>3) Rispettare le leggi sul copyright e altre leggi correlate</LINE>
+	<LINE>   durante l'utilizzo di questo prodotto.</LINE>
+	<LINE>4) Questo prodotto non può essere analizzato senza</LINE>
+	<LINE>   l'autorizzazione del titolare dei diritti.</LINE>
+	<LINE>5) In caso di difetto fisico del disco "PlayStation BB Navigator"</LINE>
+	<LINE>   o del manuale di istruzioni di questo prodotto, lo sostituiremo</LINE>
+	<LINE>   gratuitamente.</LINE>
+	<LINE>6) Ad eccezione di quanto previsto dall'articolo precedente,</LINE>
+	<LINE>   né la nostra azienda né i rispettivi titolari dei diritti</LINE>
+	<LINE>   forniscono alcuna garanzia in merito a questo prodotto, inclusa</LINE>
+	<LINE>   l'utilità, l'idoneità per uno scopo particolare e l'assenza di</LINE>
+	<LINE>   bug nel software registrato in questo prodotto.</LINE>
+	<LINE>7) La nostra responsabilità per danni subiti dal cliente a causa</LINE>
+	<LINE>   dell'utilizzo di questo prodotto da parte del cliente o a causa</LINE>
+	<LINE>   di un difetto di questo prodotto non supererà il prezzo di questo</LINE>
+	<LINE>   prodotto, salvo in caso di dolo o colpa grave da parte nostra e</LINE>
+	<LINE>   sarà limitata ai danni diretti e ordinari effettivamente causati</LINE>
+	<LINE>   al cliente a causa della nostra responsabilità.</LINE>
+	<LINE>8) Le specifiche di questo prodotto sono soggette a</LINE>
+	<LINE>   modifiche senza preavviso per miglioramenti.</LINE>
+	<LINE>9) Salvo diversa indicazione, il presente Contratto si applicherà</LINE>
+	<LINE>   anche alle versioni aggiornate di questo prodotto che saranno</LINE>
+	<LINE>   fornite dalla nostra azienda in futuro.</LINE>
+	<LINE>10)Si prega di aggiornare immediatamente non appena viene</LINE>
+	<LINE>   fornita una versione aggiornata. In caso di mancato</LINE>
+	<LINE>   aggiornamento, potrebbe non essere possibile utilizzare</LINE>
+	<LINE>   tutte o parte delle funzioni.</LINE>
+	<LINE>11)Anche se alcune disposizioni del presente contratto</LINE>
+	<LINE>   fossero invalide per legge, le disposizioni diverse da tali</LINE>
+	<LINE>   disposizioni rimarranno valide.</LINE>
+	<LINE>12)Il Tribunale Distrettuale di Tokyo avrà giurisdizione</LINE>
+	<LINE>   su tutte le controversie relative al presente contratto.</LINE>
+	<LINE>13)Qualora siano presenti disposizioni separate per il</LINE>
+	<LINE>   software in questo prodotto, tali disposizioni separate</LINE>
+	<LINE>   avranno la precedenza sulle disposizioni del presente</LINE>
+	<LINE>   contratto.</LINE>
+	<LINE></LINE>
+	<LINE>Nota 1) Per i regolamenti individuali, consultare il file</LINE>
+	<LINE>corrispondente sul disco "PlayStation BB Navigator" o sul</LINE>
+	<LINE>sito Web ufficiale di Sony Computer Entertainment Inc.</LINE>
+	<LINE>(http://www.scei.co.jp/bn/), ecc.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="kanarazu_B_3.xml" LnkNum="1"/>
+
+    <TEXT  id="menu_item_01" group="menu_item"  value='Termini di licenza "PlayStation BB Navigator"' />
+    <TEXT  id="menu_item_02" group="menu_item"  value="" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

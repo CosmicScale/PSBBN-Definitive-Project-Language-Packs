@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  困ったときは　2004.5.28  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" scrollbar="false" width="380.0" visible="13" x="270" y="110" z="0" fontsize="13" >
+	<LINE>Q.05</LINE>
+	<LINE>  Die Meldung "DNAS-Authentifizierungsfehler" oder</LINE>
+	<LINE>  "Serverinformationen konnten nicht abgerufen werden" wird</LINE>
+	<LINE>  angezeigt.</LINE>
+    <LINE></LINE>
+	<LINE>A.05</LINE>
+	<LINE>  →Überprüfen Sie die Anweisungen unter dem Punkt "Verbindung</LINE>
+	<LINE>   zum Netzwerk oder Update nicht möglich" und versuchen Sie es erneut.</LINE>
+	<LINE>   Sollte das Problem weiterhin bestehen, wenden Sie sich bitte an den</LINE>
+	<LINE>   Kundensupport.</LINE>
+	<LINE></LINE>
+	<LINE>@@ACTION number="1"@@Kontaktieren Sie uns hier</LINE>
+    </TEXTAREA>
+
+    <!-- ダイアログ -->
+	<ACTION number="1" group="dialogbox" src="../images/info_d.png" close="Close"/>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="trouble_B_3.xml" LnkNum="5"/>
+
+    <TEXT  id="menu_item_0" group="menu_item" value="Q.05" />
+    <TEXT  id="menu_item_1" group="menu_item" value="" />
+    <TEXT  id="menu_item_2" group="menu_item" value="" />
+    <TEXT  id="menu_item_3" group="menu_item" value="" />
+    <TEXT  id="menu_item_4" group="menu_item" value="" />
+    <TEXT  id="menu_item_5" group="menu_item" value="" />
+
+</RESOURCE>

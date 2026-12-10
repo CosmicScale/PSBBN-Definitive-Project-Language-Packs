@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Először válts készenléti módba az alábbi lépések szerint,</LINE>
+	<LINE>majd kapcsold ki a "PlayStation 2" konzolt a hátoldali</LINE>
+	<LINE>MAIN POWER kapcsolóval. </LINE>
+	<LINE></LINE>
+	<LINE>・"PlayStation BB Egység" (EXPANSION BAY típus) használata </LINE>
+	<LINE>  esetén ellenőrizd, hogy a "PlayStation 2" főegység elején,</LINE>
+	<LINE>  a szellőzőnyíláson belül található HDD-hozzáférési jelzőfény nem villog.</LINE>
+	<LINE>  Ezután egyszer nyomd meg a "PlayStation 2" főegység elején</LINE>
+	<LINE>  található ON/STANDBY/RESET gombot. A "PlayStation 2" elején lévő</LINE>
+	<LINE>  ON/STANDBY jelzőfény pirosan világít, ami azt jelzi, hogy a készülék </LINE>
+	<LINE>  készenléti módban van. Ha a készülék továbbra sem lép készenléti módba,</LINE>
+	<LINE>  tartsd lenyomva a gombot egy ideig.</LINE>
+	<LINE></LINE>
+	<LINE>・"PlayStation BB Egység" (EXTERNAL típus) használata esetén</LINE>
+	<LINE>  ellenőrizd, hogy a "PlayStation BB Egység" merevlemez-hozzáférési</LINE>
+	<LINE>  jelzőfénye nem villog, majd tartsd lenyomva egy ideig a "PlayStation 2"</LINE>
+	<LINE>  elején található ON/STANDBY/RESET gombot. A "PlayStation 2" elején lévő</LINE>
+	<LINE>  ON/STANDBY jelzőfény pirosan világít, ami azt jelzi, hogy a készülék</LINE>
+	<LINE>  készenléti módban van.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Megjegyzés】</LINE>
+	<LINE>Ne kapcsold ki hirtelen a konzolt a hátulján található</LINE>
+	<LINE>MAIN POWER kapcsolóval. Ez a PlayStation 2 hibás működését,</LINE>
+	<LINE>illetve a mentett adatok vagy szoftverek károsodását vagy</LINE>
+	<LINE>elvesztését okozhatja.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_8.xml" LnkNum="7"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value='A "PlayStation 2" kikapcsolása' />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

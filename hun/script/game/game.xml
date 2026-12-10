@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+	<SCRIPT id="main" src="game.amx" type="binary/small"/>
+	<SCRIPT id="general_menu" src="../parts/general_menu.amx" type="binary/small"/>
+	<SCRIPT id="general_menu_item" src="../parts/general_menu_item.amx" type="binary/small"/>
+	<SCRIPT id="label_item" src="../parts/label_item.amx" type="binary/small"/>
+	<SCRIPT id="album_item" src="../parts/album_item.amx" type="binary/small"/>
+	<SCRIPT id="scroll_bar" src="../parts/scroll_bar.amx" type="binary/small"/>
+	<SCRIPT id="radio_button_v" src="../parts/radio_button_v.amx" type="binary/small"/>
+	<SCRIPT id="toolbar" src="../parts/toolbar.amx" type="binary/small"/>
+	<SCRIPT id="focus" src="../parts/focus.amx" type="binary/small"/>
+	<SCRIPT id="focus_box" src="../parts/focus_box.amx" type="binary/small"/>
+	<SCRIPT id="progress_bar" src="../parts/progress_bar.amx" type="binary/small"/>
+	<SCRIPT id="progress_window" src="progress_window.amx" type="binary/small"/>
+	<SCRIPT id="confirm_ok" src="../parts/confirm_ok.amx" type="binary/small"/>
+	<SCRIPT id="confirm_d" src="../parts/confirm_d.amx" type="binary/small"/>
+	<SCRIPT id="confirm_moment" src="../parts/confirm_moment.amx" type="binary/small"/>
+	<SCRIPT id="confirm_yesno" src="../parts/confirm_yesno.amx" type="binary/small"/>
+	<SCRIPT id="window" src="../parts/window.amx" type="binary/small"/>
+	<SCRIPT id="edit_box" src="../parts/edit_box.amx" type="binary/small"/>
+	<SCRIPT id="device_image" src="../parts/device_image.amx" type="binary/small"/>
+	<SCRIPT id="game_dialog" src="game_dialog.amx" type="binary/small"/>
+	<SCRIPT id="scroll_image" src="../parts/scroll_image.amx" type="binary/small"/>
+	<SCRIPT id="confirm_yesno2" src="confirm_yesno2.amx" type="binary/small"/>
+	<SCRIPT id="notice" src="notice.amx" type="binary/small"/>
+	
+	<IMG id="arrow" src="file:/opt0/bn/script/help/help_page_arrow.tm2" />
+	<IMG id="default_icon" group="" src="../../data/tex/default_icon/Game.tm2"/>
+	<IMG id="broken_icon" group="" src="../../data/tex/default_icon/Game_broken.tm2"/>
+	<IMG id="violence_icon" src="../../data/tex/default_icon/guro.tm2" />
+
+	<LINK id="bg" href="../common/bg.xml" />
+	<LINK id="top" href="../top.xml"/>
+	<LINK id="help" href="../help/help.xml"/>
+	<LINK id="info" href="info.xml"/>
+	<LINK id="infomenu" href="infomenu.xml" />
+	<LINK id="navimenu_boot" href="file:/opt0/bn/script/game/boot_game3.xml" />
+
+	<MENUGROUP id="chmenu1" datatype="xml" menutype="label" menustyle="right">
+		<TITLE id="chmenu1_title" label="Kijelző" />
+		<ITEM id="msggame_chmenu_returntop" label="Kijelző" />
+	</MENUGROUP>
+	<MENUGROUP id="optmenu1" datatype="xml" menutype="label" menustyle="right">
+		<TITLE id="optmenu1_title" label="Lehetőségek" />
+		<ITEM id="msggame_navimenu_add_title" label="Hozzáadás a Navigátor Menühöz" />
+		<ITEM id="msggame_optmenu_delete" label="Törlés" />
+		<ITEM id="msggame_optmenu_info" label="Információ" />
+	</MENUGROUP>
+	<MENUGROUP id="optmenu2" datatype="xml" menutype="label" menustyle="right">
+		<TITLE id="optmenu2_title" label="Lehetőségek" />
+		<ITEM id="msggame_optmenu_info" label="Információ" />
+	</MENUGROUP>
+	<MENUGROUP id="optmenu3" datatype="xml" menutype="label" menustyle="right">
+		<TITLE id="optmenu3_title" label="Lehetőségek" />
+		<!-- -->
+		<ITEM id="msgmovie_sort" label="Sorrend csere" />
+		<!-- -->
+	</MENUGROUP>
+	<!-- -->
+	<MENUGROUP id="optmenu_sort" datatype="xml" menutype="label" menustyle="right">
+		<TITLE id="optmenu_sort_title" label="Rendezve" />
+		<ITEM id="msgmovie_sort_new" label="Újak elöl" />
+		<ITEM id="msgmovie_sort_old" label="Régiek elöl" />
+	</MENUGROUP>
+	<!-- -->
+	<MENUGROUP id="optmenu4" datatype="xml" menutype="label" menustyle="right">
+		<TITLE id="optmenu4_title" label="Lehetőségek" />
+		<ITEM id="msggame_navimenu_add_title" label="Hozzáadás a Navigátor Menühöz" />
+		<ITEM id="msggame_optmenu_delete" label="Törlés" />
+		<ITEM id="msggame_optmenu_info" label="Információ" />
+		<ITEM id="msggame_optmenu_manual" label="Kézikönyv" />
+	</MENUGROUP>
+
+	<MENUGROUP id="optmenu_ps1drv" datatype="xml" menutype="label" menustyle="right">
+		<TITLE id="optmenu_ps1drv_title" label="Lehetőségek" />
+		<ITEM id="msggame_optmenu_discspeed" label="Lemez sebessége" />
+		<ITEM id="msggame_optmenu_texmap" label="Textúra illesztés" />
+	</MENUGROUP>
+
+	<MENUGROUP id="optmenu_discspd" datatype="xml" menutype="label" menustyle="right">
+		<TITLE id="optmenu_discspd_title" label="Lemez sebesség" />
+		<ITEM id="msggame_optmenu_discspeed_normal" label="Szabványos" />
+		<ITEM id="msggame_optmenu_discspeed_high" label="Gyors" />
+	</MENUGROUP>
+
+	<MENUGROUP id="optmenu_texmap" datatype="xml" menutype="label" menustyle="right">
+		<TITLE id="optmenu_texmap_title" label="Textúra illesztés" />
+		<ITEM id="msggame_optmenu_texmap_normal" label="Szabványos" />
+		<ITEM id="msggame_optmenu_texmap_bilinear" label="Simítás" />
+	</MENUGROUP>
+
+	<TEXT id="msggame_chtop_library" group="albummenu" value='Gyűjtemény' />
+	<TEXT id="msggame_chtop_psdisc" group="albummenu" value='Lemez' />
+
+	<TEXT id="msggame_btn_enter" value='Belép' />
+	<TEXT id="msggame_btn_back" value='Vissza' />
+	<TEXT id="msggame_btn_option" value='Lehetőségek' />
+	<TEXT id="msggame_btn_display" value='Kijelző' />
+	<TEXT id="msggame_btn_channel" value='Kijelző' />
+	<TEXT id="msggame_btn_r1" value='R1' />
+	<TEXT id="msggame_btn_l1" value='L1' />
+	<TEXT id="msggame_btn_xy" value='X/Y' />
+	<TEXT id="msggame_common_yes" value='Igen' />
+	<TEXT id="msggame_common_no" value='Nem' />
+	<TEXT id="msggame_common_cancel" value='Mégse' />
+	<TEXT id="msggame_common_ok" value='Rendben' />
+	<TEXT id="msggame_unknown" value='Ismeretlen' />
+	<TEXT id="msggame_ch_game" value='Játékcsatorna' />
+	<TEXT id="GAME-FAVORITE" value='Kedvenc' />
+	<TEXT id="GAME-COLLECTION" value='PlayStation®Most!' />
+	<TEXT id="msggame_chtop_library" value='Gyűjtemény' />
+	<TEXT id="msggame_chtop_psdisc" value='Lemez' />
+	<TEXT id="msggame_chtop_ps1disc" value='PlayStation®Lemez' />
+	<TEXT id="msggame_chtop_ps2disc" value='PlayStation®2 Lemez' />
+	<TEXT id="msggame_optmenu_option" value='Lehetőségek' />
+	<TEXT id="msggame_optmenu_manual" value='Kézi' />
+	<TEXT id="msggame_optmenu_info" value='Információ' />
+	<TEXT id="msggame_optmenu_delete" value='Törlés' />
+	<TEXT id="msggame_info_info" value='Információ' />
+	<TEXT id="msggame_info_type" value='Fájl típus' />
+	<TEXT id="msggame_info_size" value='Fájl méret' />
+	<TEXT id="msggame_info_title" value='Felirat' />
+	<TEXT id="msggame_info_publisher" value='Kiadó' />
+	<TEXT id="msggame_info_installdate" value='Telepítés dátuma' />
+	<TEXT id="msggame_info_number" value='Termékszám' />
+	<TEXT id="msggame_info_corrupted" value='Hibás adat' />
+	<TEXT id="msggame_info_size_mega1" value='%d MB' />
+	<TEXT id="msggame_info_size_mega2" value='%d,%03d MB' />
+	<TEXT id="msggame_type_ps1" value='PlayStation® formátumú szoftver' />
+	<TEXT id="msggame_type_ps2" value='PlayStation® 2 formátumú szoftver' />
+	<TEXT id="msggame_del_ask" value='Játék törlése a PlayStation®BB eszközről.' />
+	<TEXT id="msggame_del_ask2" value='' />
+	<TEXT id="msggame_del_ask3" value='Biztos vagy benne?' />
+	<TEXT id="msggame_del_ask_corrupted" value='Biztosan törlöd ezt a hibás adatot?' />
+	<TEXT id="msggame_del" value='Törlés...' />
+	<TEXT id="msggame_del_complete" value='Törölve.' />
+	<TEXT id="msggame_del_fail" value='Törlés sikertelen.' />
+	<TEXT id="msggame_reading_data" value='Adatok betöltése...' />
+	<TEXT id="msggame_error_nodata" value='Nincs adat.' />
+	<TEXT id="msggame_reading_disc" value='Lemez olvasása...' />
+	<TEXT id="msggame_error_nodisc" value='Nincs Lemez .' />
+	<TEXT id="msggame_error_notplaydisc" value='Ez nem indító lemez.' />
+	<TEXT id="msggame_warn_wait" value='Kérlek várj, amíg a játék elindul...' />
+	<TEXT id="msggame_warn_wait2" value='' />
+	<TEXT id="msggame_warn_console_power" value='Ne kapcsold ki a PlayStation®2-t.' />
+	<TEXT id="msggame_warn_console_disctray" value='Ne nyisd ki a lemez tálcát.' />
+	<TEXT id="msggame_input_fail_noname" value='Nincs beírva név.' />
+	<TEXT id="msggame_execdisc_loadingfail" value='A lemez betöltése sikertelen.' />
+	<TEXT id="msggame_execdisc_insertdisc" value='Kérlek, helyezz be egy lemezt.' />
+	<TEXT id="msggame_execdisc_wrongdisc" value='Rossz lemez' />
+	<TEXT id="msggame_execdisc_nostart" value='Ez a játék ne indul.' />
+	<TEXT id="msggame_execdisc_dataerr1" value='Ebben az adatban hiba van.' />
+	<TEXT id="msggame_execdisc_dataerr2" value='Kérlek töröld.' />
+	<TEXT id="msggame_execdisc_nodisc" value='Nincs lemez.' />
+	<TEXT id="msggame_exechdd_fail_count" value='A használat száma lejárt.' />
+	<TEXT id="msggame_exechdd_fail_date" value='Dátum lejárt.' />
+	<TEXT id="msggame_exechdd_fail_broken" value='A tartalomkezelési információk sérültek. Kérlek, javítsd.' />
+	<TEXT id="msggame_exechdd_fail_illigal" value='Érvénytelen adat.' />
+	<TEXT id="msggame_exechdd_vmcwarning" value='A játékállás mentésre kerül a Virtuális Memória Kártyára.' />
+	<TEXT id="msggame_exechdd_disc" value='Ehhez a játékhoz egy lemezre van szükség.' />
+	<TEXT id="msggame_exechdd_dnas" value='"DNAS" hitelesítés nem működik.' />
+	<TEXT id="msggame_nosize" value='A méret lekérdezése sikertelen' />
+	<TEXT id="msggame_manual_waittime" value='Kérlek várj.' />
+
+	<TEXT id="msggame_detecting_disc1" value='Lemez betöltése...' />
+	<TEXT id="msggame_detecting_disc2" value='Egy idő után válaszd ki a játékot újra.' />
+	<TEXT id="msggame_detecting_disc3" value='' />
+
+	<TEXT id="msggame_notice_play" value='Lejátszás' />
+	<TEXT id="msggame_notice_notplay" value='Ne játszd le' />
+
+	<!-- -->
+	<TEXT id="msggame_ps1drv_setting" value='Ez a beállítás le lesz tiltva, ha kikapcsolod vagy elindítod a játékot.' />
+	<!-- -->
+
+	<TEXT id="msggame_navimenu_add" value='Hozzáadás...' />
+	<TEXT id="msggame_navimenu_add_complete" value='Parancsikon hozzáadva a Navigátor menühöz.' />
+	<TEXT id="msggame_navimenu_add_fail" value='Regisztráció sikertelen.' />
+	<TEXT id="msggame_navimenu_add_prohibit" value='Ez a játék nem regisztrálható.' />
+	<TEXT id="msggame_navimenu_adddata_prohibit" value='Ezeket az adatokat nem lehet regisztrálni.' />
+	<TEXT id="msggame_navimenu_add_prohibit_cntover" value='Több regisztráció nem lehetséges.' />
+
+</RESOURCE>

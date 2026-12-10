@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  困ったときは　2004.5.28  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../qa.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" scrollbar="true" width="380.0" visible="13" x="270" y="100" z="0" fontsize="13" value="4;3;3;5;4;3;4;4;3;3;4;3;3;4;4;3;4;3;3;3;4;4;3;5;3;13;" >
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.01</LINE>
+	<LINE>  The game installed on the "PlayStation BB Unit" cannot be</LINE>
+	<LINE>  started</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.02</LINE>
+	<LINE>  Cannot connect to network, cannot update</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.03</LINE>
+	<LINE>  Cannot browse content on the network</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.04</LINE>
+	<LINE>  A message to the effect that "There is not enough free</LINE>
+	<LINE>  space" is displayed, and you cannot download or install</LINE>
+	<LINE>  content, or start the Mail application</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.05</LINE>
+	<LINE>  I get a "DNAS authentication error" or "failed to get server</LINE>
+	<LINE>  information" message</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.06</LINE>
+	<LINE>  The message "DNAS authentication failed" is displayed</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.07</LINE>
+	<LINE>  I do not know the IP address or DNS address used for</LINE>
+	<LINE>  network connection</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.08</LINE>
+	<LINE>  "Acquisition Error" is displayed for "MAC Address" in</LINE>
+	<LINE>  "Device Settings" in the system settings menu.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.09</LINE>
+	<LINE>  I cannot see content such as albums or games</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.10</LINE>
+	<LINE>  The "PlayStation BB Navigator" is slow to respond.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.11</LINE>
+	<LINE>  The external device connected to the USB port is not</LINE>
+	<LINE>  recognized</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.12</LINE>
+	<LINE>  I cannot play the track selected on the Music Channel</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.13</LINE>
+	<LINE>  I cannot check-out music on Music Channel</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.14</LINE>
+	<LINE>  Remaining number of check-outs for a track is not displayed</LINE>
+	<LINE>  on the Music Channel</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.15</LINE>
+	<LINE>  Track names of tracks checked-out on Music Channel are</LINE>
+	<LINE>  not recorded on MD (when using Net MD)</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.16</LINE>
+	<LINE>  I cannot check-in music on Music Channel</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.17</LINE>
+	<LINE>  I checked-in a track on the Music Channel, but the remaining</LINE>
+	<LINE>  number of check-outs does not increase</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.18</LINE>
+	<LINE>  Sending and receiving e-mail fails</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.19</LINE>
+	<LINE>  Sending e-mail fails</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.20</LINE>
+	<LINE>  The date displayed in the received e-mail list is incorrect</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.21</LINE>
+	<LINE>  The message "Please set up your e-mail" is displayed on a</LINE>
+	<LINE>  game developer's channel, etc</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.22</LINE>
+	<LINE>  When starting "PlayStation BB Navigator", a message to the</LINE>
+	<LINE>  effect that "an unsupported date has been set" is displayed</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.23</LINE>
+	<LINE>  The "PlayStation BB Navigator" disc does not start</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.24</LINE>
+	<LINE>  A message to the effect that the "PlayStation BB Unit is</LINE>
+	<LINE>  malfunctioning" is displayed when starting a disc in</LINE>
+	<LINE>  "PlayStation BB Navigator".</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.25</LINE>
+	<LINE>  Corruption of the "PlayStation BB Navigator" disc</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.26</LINE>
+	<LINE>  If the situation does not improve even after performing the</LINE>
+	<LINE>  operation corresponding to the symptom, corresponding to</LINE>
+	<LINE>  Q.01, or if none of the symptoms apply</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="support_top.xml" LnkNum="1"/>
+    <LINK id="ln_1"   href="trouble_C_3.xml" />
+    <LINK id="ln_2"   href="trouble_C_4.xml" />
+    <LINK id="ln_3"   href="trouble_C_5.xml" />
+    <LINK id="ln_4"   href="trouble_C_6.xml" />
+    <LINK id="ln_5"   href="trouble_C_7.xml" />
+    <LINK id="ln_6"   href="trouble_C_8.xml" />
+    <LINK id="ln_7"   href="trouble_C_9.xml" />
+    <LINK id="ln_8"   href="trouble_C_10.xml" />
+    <LINK id="ln_9"   href="trouble_C_11.xml" />
+    <LINK id="ln_10"   href="trouble_C_12.xml" />
+    <LINK id="ln_11"   href="trouble_C_13.xml" />
+    <LINK id="ln_12"   href="trouble_C_23.xml" />
+    <LINK id="ln_13"   href="trouble_C_24.xml" />
+    <LINK id="ln_14"   href="trouble_C_25.xml" />
+    <LINK id="ln_15"   href="trouble_C_26.xml" />
+    <LINK id="ln_16"   href="trouble_C_27.xml" />
+    <LINK id="ln_17"   href="trouble_C_28.xml" />
+    <LINK id="ln_18"   href="trouble_C_14.xml" />
+    <LINK id="ln_19"   href="trouble_C_15.xml" />
+    <LINK id="ln_20"   href="trouble_C_16.xml" />
+    <LINK id="ln_21"   href="trouble_C_17.xml" />
+    <LINK id="ln_22"   href="trouble_C_18.xml" />
+    <LINK id="ln_23"   href="trouble_C_19.xml" />
+    <LINK id="ln_24"   href="trouble_C_20.xml" />
+    <LINK id="ln_25"   href="trouble_C_21.xml" />
+    <LINK id="ln_26"   href="trouble_C_22.xml" />
+    <TEXT  id="menu_item_0" group="menu_item" value="Troubleshooting" />
+    <TEXT  id="menu_item_1" group="menu_item" value="" />
+    <TEXT  id="menu_item_2" group="menu_item" value="" />
+    <TEXT  id="menu_item_3" group="menu_item" value="" />
+    <TEXT  id="menu_item_4" group="menu_item" value="" />
+    <TEXT  id="menu_item_5" group="menu_item" value="" />
+
+</RESOURCE>

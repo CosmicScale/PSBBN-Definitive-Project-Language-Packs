@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+	<SCRIPT id="main" src="game.amx" type="binary/small"/>
+	<SCRIPT id="general_menu" src="../parts/general_menu.amx" type="binary/small"/>
+	<SCRIPT id="general_menu_item" src="../parts/general_menu_item.amx" type="binary/small"/>
+	<SCRIPT id="label_item" src="../parts/label_item.amx" type="binary/small"/>
+	<SCRIPT id="album_item" src="../parts/album_item.amx" type="binary/small"/>
+	<SCRIPT id="scroll_bar" src="../parts/scroll_bar.amx" type="binary/small"/>
+	<SCRIPT id="radio_button_v" src="../parts/radio_button_v.amx" type="binary/small"/>
+	<SCRIPT id="toolbar" src="../parts/toolbar.amx" type="binary/small"/>
+	<SCRIPT id="focus" src="../parts/focus.amx" type="binary/small"/>
+	<SCRIPT id="focus_box" src="../parts/focus_box.amx" type="binary/small"/>
+	<SCRIPT id="progress_bar" src="../parts/progress_bar.amx" type="binary/small"/>
+	<SCRIPT id="progress_window" src="progress_window.amx" type="binary/small"/>
+	<SCRIPT id="confirm_ok" src="../parts/confirm_ok.amx" type="binary/small"/>
+	<SCRIPT id="confirm_d" src="../parts/confirm_d.amx" type="binary/small"/>
+	<SCRIPT id="confirm_moment" src="../parts/confirm_moment.amx" type="binary/small"/>
+	<SCRIPT id="confirm_yesno" src="../parts/confirm_yesno.amx" type="binary/small"/>
+	<SCRIPT id="window" src="../parts/window.amx" type="binary/small"/>
+	<SCRIPT id="edit_box" src="../parts/edit_box.amx" type="binary/small"/>
+	<SCRIPT id="device_image" src="../parts/device_image.amx" type="binary/small"/>
+	<SCRIPT id="game_dialog" src="game_dialog.amx" type="binary/small"/>
+	<SCRIPT id="scroll_image" src="../parts/scroll_image.amx" type="binary/small"/>
+	<SCRIPT id="confirm_yesno2" src="confirm_yesno2.amx" type="binary/small"/>
+	<SCRIPT id="notice" src="notice.amx" type="binary/small"/>
+
+	<IMG id="arrow" src="file:/opt0/bn/script/help/help_page_arrow.tm2" />
+	<IMG id="default_icon" group="" src="../../data/tex/default_icon/Game.tm2"/>
+	<IMG id="broken_icon" group="" src="../../data/tex/default_icon/Game_broken.tm2"/>
+	<IMG id="violence_icon" src="../../data/tex/default_icon/guro.tm2" />
+
+	<LINK id="bg" href="../common/bg.xml" />
+	<LINK id="top" href="../top.xml"/>
+	<LINK id="help" href="../help/help.xml"/>
+	<LINK id="info" href="info.xml"/>
+	<LINK id="infomenu" href="infomenu.xml" />
+	<LINK id="navimenu_boot" href="file:/opt0/bn/script/game/boot_game3.xml" />
+
+	<MENUGROUP id="chmenu1" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="chmenu1_title" label="チャンネル" />
+	    <ITEM id="msggame_chmenu_returntop" label="チャンネル選択" />
+	</MENUGROUP>
+	<MENUGROUP id="optmenu1" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="optmenu1_title" label="オプション" />
+	    <ITEM id="msggame_navimenu_add_title" label="ナビゲータメニューへ登録" />
+	    <ITEM id="msggame_optmenu_delete" label="削除" />
+	    <ITEM id="msggame_optmenu_info" label="情報" />
+	</MENUGROUP>
+	<MENUGROUP id="optmenu2" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="optmenu2_title" label="オプション" />
+	    <ITEM id="msggame_optmenu_info" label="情報" />
+	</MENUGROUP>
+	<MENUGROUP id="optmenu3" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="optmenu3_title" label="オプション" />
+<!--
+	    <ITEM id="msgmovie_sort" label="並び順の変更" />
+-->
+	</MENUGROUP>
+<!--
+	<MENUGROUP id="optmenu_sort" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="optmenu_sort_title" label="並び順" />
+	    <ITEM id="msgmovie_sort_new" label="新しい順" />
+	    <ITEM id="msgmovie_sort_old" label="古い順" />
+	</MENUGROUP>
+-->
+	<MENUGROUP id="optmenu4" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="optmenu4_title" label="オプション" />
+	    <ITEM id="msggame_navimenu_add_title" label="ナビゲータメニューへ登録" />
+	    <ITEM id="msggame_optmenu_delete" label="削除" />
+	    <ITEM id="msggame_optmenu_info" label="情報" />
+	    <ITEM id="msggame_optmenu_manual" label="解説書" />
+	</MENUGROUP>
+
+	<MENUGROUP id="optmenu_ps1drv" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="optmenu_ps1drv_title" label="オプション" />
+	    <ITEM id="msggame_optmenu_discspeed" label="ディスク読み込み速度" />
+	    <ITEM id="msggame_optmenu_texmap" label="テクスチャマッピング" />
+	</MENUGROUP>
+
+	<MENUGROUP id="optmenu_discspd" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="optmenu_discspd_title" label="ディスク読み込み速度" />
+	    <ITEM id="msggame_optmenu_discspeed_normal" label="標準" />
+	    <ITEM id="msggame_optmenu_discspeed_high" label="高速" />
+	</MENUGROUP>
+
+	<MENUGROUP id="optmenu_texmap" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="optmenu_texmap_title" label="テクスチャマッピング" />
+	    <ITEM id="msggame_optmenu_texmap_normal" label="標準" />
+	    <ITEM id="msggame_optmenu_texmap_bilinear" label="補間処理" />
+	</MENUGROUP>
+
+	<TEXT id="msggame_chtop_library" group="albummenu" value='コレクション' />
+	<TEXT id="msggame_chtop_psdisc" group="albummenu" value='ディスク' />
+
+	<TEXT id="msggame_btn_enter"	value='決定' />
+	<TEXT id="msggame_btn_back"	value='戻る' />
+	<TEXT id="msggame_btn_option"	value='オプション' />
+	<TEXT id="msggame_btn_display"	value='チャンネル' />
+	<TEXT id="msggame_btn_channel"	value='画面表示' />
+	<TEXT id="msggame_btn_r1"	value='R1' />
+	<TEXT id="msggame_btn_l1"	value='L1' />
+	<TEXT id="msggame_btn_xy"	value='X/Y' />
+	<TEXT id="msggame_common_yes"	value='はい' />
+	<TEXT id="msggame_common_no"	value='いいえ' />
+	<TEXT id="msggame_common_cancel"	value='中断' />
+	<TEXT id="msggame_common_ok"	value='OK' />
+	<TEXT id="msggame_unknown"	value='不明' />
+	<TEXT id="msggame_ch_game"	value='ゲームコレクション' />
+	<TEXT id="GAME-FAVORITE"	value='お気に入り' />
+	<TEXT id="GAME-COLLECTION"	value='PlayStation®Now!' />
+	<TEXT id="msggame_chtop_library"	value='コレクション' />
+	<TEXT id="msggame_chtop_psdisc"	value='ディスク' />
+	<TEXT id="msggame_chtop_ps1disc"	value='PlayStation®ディスク' />
+	<TEXT id="msggame_chtop_ps2disc"	value='PlayStation®2ディスク' />
+	<TEXT id="msggame_optmenu_option"	value='オプション' />
+	<TEXT id="msggame_optmenu_manual"	value='解説書' />
+	<TEXT id="msggame_optmenu_info"	value='情報' />
+	<TEXT id="msggame_optmenu_delete"	value='削除' />
+	<TEXT id="msggame_info_info"	value='情報' />
+	<TEXT id="msggame_info_type"	value='種類' />
+	<TEXT id="msggame_info_size"	value='サイズ' />
+	<TEXT id="msggame_info_title"	value='タイトル' />
+	<TEXT id="msggame_info_publisher"	value='発売元' />
+	<TEXT id="msggame_info_installdate"	value='作成日時' />
+	<TEXT id="msggame_info_number"	value='品番' />
+	<TEXT id="msggame_info_corrupted"	value='破損データ' />
+	<TEXT id="msggame_info_size_mega1"	value='%d メガバイト' />
+	<TEXT id="msggame_info_size_mega2"	value='%d,%03d メガバイト' />
+	<TEXT id="msggame_type_ps1"	value='PlayStation®規格ソフトウェア' />
+	<TEXT id="msggame_type_ps2"	value='PlayStation®2規格ソフトウェア' />
+	<TEXT id="msggame_del_ask"	value='ゲームをPlayStation®BB Unitから削除' />
+	<TEXT id="msggame_del_ask2"	value='します。' />
+	<TEXT id="msggame_del_ask3"	value='よろしいですか？' />
+	<TEXT id="msggame_del_ask_corrupted"	value='この破損データを削除しますか？' />
+	<TEXT id="msggame_del"	value='削除中です...' />
+	<TEXT id="msggame_del_complete"	value='削除が完了しました｡' />
+	<TEXT id="msggame_del_fail"	value='削除に失敗しました。' />
+	<TEXT id="msggame_reading_data"	value='データ読み込み中...' />
+	<TEXT id="msggame_error_nodata"	value='データがありません。' />
+	<TEXT id="msggame_reading_disc"	value='ディスク読み込み中...' />
+	<TEXT id="msggame_error_nodisc"	value='ディスクがありません。' />
+	<TEXT id="msggame_error_notplaydisc"	value='起動できないディスクです。' />
+	<TEXT id="msggame_warn_wait"	value='ゲームが起動するまでしばらくお待ち' />
+	<TEXT id="msggame_warn_wait2"	value='ください。' />
+	<TEXT id="msggame_warn_console_power"	value='PlayStation®2の電源を切らないでください。' />
+	<TEXT id="msggame_warn_console_disctray"	value='ディスクトレイを開けないでください。' />
+	<TEXT id="msggame_input_fail_noname"	value='名前が入力されていません。' />
+	<TEXT id="msggame_execdisc_loadingfail"	value='ディスクの読み込みに失敗しました。' />
+	<TEXT id="msggame_execdisc_insertdisc"	value='ディスクを挿入してください。' />
+	<TEXT id="msggame_execdisc_wrongdisc"	value='ディスクが違います。' />
+	<TEXT id="msggame_execdisc_nostart"	value='起動しないゲームです。' />
+	<TEXT id="msggame_execdisc_dataerr1"	value='このデータには異常があります。' />
+	<TEXT id="msggame_execdisc_dataerr2"	value='削除してください。' />
+	<TEXT id="msggame_execdisc_nodisc"	value='ディスクがありません。' />
+	<TEXT id="msggame_exechdd_fail_count"	value='使用回数が切れています｡' />
+	<TEXT id="msggame_exechdd_fail_date"	value='使用期限が切れています｡' />
+	<TEXT id="msggame_exechdd_fail_broken"	value='コンテンツ管理情報が壊れています｡修復してください｡' />
+	<TEXT id="msggame_exechdd_fail_illigal"	value='不正なデータです｡' />
+	<TEXT id="msggame_exechdd_vmcwarning"	value='このゲームのセーブデータはメモリーカードではなく仮想メモリーカードに記録されます｡' />
+	<TEXT id="msggame_exechdd_disc"	value='このゲームは起動時にディスクが必要です｡' />
+	<TEXT id="msggame_exechdd_dnas"	value='"DNAS"認証できません｡' />
+	<TEXT id="msggame_nosize"	value='サイズ取得エラー' />
+	<TEXT id="msggame_manual_waittime"	value='しばらくお待ちください。' />
+
+	<TEXT id="msggame_detecting_disc1"	value='ディスクの読み込み中です...' />
+	<TEXT id="msggame_detecting_disc2"	value='しばらくしてから、もう一度ゲームを選択して' />
+	<TEXT id="msggame_detecting_disc3"	value='ください。' />
+
+	<TEXT id="msggame_notice_play"		value='プレイする' />
+	<TEXT id="msggame_notice_notplay"	value='プレイしない' />
+
+<!--
+	<TEXT id="msggame_ps1drv_setting"	value='この設定は電源をオフにしたり、ゲームを起動したりすると無効になります。' />
+-->
+
+	<TEXT id="msggame_navimenu_add"	value='登録中です...' />
+	<TEXT id="msggame_navimenu_add_complete"	value='登録が完了しました。' />
+	<TEXT id="msggame_navimenu_add_fail"	value='登録に失敗しました。' />
+	<TEXT id="msggame_navimenu_add_prohibit"	value='このゲームは登録できません。' />
+	<TEXT id="msggame_navimenu_adddata_prohibit"	value='このデータは登録できません。' />
+	<TEXT id="msggame_navimenu_add_prohibit_cntover"	value='これ以上登録できません。' />
+
+</RESOURCE>

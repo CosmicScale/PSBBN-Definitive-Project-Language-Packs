@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Ellenőrizheted vagy módosíthatod a "PlayStation 2"</LINE>
+	<LINE>rendszerbeállításait.</LINE>
+	<LINE>Ha a "PlayStation BB Navigátor" telepítve van, a</LINE>
+	<LINE>Beállítások menüben megjelenik a "Karakterbevitel",</LINE>
+	<LINE>a "Billentyűzet" és az "Egér" pont.</LINE>
+	<LINE></LINE>
+	<LINE>◆Rendszerbeállítások</LINE>
+	<LINE>・Verzióinformáció</LINE>
+	<LINE>  Megjeleníti a "PlayStation 2" főegység modellnevét.</LINE>
+	<LINE>・MAC-cím</LINE>
+	<LINE>  Megjeleníti a "PlayStation 2" hálózati adapterének</LINE>
+	<LINE>  NETWORK csatlakozójához rendelt MAC-címet.</LINE>
+	<LINE>・DVD-lejátszó</LINE>
+	<LINE>  Megjeleníti a "PlayStation 2" DVD-lejátszójának</LINE>
+	<LINE>  verzióját.</LINE>
+	<LINE>・PlayStation®Meghajtóprogram</LINE>
+	<LINE>  Megjeleníti a verziót.</LINE>
+	<LINE>・Diagnosztika</LINE>
+	<LINE>  Beállíthatod, hogy a rendszer automatikusan ellenőrizze-e</LINE>
+	<LINE>  a lemezt az optimális lejátszás érdekében.</LINE>
+	<LINE></LINE>
+	<LINE>◆Dátum és idő</LINE>
+	<LINE>・Óra beállítása</LINE>
+	<LINE>  Beállíthatod a "PlayStation 2" beépített óráját.</LINE>
+	<LINE>・Időformátum</LINE>
+	<LINE>  Választhatsz 12 vagy 24 órás megjelenítést.</LINE>
+	<LINE>・Dátum</LINE>
+	<LINE>  Beállíthatod a dátum megjelenítési sorrendjét.</LINE>
+	<LINE>・Nyári időszámítás</LINE>
+	<LINE>  Egyes régiókban kiválaszthatod a nyári időszámítást.</LINE>
+	<LINE>・Időzóna</LINE>
+	<LINE>  Válaszd ki a megfelelő időzónát.</LINE>
+	<LINE></LINE>
+	<LINE>◆Képernyő</LINE>
+	<LINE>・Képernyőméret</LINE>
+	<LINE>・Komponens videó kimenet</LINE>
+	<LINE>  Akkor állítsd be, ha a "PlayStation 2" jeleit támogató</LINE>
+	<LINE>  komponens videó bemenettel vagy AV multi bemenettel</LINE>
+	<LINE>  rendelkező TV-hez csatlakozol (külön megvásárolható</LINE>
+	<LINE>  kábellel). Részletekért lásd a "PlayStation 2"</LINE>
+	<LINE>  használati útmutatót.</LINE>
+	<LINE></LINE>
+	<LINE>◆Hang</LINE>
+	<LINE>・Digitális kimenet (optikai)</LINE>
+	<LINE>  A "PlayStation 2" DIGITAL OUT (OPTICAL)</LINE>
+	<LINE>  csatlakozójának kimenetét állíthatod be. Válaszd a</LINE>
+	<LINE>  "Be" lehetőséget, ha optikai digitális kábellel</LINE>
+	<LINE>  csatlakoztatsz hangkészüléket.</LINE>
+	<LINE></LINE>
+	<LINE>◆Nyelv</LINE>
+	<LINE>・Nyelv</LINE>
+	<LINE>  Válaszd ki a képernyőn megjelenő nyelvet.</LINE>
+	<LINE></LINE>
+	<LINE>◆Karakterbevitel</LINE>
+	<LINE>・Japán bevitel</LINE>
+	<LINE>  Válaszd ki a japán karakterbevitel módját USB</LINE>
+	<LINE>  billentyűzettel.</LINE>
+	<LINE>・Billentyűparancsok</LINE>
+	<LINE>  Válaszd ki a karakterbevitel gyorsbillentyűinek</LINE>
+	<LINE>  módját USB billentyűzettel.</LINE>
+	<LINE></LINE>
+	<LINE>◆Billentyűzet</LINE>
+	<LINE>・Típus</LINE>
+	<LINE>  Beállíthatod az USB billentyűzet típusát.</LINE>
+	<LINE>・Ismétlés késleltetése</LINE>
+	<LINE>  Beállíthatod, mennyi idő után induljon az ismétlés a</LINE>
+	<LINE>  billentyű lenyomása után.</LINE>
+	<LINE>・Ismétlési sebesség</LINE>
+	<LINE>  Beállíthatod az ismétlés sebességét a billentyű</LINE>
+	<LINE>  nyomva tartásakor.</LINE>
+	<LINE></LINE>
+	<LINE>◆Egér</LINE>
+	<LINE>・Típus</LINE>
+	<LINE>  Beállíthatod a kiválasztáshoz használt gombot:</LINE>
+	<LINE>   ・Balkezes: jobb gombbal választasz</LINE>
+	<LINE>   ・Jobbkezes: bal gombbal választasz</LINE>
+	<LINE>・Kurzor sebessége</LINE>
+	<LINE>・Dupla kattintás sebessége</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Tippek】</LINE>
+	<LINE>A használt "PlayStation 2" típustól függően az itt</LINE>
+	<LINE>felsoroltakon kívül más beállítások is megjelenhetnek.</LINE>\
+	<LINE>A további beállításokról a "PlayStation 2" használati</LINE>
+	<LINE>útmutatóban találsz részletes leírást.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_53.xml" LnkNum="1"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Rendszerbeállítások" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  困ったときは　2004.5.28  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../qa.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" scrollbar="true" width="380.0" visible="13" x="270" y="100" z="0" fontsize="13" value="4;3;3;5;4;3;4;4;3;4;4;3;3;4;4;3;4;3;3;3;4;4;3;5;3;13;" >
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.01</LINE>
+	<LINE>  A "PlayStation BB Egység"-re telepített játék nem</LINE>
+	<LINE>  indítható el</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.02</LINE>
+	<LINE>  Nem lehet csatlakozni a hálózathoz, nem lehet frissíteni</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.03</LINE>
+	<LINE>  Nem lehet megtekinteni a hálózaton lévő tartalmakat</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.04</LINE>
+	<LINE>  "Nincs elég szabad hely" üzenet jelenik meg, és</LINE>
+	<LINE>  nem tudsz tartalmat letölteni vagy telepíteni,</LINE>
+	<LINE>  illetve a Levelezést elindítani</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.05</LINE>
+	<LINE>  "DNAS hitelesítési hiba" vagy "nem sikerült lekérni</LINE>
+	<LINE>   a szerverinformációkat" üzenet jelenik meg</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.06</LINE>
+	<LINE>  "DNAS hitelesítés sikertelen" üzenet jelenik meg</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.07</LINE>
+	<LINE>  Nem tudod, milyen IP-címet vagy DNS-címet kell</LINE>
+	<LINE>  használni a hálózati kapcsolathoz</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.08</LINE>
+	<LINE>  A rendszerbeállítások menü "Eszközbeállítások"</LINE>
+	<LINE>  részében a "MAC cím" mellett "Beszerzési Hiba" jelenik meg</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.09</LINE>
+	<LINE>  Nem látod a tartalmakat, például az albumokat vagy a játékokat</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.10</LINE>
+	<LINE>  A "PlayStation BB Navigátor" működése közben</LINE>
+	<LINE>  a válaszidő lassú lehet</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.11</LINE>
+	<LINE>  Az USB-porthoz csatlakoztatott külső eszközt</LINE>
+	<LINE>  nem ismeri fel</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.12</LINE>
+	<LINE>  Nem játszható le a Zenecsatornán kiválasztott szám</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.13</LINE>
+	<LINE>  Nem tudsz zenét Kivitel művelettel kihelyezni a Zenecsatornán</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.14</LINE>
+	<LINE>  A Zenecsatornán nem jelenik meg a számhoz tartozó fennmaradó</LINE>
+	<LINE>  Kiviteli lehetőségek száma</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.15</LINE>
+	<LINE>  A Zenecsatornából kiviteli művelettel kihelyezett számok címei</LINE>
+	<LINE>  nem kerülnek rögzítésre az MD-n (Net MD használatakor)</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.16</LINE>
+	<LINE>  Nem tudsz zenét Beadás művelettel visszahelyezni a Zenecsatornában</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.17</LINE>
+	<LINE>  Visszahelyeztél egy számot a Zenecsatornában, de a fennmaradó</LINE>
+	<LINE>  kiviteli lehetőségek száma nem nő</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.18</LINE>
+	<LINE>  Az e-mailek küldése és fogadása sikertelen</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.19</LINE>
+	<LINE>  Az e-mail küldése sikertelen</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.20</LINE>
+	<LINE>  A fogadott e-mailek listájában megjelenített dátum hibás</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.21</LINE>
+	<LINE>  Egy játékszoftver-gyártó csatornáján "Állítsd be</LINE>
+	<LINE>  az e-mailt" üzenet jelenik meg</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.22</LINE>
+	<LINE>  A "PlayStation BB Navigátor" indításakor "nem támogatott</LINE>
+	<LINE>  dátum van beállítva" jellegű üzenet jelenik meg</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.23</LINE>
+	<LINE>  A "PlayStation BB Navigátor" lemez nem indul el</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.24</LINE>
+	<LINE>  A "PlayStation BB Navigátor" lemez indításakor</LINE>
+	<LINE>  "a PlayStation BB Egység hibásan működik"</LINE>
+	<LINE>  jellegű üzenet jelenik meg</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.25</LINE>
+	<LINE>  A "PlayStation BB Navigátor" lemez sérült</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.26</LINE>
+	<LINE>  Ha a tünethez tartozó műveletek elvégzése (Q.01 szerint)</LINE>
+	<LINE>  után sem  javul a helyzet, vagy egyik tünet</LINE>
+	<LINE>  sem illik a problémára</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="support_top.xml" LnkNum="1"/>
+    <LINK id="ln_1"   href="trouble_C_3.xml" />
+    <LINK id="ln_2"   href="trouble_C_4.xml" />
+    <LINK id="ln_3"   href="trouble_C_5.xml" />
+    <LINK id="ln_4"   href="trouble_C_6.xml" />
+    <LINK id="ln_5"   href="trouble_C_7.xml" />
+    <LINK id="ln_6"   href="trouble_C_8.xml" />
+    <LINK id="ln_7"   href="trouble_C_9.xml" />
+    <LINK id="ln_8"   href="trouble_C_10.xml" />
+    <LINK id="ln_9"   href="trouble_C_11.xml" />
+    <LINK id="ln_10"   href="trouble_C_12.xml" />
+    <LINK id="ln_11"   href="trouble_C_13.xml" />
+    <LINK id="ln_12"   href="trouble_C_23.xml" />
+    <LINK id="ln_13"   href="trouble_C_24.xml" />
+    <LINK id="ln_14"   href="trouble_C_25.xml" />
+    <LINK id="ln_15"   href="trouble_C_26.xml" />
+    <LINK id="ln_16"   href="trouble_C_27.xml" />
+    <LINK id="ln_17"   href="trouble_C_28.xml" />
+    <LINK id="ln_18"   href="trouble_C_14.xml" />
+    <LINK id="ln_19"   href="trouble_C_15.xml" />
+    <LINK id="ln_20"   href="trouble_C_16.xml" />
+    <LINK id="ln_21"   href="trouble_C_17.xml" />
+    <LINK id="ln_22"   href="trouble_C_18.xml" />
+    <LINK id="ln_23"   href="trouble_C_19.xml" />
+    <LINK id="ln_24"   href="trouble_C_20.xml" />
+    <LINK id="ln_25"   href="trouble_C_21.xml" />
+    <LINK id="ln_26"   href="trouble_C_22.xml" />
+    <TEXT  id="menu_item_0" group="menu_item" value="Hibaelhárítás" />
+    <TEXT  id="menu_item_1" group="menu_item" value="" />
+    <TEXT  id="menu_item_2" group="menu_item" value="" />
+    <TEXT  id="menu_item_3" group="menu_item" value="" />
+    <TEXT  id="menu_item_4" group="menu_item" value="" />
+    <TEXT  id="menu_item_5" group="menu_item" value="" />
+
+</RESOURCE>

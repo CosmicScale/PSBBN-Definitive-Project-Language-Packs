@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Regarder une vidéo DVD◆</LINE>
+	<LINE>Insérez le DVD dans le tiroir à disque sur le devant</LINE>
+	<LINE>de la console "PlayStation 2" et sélectionnez "Disque"</LINE>
+	<LINE>dans "Bibliothèque".</LINE>
+	<LINE>Le lecteur DVD dédié de la "PlayStation 2" démarre.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Veuillez noter】</LINE>
+	<LINE>・Ne retirez pas la carte mémoire (8 Mo) "PlayStation 2" dédiée</LINE>
+	<LINE>  sur laquelle le lecteur DVD est installé avant le début</LINE>
+	<LINE>  de la lecture de la vidéo DVD.</LINE>
+	<LINE>・Pour quitter une vidéo DVD, retirez le disque et, une fois</LINE>
+	<LINE>  le menu supérieur de "PlayStation BB Navigator" affiché,</LINE>
+	<LINE>  passez en mode veille. Pour plus d'informations sur la façon de</LINE>
+	<LINE>  passer en mode veille, consultez "Éteindre la PlayStation 2"</LINE>
+	<LINE>  dans "Opérations de base" de ce Guide d'utilisation.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Regarder des films enregistrés sur l'unité "Playstation BB"◆</LINE>
+	<LINE>Sélectionnez "Bibliothèque" ou "Favoris".</LINE>
+	<LINE>Sélectionnez le film que vous voulez regarder dans la liste</LINE>
+	<LINE>de films de l'album.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆À propos des commandes de lecture◆</LINE>
+	<LINE>Pendant la lecture d'un film, utilisez le menu d'opérations</LINE>
+	<LINE>(activé/désactivé avec la touche SELECT) avec la manette</LINE>
+	<LINE>analogique (DUALSHOCK 2).</LINE>
+	<LINE></LINE>
+	<LINE>・Menu d'opérations</LINE>
+	<LINE>@@IMG src="../images/moviemenu.png" x="0" y="0" w="502" h="153"@@</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE>・Manette analogique (DUALSHOCK 2)</LINE>
+	<LINE>@@IMG src="../images/movieacon.png" x="0" y="0" w="502" h="254"@@</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	</TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_36.xml" LnkNum="2"/>
+
+	<TEXT  id="menu_item_02" group="menu_item"  value="Regarder un film" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

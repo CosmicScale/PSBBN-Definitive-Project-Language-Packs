@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド・用語解説(feega)　2003.5.7  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="200" z="0" fontsize="12"  valign="center">
+	<LINE>Beachten Sie folgende Punkte bevor Sie sich bei feega</LINE>
+	<LINE>registrieren:</LINE>
+	<LINE>Für die Nutzung der feega-Dienste muss die PlayStation 2</LINE>
+	<LINE>vorher mit dem Internet verbunden sein.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Ihre Email Adresse bereithalten◆</LINE>
+	<LINE>Sie benötigen eine E-Mail-Adresse, um über Ihre</LINE>
+	<LINE>Accountdaten und andere Informationen informiert zu</LINE>
+	<LINE>werden. Sie können auch eine mobile E-Mail-</LINE>
+	<LINE>Adresse verwenden, wegen Zeichen- oder</LINE>
+	<LINE>Empfangsbeschränkungen werden E-Mails jedoch </LINE>
+	<LINE>möglicherweise nicht korrekt übermittelt. Bitte</LINE>
+	<LINE>verwenden Sie wenn möglich eine normale E-</LINE>
+	<LINE>Mail-Adresse.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Kreditkarte oder WebMoney eingeben◆</LINE>
+	<LINE>・Kreditkarte</LINE>
+	<LINE>  Stand Juni 2003 werden Kreditkarten von</LINE>
+	<LINE>  VISA, Master, JCB und Diners akzeptiert.</LINE>
+	<LINE>・WebMoney</LINE>
+	<LINE>  Webmoney ist eine Prepaid-Karte, die für</LINE>
+	<LINE>  Online-Zahlungen verwendet werden kann.</LINE>
+	<LINE>  Sie können diese in Ihrem örtlichen</LINE>
+	<LINE>  Lebensmittelgeschäft, Computerfachgeschäft oder</LINE>
+	<LINE>  Spieleladen kaufen.</LINE>
+	<LINE>	Für WebMoney gilt: 1 Punkt = 1 Yen.</LINE>
+	<LINE></LINE>
+	<LINE>  Weitere Informationen zu Webmoney finden Sie</LINE>
+	<LINE>  auf der WebMoney Homepage.</LINE>
+	<LINE>      WebMoney Homepage:</LINE>
+	<LINE>      http://www.webmoney.ne.jp/</LINE>
+	<LINE></LINE>
+	<LINE>  Bitte wenden Sie sich bei bei weiteren Fragen</LINE>
+	<LINE>  an den WebMoney Kundensupport:</LINE>
+	<LINE>      WebMoney Kundensupport</LINE>
+	<LINE>      Gebührenfrei  0120-364-033</LINE>
+	<LINE>      Öffnungszeiten: Wochentags 10:00-18:00</LINE>
+	<LINE>      (ausgenommen an Wochenenden und Feiertagen)</LINE>
+	<LINE>      Email-Adresse: support@webmoney.ne.jp</LINE>
+	<LINE></LINE>
+	<LINE>      WebMoney</LINE>
+	<LINE>      WebMoney Co. Ltd.</LINE>
+	<LINE>      Head Office 2-24-9 Kamiosaki, Shinagawa-ku,</LINE>
+	<LINE>      Tokyo</LINE>
+	<LINE></LINE>
+	<LINE>  Bitte beachten Sie, dass E-Mail-Anfragen</LINE>
+	<LINE>	möglicherweise nicht sofort beantwortet werden können.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Über Router-Einstellungen◆</LINE>
+	<LINE>Für die Nutzung von feega müssen möglicherweise Änderungen</LINE>
+	<LINE>an Ihren Router-Einstellungen vorgenommen werden.</LINE>
+	<LINE>Öffnen Sie die Router-Einstellungen des PlayStation BB</LINE>
+	<LINE>Navigators und richten Sie Port-Forwarding für Port</LINE>
+	<LINE>14020 ein, falls sich keine Verbindung mit dem feega-</LINE>
+	<LINE>Netzwerk herstellen lässt.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Tipps】</LINE>
+	<LINE>Bei der Konfiguration der Router-Einstellungen müssen</LINE>
+	<LINE>Sie möglicherweise Einstellungen von Ihrem Computer</LINE>
+	<LINE>aus vornehmen. Weitere Informationen finden Sie in</LINE>
+	<LINE>der Bedienungsanleitung Ihres Routers. </LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="term_C_3.xml" LnkNum="3"/>
+
+    <TEXT  id="menu_item_03" group="menu_item"  value="Erste Schritte" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

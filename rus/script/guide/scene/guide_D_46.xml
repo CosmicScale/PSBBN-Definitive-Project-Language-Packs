@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Создание и отправка письма◆</LINE>
+	<LINE>Выберите пункт "Написать письмо" в меню и нажмите кнопку &btn_enter;.</LINE>
+	<LINE>Укажите получателя, тему и напишите текст. Когда закончите</LINE>
+	<LINE>писать письмо выберите пункт "Отправить" и нажмите кнопку &btn_enter;.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Ответить и переслать◆</LINE>
+	<LINE>Выберите письмо и нажмите кнопку △. Выберите пункт "Ответить"</LINE>
+	<LINE>или "Переслать" в меню "Опции".</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Редактирование◆</LINE>
+	<LINE>Для редактирование письма в черновике выберите письмо,</LINE>
+	<LINE>которое вы хотите изменить из списка черновиков</LINE>
+	<LINE>и нажмите кнопку &btn_enter;.</LINE>
+	<LINE>Для изменения отправленного письма или письма в ожидании</LINE>
+	<LINE>выберите письмо, и нажмите кнопку △. Выберите пункт "Редактировать"</LINE>
+	<LINE>в меню "Опции".</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Отправить письмо в ожидании◆</LINE>
+	<LINE>Письма, которые не были отправлены из-за ошибок буду в списке ожиданий.</LINE>
+	<LINE>Чтобы отправить такое письмо выберите его и нажмите кнопку △.</LINE>
+	<LINE>Выберите пункт "Отправить" в меню "Опций". Вы можете отправить</LINE>
+	<LINE>за раз несколько таких писем. Выберите пункт "Отправка и получение"</LINE>
+	<LINE>в меню почтового клиента и нажмите кнопку &btn_enter;. Выберите пункт</LINE>
+	<LINE>"Отправить письма в ожидании".</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Совет】</LINE>
+	<LINE>・Для указания получателя, сохраненного в адресной книге,</LINE>
+	<LINE>  выберите поле ввода получателя и нажмите кнопку △.</LINE>
+	<LINE>  Выберите пункт "Адресная книга" в меню "Опции". </LINE>
+	<LINE>・Если вы хотите указать несколько адресов эл. почты</LINE>
+	<LINE>  в качестве получателя, то разделите их, используя запятые.</LINE>
+	<LINE>・Для сохранения письма в виде черновика нажмите кнопку &btn_back;</LINE>
+	<LINE>  на экране редактирования или создания письма. Выберите "Да"</LINE>
+	<LINE>  на экране прерывания создания письма и нажмите кнопку &btn_enter;.</LINE>
+	<LINE>  Далее выберите "Да" на экране подтверждения сохранения</LINE>
+	<LINE>  письма в черновике, и нажмите кнопку &btn_enter;. Письмо будет</LINE>
+	<LINE>  сохранено в списке черновиков.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_43.xml" LnkNum="4"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Отправка эл. почты" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

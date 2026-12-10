@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+	<SCRIPT id="main" src="hddclear.amx" type="binary/small"/>
+	<SCRIPT id="focus" src="../parts/focus.amx" type="binary/small"/>
+	<SCRIPT id="window" src="../parts/window.amx" type="binary/small"/>
+	<SCRIPT id="label_item" src="../parts/label_item.amx" type="binary/small"/>
+	<SCRIPT id="confirm_ok" src="../parts/confirm_ok.amx" type="binary/small"/>
+	<SCRIPT id="confirm_d" src="../parts/confirm_d.amx" type="binary/small"/>
+	<SCRIPT id="confirm_yesno" src="../parts/confirm_yesno.amx" type="binary/small"/>
+	<SCRIPT id="confirm_moment" src="../parts/confirm_moment.amx" type="binary/small"/>
+
+	<LINK id="bg" href="../common/bg.xml" />
+	<LINK id="top" href="../top.xml"/>
+	<LINK id="utility_top" href="../top.xml"/>
+
+	<TEXT id="msgutil_btn_enter"	value='Eingabe' />
+	<TEXT id="msgutil_btn_back"	value='Zurück' />
+	<TEXT id="msgutil_common_yes"	value='Ja' />
+	<TEXT id="msgutil_common_no"	value='Nein' />
+	<TEXT id="msgutil_common_start"	value='Start' />
+	<TEXT id="msgutil_common_cancel_ask"	value='Abbrechen. Sind Sie sicher?' />
+
+	<TEXT id="msgutil_maintanance_hdd_erase_start_1"	value='Auf dem PlayStation®BB Adapter gespeicherte Daten löschen. ' />
+	<TEXT id="msgutil_maintanance_hdd_erase_start_2"	value='Bitte lesen Sie den PlayStation®BB Guide bevor Sie fortfahren. ' />
+	<TEXT id="msgutil_maintanance_hdd_erase_notice_1"	value='Alle Daten auf dem PlayStation®BB Adapter werden gelöscht. Gelöschte Daten können nicht wiederhergestellt werden.' />
+	<TEXT id="msgutil_maintanance_hdd_erase_notice_2"	value='Sind Sie sicher?' />
+	<TEXT id="msgutil_maintanance_hdd_erase_ask"	value='Der Löschvorgang dauert ca. 70 Minuten. Möchten Sie den Löschvorgang jetzt starten? ' />
+	<TEXT id="msgutil_maintanance_hdd_erase_wait1"	value='Löschvorgang der Daten auf dem PlayStation®BB Adapter wird vorbereitet. Bitte warten... ' />
+	<TEXT id="msgutil_maintanance_hdd_erase_wait2"	value='Bitte schalten Sie ihre PlayStation®2 nicht aus.' />
+	<TEXT id="msgutil_maintanance_hdd_erase_1"	value='Daten auf dem PlayStation®BB Adapter werden gelöscht. ' />
+	<TEXT id="msgutil_maintanance_hdd_erase_2"	value='Schalten Sie Ihre PlayStation®2 nicht aus und entfernen Sie nicht den PlayStation®BB Adapter. ' />
+	<TEXT id="msgutil_maintanance_hdd_erase_complete_1"	value='Der Löschvorgang aller Daten auf dem PlayStation®BB Adapter wurde abgeschlossen. ' />
+	<TEXT id="msgutil_maintanance_hdd_erase_complete_2"	value='Zum fortfahren &btn_enter; drücken. ' />
+	<TEXT id="msgutil_maintanance_hdd_erase_fail_1"	value='Daten auf dem PlayStation®BB Adapter konnten nicht gelöscht werden. ' />
+	<TEXT id="msgutil_maintanance_hdd_erase_fail_2"	value='Bitte kontaktieren Sie den Sony Computer Entertainment Inc Kundensupport. ' />
+
+</RESOURCE>

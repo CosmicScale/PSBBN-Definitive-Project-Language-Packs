@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Sie können Ihre Speicherdaten über das Speicherdaten-</LINE>
+	<LINE>Dienstprogramm überprüfen und verwalten.</LINE>
+	<LINE>Ihre Speicherdaten können an den folgenden zwei</LINE>
+	<LINE>Speicherorten verwaltet werden:</LINE>
+	<LINE></LINE>
+	<LINE>・Memory Card</LINE>
+	<LINE>  Verwaltet die auf der PlayStation 2 Memory Card (8MB) oder</LINE>
+	<LINE>  PlayStation Memory Card (SCPH-1020) gespeicherten Daten.</LINE>
+	<LINE></LINE>
+	<LINE>・Ordner</LINE>
+	<LINE>  Verwaltet die Speicherdaten, die auf Ihrem PlayStation BB</LINE>
+	<LINE>  Adapter gespeichert sind. Sie können Spielstände von einer</LINE>
+	<LINE>  Memory Card importieren und diese in Ordner gruppieren.</LINE>
+	<LINE>	Es können mehrere Ordner erstellt werden.</LINE>
+	<LINE></LINE>
+	<LINE>Die am jeweiligen Speicherort gespeicherten Daten können über</LINE>
+	<LINE>das Optionsmenü kopiert, verschoben oder gelöscht werden.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Tipps】</LINE>
+	<LINE>Größe und freier Speicherplatz werden in den folgenden</LINE>
+	<LINE>Einheiten angezeigt:</LINE>
+	<LINE>・1 Gigabyte = 1,024 Megabytes</LINE>
+	<LINE>・1 Megabyte = 1,024 Kilobytes</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Hinweis】</LINE>
+	<LINE>・Manche Speicherdaten können nicht verschoben werden.</LINE>
+	<LINE>・Wenn Sie eine Memory Card (SCPH-1020) verwenden, stecken</LINE>
+	<LINE>  Sie diese nur ein, wenn die Standby-Leuchte an der</LINE>
+	<LINE>  Vorderseite der PlayStation 2 grün leuchtet (Gerät ist</LINE>
+	<LINE>  eingeschaltet). Entfernen Sie die Memory Card, bevor</LINE>
+	<LINE>	die Standby-Leuchte rot leuchtet (Gerät ist im Standby-</LINE>
+	<LINE>	Modus).</LINE>
+	<LINE>・Bei Verwendung des PlayStation 2 Multi-Tap (SCPH-10090)</LINE>
+	<LINE>  können nur die Memory Card Steckplätze 1-A und 2-A</LINE>
+	<LINE>  verwendet werden.</LINE>
+	<LINE></LINE>
+	<LINE>Ordner können über das Optionsmenü erstellt, kopiert,</LINE>
+	<LINE>umbenannt oder gelöscht werden.</LINE>
+	<LINE></LINE>
+	<LINE>Um einen neuen Ordner zu erstellen, wählen Sie auf dem</LINE>
+	<LINE>Bildschirm, auf dem links "Memory Card" und "Ordner"</LINE>
+	<LINE>angezeigt werden, "Ordner" aus und drücken Sie die △-Taste.</LINE>
+	<LINE>Wählen Sie nun im Optionsmenü den Punkt "Ordner erstellen"</LINE>
+	<LINE>aus.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Hinweis】</LINE>
+	<LINE>Sie können keine Ordner in einen anderen Ordner kopieren.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_53.xml" LnkNum="4"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Speicherdaten-Dienstprogramm" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

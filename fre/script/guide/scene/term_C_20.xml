@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  用語解説　2003 5.8  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="false" width="346.0" visible="13" x="270" y="200" z="0" fontsize="13" valign="center">
+    <LINE>Un nombre qui représente la quantité d'informations par seconde.</LINE>
+    <LINE>L'unité est le "bps" (bit par seconde), qui se lit "BPS".</LINE>
+    <LINE></LINE>
+    <LINE>La qualité sonore et la taille des données musicales diffèrent</LINE>
+    <LINE>selon le débit binaire. Avec la chaîne musicale, vous pouvez</LINE>
+    <LINE>sélectionner le débit binaire des données musicales à extraire</LINE>
+    <LINE>vers le lecteur audio, parmi 132 kbps, 105 kbps et 66 kbps.</LINE>
+    <LINE>Par exemple, 105 kbps signifie 105 000 bits d'informations par</LINE>
+    <LINE>seconde. Plus ce nombre est élevé, plus il contient d'informations</LINE>
+    <LINE>pour reproduire la musique. En général, 105 kbps est donc mieux</LINE>
+    <LINE>que 66 kbps, et 132 kbps est mieux que 105 kbps. Cependant, plus</LINE>
+    <LINE>le nombre est grand, plus la taille des données musicales est</LINE>
+    <LINE>grande.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="term_B_3.xml" LnkNum="18"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Débit binaire" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

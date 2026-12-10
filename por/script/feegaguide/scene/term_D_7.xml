@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド・用語解説(feega)　2003.5.7  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="200" z="0" fontsize="12"  valign="center">
+	<LINE>Compre conteúdo/serviços compatíveis com feega.</LINE>
+	<LINE>Sony Finance International Co. Ltd. coletará taxas para</LINE>
+	<LINE>conteúdo/serviços pagos que podem ser comprados usando</LINE>
+	<LINE>feega em nome do provedor de conteúdo/serviço.</LINE>
+	<LINE>Ao comprar conteúdo/serviços, siga as instruções</LINE>
+	<LINE>na tela.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Dicas】</LINE>
+    <LINE>Ao comprar conteúdo/serviços, você será</LINE>
+    <LINE>notificado na tela, além de receber um e-mail com os</LINE>
+    <LINE>números de recepção e consulta, necessários para</LINE>
+    <LINE>atendimento na central de atendimento feega. Anote</LINE>
+    <LINE>e guarde-os em local seguro.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Selecione Conteúdo/Serviços para Comprar◆</LINE>
+	<LINE>Lista o conteúdo/serviços disponíveis para compra.</LINE>
+	<LINE>Um dos seguintes ícones será exibido na</LINE>
+	<LINE>tela de seleção de conteúdo/serviço.</LINE>
+	<LINE>@@IMG src="../images/feegaicon.png" x="0" y="0" w="430" h="165"@@</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Escolha um Plano◆</LINE>
+	<LINE>A validade e as taxas do conteúdo/serviço são determinadas pela</LINE>
+	<LINE>seleção do plano.</LINE>
+	<LINE>Os tipos de planos incluem planos contínuos e planos de</LINE>
+	<LINE>período fixo.</LINE>
+	<LINE></LINE>
+	<LINE>・Plano Contínuo</LINE>
+	<LINE>  Um valor fixo será debitado todo mês até que você</LINE>
+	<LINE>  cancele, independentemente de como você usa o conteúdo/serviço.</LINE>
+	<LINE>  O único método de pagamento é cartão de crédito, e você precisa</LINE>
+	<LINE>  cadastrar as informações do seu cartão de crédito no feega.</LINE>
+	<LINE>  O mês comprado é gratuito a partir da data da</LINE>
+	<LINE>  compra até o final do mês. Você será</LINE>
+	<LINE>  cobrado pelo mês inteiro, independentemente da</LINE>
+	<LINE>  data de cancelamento. Se você comprar ou cancelar o mesmo</LINE>
+	<LINE>  plano contínuo várias vezes no mesmo mês,</LINE>
+	<LINE>  você será cobrado pelo mês inteiro.</LINE>
+	<LINE>・Plano de Período Fixo</LINE>
+	<LINE>  A taxa será deduzida de acordo com o período definido.</LINE>
+	<LINE>  Cartões de crédito e WebMoney são aceitos.</LINE>
+	<LINE>  Conteúdos/serviços não podem ser usados após a data de</LINE>
+	<LINE>  validade, mas você pode estender o período comprando o</LINE>
+	<LINE>  mesmo conteúdo/serviços durante o período especificado.</LINE>
+	<LINE>  Uma vez comprados, planos de período fixo não podem ser</LINE>
+	<LINE>  cancelados.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Ver Histórico de Uso do Serviço◆</LINE>
+	<LINE>Você pode verificar o histórico de uso de conteúdo/</LINE>
+	<LINE>serviços comprados em "Ver Detalhes de Uso do Serviço".</LINE>
+	<LINE></LINE>
+	<LINE>No caso do plano contínuo, o mês de início de uso</LINE>
+	<LINE>é gratuito, então o histórico de uso pode ser</LINE>
+	<LINE>verificado a partir do mês seguinte ao mês em que</LINE>
+	<LINE>a cobrança começou. Além disso, o valor usado para o</LINE>
+	<LINE>mês atual será exibido a partir do último dia do</LINE>
+	<LINE>mês atual.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Ver Serviços Disponíveis◆</LINE>
+	<LINE>Você pode verificar conteúdo/serviços disponíveis dentro da</LINE>
+	<LINE>data de validade na "Lista de Serviços Disponíveis".</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="term_C_6.xml" LnkNum="2"/>
+
+    <TEXT  id="menu_item_03" group="menu_item"  value="Comprar Conteúdo/Serviços" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

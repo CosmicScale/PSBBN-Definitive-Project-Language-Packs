@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2003.4.11  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="15" margin="5" valign="center">
+	<LINE>"PlayStation 2"のネットワーク設定や接続テストを行います。</LINE>
+	<LINE>"PlayStation BB Navigator"の機能を充分にお楽しみいただくため</LINE>
+	<LINE>には、必ず設定をしてネットワークに接続し、常に最新のバージョン</LINE>
+	<LINE>でお使いください。</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆確認・変更◆</LINE>
+	<LINE>設定した内容の確認や変更を行います。</LINE>
+	<LINE>"PlayStation BB Navigator"をインストールしたあと初めて起動した</LINE>
+	<LINE>ときに行うネットワーク設定をキャンセルして、あとから設定すると</LINE>
+	<LINE>きも、この項目から行います。</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【ご注意】</LINE>
+	<LINE>・ネットワーク設定は、加入しているインターネットサービスプロバ</LINE>
+	<LINE>  イダーから提供される資料などに従って行ってください。</LINE>
+	<LINE>・ネットワークを利用するゲームなどのソフトウェアによっては、そ</LINE>
+	<LINE>  のソフトウェアでネットワークを設定する必要があります。詳しく</LINE>
+	<LINE>  は、各ソフトウェアの解説書をご覧ください。</LINE>
+	<LINE>・ルータの設定はルータに保存されています。内容を確認したり変更</LINE>
+	<LINE>  したりしたい場合は、ルータの設定画面を表示してください。</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆ルータ設定について◆</LINE>
+	<LINE>必要に応じて､"PlayStation BB Navigator"からルータを設定するこ</LINE>
+	<LINE>とができます。設定する内容について詳しくは、お使いの機器の取扱</LINE>
+	<LINE>説明書と、加入しているインターネットサービスプロバイダーから提</LINE>
+	<LINE>供される資料などをご覧ください。</LINE>
+	<LINE>ルータ設定を終了するには、ルータ設定画面左上の「ファイル」から</LINE>
+	<LINE>「終了」を選び、&btn_enter;ボタンを押します。</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【ご注意】</LINE>
+	<LINE>"PlayStation BB Navigator"で使用するポート番号は、80、443、</LINE>
+	<LINE>8080です。ネットワークを利用するゲームなどのソフトウェアによっ</LINE>
+	<LINE>ては、専用のポート番号が必要となる場合があります。詳しくは、各</LINE>
+	<LINE>ソフトウェアの解説書をご覧ください。</LINE>
+	<LINE></LINE>
+	<LINE>◆ルータ設定での文字入力について</LINE>
+	<LINE>アナログコントローラ(DUALSHOCK 2)で、画面キーボードを操作しま</LINE>
+	<LINE>す。</LINE>
+	<LINE></LINE>
+	<LINE>・アナログコントローラ(DUALSHOCK 2)</LINE>
+	<LINE>@@IMG src="../images/router_controller_&btn_enter_name;.png" x="0" y="0" w="502" h="169"@@</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE>・画面キーボード</LINE>
+	<LINE>@@IMG src="../images/router_SW_KBD.png" x="0" y="0" w="502" h="240"@@</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【ヒント】</LINE>
+	<LINE>USBマウスで操作することもできます。画面キーボード上のキーをUSB</LINE>
+	<LINE>マウスでクリックします。</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆接続テスト◆</LINE>
+	<LINE>ネットワークに正しく接続できるかどうか、接続テストを行うことが</LINE>
+	<LINE>できます。</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【ご注意】</LINE>
+	<LINE>回線が混んでいる場合、接続テストに失敗することがあります。この</LINE>
+	<LINE>ような場合は、時間をおいてから、もう一度試してみてください。</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_53.xml" LnkNum="2"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="ネットワーク設定" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

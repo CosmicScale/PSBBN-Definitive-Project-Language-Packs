@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>В навигационное меню "PlayStation BB Unit" можно добавить</LINE>
+	<LINE>до 4 разных ярлыков для игр.</LINE>
+	<LINE>Игры, добавленные в навигационное меню, можно</LINE>
+	<LINE>запустить отовсюду, откуда можно открыть данное меню.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Добавление ярлыка◆</LINE>
+	<LINE>Ярлык можно добавить из "Коллекции" в категории "Моя коллекция игр"</LINE>
+	<LINE>Выберите игру, которую хотите добавить и намжите кнопку △.</LINE>
+	<LINE>Выберите пункт "Добавить в навигационное меню" во вкладке "Подробнее".</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Запуск игры по ярлыку◆</LINE>
+	<LINE>Нажмите кнопку SELECT для отображения навигационного меню.</LINE>
+	<LINE>Выберите игру, которую хотите запустить и нажмите кнопку &btn_enter;.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Удаление ярлыка◆</LINE>
+	<LINE>Выберите ярлык, который вы хотите убрать из навигационного меню</LINE>
+	<LINE>и нажмите кнопку △. Выберите пункт "Убрать из навигационного меню"</LINE>
+	<LINE>на экране опций.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Внимание!】</LINE>
+	<LINE>・Данное действие не удалит саму игру со системы.</LINE>
+	<LINE>・Если игру можно удалить, то ярлык на экране меню</LINE>
+	<LINE>  навигации не будет убран, даже если сама игра</LINE>
+	<LINE>  удалена с "PlayStation BB Unit".</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_15.xml" LnkNum="5"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Ярлык для игры" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

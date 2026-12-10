@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  困ったときは　2003.4.11  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" scrollbar="true" skipline="1" width="380.0" visible="13" x="270" y="110" z="0" fontsize="13" >
+	<LINE>Q.16</LINE>
+	<LINE>  Titel können nicht in den Music Channel importiert werden.</LINE>
+	<LINE></LINE>
+	<LINE>A.16</LINE>
+	<LINE>・Das Speichermedium des Audioplayers ist kopiergeschützt.</LINE>
+	<LINE>  →Wenn das Speichermedium kopiergeschützt ist, können die</LINE>
+	<LINE>   darauf gespeicherten Informationen nicht bearbeitet und</LINE>
+	<LINE>   importiert werden. Heben Sie den Kopierschutz des</LINE>
+	<LINE>	 Speichermediums auf.</LINE>
+	<LINE>・Sie versuchen, Titel zu importieren, die von einem anderen</LINE>
+	<LINE>  PlayStation BB Adapter, einem Computer oder einem</LINE>
+	<LINE>  Audiogerät stammen.</LINE>
+	<LINE>  →Nur Titel, die über denselben PlayStation BB Adapter exportiert</LINE>
+	<LINE>   wurden, können importiert werden.</LINE>
+	<LINE>・Der ursprüngliche Titel oder das Album wurde vom PlayStation BB</LINE>
+	<LINE>  Adapter gelöscht.</LINE>
+	<LINE>  →Titel oder Alben, die auf dem PlayStation BB Adapter gelöscht</LINE>
+	<LINE>   wurden, können nicht importiert werden.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="trouble_B_3.xml" LnkNum="16"/>
+
+    <TEXT  id="menu_item_0" group="menu_item" value="Q.16" />
+    <TEXT  id="menu_item_1" group="menu_item" value="" />
+    <TEXT  id="menu_item_2" group="menu_item" value="" />
+    <TEXT  id="menu_item_3" group="menu_item" value="" />
+    <TEXT  id="menu_item_4" group="menu_item" value="" />
+    <TEXT  id="menu_item_5" group="menu_item" value="" />
+
+</RESOURCE>

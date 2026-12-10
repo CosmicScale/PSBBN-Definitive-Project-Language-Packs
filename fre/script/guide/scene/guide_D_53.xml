@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Vous pouvez modifier ou vérifier les paramètres système de la</LINE>
+	<LINE>"PlayStation 2".</LINE>
+	<LINE>Lorsque "PlayStation BB Navigator" est installé, les options</LINE>
+	<LINE>"Saisie de caractères", "Clavier" et "Souris" sont ajoutées</LINE>
+	<LINE>aux paramètres.</LINE>
+	<LINE></LINE>
+	<LINE>◆Paramètres système</LINE>
+	<LINE>・Informations de version</LINE>
+	<LINE>  Le nom du modèle de la console "PlayStation 2" est affiché.</LINE>
+	<LINE>・Adresse MAC</LINE>
+	<LINE>  Affiche l'adresse MAC attribuée au connecteur RÉSEAU</LINE>
+	<LINE>  de la carte réseau dédiée à la "PlayStation 2".</LINE>
+	<LINE>・Lecteur DVD</LINE>
+	<LINE>  La version du lecteur DVD dédié à la "PlayStation 2" est</LINE>
+	<LINE>  affichée.</LINE>
+	<LINE>・Pilote PlayStation®</LINE>
+	<LINE>　La version est affichée.</LINE>
+	<LINE>・Diagnostic</LINE>
+	<LINE>  Définit si le disque doit être diagnostiqué automatiquement</LINE>
+	<LINE>  pour une lecture optimale.</LINE>
+	<LINE></LINE>
+	<LINE>◆Date et heure</LINE>
+	<LINE>・Réglage de l'horloge</LINE>
+	<LINE>  Règle l'heure de l'horloge intégrée à la "PlayStation 2".</LINE>
+	<LINE>・Format de l'heure</LINE>
+	<LINE>  Choisissez l'affichage sur 12 heures ou 24 heures.</LINE>
+	<LINE>・Date</LINE>
+	<LINE>  Sélectionnez l'ordre d'affichage de la date.</LINE>
+	<LINE>・Heure d'été</LINE>
+	<LINE>  Sélectionnez l'heure d'été" dans certaines zones à l'étranger.</LINE>
+	<LINE>・Fuseau horaire</LINE>
+	<LINE>  Choisissez le fuseau horaire approprié.</LINE>
+	<LINE></LINE>
+	<LINE>◆Écran</LINE>
+	<LINE>・Taille de l'écran</LINE>
+	<LINE>・Sortie vidéo composante</LINE>
+	<LINE>  Définissez ceci lorsque vous vous connectez à un téléviseur</LINE>
+	<LINE>  avec une entrée vidéo composante ou une entrée multi AV</LINE>
+	<LINE>  qui prend en charge les signaux de sortie de la "PlayStation 2"</LINE>
+	<LINE>  à l'aide d'un câble (vendu séparément). Pour plus de détails,</LINE>
+	<LINE>  référez-vous au manuel d'instructions de la "PlayStation 2".</LINE>
+	<LINE></LINE>
+	<LINE>◆Son</LINE>
+	<LINE>・Sortie numérique (optique)</LINE>
+	<LINE>  Règle la sortie du terminal DIGITAL OUT (OPTICAL) de la</LINE>
+	<LINE>  "PlayStation 2". Sélectionnez "Activé" lors de la connexion</LINE>
+	<LINE>  d'un appareil audio, etc., avec un câble de connexion</LINE>
+	<LINE>  numérique optique.</LINE>
+	<LINE></LINE>
+	<LINE>◆Langue</LINE>
+	<LINE>・Langue</LINE>
+	<LINE>  Sélectionnez la langue utilisée pour l'affichage à l'écran.</LINE>
+	<LINE></LINE>
+	<LINE>◆Saisie de caractères</LINE>
+	<LINE>・Saisie en japonais</LINE>
+	<LINE>  Sélectionnez la méthode de saisie du japonais avec un clavier USB.</LINE>
+	<LINE>・Raccourcis clavier</LINE>
+	<LINE>  Sélectionnez la méthode des raccourcis de saisie de caractères</LINE>
+	<LINE>  utilisés avec le clavier USB.</LINE>
+	<LINE></LINE>
+	<LINE>◆Clavier</LINE>
+	<LINE>・Type</LINE>
+	<LINE>  Définit le type de clavier USB.</LINE>
+	<LINE>・Délai de répétition</LINE>
+	<LINE>  Définit le temps qui s'écoule entre l'appui sur une touche</LINE>
+	<LINE>  et le début de la répétition.</LINE>
+	<LINE>・Vitesse de répétition</LINE>
+	<LINE>  Définit la vitesse de répétition de la saisie lorsque la touche est</LINE>
+	<LINE>  maintenue enfoncée.</LINE>
+	<LINE></LINE>
+	<LINE>◆Souris</LINE>
+	<LINE>・Type</LINE>
+	<LINE>  Définit le bouton pour valider :</LINE>
+	<LINE>   ・Gaucher : sélectionner avec le bouton droit</LINE>
+	<LINE>   ・Droitier : sélectionner avec le bouton gauche</LINE>
+	<LINE>・Vitesse du curseur</LINE>
+	<LINE>・Vitesse du double clic</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Conseils】</LINE>
+	<LINE>Selon la "PlayStation 2" que vous utilisez, d'autres options de</LINE>
+	<LINE>paramètres peuvent être affichées. Pour plus de détails sur les</LINE>
+	<LINE>options de paramétrage autres que celles-ci, veuillez vous référer</LINE>
+	<LINE>au manuel d'instructions de la "PlayStation 2".</LINE>
+	</TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_53.xml" LnkNum="1"/>
+
+	<TEXT  id="menu_item_02" group="menu_item"  value="Paramètres du système" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

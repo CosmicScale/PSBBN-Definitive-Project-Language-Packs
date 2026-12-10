@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2003.4.11  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="15" margin="5" valign="center">
+	<LINE>「コレクション」の「ディスク」から操作します。</LINE>
+	<LINE>音楽CD内のトラックを一覧表示する画面で、画面右下の操作メニュー</LINE>
+	<LINE>から「●」(録音)を選びます。</LINE>
+	<LINE>「コレクション」に新しいアルバムが作成され、その中に音楽CD内の</LINE>
+	<LINE>全トラックが保存されます。</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【ご注意】</LINE>
+	<LINE>・"PlayStation BB Navigator"をインストールしたあと初めて音楽CD</LINE>
+	<LINE>  を録音するときは、録音が始まる前に、"PlayStation BB Unit"内</LINE>
+	<LINE>  にミュージックチャンネルで使用する領域が作成されます。</LINE>
+	<LINE>  空き容量が足りず作成に失敗した場合は、ゲームコレクションから</LINE>
+	<LINE>  "PlayStation BB Unit"にインストールしたゲームを削除し、空き</LINE>
+	<LINE>  容量を増やしてください。</LINE>
+	<LINE>  "PlayStation BB Unit"内の領域について詳しくは、</LINE>
+	<LINE>　"PlayStation BB"ガイド「用語解説」の「領域」をご覧ください。</LINE>
+	<LINE>・録音中に&btn_back;ボタンを押すと、録音がキャンセルされます。</LINE>
+	<LINE>  "PlayStation BB Unit"に新しいアルバムは作成されません。</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆チェックアウトする音楽データの音質を設定する◆</LINE>
+	<LINE>音楽CDを"PlayStation BB Unit"に録音するとき、音楽データの音質</LINE>
+	<LINE>(ビットレート)を設定することができます。ここで設定するのは、</LINE>
+	<LINE>オーディオプレーヤーに転送(チェックアウト)する音楽データの音質</LINE>
+	<LINE>です。</LINE>
+	<LINE>ビットレートは、あらかじめ132kbpsに設定されています。</LINE>
+	<LINE>「コレクション」のトップ画面で、画面左側の「オーディオプレー</LINE>
+	<LINE>ヤー」を選んだ状態で△ボタンを押します。オプションメニューの</LINE>
+	<LINE>「設定」から操作します。</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【ご注意】</LINE>
+	<LINE>"PlayStation BB Unit"に録音した音楽データのビットレートは、</LINE>
+	<LINE>録音後に変更することはできません。</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【ヒント】</LINE>
+	<LINE>・高い音質のビットレートで録音してチェックアウトした音楽データ</LINE>
+	<LINE>  は、低い音質で録音してチェックアウトした音楽データと比べて、</LINE>
+	<LINE>  音質はよくなりますがデータのサイズは大きくなります。</LINE>
+	<LINE>・"PlayStation BB Unit"で再生するときは、音楽データの音質は</LINE>
+	<LINE>  ビットレートの設定に関わらず一定です。</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_22.xml" LnkNum="2"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value='音楽CDを"PlayStation BB Unit"に録音する' />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

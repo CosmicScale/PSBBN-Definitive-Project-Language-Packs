@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  用語解説　2004 5.28  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="200" z="0" fontsize="13" valign="center">
+	<LINE>Partitionen sind Speicherplätze, die auf der Festplatte selbst</LINE>
+	<LINE>unterteilt sind.</LINE>
+	<LINE></LINE>
+	<LINE>Beim PlayStation BB Navigator bezieht sich dies auf den innerhalb</LINE>
+	<LINE>dem PlayStation BB Adapter erstellten Speicherort für die Daten</LINE>
+	<LINE>(Inhalte) der einzelnen Kanäle. Eine Partition wird wie folgt verwendet:</LINE>
+	<LINE></LINE>
+	<LINE>@@IMG src="../images/partitionA.png" x="0" y="0" w="474" h="436"@@</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE>Jeder Kanal verwaltet Inhalte innerhalb seiner eigenen Partition.</LINE>
+	<LINE>Die Speichergröße einer Partition kann dabei nicht vergrößert</LINE>
+	<LINE>werden. Somit können Sie in einem Kanal keine Inhalte mehr</LINE>
+	<LINE>speichern, wenn in seiner Partition nicht genügend freier</LINE>
+	<LINE>Speicherplatz vorhanden ist.</LINE>
+	<LINE>Wenn Sie in diesem Fall weitere Inhalte speichern möchten,</LINE>
+	<LINE>können Sie nicht benötigte Inhalte des Kanals löschen, um</LINE>
+	<LINE>den freien Speicherplatz zu erweitern.</LINE>
+	<LINE></LINE>
+	<LINE>@@IMG src="../images/partitionB.png" x="0" y="0" w="403" h="195"@@</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Hinweis】</LINE>
+	<LINE>Durch das Löschen von Inhalten aus den Favoriten wird kein</LINE>
+	<LINE>Speicherplatz freigegeben.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="term_B_3.xml" LnkNum="19"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Partition" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

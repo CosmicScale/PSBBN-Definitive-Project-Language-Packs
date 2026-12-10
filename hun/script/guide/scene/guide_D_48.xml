@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>A Levelezés használatához szükséges alapbeállítások,</LINE>
+	<LINE>az e-mail írásával kapcsolatos beállítások, valamint a</LINE>
+	<LINE>szerverbeállítások itt ellenőrizhetők és módosíthatók.</LINE>
+	<LINE>Válaszd a "Beállítások" lehetőséget a Levelezés menüben.</LINE>
+	<LINE></LINE>
+	<LINE>◆Fogadási beállítások</LINE>
+	<LINE>・Levél ellenőrzése</LINE>
+	<LINE>  Állítsd be, milyen időközönként ellenőrizze a rendszer,</LINE>
+	<LINE>  érkezett-e új e-mail a szerverre. Új levél érkezésekor ikon</LINE>
+	<LINE>  jelenik meg a képernyő jobb felső sarkában.</LINE>
+	<LINE>・Értesítési hang</LINE>
+	<LINE>  Beállítható, hogy új e-mail érkezésekor hangjelzés legyen.</LINE>
+	<LINE>・Levélméret-korlát</LINE>
+	<LINE>  Csak a megadott méretnél kisebb e-mailek fogadhatók.</LINE>
+	<LINE></LINE>
+	<LINE>◆Levélírási beállítások</LINE>
+	<LINE>・Aláírás</LINE>
+	<LINE>  A kimenő levelekhez automatikusan hozzáadott aláírás beállítása.</LINE>
+	<LINE>  Saját szöveg is megadható aláírásként.</LINE>
+	<LINE>・Eredeti üzenet idézése</LINE>
+	<LINE>  Meghatározza, hogy a válaszlevél tartalmazza-e az eredeti</LINE>
+	<LINE>  üzenet szövegét.</LINE>
+	<LINE></LINE>
+	<LINE>◆Speciális szerverbeállítások</LINE>
+	<LINE>・Hitelesítési mód</LINE>
+	<LINE>  Állítsd be, ha APOP használatával szeretnél e-maileket</LINE>
+	<LINE>  küldeni és fogadni.</LINE>
+	<LINE>・Bejövő levelek megőrzése a szerveren</LINE>
+	<LINE>  Beállítható, hogy a letöltött levelek a szerveren maradjanak-e.</LINE>
+	<LINE>・SMTP portszám</LINE>
+	<LINE>・POP3 portszám</LINE>
+	<LINE>・POP az SMTP előtt</LINE>
+	<LINE>・SMTP hitelesítés</LINE>
+	<LINE>　　・SMTP hitelesítési felhasználónév</LINE>
+	<LINE>　　・Jelszó</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Tippek】</LINE>
+	<LINE>Alapértelmezés szerint az SMTP portszám 25, a POP3</LINE>
+	<LINE>portszám pedig 110.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_43.xml" LnkNum="6"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Beállítások módosítása" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

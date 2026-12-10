@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+	<SCRIPT id="main" src="file:/opt0/bn/script/game/boot_game3.amx" type="binary/small"/>
+	<SCRIPT id="focus" src="file:/opt0/bn/script/parts/focus.amx" type="binary/small"/>
+	<SCRIPT id="confirm_d" src="file:/opt0/bn/script/parts/confirm_d.amx" type="binary/small"/>
+	<SCRIPT id="confirm_moment" src="file:/opt0/bn/script/parts/confirm_moment.amx" type="binary/small"/>
+	<SCRIPT id="scroll_bar" src="file:/opt0/bn/script/parts/scroll_bar.amx" type="binary/small"/>
+	<SCRIPT id="confirm_yesno2" src="file:/opt0/bn/script/game/confirm_yesno2.amx" type="binary/small"/>
+	<SCRIPT id="notice" src="file:/opt0/bn/script/game/notice.amx" type="binary/small"/>
+
+	<TEXT id="msggame_warn_wait"	value='Lancement du jeu en cours, veuillez patienter.' />
+	<TEXT id="msggame_warn_wait2"	value='' />
+	<TEXT id="msggame_warn_console_power"	value='Ne pas éteindre le système PlayStation®2.' />
+	<TEXT id="msggame_warn_console_disctray"	value='Ne pas ouvrir le lecteur de disque.' />
+	<TEXT id="msggame_execdisc_loadingfail"	value='Échec de la lecture du disque.' />
+	<TEXT id="msggame_execdisc_insertdisc"	value='Veuillez insérer un disque.' />
+	<TEXT id="msggame_execdisc_wrongdisc"	value='Disque incorrect.' />
+	<TEXT id="msggame_execdisc_nostart"	value='Ce jeu ne peut pas être lancé.' />
+	<TEXT id="msggame_execdisc_dataerr1"	value='Les données sont corrompues.' />
+	<TEXT id="msggame_execdisc_dataerr2"	value='Veuillez les supprimer.' />
+	<TEXT id="msggame_execdisc_nodisc"	value='Aucun disque.' />
+	<TEXT id="msggame_exechdd_fail_illigal"	value='Données invalides.' />
+	<TEXT id="msggame_exechdd_disc"	value='Ce jeu nécessite un disque pour démarrer.' />
+	<TEXT id="msggame_detecting_disc1"	value='Chargement du disque...' />
+	<TEXT id="msggame_detecting_disc2"	value='Dans quelques instants, veuillez sélectionner à nouveau le jeu.' />
+	<TEXT id="msggame_detecting_disc3"	value='' />
+	<TEXT id="msggame_navimenu_game_notfound"	value='Jeu non trouvé.' />
+
+	<TEXT id="msggame_notice_play"		value='Lire' />
+	<TEXT id="msggame_notice_notplay"	value='Ne pas lire' />
+
+</RESOURCE>

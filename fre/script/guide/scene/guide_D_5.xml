@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+    <LINE>Sélectionnez "Chaînes" dans le menu supérieur.</LINE>
+    <LINE>Vous pouvez sélectionner votre channel favorite et profiter de contenus tels</LINE>
+    <LINE>que des jeux et de la musique.</LINE>
+    <LINE></LINE>
+    <LINE>Chaque channel se compose des éléments suivants.</LINE>
+    <LINE>Les éléments disponibles varient en fonction du channel.</LINE>
+    <LINE></LINE>
+    <LINE>◆Bibliothèque</LINE>
+    <LINE>  Vous pouvez profiter de divers types de contenus. Dans la "Bibliothèque"</LINE>
+    <LINE>   exemple: "Mes photos", vous trouverez :</LINE>
+    <LINE></LINE>
+    <LINE>  ・Bibliothèque</LINE>
+    <LINE>    Cette option vous permet de profiter du contenu stocké sur</LINE>
+    <LINE>    l'unité PlayStation BB".</LINE>
+    <LINE></LINE>
+    <LINE>  ・Disque</LINE>
+    <LINE>    Cette option vous permet de profiter des disques "PlayStation 2" et</LINE>
+    <LINE>    "PlayStation", des CD de musique et des DVD vidéo.</LINE>
+    <LINE></LINE>
+    <LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Conseils】</LINE>
+    <LINE>Si vous allumez la "PlayStation 2" avec un disque inséré, le disque</LINE>
+    <LINE>démarrera automatiquement.</LINE>
+    <LINE></LINE>
+    <LINE>  ・Périphérique externe</LINE>
+    <LINE>    Cet élément transfère les données entre un périphérique externe tel qu'</LINE>
+    <LINE>    un appareil photo numérique et l'unité PlayStation BB".</LINE>
+    <LINE>    Les noms des éléments affichés diffèrent en fonction de la chaîne</LINE>
+    <LINE>    utilisée.</LINE>
+    <LINE></LINE>
+    <LINE>◆Favoris</LINE>
+    <LINE>    Profitez de tout votre contenu favori réuni.</LINE>
+    <LINE>    En ajoutant du contenu stocké sur l'unité PlayStation BB" aux</LINE>
+    <LINE>    "Favoris", un raccourci vers ce contenu est créé.</LINE>
+    <LINE>    Cette opération ne consomme pas l'espace libre de</LINE>
+    <LINE>    l'unité PlayStation BB".</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_5.xml" LnkNum="1"/>
+
+	<TEXT  id="menu_item_02" group="menu_item"  value="Profitez des Chaînes" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

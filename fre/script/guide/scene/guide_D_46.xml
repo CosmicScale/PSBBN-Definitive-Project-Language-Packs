@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Rédiger et envoyer un nouvel e-mail◆</LINE>
+	<LINE>Sélectionnez "Rédiger un e-mail" dans le menu E-mail et appuyez</LINE>
+	<LINE>sur la touche &btn_enter;. Définissez le destinataire, le sujet et le corps du message.</LINE>
+	<LINE>Lorsque l'e-mail est terminé, sélectionnez "Envoyer" et appuyez</LINE>
+	<LINE>sur la touche &btn_enter;.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Répondre/Transférer◆</LINE>
+	<LINE>Sélectionnez un e-mail et appuyez sur la touche △. Sélectionnez</LINE>
+	<LINE>"Répondre" ou "Transférer" dans le menu Options.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Modifier un e-mail◆</LINE>
+	<LINE>Pour modifier un e-mail enregistré comme brouillon, sélectionnez</LINE>
+	<LINE>l'e-mail à modifier dans la liste des brouillons et appuyez</LINE>
+	<LINE>sur la touche &btn_enter;.</LINE>
+	<LINE>Pour modifier un e-mail envoyé ou non envoyé, sélectionnez</LINE>
+	<LINE>l'e-mail à modifier et appuyez sur la touche △. Sélectionnez</LINE>
+	<LINE>"Modifier" dans le menu Options.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Envoyer un e-mail non envoyé◆</LINE>
+	<LINE>Les e-mails dont l'envoi a échoué sont enregistrés dans la liste</LINE>
+	<LINE>des e-mails non envoyés. Pour envoyer un e-mail non envoyé,</LINE>
+	<LINE>sélectionnez l'e-mail et appuyez sur la touche △.</LINE>
+	<LINE>Sélectionnez "Envoyer" dans le menu Options. Vous pouvez aussi</LINE>
+	<LINE>envoyer par lots les e-mails non envoyés. Sélectionnez</LINE>
+	<LINE>"Envoyer/Recevoir" dans le menu E-mail et appuyez sur la touche &btn_enter;.</LINE>
+	<LINE>Sélectionnez "Envoyer tous les e-mails non envoyés".</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Conseils】</LINE>
+	<LINE>・Pour spécifier un destinataire depuis le carnet d'adresses,</LINE>
+	<LINE>  sélectionnez le champ pour le destinataire et appuyez</LINE>
+	<LINE>  sur la touche △. Sélectionnez "Carnet d'adresses"</LINE>
+	<LINE>  dans le menu Options.</LINE>
+	<LINE>・Si vous entrez plusieurs adresses e-mail, séparez-les</LINE>
+	<LINE>  par des virgules.</LINE>
+	<LINE>・Pour enregistrer l'e-mail en cours d'édition comme brouillon,</LINE>
+	<LINE>  appuyez sur la touche &btn_back; sur l'écran de création ou de modification.</LINE>
+	<LINE>  Sélectionnez "Oui" sur l'écran de confirmation demandant</LINE>
+	<LINE>  si vous voulez interrompre l'opération, et appuyez sur la touche &btn_enter;.</LINE>
+	<LINE>  Ensuite, sélectionnez "Oui" sur l'écran demandant si vous voulez</LINE>
+	<LINE>  enregistrer comme brouillon, et appuyez sur la touche &btn_enter;. L'e-mail</LINE>
+	<LINE>  sera enregistré dans votre liste de Brouillons.</LINE>
+	</TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_43.xml" LnkNum="4"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Rédiger/Envoyer un e-mail" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2003.4.11  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+    <LINE>Músicas salvas no "PlayStation BB Unit" podem ser</LINE>
+    <LINE>exportadas para um reprodutor de áudio, como</LINE>
+    <LINE>um dispositivo compatível com o Net MD (doravante denominado</LINE>
+    <LINE>"Net MD"), e reproduzidas no aparelho. Também é possível</LINE>
+    <LINE>importar músicas do reprodutor de áudio</LINE>
+    <LINE>para o "PlayStation BB Unit". Conecte o reprodutor de áudio à</LINE>
+    <LINE>porta USB na frente do "PlayStation 2".</LINE>
+    <LINE></LINE>
+    <LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Observação】</LINE>
+    <LINE>・Antes de importar ou exportar, certifique-se de que o</LINE>
+    <LINE>  reprodutor de áudio esteja nos seguintes estados:</LINE>
+    <LINE>  ・O aparelho está ligado.</LINE>
+    <LINE>  ・A mídia gravável está inserida.</LINE>
+    <LINE>・Não conecte vários reprodutores de áudio ao "PlayStation 2".</LINE>
+    <LINE></LINE>
+    <LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Exportar◆</LINE>
+    <LINE>Selecione o álbum ou faixa que deseja exportar em "Coleção" ou</LINE>
+    <LINE>"Favoritos" em "Coleção" e pressione o botão △. Selecione</LINE>
+    <LINE>"Exportar" no Menu de Opções. As músicas serão</LINE>
+    <LINE>exportadas com a qualidade definida quando foram gravadas</LINE>
+    <LINE>no "PlayStation BB Unit".</LINE>
+    <LINE></LINE>
+    <LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Observação】</LINE>
+    <LINE>・Se houver muitas faixas ou o tamanho das músicas for</LINE>
+    <LINE>  grande, a exportação poderá levar algum tempo.</LINE>
+    <LINE>・Ao exportar todas as faixas de um álbum, se houver uma</LINE>
+    <LINE>  faixa que não possa ser exportada, o processo será</LINE>
+    <LINE>  interrompido. Se desejar exportar as faixas após</LINE>
+    <LINE>  a interrupção, faça-o uma por vez.</LINE>
+    <LINE></LINE>
+    <LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Importar◆</LINE>
+    <LINE>Selecione o álbum ou faixa que deseja importar em "Reprodutor de</LINE>
+    <LINE>Áudio" em "Coleção" e pressione o botão △. Selecione</LINE>
+    <LINE>"Importar" no Menu de Opções.</LINE>
+    <LINE></LINE>
+    <LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Observação】</LINE>
+    <LINE>・Músicas exportadas de outro "PlayStation BB Unit" ou</LINE>
+    <LINE>  computador não podem ser importadas.</LINE>
+    <LINE>・A importação não poderá ser interrompida.</LINE>
+    <LINE></LINE>
+    <LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Dicas】</LINE>
+    <LINE>Para reprodutores de áudio compatíveis com o Canal de Música, veja</LINE>
+    <LINE>a página de suporte em nosso site.</LINE>
+    <LINE>(http://www.playstation.jp/info/)</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_22.xml" LnkNum="5"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Importar/Exportar" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

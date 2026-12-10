@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド・用語解説(feega)　2003.5.7  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="200" z="0" fontsize="12"  valign="center">
+	<LINE>Зарегистрируйтесь и пройдите процедуру активации</LINE>
+	<LINE>в feega. Регистрация в feega, использование основных услуг</LINE>
+	<LINE>и обслуживание являются бесплатными. Вы платите только</LINE>
+	<LINE>за товар или сервис, который вы сами приобрели.</LINE>
+	<LINE></LINE>
+	<LINE>Выберите "Регистрация в feega" в меню feega.</LINE>
+	<LINE>Заполните информацию, следуя инструкциям на экране.</LINE>
+	<LINE>Внесение информации о вашей кредитной карте</LINE>
+	<LINE>позволит вам покупать товар или услугу без ввода</LINE>
+	<LINE>платежных данных каждый раз. Вы можете не вносить</LINE>
+	<LINE>платежные данные при регистрации.</LINE>
+	<LINE></LINE>
+	<LINE>Когда регистрация будет закончена, вы получите</LINE>
+	<LINE>инфомарцию о feega-ID и номере обращения CIN</LINE> <!--Common Inquiry Number???-->
+	<LINE>на вашем экране и письмом по эл. почте.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Внимание!】</LINE>
+	<LINE>Обратите внимание при вводе пароля:</LINE>
+	<LINE>・Пожалуйста, придумайте такой пароль, который</LINE>
+	<LINE>  вы не сможете случайно сказать третьим лицам.</LINE>
+	<LINE>・Не используйте легко угадываемые пароли.</LINE>
+	<LINE>  (Например: ФИО, клички,</LINE>
+	<LINE>  числа, адрес эл. почты и т.п.)</LINE>
+	<LINE>・Мы рекомендуем вам часто менять пароли.</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Совет】</LINE>
+	<LINE>・В зависимости от типа кредитной карты, для оплаты</LINE>
+	<LINE>  вам потребуется ввести защитный код CVV.</LINE>
+	<LINE>  CVV - это три цифры, написанные справа от 7 или 19</LINE>
+	<LINE>  числа номера карты в поле для подписи,</LINE>
+	<LINE>  обычно находящийся на обратной стороне карты.</LINE>
+	<LINE>・Пожалуйста, запомните или запишите ваш feega-ID</LINE>
+	<LINE>  и пароль, храните их в безопасном месте.</LINE>
+	<LINE>  Номер обращения CIN, который вы получите вместе с feega-ID,</LINE>
+	<LINE>  потребуется при обращении в службу поддержки feega.</LINE>
+	<LINE>  Если вы забыли номер обращения CIN, то можете посмотреть его</LINE>
+	<LINE>  в меню "Подтвердить/изменить регистрационные данные feega."</LINE>
+	<LINE></LINE>
+	<LINE>・feega-ID и пароль могут быть сохранены на</LINE>
+	<LINE>  "PlayStation BB Unit" или на выделенную</LINE>
+	<LINE>  Карту Памяти для "PlayStation 2" (8МБ).</LINE>
+	<LINE>  Для получения подробной информации, изучите раздел </LINE>
+	<LINE>  "Сохранение feega-ID и пароля" руководстве по feega.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="term_C_6.xml" LnkNum="1"/>
+
+    <TEXT  id="menu_item_03" group="menu_item"  value="Регистрация в feega" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Убедитесь, что система переведена в режим ожидания,</LINE>
+	<LINE>изучив информацию ниже, а затем щелкните выключателем</LINE>
+	<LINE>питания на задней стенке консоли "PlayStation 2"</LINE>
+	<LINE>в положение "Off" (Выкл).</LINE>
+	<LINE></LINE>
+	<LINE>・Для "PlayStation BB Unit" (вариант EXPANSION BAY)</LINE>
+	<LINE>  убедитесь, что световая индикация доступа ЖД</LINE>
+	<LINE>  в районе вентиляциина передней панели "PlayStation 2"</LINE>
+	<LINE>  не мигает, затем нажмите 1 раз на зеленую кнопку питания</LINE>
+	<LINE>  ON/STANDBY/RESET на передней панели "PlayStation 2".</LINE>
+	<LINE>  Световая индикация на кнопке питания "PlayStation 2"</LINE>
+	<LINE>  загорится красным, означая, что консоль переведена</LINE>
+	<LINE>  в режим ожидания. Если консоль не выключается, то зажмите</LINE>
+	<LINE>  кнопку питания на несколько секунд до появления красного огонька.</LINE>
+	<LINE></LINE>
+	<LINE>・Для "PlayStation BB Unit" (вариант EXTERNAL) убедитесь,</LINE>
+	<LINE>  что световая индикация доступа ЖД на "PlayStation BB Unit"</LINE>
+	<LINE>  не мигает, затем нажмитена кнопку питания ON/STANDBY/RESET</LINE>
+	<LINE>  на передней панели "PlayStation 2" на несколько секунд.</LINE>
+	<LINE>  Световая индикация на кнопке питания "PlayStation 2" загорится</LINE>
+	<LINE>  красным, означая, что консоль переведена в режим ожидания.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Внимание!】</LINE>
+	<LINE>Не выключайте питание, щелкая выключателем питания</LINE>
+	<LINE>на задней стенке консоли "PlayStation 2" при включенной консоли,</LINE>
+	<LINE>иначе это может привести к повреждению "PlayStation BB Unit"</LINE>
+	<LINE>или потере сохранений и программного обеспечения.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_8.xml" LnkNum="7"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value='Выключение "PlayStation 2"' />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

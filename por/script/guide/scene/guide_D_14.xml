@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Certifique-se de alternar para o modo de espera seguindo as</LINE>
+	<LINE>etapas abaixo e, em seguida, desligue a alimentação com o</LINE>
+	<LINE>interruptor MAIN POWER na parte traseira do console "PlayStation 2". </LINE>
+	<LINE></LINE>
+	<LINE>・Para o "PlayStation BB Unit" (tipo EXPANSION BAY) confirme</LINE>
+	<LINE>  que a luz de acesso do HDD dentro da abertura de ventilação</LINE>
+	<LINE>  na frente da unidade principal do "PlayStation 2" não esteja piscando,</LINE>
+	<LINE>  então pressione o botão ON/STANDBY/RESET na frente da unidade</LINE>
+	<LINE>  principal do "PlayStation 2" uma vez. A luz de on/standby na</LINE>
+	<LINE>  frente da unidade "PlayStation 2" acende em vermelho, indicando </LINE>
+	<LINE>  que a unidade está em modo de espera. Se ainda não entrar em modo</LINE>
+	<LINE>  de espera, segure o botão por um momento.</LINE>
+	<LINE></LINE>
+	<LINE>・Para o "PlayStation BB Unit" (tipo EXTERNAL) confirme que</LINE>
+	<LINE>  a luz de acesso ao disco rígido do "PlayStation BB Unit" não</LINE>
+	<LINE>  esteja piscando e pressione o botão ON/STANDBY/RESET na frente</LINE>
+	<LINE>  do "PlayStation 2" por um momento. A luz de on/standby na</LINE>
+	<LINE>  frente da unidade "PlayStation 2" acende em vermelho, indicando</LINE>
+	<LINE>  que a unidade está em modo de espera.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Atenção】</LINE>
+	<LINE>Não desligue a alimentação repentinamente com o interruptor</LINE>
+	<LINE>MAIN POWER na parte traseira do "PlayStation 2". Fazer isso pode</LINE>
+    <LINE>causar mau funcionamento do "PlayStation BB Unit", além de danos,</LINE>
+    <LINE>perda de dados salvos ou de softwares.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_8.xml" LnkNum="7"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value='Desligando o "PlayStation 2"' />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

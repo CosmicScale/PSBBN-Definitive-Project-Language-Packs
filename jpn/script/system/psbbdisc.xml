@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+	<SCRIPT id="main" src="psbbdisc.amx" type="binary/small"/>
+	<SCRIPT id="focus" src="../parts/focus.amx" type="binary/small"/>
+	<SCRIPT id="confirm_err" src="../parts/confirm_err.amx" type="binary/small"/>
+	<SCRIPT id="confirm_d" src="../parts/confirm_d.amx" type="binary/small"/>
+	<SCRIPT id="confirm_moment" src="../parts/confirm_moment.amx" type="binary/small"/>
+
+	<TEXT id="msggame_error_nodisc"	value='ディスクがありません。' />
+	<TEXT id="msggame_error_notplaydisc"	value='起動できないディスクです。' />
+	<TEXT id="msggame_warn_wait"	value='ゲームが起動するまでしばらくお待ち' />
+	<TEXT id="msggame_warn_wait2"	value='ください。' />
+	<TEXT id="msggame_warn_console_power"	value='PlayStation®2の電源を切らないでください。' />
+	<TEXT id="msggame_warn_console_disctray"	value='ディスクトレイを開けないでください。' />
+	<TEXT id="msggame_input_fail_noname"	value='名前が入力されていません。' />
+	<TEXT id="msggame_execdisc_loadingfail"	value='ディスクの読み込みに失敗しました。' />
+	<TEXT id="msggame_execdisc_insertdisc"	value='ディスクを挿入してください。' />
+	<TEXT id="msggame_execdisc_wrongdisc"	value='ディスクが違います。' />
+
+	<TEXT id="msgmovie_dvd_none"	value='ディスクがありません｡' />
+	<TEXT id="msgmovie_dvd_error"	value='ディスクが読めません｡' />
+	<TEXT id="msgmovie_dvd_notplay"	value='再生できないディスクです。' />
+	<TEXT id="msgmovie_dvd_noboot"	value='DVDプレーヤーが起動できませんでした。' />
+	<TEXT id="msgmovie_warn_wait"	value='ムービーが再生されるまでしばらくお待ち' />
+	<TEXT id="msgmovie_warn_wait2"	value='ください。' />
+	<TEXT id="msgmovie_warn_console_power"	value='PlayStation®2の電源を切らないでください。' />
+	<TEXT id="msgmovie_warn_console_disctray"	value='ディスクトレイを開けないでください。' />
+
+	<TEXT id="msgtop_localdisk_nodisc">
+ディスクがありません。
+	</TEXT>
+
+	<TEXT id="text_error_not_psbbdisc">
+ディスクが違います。
+PlayStation®BBディスクを挿入してください。
+	</TEXT>
+
+	<TEXT id="text_error_unknown">
+ディスクの読み込み中にエラーが発生しました。
+(%ERRORNO)
+	</TEXT>
+
+	<LINK id="top" href="../top.xml" />
+
+</RESOURCE>

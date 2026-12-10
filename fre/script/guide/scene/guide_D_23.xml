@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Sélectionnez "Disque" dans "Bibliothèque".</LINE>
+	<LINE>Sur l'écran qui liste les pistes du CD audio,</LINE>
+	<LINE>sélectionnez "●" (Enregistrer) dans le menu d'opérations</LINE>
+	<LINE>en bas à droite de l'écran.</LINE>
+	<LINE>Un nouvel album est créé dans "Bibliothèque", et toutes les</LINE>
+	<LINE>pistes du CD audio y sont enregistrées.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Veuillez noter】</LINE>
+	<LINE>・Lorsque vous enregistrez un CD audio pour la première</LINE>
+	<LINE>  fois après l'installation de "PlayStation BB Navigator",</LINE>
+	<LINE>  une partition pour la chaîne musicale est créée sur</LINE>
+	<LINE>  l'unité "PlayStation BB" avant le début de</LINE>
+	<LINE>  l'enregistrement.</LINE>
+	<LINE>  Si la création échoue par manque d'espace libre,</LINE>
+	<LINE>  supprimez les jeux installés sur l'unité</LINE>
+	<LINE>  "PlayStation BB" depuis la chaîne de jeux et augmentez</LINE>
+	<LINE>  l'espace libre.</LINE>
+	<LINE>  Pour plus d'informations sur les partitions de l'unité</LINE>
+	<LINE>  "PlayStation BB", consultez "Partition" dans le</LINE>
+	<LINE>  glossaire du guide "PlayStation BB".</LINE>
+	<LINE>・Si vous appuyez sur la touche &btn_back; pendant l'enregistrement,</LINE>
+	<LINE>  celui-ci sera annulé.</LINE>
+	<LINE>  Un nouvel album ne sera pas créé sur l'unité</LINE>
+	<LINE>  "PlayStation BB".</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Définir la qualité sonore de la musique à extraire◆</LINE>
+	<LINE>Lorsque vous enregistrez un CD audio sur l'unité</LINE>
+	<LINE>"PlayStation BB", vous pouvez définir la qualité audio</LINE>
+	<LINE>(débit binaire) des données musicales. Ce qui est</LINE>
+	<LINE>défini ici est la qualité sonore des données musicales</LINE>
+	<LINE>transférées (extraites) vers le lecteur audio.</LINE>
+	<LINE>Le débit binaire est préréglé à 132 kbps. Sur l'écran</LINE>
+	<LINE>supérieur "Bibliothèque", sélectionnez "Lecteur audio"</LINE>
+	<LINE>sur la gauche de l'écran et appuyez sur la touche △.</LINE>
+	<LINE>Sélectionnez "Paramètres" dans le menu Options.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Veuillez noter】</LINE>
+	<LINE>Le débit binaire des données musicales enregistrées</LINE>
+	<LINE>sur l'unité "PlayStation BB" ne peut pas être modifié</LINE>
+	<LINE>après l'enregistrement.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Conseils】</LINE>
+	<LINE>・Les données musicales enregistrées à un débit binaire</LINE>
+	<LINE>  plus élevé et extraites auront une meilleure qualité</LINE>
+	<LINE>  sonore que les données enregistrées à une qualité</LINE>
+	<LINE>  inférieure, mais la taille sera plus grande.</LINE>
+	<LINE>・Lors de la lecture sur l'unité "PlayStation BB", la</LINE>
+	<LINE>  qualité sonore des données est constante, quel que soit</LINE>
+	<LINE>  le paramètre de débit binaire.</LINE>
+	</TEXTAREA>
+	
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_22.xml" LnkNum="2"/>
+
+	<TEXT  id="menu_item_02" group="menu_item"  value='Copie d’un CD audio sur le disque dur' />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2003.4.11  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="15" margin="5" valign="center">
+	<LINE>「セーブデータ管理」で、セーブデータの確認や管理を行うことがで</LINE>
+	<LINE>きます。以下の2種類の場所でセーブデータを管理します。</LINE>
+	<LINE></LINE>
+	<LINE>・メモリーカード</LINE>
+	<LINE>  "PlayStation 2"専用メモリーカード(8MB)やメモリーカード</LINE>
+	<LINE>  (SCPH-1020)に保存されているデータを管理します。</LINE>
+	<LINE></LINE>
+	<LINE>・フォルダ</LINE>
+	<LINE>  "PlayStation BB Unit"内の、セーブデータ用の領域に保存されて</LINE>
+	<LINE>  いるデータを管理します。ゲームのセーブデータのバックアップな</LINE>
+	<LINE>  どに使います。複数のフォルダを作成することができます。</LINE>
+	<LINE></LINE>
+	<LINE>それぞれの場所に保存されているセーブデータは、オプションメ</LINE>
+	<LINE>ニューからコピーや移動、削除を行うことができます。</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【ヒント】</LINE>
+	<LINE>サイズや空き容量は、以下の単位で表示されます。</LINE>
+	<LINE>・1ギガバイト = 1,024メガバイト</LINE>
+	<LINE>・1メガバイト = 1,024キロバイト</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【ご注意】</LINE>
+	<LINE>・データによってはコピーや移動ができない場合があります。</LINE>
+	<LINE>・メモリーカード(SCPH-1020)を使用するときは、必ず</LINE>
+	<LINE>  "PlayStation 2"本体前面のオン/スタンバイランプが緑色の状態</LINE>
+	<LINE>  (オンの状態)で差し、オン/スタンバイランプを赤色の状態(スタン</LINE>
+	<LINE>  バイ状態)にする前に抜いてください。</LINE>
+	<LINE>・"PlayStation 2"専用マルチタップ(SCPH-10090)を使用する</LINE>
+	<LINE>  場合、MEMORY CARD差込口1-Aおよび2-Aのみ使用できます。</LINE>
+	<LINE></LINE>
+	<LINE>フォルダは、オプションメニューから新しく作成したり、コピーや名</LINE>
+	<LINE>前の変更、削除を行ったりすることができます。</LINE>
+	<LINE></LINE>
+	<LINE>新しいフォルダを作成するには、「セーブデータ管理」のトップ画面</LINE>
+	<LINE>で「フォルダ」を選んだ状態で△ボタンを押します。</LINE>
+	<LINE>オプションメニューの「フォルダの作成」から操作します。</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【ご注意】</LINE>
+	<LINE>フォルダの中にフォルダをコピーすることはできません。</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_53.xml" LnkNum="4"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="セーブデータ管理" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

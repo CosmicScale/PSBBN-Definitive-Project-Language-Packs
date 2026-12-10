@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+	<LINK id="bg" href="../common/bg.xml" />
+	<LINK id="Photo"	href="file:/opt0/bn/script/photo/pictview_photo.xml" />
+	<LINK id="infomenu_album" href="infomenu.xml" />
+	<LINK id="slideshow" href="slideshow.xml" />
+
+	<SCRIPT id="main" src="photo.amx" type="binary/small"/>
+	<SCRIPT id="photo_parts" src="photo_parts.amx" type="binary/small"/>
+	<SCRIPT id="photo_db" src="photo_db.amx" type="binary/small"/>
+	<SCRIPT id="usb_process" src="usb_process.amx" type="binary/small"/>
+	<SCRIPT id="menu_process" src="menu_process.amx" type="binary/small"/>
+	<SCRIPT id="full_screen" src="pictview_fullscreen.amx" type="binary/small"/>
+	<SCRIPT id="general_menu" src="../parts/general_menu.amx" type="binary/small"/>
+	<SCRIPT id="label_texture" src="../parts/label_texture.amx" type="binary/small"/>
+	<SCRIPT id="album_item" src="../parts/album_item.amx" type="binary/small"/>
+	<SCRIPT id="thumb_item" src="../parts/thumb_item.amx" type="binary/small"/>
+	<SCRIPT id="scroll_bar" src="../parts/scroll_bar.amx" type="binary/small"/>
+	<SCRIPT id="toolbar" src="../parts/toolbar.amx" type="binary/small"/>
+	<SCRIPT id="radio_button_v" src="../parts/radio_button_v.amx" type="binary/small"/>
+	<SCRIPT id="focus_box" src="../parts/focus_box.amx" type="binary/small"/>
+	<SCRIPT id="focus" src="../parts/focus.amx" type="binary/small"/>
+	<SCRIPT id="device_image" src="../parts/device_image.amx" type="binary/small"/>
+	<SCRIPT id="progress_bar" src="../parts/progress_bar.amx" type="binary/small"/>
+	<SCRIPT id="progress_window" src="progress_window.amx" type="binary/small"/>
+	<SCRIPT id="confirm_d" src="../parts/confirm_d.amx" type="binary/small"/>
+	<SCRIPT id="confirm_yesno" src="../parts/confirm_yesno.amx" type="binary/small"/>
+	<SCRIPT id="photo_grid" src="photo_grid.amx" type="binary/small"/>
+
+	<MENUGROUP id="CHANNEL-MENU" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="CH-TITLE" label="Channel" />
+	    <ITEM id="CH_RET" label="Sélection du Channel" />
+	</MENUGROUP>
+	<MENUGROUP id="DEVICE_OPTION" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="DEVICE-TITLE" label="Options" />
+	    <ITEM id="DEVOPT_CREATE" label="Créer un album" />
+	</MENUGROUP>
+	<MENUGROUP id="ALBUM_OPTION" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="ALBUMOPT-TITLE" label="Options" />
+	    <ITEM id="ALBUMOPT_ADDFAV" label="Ajouter aux Favoris" />
+	    <ITEM id="ALBUMOPT_DELETE" label="Supprimer" />
+	    <ITEM id="ALBUMOPT_INFO" label="Informations" />
+	</MENUGROUP>
+	<MENUGROUP id="ALBUM_FAVOPT" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="ALBUMOPT-TITLE" label="Options" />
+	    <ITEM id="ALBUMOPT_INFO" label="Informations" />
+	</MENUGROUP>
+	<MENUGROUP id="ALBUM_USBOPT" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="ALBUMCAM-TITLE" label="Options" />
+	    <ITEM id="ALBUMUSB_INFO" label="Informations" />
+	</MENUGROUP>
+	<MENUGROUP id="THUMB_OPTION" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="THUMBOPT_TITLE" label="Options" />
+	    <ITEM id="THUMBOPT_ADDFAV" label="Ajouter aux Favoris" />
+	    <ITEM id="THUMBOPT_COPY" label="Copier" />
+	    <ITEM id="THUMBOPT_MOVE" label="Déplacer" />
+	    <ITEM id="THUMBOPT_DELETE" label="Supprimer" />
+	    <ITEM id="THUMBOPT_INFO" label="Informations" />
+	</MENUGROUP>
+	<MENUGROUP id="THUMB_FAVOPT" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="THUMBFAV_TITLE" label="Options" />
+	    <ITEM id="THUMBFAV_DELETE" label="Supprimer des Favoris" />
+	    <ITEM id="THUMBFAV_INFO" label="Informations" />
+	</MENUGROUP>
+	<MENUGROUP id="THUMB_USBOPT" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="THUMBUSB_TITLE" label="Options" />
+	    <ITEM id="THUMBUSB_IMPORT" label="Transférer" />
+	    <ITEM id="THUMBUSB_DELETE" label="Supprimer" />
+	    <ITEM id="THUMBUSB_INFO" label="Informations" />
+	</MENUGROUP>
+
+        <IMG id="default_icon" src="../../data/tex/default_icon/Photo_Album.tm2" />
+	<IMG id="rec" src="texture/rec.tm2" />
+
+	<TEXT id="text_USBMOUNT"	value="file:/mnt/storage0" />
+	<TEXT id="text_USBCAMERA"	value="DCIM" />
+	<TEXT id="text_USBCAMPS2"	value="200MSPS2" />
+	<TEXT id="text_USBMSSONY"	value="MSSONY" />
+	<TEXT id="text_USBPSBB"		value="PSBB" />
+	<TEXT id="text_USBPHOTO"	value="PHOTO" />
+
+	<TEXT id="msgphoto_btn_enter"	value='Entrer' />
+	<TEXT id="msgphoto_btn_back"	value='Retour' />
+	<TEXT id="msgphoto_btn_option"	value='Options' />
+	<TEXT id="msgphoto_common_yes"	value='Oui' />
+	<TEXT id="msgphoto_common_no"	value='Non' />
+	<TEXT id="msgphoto_common_cancel"	value='Annuler' />
+	<TEXT id="msgphoto_common_ok"	value='OK' />
+	<TEXT id="msgphoto_ch_photo"	value='Chaîne Photo' />
+	<TEXT id="msgphoto_menu_favorite"	value='Favoris' />
+	<TEXT id="msgphoto_menu_newcommer"	value='Nouveautés' />
+	<TEXT id="msgphoto_menu_library"	value='Bibliothèque' />
+	<TEXT id="msgphoto_menu_camera"	value='Appareil photo' />
+	<TEXT id="msgphoto_optmenu_pict_title_album"	value='Favoris' />
+	<TEXT id="msgphoto_optmenu_album_option"	value='Options' />
+	<TEXT id="msgphoto_optmenu_album_delete"	value='Supprimer' />
+	<TEXT id="msgphoto_optmenu_album_info"	value='Informations' />
+	<TEXT id="msgphoto_optmenu_pict_option"	value='Options' />
+	<TEXT id="msgphoto_optmenu_pict_addfavorite"	value='Ajouter aux Favoris' />
+	<TEXT id="msgphoto_optmenu_pict_rotate"	value='Faire pivoter' />
+	<TEXT id="msgphoto_optmenu_pict_copy"	value='Copier' />
+	<TEXT id="msgphoto_optmenu_pict_move"	value='Déplacer' />
+	<TEXT id="msgphoto_optmenu_pict_delete"	value='Supprimer' />
+	<TEXT id="msgphoto_optmenu_pict_export"	value='Transférer' />
+	<TEXT id="msgphoto_optmenu_pict_info"	value='Informations' />
+	<TEXT id="msgphoto_optmenu_camera_option"	value='Options' />
+	<TEXT id="msgphoto_optmenu_camera_export"	value='Transférer' />
+	<TEXT id="msgphoto_optmenu_camera_info"	value='Informations' />
+	<TEXT id="msgphoto_optmenu_delete_favorite"	value='Supprimer des Favoris' />
+	<TEXT id="msgphoto_copy_select_devices"	value='Sélectionner la destination' />
+	<TEXT id="msgphoto_copy"	value='Copie en cours...' />
+	<TEXT id="msgphoto_copy_complete"	value='Copie terminée.' />
+	<TEXT id="msgphoto_copy_fail"	value='Échec de la copie.' />
+	<TEXT id="msgphoto_copy_warn_freespace"	value='Espace libre insuffisant. Supprimez les images indésirables de votre collection.' />
+	<TEXT id="msgphoto_copy_warn_filemax"	value='Impossible de copier. Supprimez les images inutiles de l&apos;album de destination.' />
+	<TEXT id="msgphoto_move_select_devices"	value='Sélectionner la destination' />
+	<TEXT id="msgphoto_move"	value='Déplacement en cours...' />
+	<TEXT id="msgphoto_move_complete"	value='Déplacement terminé.' />
+	<TEXT id="msgphoto_move_fail"	value='Échec du déplacement.' />
+	<TEXT id="msgphoto_move_warn_filemax"	value='Impossible de déplacer plus d&apos;éléments. Supprimez les images inutiles de l&apos;album de destination.' />
+	<TEXT id="msgphoto_move_warn_nodevice"	value='Il n&apos;y a pas de destination.' />
+	<TEXT id="msgphoto_regpict_ask"	value='Sélectionner la destination' />
+	<TEXT id="msgphoto_regpict_add"	value='Ajout en cours...' />
+	<TEXT id="msgphoto_regpict_complete"	value='Ajouté aux favoris.' />
+	<TEXT id="msgphoto_regpict_fail"	value='Échec de l&apos;ajout.' />
+	<TEXT id="msgphoto_regpict_max"	value='Impossible d&apos;ajouter plus d&apos;éléments. Supprimez les images indésirables des Favoris.' />
+	<TEXT id="msgphoto_regpict_empty"	value='Il n&apos;y a pas d&apos;images à ajouter.' />
+	<TEXT id="msgphoto_album_make_title"	value='Créer un album' />
+	<TEXT id="msgphoto_album_make"	value='Création de l&apos;album en cours...' />
+	<TEXT id="msgphoto_album_make_complete"	value='Album créé.' />
+	<TEXT id="msgphoto_album_make_fail"	value='Échec de la création de l&apos;album.' />
+	<TEXT id="msgphoto_album_make_max"	value='Impossible de créer plus d&apos;albums. Supprimez les albums inutiles.' />
+	<TEXT id="msgphoto_album_new"	value='Nouvel album' />
+	<TEXT id="msgphoto_album_name"	value='Nom de l&apos;album' />
+	<TEXT id="msgphoto_album_del_ask"	value='Supprimer toutes les images de cet album ?' />
+	<TEXT id="msgphoto_album_del_ask_entity"	value='Supprimer l&apos;album de l&apos;unité PlayStation®BB. Les images enregistrées comme favorites seront également supprimées.' />
+	<TEXT id="msgphoto_album_del_ask_entity2"	value='Êtes-vous sûr ?' />
+	<TEXT id="msgphoto_album_del"	value='Suppression en cours...' />
+	<TEXT id="msgphoto_album_del_complete"	value='Suppression terminée.' />
+	<TEXT id="msgphoto_album_del_fail"	value='Échec de la suppression.' />
+	<TEXT id="msgphoto_pict_del_ask"	value='Supprimer l&apos;image ?' />
+	<TEXT id="msgphoto_pict_del_ask_entity"	value='Supprimer l&apos;image de l&apos;unité PlayStation®BB. Les images enregistrées comme favorites seront également supprimées.' />
+	<TEXT id="msgphoto_pict_del_ask_entity2"	value='Êtes-vous sûr ?' />
+	<TEXT id="msgphoto_pict_del_ask_protect"	value='Vous êtes sur le point de supprimer des images protégées.' />
+	<TEXT id="msgphoto_pict_del"	value='Suppression en cours...' />
+	<TEXT id="msgphoto_pict_del_complete"	value='Suppression terminée.' />
+	<TEXT id="msgphoto_pict_del_fail"	value='Échec de la suppression.' />
+	<TEXT id="msgphoto_pict_del_favorite_ask"	value='Supprimer des favoris ?' />
+	<TEXT id="msgphoto_pict_checkinall_ask"	value='Transférer toutes les images vers la collection ?' />
+	<TEXT id="msgphoto_pict_send_device_list"	value='Sélectionner la destination' />
+	<TEXT id="msgphoto_pict_checkin"	value='Transfert en cours...' />
+	<TEXT id="msgphoto_pict_checkin_complete"	value='Transfert terminé.' />
+	<TEXT id="msgphoto_pict_checkin_cannot"	value='Cette image ne peut pas être transférée.' />
+	<TEXT id="msgphoto_pict_checkin_cancel"	value='Transfert annulé.' />
+	<TEXT id="msgphoto_pict_checkin_passing"	value='Terminé jusqu&quot;à la première.' />
+	<TEXT id="msgphoto_pict_usb_nodevice"	value='Il n&apos;y a pas de destination.' />
+	<TEXT id="msgphoto_pict_usb_max"	value='Impossible de transférer plus d&apos;éléments. Supprimez les images inutiles de l&apos;album de destination du transfert.' />
+	<TEXT id="msgphoto_pict_checkin_fail"	value='Échec du transfert.' />
+	<TEXT id="msgphoto_pict_checkin_fail_possible"	value='L&apos;image n&apos;a peut-être pas été transférée correctement.' />
+	<TEXT id="msgphoto_pict_nospace"	value='Espace libre insuffisant. Supprimez les images indésirables de votre collection.' />
+	<TEXT id="msgphoto_pict_warn_filemax"	value='Impossible de transférer car le nombre d&apos;albums dans la collection dépasse la limite. Supprimez les albums inutiles.' />
+	<TEXT id="msgphoto_warn_usb_connect"	value='Assurez-vous que votre appareil photo numérique est correctement connecté.' />
+	<TEXT id="msgphoto_pict_checkout_ask"	value='Souhaitez-vous transférer l&apos;image vers votre appareil photo numérique ?' />
+	<TEXT id="msgphoto_pict_checkout_mswrite_disable"	value='Le média de votre appareil photo numérique est peut-être protégé en écriture.' />
+	<TEXT id="msgphoto_pict_external_device_nospace"	value='Il n&apos;y a pas assez d&apos;espace libre sur le média de l&apos;appareil photo numérique.' />
+	<TEXT id="msgphoto_usb_samedata"	value='Une image avec le même nom existe déjà sur votre appareil photo numérique.' />
+	<TEXT id="msgphoto_pict_checkout_warn_string"	value='Les images dont le nom contient les caractères suivants ne peuvent pas être transférées.' />
+	<TEXT id="msgphoto_usb_noms"	value='Aucun média détecté dans l&apos;appareil photo numérique.' />
+	<TEXT id="msgphoto_pict_connecting"	value='Vérification de la connexion...' />
+	<TEXT id="msgphoto_pict_finding"	value='Chargement des photos...' />
+	<TEXT id="msgphoto_pict_none"	value='Aucune données.' />
+	<TEXT id="msgphoto_pict_corrupt"	value='Image corrompue.' />
+	<TEXT id="msgphoto_pict_sizeerror_1"	value='L&apos;image dépasse la résolution affichable.' />
+	<TEXT id="msgphoto_pict_sizeerror_2"	value='' />
+	<TEXT id="msgphoto_pict_nosupport"	value='Ce format de fichier n&apos;est pas pris en charge' />
+	<TEXT id="msgphoto_warn_database"	value='Les informations de gestion de contenu sont corrompues. Veuillez les réparer.' />
+	<TEXT id="msgphoto_usb_nodevice"	value='Connectez un appareil photo numérique' />
+	<TEXT id="msgphoto_usb_nodevice2"	value='et insérez un média.' />
+	<TEXT id="msgphoto_warn_external_device_eject"	value='Veuillez ne pas retirer l&apos;appareil photo numérique.' />
+	<TEXT id="msgphoto_warn_console_power"	value='Ne pas éteindre la PlayStation®2.' />
+	<TEXT id="msgphoto_warn_wait"	value='Veuillez patienter.' />
+	<TEXT id="msgphoto_input_fail_noname" value='Aucun nom saisi.' /> 
+	<TEXT id="msgphoto_input_fail_character" value='Contient des caractères non valide.' /> 
+	<TEXT id="msgphoto_input_fail_longname" value='Nom trop long.' /> 
+	<TEXT id="msgphoto_input_fail_none" value='Rien n&apos;a été saisi.' /> 
+	<TEXT id="msgphoto_input_fail_nochange" value='Cet élément ne peut pas être modifié..' /> 
+	<TEXT id="msgphoto_hddimport_copy_found2"	value='Contenu trouvé.' />
+	<TEXT id="msgphoto_hddimport_copy_found1"	value='Téléchargé depuis le réseau.' />
+	<TEXT id="msgphoto_hddimport_copy_ask1"	value='Voulez-vous importer ?' />
+	<TEXT id="msgphoto_hddimport_copy"	value='Importation en cours...' />
+	<TEXT id="msgphoto_hddimport_copy_complete"	value='Importation terminée.' />
+	<TEXT id="msgphoto_hddimport_copy_fail"	value='Échec de l&apos;importation.' />
+	<TEXT id="msgphoto_hddimport_title_album"	value='Téléchargement' />
+	<TEXT id="msgphoto_albuminfo_album"	value='Nom de l&apos;album' />
+	<TEXT id="msgphoto_albuminfo_date"	value='Date de création' />
+	<TEXT id="msgphoto_albuminfo_time"	value='Heure de création' />
+	<TEXT id="msgphoto_albuminfo_filesize"	value='Taille' />
+	<TEXT id="msgphoto_albuminfo_album_number"	value='Nombre d&apos;images' />
+	<TEXT id="msgphoto_photoinfo_pict"	value='Nom de l&apos;image' />
+	<TEXT id="msgphoto_photoinfo_album"	value='Nom de l&apos;album' />
+	<TEXT id="msgphoto_photoinfo_data"	value='Date de création' />
+	<TEXT id="msgphoto_photoinfo_size"	value='Taille' />
+	<TEXT id="msgphoto_photoinfo_resolution"	value='Resolution' />
+	<TEXT id="msgphoto_photoinfo_pixel"	value='Pixel' />
+	<TEXT id="msgphoto_photoinfo_fileform"	value='Type de fichier' />
+	<TEXT id="msgphoto_pict_form_bmp"	value='BMP' />
+	<TEXT id="msgphoto_pict_form_gif"	value='GIF' />
+	<TEXT id="msgphoto_pict_form_png"	value='PNG' />
+	<TEXT id="msgphoto_pict_form_tiff"	value='TIFF' />
+	<TEXT id="msgphoto_pict_form_jpeg"	value='JPEG' />
+	<TEXT id="msgphoto_info_size_kbyte1"	value='%d Ko' />
+	<TEXT id="msgphoto_info_size_kbyte2"	value='%d,%03d Ko' />
+	<TEXT id="msgphoto_info_size_mbyte1"	value='%d Mo' />
+	<TEXT id="msgphoto_info_size_mbyte2"	value='%d,%03d Mo' />
+	<TEXT id="msgphoto_info_size_err"	value='Erreur lors de l&apos;obtention de la taille' />
+	<TEXT id="msgphoto_info_space"	value='Capacité' />
+	<TEXT id="msgphoto_info_freespace"	value='Espace libre' />
+	<TEXT id="msgphoto_info_freespace_kbyte1"	value='Espace libre%4d Ko' />
+	<TEXT id="msgphoto_info_freespace_kbyte2"	value='Espace libre%d,%03d Ko' />
+	<TEXT id="msgphoto_info_freespace_mbyte1"	value='Espace libre%4d Mo' />
+	<TEXT id="msgphoto_info_freespace_mbyte2"	value='Espace libre%d,%03d Mo' />
+	<TEXT id="msgphoto_info_pict_num"	value='%d' />
+
+</RESOURCE>

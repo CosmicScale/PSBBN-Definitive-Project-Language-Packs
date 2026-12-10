@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Sie können den PlayStation BB Navigator über das Internet</LINE>
+	<LINE>aktualisieren.</LINE>
+    <LINE></LINE>
+	<LINE>Wählen Sie dazu "System-Aktualisierung" aus und folgen Sie den</LINE>
+	<LINE>Anweisungen auf dem Bildschirm. Das System verbindet sich nun</LINE>
+	<LINE>mit dem Netzwerk und überprüft die Version des PlayStation BB</LINE>
+	<LINE>Navigators. Falls eine neue Version des PlayStation BB Navigators</LINE>
+	<LINE>verfügbar ist, können Sie diese herunterladen und installieren.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Hinweis】</LINE>
+	<LINE>Bitte aktualisieren Sie den PlayStation BB Navigator, falls</LINE>
+	<LINE>bei einem Verbindungsaufbau eine neue Version verfügbar ist.</LINE>
+	<LINE>Wenn Sie die Aktualisierung nicht durchführen, stehen</LINE>
+	<LINE>möglicherweise Funktionen, die das Netzwerk nutzen, nicht</LINE>
+    <LINE>mehr zur Verfügung.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_53.xml" LnkNum="3"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="System-Aktualisierung" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

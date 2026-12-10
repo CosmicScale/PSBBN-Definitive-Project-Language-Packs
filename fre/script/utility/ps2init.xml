@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+	<!-- スクリプト -->
+
+	<SCRIPT id="main" src="menu/ps2init.amx" type="binary/small"/>
+	<SCRIPT id="focus" src="../parts/focus.amx" type="binary/small"/>
+	<SCRIPT id="scroll_bar" src="../parts/scroll_bar.amx" type="binary/small"/>
+	<SCRIPT id="list" src="menu/list.amx" type="binary/small"/>
+	<SCRIPT id="list2" src="menu/list2.amx" type="binary/small"/>
+	<SCRIPT id="window" src="menu/window.amx" type="binary/small"/>
+	<SCRIPT id="title" src="menu/title.amx" type="binary/small"/>
+	<SCRIPT id="timezone" src="menu/timezone.amx" type="binary/small"/>
+	<SCRIPT id="dialog" src="../parts/dialog.amx" type="binary/small"/>
+	<SCRIPT id="clock_set"	src="../parts/clock_set.amx" type="binary/small"/>
+
+	<!-- テクスチャ -->
+
+	<IMG id="sysconf_img_1" src="menu/texture/clock.tm2"/>
+
+	<!-- リンク -->
+
+	<LINK id="bg" href="../common/bg.xml"/>
+	<LINK id="init_setup" href="init_setup.xml"/>
+
+	<!-- 日付/時間メニュー -->
+
+	<menu id="sysconf_menu_1">
+		<item value="Réglage de l'horloge"/>
+		<item value="Format de l'heure"/>
+		<item value="Format de la date"/>
+		<item value="Heure d'été"/>
+		<item value="Fuseau horaire"/>
+	</menu>
+
+	<menu id="sysconf_value_1_3">
+		<item value="Standard (Heure d'hiver)"/>
+		<item value="Heure d'été"/>
+	</menu>
+
+	<menu id="sysconf_value_1_4">
+		<item id="97" value="(UTC－11:00) Îles Samoa"/>
+		<item id="68" value="(UTC－11:00) Îles Midway"/>
+		<item id="113" value="(UTC－10:00) Hawaï"/>
+		<item id="114" value="(UTC－09:00) Alaska"/>
+		<item id="17" value="(UTC－08:00) Heure du Pacifique (Canada)"/>
+		<item id="115" value="(UTC－08:00) Heure normale du Pacifique (É.-U.)"/>
+		<item id="65" value="(UTC－08:00) Tijuana"/>
+		<item id="18" value="(UTC－07:00) Heure normale des Rocheuses (Canada)"/>
+		<item id="116" value="(UTC－07:00) Heure normale des Rocheuses (É.-U.)"/>
+		<item id="66" value="(UTC－07:00) Chihuahua"/>
+		<item id="25" value="(UTC－06:00) Île de Pâques"/>
+		<item id="19" value="(UTC－06:00) Heure du Centre (Canada)"/>
+		<item id="117" value="(UTC－06:00) Heure normale du Centre (É.-U.)"/>
+		<item id="67" value="(UTC－06:00) Mexico"/>
+		<item id="20" value="(UTC－05:00) Heure normale de l'Est (Canada)"/>
+		<item id="118" value="(UTC－05:00) Heure normale de l'Est (É.-U.)"/>
+		<item id="79" value="(UTC－05:00) Panama"/>
+		<item id="120" value="(UTC－04:00) Caracas"/>
+		<item id="40" value="(UTC－04:00) Groenland (Nord-Ouest)"/>
+		<item id="24" value="(UTC－04:00) Santiago"/>
+		<item id="21" value="(UTC－04:00) Heure de l'Atlantique (Canada)"/>
+		<item id="83" value="(UTC－04:00) Porto Rico"/>
+		<item id="22" value="(UTC－03:30) Heure normale de Terre-Neuve (Canada)"/>
+		<item id="41" value="(UTC－03:00) Groenland (Sud-Ouest)"/>
+		<item id="81" value="(UTC－01:00) Açores"/>
+		<item id="42" value="(UTC－01:00) Groenland (Est)"/>
+		<item id="23" value="(UTC－01:00) Praia"/>
+		<item id="70" value="(UTC＋00:00) Casablanca"/>
+		<item id="103" value="(UTC＋00:00) Îles Canaries"/>
+		<item id="48" value="(UTC＋00:00) Dublin"/>
+		<item id="82" value="(UTC＋00:00) Lisbonne"/>
+		<item id="44" value="(UTC＋00:00) Reykjavik"/>
+		<item id="112" value="(UTC＋00:00) Londres"/>
+		<item id="73" value="(UTC＋01:00) Amsterdam"/>
+		<item id="2" value="(UTC＋01:00) Alger"/>
+		<item id="3" value="(UTC＋01:00) Andorre-la-Vieille"/>
+		<item id="9" value="(UTC＋01:00) Vienne"/>
+		<item id="71" value="(UTC＋01:00) Windhoek"/>
+		<item id="76" value="(UTC＋01:00) Oslo"/>
+		<item id="30" value="(UTC＋01:00) Copenhague"/>
+		<item id="27" value="(UTC＋01:00) Zagreb"/>
+		<item id="15" value="(UTC＋01:00) Sarajevo"/>
+		<item id="98" value="(UTC＋01:00) Saint-Marin"/>
+		<item id="38" value="(UTC＋01:00) Gibraltar"/>
+		<item id="63" value="(UTC＋01:00) Skopje"/>
+		<item id="105" value="(UTC＋01:00) Stockholm"/>
+		<item id="108" value="(UTC＋01:00) Tunis"/>
+		<item id="1" value="(UTC＋01:00) Tirana"/>
+		<item id="35" value="(UTC＋01:00) Paris"/>
+		<item id="64" value="(UTC＋01:00) La Valette"/>
+		<item id="60" value="(UTC＋01:00) Vaduz"/>
+		<item id="43" value="(UTC＋01:00) Budapest"/>
+		<item id="100" value="(UTC＋01:00) Bratislava"/>
+		<item id="29" value="(UTC＋01:00) Prague"/>
+		<item id="14" value="(UTC＋01:00) Bruxelles"/>
+		<item id="121" value="(UTC＋01:00) Belgrade"/>
+		<item id="37" value="(UTC＋01:00) Berlin"/>
+		<item id="106" value="(UTC＋01:00) Berne"/>
+		<item id="104" value="(UTC＋01:00) Madrid"/>
+		<item id="69" value="(UTC＋01:00) Monaco"/>
+		<item id="101" value="(UTC＋01:00) Ljubljana"/>
+		<item id="62" value="(UTC＋01:00) Luxembourg"/>
+		<item id="50" value="(UTC＋01:00) Rome"/>
+		<item id="80" value="(UTC＋01:00) Varsovie"/>
+		<item id="39" value="(UTC＋02:00) Athènes"/>
+		<item id="52" value="(UTC＋02:00) Amman"/>
+		<item id="109" value="(UTC＋02:00) Istanbul"/>
+		<item id="49" value="(UTC＋02:00) Jérusalem"/>
+		<item id="31" value="(UTC＋02:00) Le Caire"/>
+		<item id="86" value="(UTC＋02:00) Kaliningrad"/>
+		<item id="110" value="(UTC＋02:00) Kiev"/>
+		<item id="16" value="(UTC＋02:00) Sofia"/>
+		<item id="107" value="(UTC＋02:00) Damas"/>
+		<item id="32" value="(UTC＋02:00) Tallinn"/>
+		<item id="28" value="(UTC＋02:00) Nicosie"/>
+		<item id="61" value="(UTC＋02:00) Vilnius"/>
+		<item id="85" value="(UTC＋02:00) Bucarest"/>
+		<item id="59" value="(UTC＋02:00) Beyrouth"/>
+		<item id="34" value="(UTC＋02:00) Helsinki"/>
+		<item id="13" value="(UTC＋02:00) Minsk"/>
+		<item id="102" value="(UTC＋02:00) Johannesburg"/>
+		<item id="58" value="(UTC＋02:00) Riga"/>
+		<item id="56" value="(UTC＋03:00) Koweït"/>
+		<item id="47" value="(UTC＋03:00) Bagdad"/>
+		<item id="11" value="(UTC＋03:00) Manama"/>
+		<item id="87" value="(UTC＋03:00) Moscou"/>
+		<item id="99" value="(UTC＋03:00) Riyad"/>
+		<item id="46" value="(UTC＋03:30) Téhéran"/>
+		<item id="111" value="(UTC＋04:00) Abou Dabi"/>
+		<item id="88" value="(UTC＋04:00) Ijevsk"/>
+		<item id="4" value="(UTC＋04:00) Erevan"/>
+		<item id="53" value="(UTC＋04:00) Kazakhstan occidental"/>
+		<item id="36" value="(UTC＋04:00) Tbilissi"/>
+		<item id="10" value="(UTC＋04:00) Bakou"/>
+		<item id="77" value="(UTC＋04:00) Mascate"/>
+		<item id="84" value="(UTC＋04:00) Île de la Réunion"/>
+		<item id="0" value="(UTC＋04:30) Kaboul"/>
+		<item id="54" value="(UTC＋05:00) Kazakhstan central"/>
+		<item id="78" value="(UTC＋05:00) Karachi"/>
+		<item id="119" value="(UTC＋05:00) Tachkent"/>
+		<item id="57" value="(UTC＋05:00) Bichkek"/>
+		<item id="89" value="(UTC＋05:00) Perm"/>
+		<item id="45" value="(UTC＋05:30) Calcutta"/>
+		<item id="72" value="(UTC＋05:45) Katmandou"/>
+		<item id="90" value="(UTC＋06:00) Omsk"/>
+		<item id="55" value="(UTC＋06:00) Kazakhstan oriental"/>
+		<item id="12" value="(UTC＋06:00) Dacca"/>
+		<item id="91" value="(UTC＋07:00) Norilsk"/>
+		<item id="122" value="(UTC＋07:00) Bangkok"/>
+		<item id="124" value="(UTC＋08:00) Kuala Lumpur"/>
+		<item id="125" value="(UTC＋08:00) Singapour"/>
+		<item id="126" value="(UTC＋08:00) Taipei"/>
+		<item id="5" value="(UTC＋08:00) Perth"/>
+		<item id="92" value="(UTC＋08:00) Bratsk"/>
+		<item id="26" value="(UTC＋08:00) Pékin"/>
+		<item id="123" value="(UTC＋08:00) Hong Kong"/>
+		<item id="127" value="(UTC＋09:00) Séoul"/>
+		<item id="51" value="(UTC＋09:00) Tokyo"/>
+		<item id="93" value="(UTC＋09:00) Iakoutsk"/>
+		<item id="6" value="(UTC＋09:30) Adélaïde"/>
+		<item id="94" value="(UTC＋10:00) Vladivostok"/>
+		<item id="7" value="(UTC＋10:00) Sydney"/>
+		<item id="8" value="(UTC＋10:30) Île Lord Howe"/>
+		<item id="74" value="(UTC＋11:00) Nouvelle-Calédonie"/>
+		<item id="95" value="(UTC＋11:00) Magadan"/>
+		<item id="75" value="(UTC＋12:00) Wellington"/>
+		<item id="33" value="(UTC＋12:00) Suva"/>
+		<item id="96" value="(UTC＋12:00) Petropavlovsk-Kamtchatski"/>
+	</menu>
+
+	<!-- 時刻設定確認ダイアログ -->
+
+	<TEXT id="msgutil_inittime_outofrange" value='Une date non prise en charge par le PlayStation®BB Navigator est définie.\n\nVeuillez modifier les paramètres.' />
+
+	<!-- 設定終了ダイアログ -->
+
+	<TEXT id="finish_message" value='Ces paramètres peuvent être modifiés\nplus tard dans l’écran des paramètres système.' />
+
+</RESOURCE>

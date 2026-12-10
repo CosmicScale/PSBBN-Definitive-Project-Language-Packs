@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  困ったときは　2003.4.11  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" scrollbar="true" skipline="1" width="380.0" visible="13" x="270" y="110" z="0"  >
+	<LINE>Q.09</LINE>
+	<LINE>  アルバムやゲームなどのコンテンツが表示されない</LINE>
+	<LINE></LINE>
+	<LINE>A.09</LINE>
+	<LINE>・"PlayStation BB Navigator"が、コンテンツの表示に失敗して</LINE>
+	<LINE>  いる。</LINE>
+	<LINE>  →再起動してください。解決しない場合は、ユーティリティメ</LINE>
+	<LINE>    ニューの「"PlayStation BB Unit "の診断と修復」から、診</LINE>
+	<LINE>    断と修復を行ってください。</LINE>
+	<LINE>    それでも問題が解決しない場合は、"PlayStation BB Unit"</LINE>
+	<LINE>    に保存されているコンテンツを管理する情報が壊れている可</LINE>
+	<LINE>    能性があります。インフォメーションセンターへお問い合わ</LINE>
+	<LINE>    せください。</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0"@@【ご注意】</LINE>
+	<LINE>ユーティリティメニューの操作およびご注意について詳しくは、</LINE>
+	<LINE>"PlayStation BB Navigator"の取扱説明書をご覧ください。</LINE>
+	<LINE></LINE>
+	<LINE>@@ACTION number="1"@@お問い合わせ先はこちら</LINE>
+    </TEXTAREA>
+
+    <!-- ダイアログ -->
+	<ACTION number="1" group="dialogbox" src="../images/info_d.png" close="閉じる"/>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="trouble_B_3.xml" LnkNum="9"/>
+
+    <TEXT  id="menu_item_0" group="menu_item" value="Q.09" />
+    <TEXT  id="menu_item_1" group="menu_item" value="" />
+    <TEXT  id="menu_item_2" group="menu_item" value="" />
+    <TEXT  id="menu_item_3" group="menu_item" value="" />
+    <TEXT  id="menu_item_4" group="menu_item" value="" />
+    <TEXT  id="menu_item_5" group="menu_item" value="" />
+
+</RESOURCE>

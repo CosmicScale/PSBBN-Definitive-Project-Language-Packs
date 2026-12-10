@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  困ったときは(feega)　2003.4.22  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" scrollbar="true" skipline="1" width="380.0" visible="13" x="270" y="110" z="0" fontsize="12"  >
+	<LINE>P.05</LINE>
+	<LINE>  Acerca de la página de inicio de "feega"</LINE>
+	<LINE></LINE>
+	<LINE>R.05</LINE>
+	<LINE>  → También puedes unirte o darte de baja de feega,</LINE>
+	<LINE>    revisar o cambiar tus detalles de registro, o</LINE>
+	<LINE>    cancelar el servicio en la página de "feega".</LINE>
+	<LINE>    Una feega-ID y contraseña son necesarias</LINE>
+	<LINE>    para darse de baja de la membresía, revisar y cambiar</LINE>
+	<LINE>    detalles de registro, y cancelar servicios.</LINE>
+	<LINE></LINE>
+	<LINE>    Página de inicio de "feega"</LINE>
+	<LINE>    http://www.sonyfinance.co.jp/feega/</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0"@@    【Tenga en cuenta】</LINE>
+	<LINE>    La página de inicio de "feega" no es accesible</LINE>
+	<LINE>    desde teléfonos móviles.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="trouble_B_3.xml" LnkNum="5"/>
+
+    <TEXT  id="menu_item_0" group="menu_item" value="P.05" />
+    <TEXT  id="menu_item_1" group="menu_item" value="" />
+    <TEXT  id="menu_item_2" group="menu_item" value="" />
+    <TEXT  id="menu_item_3" group="menu_item" value="" />
+    <TEXT  id="menu_item_4" group="menu_item" value="" />
+    <TEXT  id="menu_item_5" group="menu_item" value="" />
+
+</RESOURCE>

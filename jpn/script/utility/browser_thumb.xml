@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+	<SCRIPT id="main" src="browser_thumb.amx" type="binary/small"/>
+	<LINK id="bg" href="../common/bg.xml" />
+	<LINK id="infomenu" href="browser_infomenu.xml" />
+	<TEXT id="box" group="" value="■" />
+
+	<SCRIPT id="general_menu"		src="../parts/general_menu.amx"		type="binary/small"/>
+	<SCRIPT id="label_item"			src="browser_label_item.amx"		type="binary/small"/>
+	<SCRIPT id="label_texture"		src="browser_label_texture.amx"		type="binary/small"/>
+	<SCRIPT id="scroll_bar"			src="browser_scroll_bar.amx"		type="binary/small"/>
+	<SCRIPT id="radio_button_v"		src="../parts/radio_button_v.amx"	type="binary/small"/>
+	<SCRIPT id="toolbar"			src="../parts/toolbar.amx"			type="binary/small"/>
+	<SCRIPT id="focus"				src="../parts/focus.amx"			type="binary/small"/>
+	<SCRIPT id="focus_box"			src="browser_focus_box.amx"		type="binary/small"/>
+	<SCRIPT id="device_image" src="../parts/device_image.amx" type="binary/small"/>
+
+	<SCRIPT id="progress_bar"		src="../parts/progress_bar.amx"		type="binary/small"/>
+	<SCRIPT id="progress_window"	src="browser_progress_window.amx"	type="binary/small"/>
+	<SCRIPT id="window"				src="../parts/window.amx"			type="binary/small"/>
+	<SCRIPT id="confirm_ok"			src="browser_confirm_d.amx"			type="binary/small"/>
+	<SCRIPT id="confirm_yesno"		src="browser_confirm_yesno.amx"		type="binary/small"/>
+
+	<SCRIPT id="grid" src="browser_grid.amx" type="binary/small"/>
+	<SCRIPT id="fileinfo" src="browser_fileinfo.amx" type="binary/small"/>
+
+	<IMG id="album_icon" src="texture/album.tm2" />
+	<IMG id="song_icon" src="texture/song.tm2" />
+
+	<LINK id="Back"	href="file:/opt0/bn/script/utility/browser.xml" />
+
+	<MENUGROUP id="option_menu" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="option_menu" label="オプション" />
+	    <ITEM id="ccopy" label="コピー" />
+	    <ITEM id="cmove" label="移動" />
+	    <ITEM id="cdelete" label="削除" />
+	    <ITEM id="cinfomation" label="情報" />
+	</MENUGROUP>
+
+	<TEXT id="text_MKDIR"		value="新規フォルダを作成します" />
+<!--
+	<TEXT id="label_TITLE"		value="タイトル名" />
+-->
+
+	<TEXT id="msgtop_btn_enter"	value='決定' />
+	<TEXT id="msgutil_btn_enter"	value='決定' />
+	<TEXT id="msgutil_btn_back"	value='戻る' />
+	<TEXT id="msgutil_btn_ver"	value='オプション' />
+	<TEXT id="msgutil_common_yes"	value='はい' />
+	<TEXT id="msgutil_common_no"	value='いいえ' />
+	<TEXT id="msgutil_common_cancel"	value='中断' />
+	<TEXT id="msgutil_common_ok"	value='OK' />
+	<TEXT id="msgutil_topmenu_mcmanager"	value='セーブデータ管理' />
+
+	<TEXT id="msgutil_savedata_menu_hdd"	value='フォルダ' />
+	<TEXT id="msgutil_savedata_menu_mc"	value='メモリーカード' />
+	<TEXT id="msgutil_savedata_chmenu_makefolder"	value='フォルダの作成' />
+	<TEXT id="msgutil_savedata_optmenuhdd_option"	value='オプション' />
+	<TEXT id="msgutil_savedata_optmenuhdd_delete"	value='削除' />
+	<TEXT id="msgutil_savedata_optmenuhdd_info"	value='情報' />
+	<TEXT id="msgutil_savedata_optmenumc_option"	value='オプション' />
+	<TEXT id="msgutil_savedata_optmenumc_copy"	value='コピー' />
+	<TEXT id="msgutil_savedata_optmenumc_rename"	value='名前の変更' />
+	<TEXT id="msgutil_savedata_optmenumc_move"	value='移動' />
+	<TEXT id="msgutil_savedata_optmenumc_delete"	value='削除' />
+	<TEXT id="msgutil_savedata_optmenumc_info"	value='情報' />
+	<TEXT id="msgutil_savedata_optmenuvmc_option"	value='オプション' />
+	<TEXT id="msgutil_savedata_optmenuvmc_copy"	value='コピー' />
+	<TEXT id="msgutil_savedata_optmenuvmc_move"	value='移動' />
+	<TEXT id="msgutil_savedata_optmenuvmc_delete"	value='削除' />
+	<TEXT id="msgutil_savedata_optmenuvmc_info"	value='情報' />
+
+	<TEXT id="msgutil_mcdel_wait"	value='メモリーカードを抜かないでください。' />
+	<TEXT id="msgutil_hddcopy_overwrite_wait"	value='PlayStation®2の電源を切らないでください。' />
+	<TEXT id="msgutil_warn_wait"	value='しばらくお待ちください。' />
+	<TEXT id="msgutil_vmccopy_device_select"	value='コピー先の選択' />
+	<TEXT id="msgutil_vmccopy_ask"	value='コピーしますか？' />
+	<TEXT id="msgutil_vmccopy"	value='コピー中です...' />
+	<TEXT id="msgutil_vmccopy_complete"	value='コピーが完了しました。' />
+	<TEXT id="msgutil_vmccopy_fail"	value='コピーに失敗しました。' />
+	<TEXT id="msgutil_vmccopy_nospace"	value='コピー先の空き容量が不足しています。' />
+	<TEXT id="msgutil_vmccopy_nospace_delete"	value='空き容量が不足しています。不要なデータを削除してください。' />
+	<TEXT id="msgutil_vmccopy_morefile"	value='これ以上コピーできません。' />
+	<TEXT id="msgutil_mccopy_decision"	value='コピー先を決定してください。' />
+	<TEXT id="msgutil_mccopy_prohibit_"	value='このデータはコピーできません。' />
+	<TEXT id="msgutil_mccopy_overwrite"	value='コピー先のデータを上書きしますか？' />
+	<TEXT id="msgutil_mccopy_prohibit_media"	value='このメディアにはコピーできません。' />
+	<TEXT id="msgutil_mcform_ask"	value='コピー先を初期化しますか？' />
+	<TEXT id="msgutil_mcform_wait"	value='コピー先を初期化中です...' />
+	<TEXT id="msgutil_mcform_fail"	value='初期化に失敗しました。' />
+	<TEXT id="msgutil_mcform_unform"	value='初期化されていません。' />
+	<TEXT id="msgutil_mcform_unform_ask"	value='初期化しますか？' />
+	<TEXT id="msgutil_mcform_unform_wait"	value='初期化中です...' />
+	<TEXT id="msgutil_mcform_unform_complete"	value='初期化が完了しました。' />
+	<TEXT id="msgutil_hddcopy_datamany"	value='コピー先のデータの数が多すぎます。' />
+	<TEXT id="msgutil_hddcopy_longname"	value='名前が長すぎます。' />
+	<TEXT id="msgutil_hddcopy_rename"	value='別の名前を入力してください。' />
+	<TEXT id="msgutil_hddcopy_samedata"	value='同じ名前のデータが存在します。' />
+	<TEXT id="msgutil_hddcopy_nodevice"	value='コピー先がありません。' />
+	<TEXT id="msgutil_hddcopy_error1"	value='%s' />
+	<TEXT id="msgutil_hddcopy_error4"	value='削除する必要があります。' />
+	<TEXT id="msgutil_hddcopy_error2"	value='に異常があります。' />
+	<TEXT id="msgutil_hddcopy_error3"	value='処理を続けるには' />
+	<TEXT id="msgutil_hddcopy_complete_prohibit"	value='コピー禁止データはコピーされませんでした。' />
+	<TEXT id="msgutil_hddcopy_fail_media"	value='このメディアにはコピーできません。' />
+	<TEXT id="msgutil_hddcopy_overwrite_ask"	value='コピー先のデータを上書きしますか？' />
+	<TEXT id="msgutil_vmcmove_device_select"	value='移動先の選択' />
+	<TEXT id="msgutil_vmcmove_ask"	value='移動しますか？' />
+	<TEXT id="msgutil_vmcmove"	value='移動中です...' />
+	<TEXT id="msgutil_vmcmove_complete"	value='移動が完了しました。' />
+	<TEXT id="msgutil_vmcmove_fail"	value='移動に失敗しました。' />
+	<TEXT id="msgutil_vmcmove_nospace"	value='移動先の空き容量が不足しています。' />
+	<TEXT id="msgutil_vmcmove_morefile"	value='これ以上移動できません。' />
+	<TEXT id="msgutil_hddmove_datamany"	value='移動先のデータの数が多すぎます。' />
+	<TEXT id="msgutil_hddmove_rename"	value='新しい名前を入力してください。' />
+	<TEXT id="msgutil_hddmove_prohibit"	value='このデータは移動できません。' />
+	<TEXT id="msgutil_hddmove_prohibit_media"	value='このメディアには移動できません。' />
+	<TEXT id="msgutil_hddmove_nodevice"	value='移動先がありません。' />
+	<TEXT id="msgutil_hddmove_overwrite_ask"	value='移動先のデータを上書きしますか？' />
+	<TEXT id="msgutil_hddmove_overwrite_form_ask"	value='移動先を初期化しますか？' />
+	<TEXT id="msgutil_hddmove_overwrite_form_wait"	value='移動先を初期化中です...' />
+	<TEXT id="msgutil_vmcdel_ask"	value='削除しますか？' />
+	<TEXT id="msgutil_vmcdel"	value='削除中です...' />
+	<TEXT id="msgutil_vmcdel_complete"	value='削除が完了しました｡' />
+	<TEXT id="msgutil_vmcdel_fail"	value='削除に失敗しました｡' />
+	<TEXT id="msgutil_mcdel_prohibit"	value='このデータは削除できません。' />
+	<TEXT id="msgutil_hddrename_input"	value='名前を入力してください。' />
+	<TEXT id="msgutil_hddrename_wait"	value='名前の変更中です...' />
+	<TEXT id="msgutil_hddrename_complete"	value='名前の変更が完了しました。' />
+	<TEXT id="msgutil_hddrename_fail"	value='名前の変更に失敗しました。' />
+	<TEXT id="msgutil_hddrename_nodata"	value='名前が入力されていません。' />
+	<TEXT id="msgutil_hddrename_samedata"	value='同じ名前のフォルダが存在します。' />
+	<TEXT id="msgutil_hddrename_illigaldata"	value='名前に使用できない文字が含まれています。' />
+	<TEXT id="msgutil_hddrename_samesysdata"	value='同じ名前のシステムデータが存在します。' />
+	<TEXT id="msgutil_hdddelete1"	value='このフォルダ内のすべてのデータが' />
+	<TEXT id="msgutil_hdddelete2"	value='削除されます。' />
+	<TEXT id="msgutil_hdddir_make_ask"	value='フォルダを作成しますか？' />
+	<TEXT id="msgutil_hdddir_make_inputname"	value='フォルダ名を入力してください。' />
+	<TEXT id="msgutil_hdddir_make_wait"	value='フォルダの作成中です...' />
+	<TEXT id="msgutil_hdddir_make_complete"	value='フォルダの作成が完了しました。' />
+	<TEXT id="msgutil_hdddir_make_fail"	value='フォルダの作成に失敗しました。' />
+	<TEXT id="msgutil_hdddir_make_max"	value='これ以上フォルダを作成できません。不要なフォルダを削除してください。' />
+	<TEXT id="msgutil_hdddir_rename_prohibit"	value='このフォルダは名前の変更ができません。' />
+	<TEXT id="msgutil_hdddir_delete_prohibit"	value='このフォルダは削除できません。' />
+	<TEXT id="msgutil_hdddir_new"	value='新しいフォルダ%d' />
+	<TEXT id="msgutil_hdddir_copy"	value='コピー%d%s' />
+	<TEXT id="msgutil_hdddir_delete_complete"	value='フォルダの削除が完了しました。' />
+	<TEXT id="msgutil_hdddir_delete_fail"	value='フォルダの削除に失敗しました。' />
+	<TEXT id="msgutil_hdddir_nospace"	value='フォルダの作成のための空き容量が不足しています。' />
+	<TEXT id="msgutil_hdddir_foldername"	value='フォルダ名' />
+	<TEXT id="msgutil_hddform_wait"	value='初期化中です...' />
+	<TEXT id="msgutil_devinfo_title"	value='タイトル' />
+	<TEXT id="msgutil_devinfo_location"	value='場所' />
+	<TEXT id="msgutil_devinfo_location_ps2"	value='PS2' />
+	<TEXT id="msgutil_devinfo_location_mc"	value='Memory Card /' />
+	<TEXT id="msgutil_devinfo_location_mcps2"	value='Memory Card (PS2) /' />
+	<TEXT id="msgutil_devinfo_location_pocket"	value='PocketStation® /' />
+	<TEXT id="msgutil_devinfo_location_vmc_e"	value='Virtual Memory Card /' />
+	<TEXT id="msgutil_devinfo_location1"	value='1' />
+	<TEXT id="msgutil_devinfo_location2"	value='2' />
+	<TEXT id="msgutil_devinfo_location1a"	value='1-A' />
+	<TEXT id="msgutil_devinfo_location2a"	value='2-A' />
+	<TEXT id="msgutil_devinfo_nodata"	value='データがありません。' />
+	<TEXT id="msgutil_devinfo_folder_none"	value='フォルダがありません。' />
+	<TEXT id="msgutil_devinfo_mc_none1"	value='メモリーカードが' />
+	<TEXT id="msgutil_devinfo_mc_none2"	value='差し込まれていません。' />
+	<TEXT id="msgutil_devinfo_unformat"	value='未初期化' />
+	<TEXT id="msgutil_devinfo_audiocd"	value='音楽CD' />
+	<TEXT id="msgutil_info_size"	value='サイズ' />
+	<TEXT id="msgutil_info_size_kbyte1"	value='%dキロバイト' />
+	<TEXT id="msgutil_info_size_kbyte2"	value='%d,%03dキロバイト' />
+	<TEXT id="msgutil_info_size_mbyte1"	value='%dメガバイト' />
+	<TEXT id="msgutil_info_size_mbyte2"	value='%d,%03dメガバイト' />
+	<TEXT id="msgutil_info_size_err"	value='サイズ取得エラー' />
+	<TEXT id="msgutil_info_space"	value='容量' />
+	<TEXT id="msgutil_info_freespace"	value='空き容量' />
+	<TEXT id="msgutil_info_freespace_kbyte1"	value='空き容量%4dキロバイト' />
+	<TEXT id="msgutil_info_freespace_kbyte2"	value='空き容量%d,%03dキロバイト' />
+	<TEXT id="msgutil_info_freespace_mbyte1"	value='空き容量%4dメガバイト' />
+	<TEXT id="msgutil_info_freespace_mbyte2"	value='空き容量%d,%03dメガバイト' />
+	<TEXT id="msgutil_info_conting"	value='計算中です...' />
+	<TEXT id="msgutil_info_datatype"	value='種類' />
+	<TEXT id="msgutil_info_datatype_saveps1"	value='セーブデータ (PlayStation®)' />
+	<TEXT id="msgutil_info_datatype_saveps2"	value='セーブデータ (PlayStation®2)' />
+	<TEXT id="msgutil_info_datatype_pocket"	value='アプリケーション (PocketStation®)' />
+	<TEXT id="msgutil_info_datatype_setting"	value='設定ファイル (PlayStation®2)' />
+	<TEXT id="msgutil_info_datatype_yourpsbb"	value='あなたのPlayStation®BB Navigator' />
+	<TEXT id="msgutil_info_datatype_ps2software"	value='PlayStation®2規格ソフトウェア' />
+	<TEXT id="msgutil_info_datatype_systemdrv_title"	value='システムドライバー' />
+	<TEXT id="msgutil_info_datatype_systemdrv"	value='システムドライバー (PlayStation®2)' />
+	<TEXT id="msgutil_info_datatype_systemdata"	value='システムデータ' />
+	<TEXT id="msgutil_info_datatype_unknown"	value='未分類' />
+	<TEXT id="msgutil_info_datatype_broken"	value='破損データ' />
+	<TEXT id="msgutil_info_datatype_general"	value='一般データ' />
+	<TEXT id="msgutil_info_datatype_picture"	value='画像データ' />
+	<TEXT id="msgutil_info_datatype_movie"	value='動画データ' />
+	<TEXT id="msgutil_info_datatype_audio"	value='音楽データ' />
+	<TEXT id="msgutil_info_datatype_text"	value='テキストデータ' />
+	<TEXT id="msgutil_info_datatype_html"	value='HTML' />
+	<TEXT id="msgutil_info_date"	value='更新日時' />
+	<TEXT id="msgutil_info_date_num1"	value='%04d/%02d/%02d  %2d:%02d:%02d' />
+	<TEXT id="msgutil_info_date_bar1"	value='----/--/--  --:--:--' />
+	<TEXT id="msgutil_info_date_num2"	value='%02d/%02d/%04d  %2d:%02d:%02d' />
+	<TEXT id="msgutil_info_date_bar2"	value='--/--/----  --:--:--' />
+	<TEXT id="msgutil_info_date_num3"	value='%02d/%02d/%04d  %2d:%02d:%02d' />
+	<TEXT id="msgutil_info_date_bar3"	value='--/--/----  --:--:--' />
+	<TEXT id="msgutil_info_date_num11"	value='%04d/%02d/%02d  %2d:%02d:%02d %s' />
+	<TEXT id="msgutil_info_date_bar11"	value='----/--/-- --:--:-- --' />
+	<TEXT id="msgutil_info_date_num12"	value='%02d/%02d/%04d  %2d:%02d:%02d %s' />
+	<TEXT id="msgutil_info_date_bar12"	value='--/--/---- --:--:-- --' />
+	<TEXT id="msgutil_info_date_num13"	value='%02d/%02d/%04d  %2d:%02d:%02d %s' />
+	<TEXT id="msgutil_info_date_bar13"	value='--/--/---- --:--:-- --' />
+	<TEXT id="msgutil_info_ope"	value='操作条件' />
+	<TEXT id="msgutil_info_ope_none"	value='なし' />
+	<TEXT id="msgutil_info_ope_copy_prohibit"	value='コピー禁止' />
+	<TEXT id="msgutil_info_ope_move_prohibit"	value='移動禁止' />
+	<TEXT id="msgutil_info_ope_delete_prohibit"	value='削除禁止' />
+	<TEXT id="msgutil_status_reading_data"	value='データ読み込み中...' />
+	<TEXT id="msgutil_status_reading_disc"	value='ディスク読み込み中' />
+	<TEXT id="msgutil_status_loading"	value='ロード中です...' />
+	<TEXT id="msgutil_status_loading_fail"	value='ディスクの読み込みに失敗しました。' />
+	<TEXT id="msgutil_status_dvdplayer"	value='DVDプレーヤー' />
+	<TEXT id="msgutil_status_dvdplayer_fail"	value='DVDプレーヤーが起動できませんでした。' />
+
+	<TEXT id="msgutil_error_macadr"	value='取得エラー' />
+	<TEXT id="msgutil_error_hdd2"	value='異常が発生しました。' />
+	<TEXT id="msgutil_error_hdd3"	value='再起動してください。' />
+	<TEXT id="msgutil_error_hdd1"	value='PlayStation®BB Unitのアクセス中に' />
+	<TEXT id="msgutil_error_fsck4"	value='診断と修復を実行してください。' />
+	<TEXT id="msgutil_error_fsck3"	value='PlayStation®BB Navigator のディスクを起動して' />
+	<TEXT id="msgutil_error_fsck2"	value='異常があります。' />
+	<TEXT id="msgutil_error_fsck1"	value='PlayStation®BB Unitの内容に' />
+	<TEXT id="msgutil_error_copy"	value='コピー先のデータの数が多すぎます。' />
+	<TEXT id="msgutil_error_smart1"	value='PlayStation®BB Unitが故障している' />
+	<TEXT id="msgutil_error_smart2"	value='可能性があります。' />
+	<TEXT id="msgutil_error_reinstall1"	value='PlayStation®BB Unitの内容に' />
+	<TEXT id="msgutil_error_reinstall4"	value='再インストールを行ってください。' />
+	<TEXT id="msgutil_error_reinstall2"	value='異常があります。' />
+	<TEXT id="msgutil_error_reinstall3"	value='PlayStation®BB Navigator のディスクから' />
+	<TEXT id="msgutil_error_data1"	value='このデータには異常があります。' />
+	<TEXT id="msgutil_error_data2"	value='削除してください。' />
+
+	<TEXT id="msgmusic_album_getinfo"	value='データ読み込み中...' />
+
+</RESOURCE>

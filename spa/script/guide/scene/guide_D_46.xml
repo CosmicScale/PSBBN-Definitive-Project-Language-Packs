@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+    <SCRIPT id="dialogbox"   src="../dialogbox.amx"          type="binary/small" />
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+        <LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Redactar y enviar un correo nuevo◆</LINE>
+        <LINE>Selecciona "Redactar correo" desde el Menú de correo y pulsa el botón &btn_enter;.</LINE>
+        <LINE>Configura el destinatario, asunto y cuerpo. Cuando el correo esté completo,</LINE>
+        <LINE>selecciona "Enviar" y pulsa el botón &btn_enter;.</LINE>
+        <LINE></LINE>
+        <LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Responder/Reenviar◆</LINE>
+        <LINE>Selecciona un correo y pulsa el botón △. Selecciona "Responder" o</LINE>
+        <LINE>"Reenviar" en el menú de Opciones.</LINE>
+        <LINE></LINE>
+        <LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Editar correo◆</LINE>
+        <LINE>Para editar un correo guardado como borrador, selecciona el correo que</LINE>
+        <LINE>quieres editar de la lista de borradores y pulsa el botón &btn_enter;.</LINE>
+        <LINE>Para editar un correo enviado o no enviado, selecciona el correo que</LINE>
+        <LINE>quieres editar y pulsa el botón △. Selecciona "Editar" en el menú de</LINE>
+        <LINE>Opciones.</LINE>
+        <LINE></LINE>
+        <LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Enviar correos no enviados◆</LINE>
+        <LINE>Los correos que fallan al enviarse se guardan en la lista de no enviados.</LINE>
+        <LINE>Para enviar un correo no enviado, selecciona el correo y pulsa el botón △.</LINE>
+        <LINE>Selecciona "Enviar" en el menú Opciones. También puedes enviar en lote</LINE>
+        <LINE>todos los no enviados: selecciona "Enviar/Recibir" desde el Menú de correo</LINE>
+        <LINE>y pulsa el botón &btn_enter;. Selecciona "Enviar todos los correos no enviados".</LINE>
+        <LINE></LINE>
+        <LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Consejos】</LINE>
+        <LINE>・Para elegir un destinatario desde la libreta de direcciones, selecciona</LINE>
+        <LINE>  el campo del destinatario y pulsa el botón △. Selecciona</LINE>
+        <LINE>  "Libreta de direcciones" en el menú Opciones.</LINE>
+        <LINE>・Si introduces varios correos en el destinatario, sepáralos con comas.</LINE>
+        <LINE>・Para guardar el correo que estás editando como borrador, pulsa el botón &btn_back;</LINE>
+        <LINE>  en la pantalla de creación o edición. Selecciona "Sí" en la pantalla de</LINE>
+        <LINE>  confirmación de interrupción de la operación y pulsa el botón &btn_enter;. A</LINE>
+        <LINE>  continuación, selecciona "Sí" en la pantalla que pregunta si quieres</LINE>
+        <LINE>  guardar como borrador y pulsa el botón &btn_enter;. El correo se guardará en la</LINE>
+        <LINE>  lista de borradores.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_43.xml" LnkNum="4"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Escribir/Enviar correo" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

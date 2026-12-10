@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Você pode verificar e gerenciar dados salvos no</LINE>
+	<LINE>"Gerenciamento de Dados Salvos".</LINE>
+	<LINE>Os dados salvos são gerenciados nos dois locais seguintes.</LINE>
+	<LINE></LINE>
+	<LINE>・Memory Card</LINE>
+	<LINE>  Gerencia dados salvos no Memory Card (8MB) dedicado ao</LINE>
+	<LINE>  "PlayStation 2" e no PlayStation Memory Card (SCPH-1020).</LINE>
+	<LINE></LINE>
+	<LINE>・Pasta</LINE>
+	<LINE>  Gerencia as informações na partição de dados salvos do</LINE>
+	<LINE>  "PlayStation BB Unit". Serve para o backup de arquivos</LINE>
+	<LINE>  de jogos. Permite a criação de várias pastas.</LINE>
+	<LINE></LINE>
+	<LINE>Dados salvos em cada local podem ser copiados, movidos ou</LINE>
+	<LINE>excluídos no Menu de Opções.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Dicas】</LINE>
+	<LINE>O tamanho e o espaço livre são exibidos nas seguintes unidades:</LINE>
+	<LINE>・1 Gigabyte = 1.024 Megabytes</LINE>
+	<LINE>・1 Megabyte = 1.024 Kilobytes</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Observação】</LINE>
+	<LINE>・Alguns dados podem não ser copiados ou movidos.</LINE>
+	<LINE>・Ao usar um Memory Card (SCPH-1020), certifique-se de que</LINE>
+	<LINE>  a luz de ligado/espera na frente do "PlayStation 2" esteja</LINE>
+	<LINE>  verde (ligada) e a luz de ligado/espera esteja vermelha</LINE>
+	<LINE>  (espera) antes de desconectar.</LINE>
+	<LINE>・Ao usar o Multitap (SCPH-10090) dedicado ao</LINE>
+	<LINE>  "PlayStation 2", apenas os slots de Memory Card 1-A e 2-A</LINE>
+	<LINE>  podem ser usados.</LINE>
+	<LINE></LINE>
+	<LINE>Pastas podem ser criadas, copiadas, renomeadas ou excluídas</LINE>
+	<LINE>no Menu de Opções.</LINE>
+	<LINE></LINE>
+	<LINE>Para criar uma nova pasta, pressione o botão △ enquanto</LINE>
+	<LINE>seleciona "Pasta" na tela onde "Memory Card" e "Pasta" são</LINE>
+	<LINE>exibidos à esquerda. Selecione "Criar Pasta" no Menu de</LINE>
+	<LINE>Opções.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Observação】</LINE>
+	<LINE>Você não pode copiar uma pasta dentro de outra pasta. </LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_53.xml" LnkNum="4"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Gerenciamento de Dados Salvos" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

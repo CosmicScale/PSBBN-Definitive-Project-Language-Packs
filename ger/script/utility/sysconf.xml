@@ -1,0 +1,382 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+	<!-- スクリプト -->
+
+	<SCRIPT id="main" src="sysconf.amx" type="binary/small"/>
+	<SCRIPT id="focus" src="../parts/focus.amx" type="binary/small"/>
+	<SCRIPT id="scroll_bar" src="../parts/scroll_bar.amx" type="binary/small"/>
+	<SCRIPT id="clock_set" src="../parts/clock_set.amx" type="binary/small"/>
+	<SCRIPT id="list" src="menu/list.amx" type="binary/small"/>
+	<SCRIPT id="list2" src="menu/list2.amx" type="binary/small"/>
+	<SCRIPT id="window" src="menu/window.amx" type="binary/small"/>
+	<SCRIPT id="clock" src="menu/clock.amx" type="binary/small"/>
+	<SCRIPT id="title" src="menu/title.amx" type="binary/small"/>
+	<SCRIPT id="timezone" src="menu/timezone.amx" type="binary/small"/>
+
+	<!-- テクスチャ -->
+
+	<IMG id="sysconf_img_0" src="menu/texture/version.tm2"/>
+	<IMG id="sysconf_img_1" src="menu/texture/clock.tm2"/>
+	<IMG id="sysconf_img_2" src="menu/texture/screen.tm2"/>
+	<IMG id="sysconf_img_3" src="menu/texture/sound.tm2"/>
+	<IMG id="sysconf_img_4" src="menu/texture/language.tm2"/>
+	<IMG id="sysconf_img_5" src="menu/texture/input.tm2"/>
+	<IMG id="sysconf_img_6" src="menu/texture/keyboard.tm2"/>
+	<IMG id="sysconf_img_7" src="menu/texture/mouse.tm2"/>
+<!--	<IMG id="sysconf_img_8" src="menu/texture/parental.tm2"/> -->
+	<IMG id="sysconf_img_8" src="menu/texture/controller.tm2"/>
+	<IMG id="sysconf_img_9" src="menu/texture/pad.tm2"/>
+
+	<!-- リンク -->
+
+	<LINK id="bg" href="../common/bg.xml"/>
+	<LINK id="top" href="../top.xml"/>
+
+	<!-- システム設定タイトル -->
+
+	<TEXT id="sysconf" value="System-Einstellungen"/>
+
+	<!-- System Settings Menu           -->
+
+	<menu id="sysconf_menu">
+		<item value="Grundeinstellung"/>
+		<item value="Datum und Zeit"/>
+		<item value="Bildschirm"/>
+		<item value="Audio"/>
+		<item value="Sprache"/>
+		<item value="Zeicheneingabe"/>
+		<item value="Tastatur"/>
+		<item value="Maus"/>
+		<item value="Fernbedienung"/>
+		<item value="Controller"/>
+	</menu>
+
+	<!-- 本体メニュー -->
+
+	<menu id="sysconf_menu_0">
+		<item value="Konsole"/>
+		<item value="MAC Addresse"/>
+		<item value="DVD Spieler"/>
+		<item value="PlayStation®Treiber"/>
+		<item value="Diagnose"/>
+	</menu>
+
+	<menu id="sysconf_value_0_4">
+		<item value="An"/>
+		<item value="Aus"/>
+	</menu>
+
+	<!-- 日付/時間メニュー -->
+
+	<menu id="sysconf_menu_1">
+		<item value="Uhrzeit"/>
+		<item value="Zeitdarstellung"/>
+		<item value="Datumsdarstellung"/>
+		<item value="Winter/Sommerzeit"/>
+		<item value="Zeitzone"/>
+	</menu>
+
+	<menu id="sysconf_value_1_1">
+		<item value="12 Stunden Uhr"/>
+		<item value="24 Stunden Uhr"/>
+	</menu>
+
+	<menu id="sysconf_value_1_2">
+		<item value="JJJJ/MM/TT"/>
+		<item value="TT/MM/JJJJ"/>
+		<item value="MM/TT/JJJJ"/>
+	</menu>
+
+	<menu id="sysconf_value_1_3">
+		<item value="Winterzeit"/>
+		<item value="Sommerzeit"/>
+	</menu>
+
+	<menu id="sysconf_value_1_4">
+		<item id="97" value="(GMT－11:00) Samoa"/>
+		<item id="68" value="(GMT－11:00) Midwayinseln"/>
+		<item id="113" value="(GMT－10:00) Hawaii"/>
+		<item id="114" value="(GMT－09:00) Alaska"/>
+		<item id="17" value="(GMT－08:00) Pacific Time (Kanada)"/>
+		<item id="115" value="(GMT－08:00) Pacific Standard Time (US)"/>
+		<item id="65" value="(GMT－08:00) Tijuana"/>
+		<item id="18" value="(GMT－07:00) Mountain Standard Time (Kanada)"/>
+		<item id="116" value="(GMT－07:00) Mountain Standard Time (US)"/>
+		<item id="66" value="(GMT－07:00) Chihuahua"/>
+		<item id="25" value="(GMT－06:00) Osterinsel"/>
+		<item id="19" value="(GMT－06:00) Central Time (Canada)"/>
+		<item id="117" value="(GMT－06:00) Central Standard Time (US)"/>
+		<item id="67" value="(GMT－06:00) Mexico City"/>
+		<item id="20" value="(GMT－05:00) Eastern Standard Time (Canada)"/>
+		<item id="118" value="(GMT－05:00) Eastern Standard Time (US)"/>
+		<item id="79" value="(GMT－05:00) Panama-Stadt"/>
+		<item id="120" value="(GMT－04:00) Caracas"/>
+		<item id="40" value="(GMT－04:00) Nordwest Grönland"/>
+		<item id="24" value="(GMT－04:00) Santiago"/>
+		<item id="21" value="(GMT－04:00) Atlantic Time (Kanada)"/>
+		<item id="83" value="(GMT－04:00) Puerto Rico"/>
+		<item id="22" value="(GMT－03:30) Neufundland Standard Time (Kanada)"/>
+		<item id="41" value="(GMT－03:00) Südwest Grönland"/>
+		<item id="81" value="(GMT－01:00) Azoren"/>
+		<item id="42" value="(GMT－01:00) Ost Grönland"/>
+		<item id="23" value="(GMT－01:00) Praia"/>
+		<item id="70" value="(GMT＋00:00) Casablanca"/>
+		<item id="103" value="(GMT＋00:00) Kanarische Inseln"/>
+		<item id="48" value="(GMT＋00:00) Dublin"/>
+		<item id="82" value="(GMT＋00:00) Lisbon"/>
+		<item id="44" value="(GMT＋00:00) Reykjavik"/>
+		<item id="112" value="(GMT＋00:00) London"/>
+		<item id="73" value="(GMT＋01:00) Amsterdam"/>
+		<item id="2" value="(GMT＋01:00) Algier"/>
+		<item id="3" value="(GMT＋01:00) Andorra La Vela"/>
+		<item id="9" value="(GMT＋01:00) Wien"/>
+		<item id="71" value="(GMT＋01:00) Windhoek"/>
+		<item id="76" value="(GMT＋01:00) Oslo"/>
+		<item id="30" value="(GMT＋01:00) Kopenhagen"/>
+		<item id="27" value="(GMT＋01:00) Zagreb"/>
+		<item id="15" value="(GMT＋01:00) Sarajevo"/>
+		<item id="98" value="(GMT＋01:00) San Marino"/>
+		<item id="38" value="(GMT＋01:00) Gibraltar"/>
+		<item id="63" value="(GMT＋01:00) Skopje"/>
+		<item id="105" value="(GMT＋01:00) Stockholm"/>
+		<item id="108" value="(GMT＋01:00) Tunis"/>
+		<item id="1" value="(GMT＋01:00) Tirana"/>
+		<item id="35" value="(GMT＋01:00) Paris"/>
+		<item id="64" value="(GMT＋01:00) Valletta"/>
+		<item id="60" value="(GMT＋01:00) Vaduz"/>
+		<item id="43" value="(GMT＋01:00) Budapest"/>
+		<item id="100" value="(GMT＋01:00) Bratislava"/>
+		<item id="29" value="(GMT＋01:00) Prag"/>
+		<item id="14" value="(GMT＋01:00) Brüssel"/>
+		<item id="121" value="(GMT＋01:00) Belgrad"/>
+		<item id="37" value="(GMT＋01:00) Berlin"/>
+		<item id="106" value="(GMT＋01:00) Bern"/>
+		<item id="104" value="(GMT＋01:00) Madrid"/>
+		<item id="69" value="(GMT＋01:00) Monaco"/>
+		<item id="101" value="(GMT＋01:00) Ljubljana"/>
+		<item id="62" value="(GMT＋01:00) Luxemburg"/>
+		<item id="50" value="(GMT＋01:00) Rom"/>
+		<item id="80" value="(GMT＋01:00) Warschau"/>
+		<item id="39" value="(GMT＋02:00) Athen"/>
+		<item id="52" value="(GMT＋02:00) Amman"/>
+		<item id="109" value="(GMT＋02:00) Istanbul"/>
+		<item id="49" value="(GMT＋02:00) Jerusalem"/>
+		<item id="31" value="(GMT＋02:00) Kairo"/>
+		<item id="86" value="(GMT＋02:00) Kaliningrad"/>
+		<item id="110" value="(GMT＋02:00) Kiew"/>
+		<item id="16" value="(GMT＋02:00) Sophia"/>
+		<item id="107" value="(GMT＋02:00) Damaskus"/>
+		<item id="32" value="(GMT＋02:00) Tallinn"/>
+		<item id="28" value="(GMT＋02:00) Nikosia"/>
+		<item id="61" value="(GMT＋02:00) Vilnius"/>
+		<item id="85" value="(GMT＋02:00) Bukarest"/>
+		<item id="59" value="(GMT＋02:00) Beirut"/>
+		<item id="34" value="(GMT＋02:00) Helsinki"/>
+		<item id="13" value="(GMT＋02:00) Minsk"/>
+		<item id="102" value="(GMT＋02:00) Johannesburg"/>
+		<item id="58" value="(GMT＋02:00) Riga"/>
+		<item id="56" value="(GMT＋03:00) Kuwait"/>
+		<item id="47" value="(GMT＋03:00) Bagdad"/>
+		<item id="11" value="(GMT＋03:00) Manama"/>
+		<item id="87" value="(GMT＋03:00) Moskau"/>
+		<item id="99" value="(GMT＋03:00) Riad"/>
+		<item id="46" value="(GMT＋03:30) Teheran"/>
+		<item id="111" value="(GMT＋04:00) Abu Dhabi"/>
+		<item id="88" value="(GMT＋04:00) Ischewsk"/>
+		<item id="4" value="(GMT＋04:00) Eriwan"/>
+		<item id="53" value="(GMT＋04:00) West Kasachstan"/>
+		<item id="36" value="(GMT＋04:00) Tiflis"/>
+		<item id="10" value="(GMT＋04:00) Baku"/>
+		<item id="77" value="(GMT＋04:00) Maskat"/>
+		<item id="84" value="(GMT＋04:00) Insel La Réunion"/>
+		<item id="0" value="(GMT＋04:30) Kabul"/>
+		<item id="54" value="(GMT＋05:00) Zentral Kasachstan"/>
+		<item id="78" value="(GMT＋05:00) Karatschi"/>
+		<item id="119" value="(GMT＋05:00) Taschkent"/>
+		<item id="57" value="(GMT＋05:00) Bischkek"/>
+		<item id="89" value="(GMT＋05:00) Perm"/>
+		<item id="45" value="(GMT＋05:30) Kalkutta"/>
+		<item id="72" value="(GMT＋05:45) Kathmandu"/>
+		<item id="90" value="(GMT＋06:00) Omsk"/>
+		<item id="55" value="(GMT＋06:00) Ost Kasachstan"/>
+		<item id="12" value="(GMT＋06:00) Dhaka"/>
+		<item id="91" value="(GMT＋07:00) Norilsk"/>
+		<item id="122" value="(GMT＋07:00) Bangkok"/>
+		<item id="124" value="(GMT＋08:00) Kuala Lumpur"/>
+		<item id="125" value="(GMT＋08:00) Singapur"/>
+		<item id="126" value="(GMT＋08:00) Taipeh"/>
+		<item id="5" value="(GMT＋08:00) Perth"/>
+		<item id="92" value="(GMT＋08:00) Bratsk"/>
+		<item id="26" value="(GMT＋08:00) Peking"/>
+		<item id="123" value="(GMT＋08:00) Hongkong"/>
+		<item id="127" value="(GMT＋09:00) Seoul"/>
+		<item id="51" value="(GMT＋09:00) Tokio"/>
+		<item id="93" value="(GMT＋09:00) Jakutsk"/>
+		<item id="6" value="(GMT＋09:30) Adelaide"/>
+		<item id="94" value="(GMT＋10:00) Wladiwostok"/>
+		<item id="7" value="(GMT＋10:00) Sydney"/>
+		<item id="8" value="(GMT＋10:30) Lord-Howe-Insel"/>
+		<item id="74" value="(GMT＋11:00) Neukaledonien"/>
+		<item id="95" value="(GMT＋11:00) Magadan"/>
+		<item id="75" value="(GMT＋12:00) Wellington"/>
+		<item id="33" value="(GMT＋12:00) Suva"/>
+		<item id="96" value="(GMT＋12:00) Petropawlowsk-Kamtschatski"/>
+	</menu>
+
+	<!-- 画面メニュー -->
+
+	<menu id="sysconf_menu_2">
+		<item value="Bildschirmgröße"/>
+		<item value="Komponenten-Videoausg."/>
+	</menu>
+
+	<menu id="sysconf_value_2_0">
+		<item value="4:3"/>
+		<item value="Ganzer Bildschirm"/>
+		<item value="16:9"/>
+	</menu>
+
+	<menu id="sysconf_value_2_1">
+		<item value="Y Cb/Pb Cr/Pr"/>
+		<item value="RGB"/>
+	</menu>
+
+	<!-- サウンドメニュー -->
+
+	<menu id="sysconf_menu_3">
+		<item value="DIGITAL OUT (Optical)"/>
+	</menu>
+
+	<menu id="sysconf_value_3_0">
+		<item value="An"/>
+		<item value="Aus"/>
+	</menu>
+
+	<!-- 言語メニュー -->
+
+	<menu id="sysconf_menu_4">
+		<item value="Sprache"/>
+	</menu>
+
+	<menu id="sysconf_value_4_0">
+		<item value="Deutsch"/>
+		<item value="English"/>
+	</menu>
+
+	<!-- 文字入力メニュー -->
+
+	<menu id="sysconf_menu_5">
+		<item value="Japan. Eingabeoptionen"/>
+		<item value="Tastenbelegung"/>
+	</menu>
+
+	<menu id="sysconf_value_5_0">
+		<item value="Romaji"/>
+		<item value="Kana"/>
+	</menu>
+
+	<menu id="sysconf_value_5_1">
+		<item value="Option 1"/>
+		<item value="Option 2"/>
+	</menu>
+
+	<!-- キーボードメニュー -->
+
+	<menu id="sysconf_menu_6">
+		<item value="Tastaturtyp"/>
+		<item value="Zeichenwiederh. Start"/>
+		<item value="Zeichenwiederh. Rate"/>
+	</menu>
+
+	<menu id="sysconf_value_6_0">
+		<item value="Japanisches Layout"/>
+		<item value="Englisches Layout"/>
+	</menu>
+
+	<menu id="sysconf_value_6_1">
+		<item value="Kurz"/>
+		<item value="Standard"/>
+		<item value="Lang"/>
+	</menu>
+
+	<menu id="sysconf_value_6_2">
+		<item value="Langsam"/>
+		<item value="Standard"/>
+		<item value="Schnell"/>
+	</menu>
+
+	<!-- マウスメニュー -->
+
+	<menu id="sysconf_menu_7">
+		<item value="Handeinstellung"/>
+		<item value="Zeigergeschwindigkeit"/>
+		<item value="Doppelklickgesch."/>
+	</menu>
+
+	<menu id="sysconf_value_7_0">
+		<item value="Linkshänder"/>
+		<item value="Rechtshänder"/>
+	</menu>
+
+	<menu id="sysconf_value_7_1">
+		<item value="Langsam"/>
+		<item value="Standard"/>
+		<item value="Schnell"/>
+	</menu>
+
+	<menu id="sysconf_value_7_2">
+		<item value="Langsam"/>
+		<item value="Standard"/>
+		<item value="Schnell"/>
+	</menu>
+
+	<!-- パレンタルロックメニュー -->
+<!--	<menu id="sysconf_menu_8">
+		<item value="Password Settings    "/>
+		<item value="Launch Web Browser"/>
+	</menu>
+-->
+	<!-- リモコンメニュー -->
+
+	<menu id="sysconf_menu_8">
+		<item value="Fernbedienung"/>
+	</menu>
+
+	<menu id="sysconf_value_8_0">
+		<item value="Spielfunktion An"/>
+		<item value="Spiefunktion Aus"/>
+	</menu>
+
+	<!-- Controller Menu -->
+	<menu id="sysconf_menu_9">
+		<item value="○-Tastenfunktion"/>
+	</menu>
+	<menu id="sysconf_value_9_0">
+		<item value="Eingabe"/>
+		<item value="Zurück"/>
+	</menu>
+
+	<!-- リモコンメニュー -->
+
+	<menu id="sysconf_menu_0_0">
+		<item value="Fernbedienung"/>
+	</menu>
+
+	<menu id="sysconf_value_0_0_0">
+		<item value="An"/>
+		<item value="Aus"/>
+	</menu>
+
+	<!-- DVDプログレッシブ設定解除メニュー -->
+
+	<menu id="sysconf_menu_0_2">
+		<item value="Progressiver Scan"/>
+	</menu>
+
+	<menu id="sysconf_value_0_2_0">
+		<item value="An"/>
+		<item value="Aus"/>
+	</menu>
+
+</RESOURCE>

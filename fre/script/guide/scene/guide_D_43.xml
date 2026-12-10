@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Vous pouvez envoyer et recevoir des e-mails avec la "PlayStation 2".</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Pour commencer◆</LINE>
+	<LINE>Sélectionnez "Mail" dans le menu Navigateur et appuyez sur la touche &btn_enter;.</LINE>
+	<LINE></LINE>
+	<LINE>Lors de la première utilisation de la fonction Mail après</LINE>
+	<LINE>l'installation de "PlayStation BB Navigator", un écran de paramètres</LINE>
+	<LINE>de base s'affichera. Suivez les instructions à l'écran pour les définir.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Veuillez noter】</LINE>
+	<LINE>・Les informations suivantes sont requises pour configurer la</LINE>
+	<LINE>  fonction Mail.</LINE>
+	<LINE>  Veuillez définir ces informations selon les documents</LINE>
+	<LINE>  fournis par l'opérateur auprès duquel vous avez obtenu</LINE>
+	<LINE>  l'adresse e-mail.</LINE>
+	<LINE>　・Adresse e-mail</LINE>
+	<LINE>　・Serveur d'e-mail sortant (SMTP)</LINE>
+	<LINE>　・Serveur d'e-mail entrant (POP3)</LINE>
+	<LINE>　・Compte e-mail</LINE>
+	<LINE>　・Mot de passe</LINE>
+	<LINE>・Selon votre adresse e-mail, en plus des paramètres de base,</LINE>
+	<LINE>  vous pourriez avoir besoin de configurer des paramètres</LINE>
+	<LINE>  tels que la méthode d'authentification pour le serveur utilisé</LINE>
+	<LINE>  pour l'envoi et la réception des e-mails. Les paramètres peuvent</LINE>
+	<LINE>  être modifiés dans "Paramètres serveur avancés" sous</LINE>
+	<LINE>  "Paramètres" dans le menu E-mail. Pour plus de détails</LINE>
+	<LINE>  sur les éléments à définir, veuillez vous référer aux documents</LINE>
+	<LINE>  fournis par l'opérateur auprès duquel vous avez obtenu l'adresse e-mail.</LINE>
+	<LINE></LINE>
+	<LINE>◆Paramètres de base◆</LINE>
+	<LINE>・Nom</LINE>
+	<LINE>  Votre nom d'affichage.</LINE>
+	<LINE>・Adresse e-mail</LINE>
+	<LINE>・Serveur d'e-mail sortant (SMTP)</LINE>
+	<LINE>・Serveur d'e-mail entrant (POP3)</LINE>
+	<LINE>・Compte e-mail</LINE>
+	<LINE>  Aussi appelé "ID utilisateur" ou "nom d'utilisateur e-mail".</LINE>
+	<LINE>  Le nom varie en fonction de l'entreprise qui fournit</LINE>
+	<LINE>  l'adresse e-mail.</LINE>
+	<LINE>・Mot de passe</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Conseils】</LINE>
+	<LINE>Vous pouvez modifier les paramètres de base plus tard. Pour plus</LINE>
+	<LINE>de détails, veuillez vous référer à "Paramètres" dans "Fonction</LINE>
+	<LINE>Mail" de ce Guide d'utilisation.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Terminer◆</LINE>
+	<LINE>Appuyez sur la touche SELECT pour afficher le menu E-mail,</LINE>
+	<LINE>sélectionnez "Quitter" et appuyez sur la touche &btn_enter;. Ou appuyez</LINE>
+	<LINE>sur la touche &btn_back; lorsque la liste des e-mails est affichée.</LINE>
+	</TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_43.xml" LnkNum="1"/>
+
+	<TEXT  id="menu_item_02" group="menu_item"  value="Démarrer / Terminer" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

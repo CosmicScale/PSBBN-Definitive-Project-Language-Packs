@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+    <SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+    <LINE>En la pantalla que muestra una lista de imágenes en el álbum,</LINE>
+    <LINE>selecciona la imagen que quieres ver y pulsa el botón &btn_enter; para</LINE>
+    <LINE>mostrar la imagen en pantalla completa.</LINE>
+    <LINE></LINE>
+    <LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Tenga en cuenta】</LINE>
+    <LINE>・Dependiendo del tamaño y número de imágenes, puede tardar</LINE>
+    <LINE>  algún tiempo en mostrar las imágenes.</LINE>
+    <LINE>・Algunas imágenes pueden no mostrarse correctamente.</LINE>
+    <LINE></LINE>
+    <LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Acerca de las funciones de reproducción◆</LINE>
+    <LINE>Usa el menú de función (activar/desactivar con el botón SELECT)</LINE>
+    <LINE>del Mando Analógico (DUALSHOCK 2) mientras la imagen está</LINE>
+    <LINE>mostrada en pantalla completa.</LINE>
+    <LINE></LINE>
+    <LINE>・Menú de función</LINE>
+    <LINE>@@IMG src="../images/fotomenu.png" x="0" y="0" w="502" h="125"@@</LINE>
+    <LINE></LINE>
+    <LINE></LINE>
+    <LINE></LINE>
+    <LINE></LINE>
+    <LINE></LINE>
+    <LINE></LINE>
+    <LINE></LINE>
+    <LINE>・Mando Analógico (DUALSHOCK 2)</LINE>
+    <LINE>@@IMG src="../images/fotoacon.png" x="0" y="0" w="502" h="198"@@</LINE>
+    <LINE></LINE>
+    <LINE></LINE>
+    <LINE></LINE>
+    <LINE></LINE>
+    <LINE></LINE>
+    <LINE></LINE>
+    <LINE></LINE>
+    <LINE></LINE>
+    <LINE></LINE>
+    <LINE></LINE>
+    <LINE></LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_28.xml" LnkNum="3"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Ver imágenes" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

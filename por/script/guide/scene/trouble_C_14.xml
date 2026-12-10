@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  困ったときは　2004.5.28  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" scrollbar="true" skipline="1" width="380.0" visible="15" x="270" y="110" z="0" fontsize="13" >
+	<LINE>P.18</LINE>
+    <LINE>  A recepção e o envio de e-mail falharam</LINE>
+	<LINE></LINE>
+	<LINE>R.18</LINE>
+	<LINE>・Existem omissões ou erros no conteúdo das configurações</LINE>
+	<LINE>  básicas</LINE>
+	<LINE>  →Verifique em "Configurações Básicas" de "Configurações" no</LINE>
+	<LINE>    Menu de E-mail. Para detalhes sobre o conteúdo, consulte os</LINE>
+	<LINE>    materiais fornecidos pelo provedor do qual você</LINE>
+	<LINE>    obteve seu endereço de e-mail.</LINE>
+	<LINE>・Existem omissões ou erros nas configurações detalhadas</LINE>
+	<LINE>  do servidor.</LINE>
+	<LINE>  →Dependendo do seu endereço de e-mail, pode ser necessário</LINE>
+	<LINE>    definir o método de autenticação. Verifique as configurações</LINE>
+	<LINE>    em "Configurações Avançadas do Servidor" no Menu de</LINE>
+	<LINE>    E-mail.</LINE>
+	<LINE>    Para detalhes sobre os itens a serem definidos, consulte</LINE>
+	<LINE>    os materiais fornecidos pelo provedor do qual</LINE>
+	<LINE>    você obteve seu endereço de e-mail.</LINE>
+	<LINE>・Devido à falta de espaço livre, a função de E-mail foi</LINE>
+	<LINE>  encerrada forçadamente durante o processo.</LINE>
+	<LINE>  →Siga as instruções na tela para excluir conteúdos</LINE>
+	<LINE>    desnecessários e tente usar o E-mail novamente.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="trouble_B_3.xml" LnkNum="18"/>
+
+    <TEXT  id="menu_item_0" group="menu_item" value="P.18" />
+    <TEXT  id="menu_item_1" group="menu_item" value="" />
+    <TEXT  id="menu_item_2" group="menu_item" value="" />
+    <TEXT  id="menu_item_3" group="menu_item" value="" />
+    <TEXT  id="menu_item_4" group="menu_item" value="" />
+    <TEXT  id="menu_item_5" group="menu_item" value="" />
+
+</RESOURCE>

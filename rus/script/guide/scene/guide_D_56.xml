@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Вы можете управлять сохраненнями, используя "Менеджер</LINE>
+	<LINE>сохранений".</LINE>
+	<LINE>Сохранения могут храниться в двух местах.</LINE>
+	<LINE></LINE>
+	<LINE>・Карта Памяти</LINE>
+	<LINE>  Управляйте сохранениями на Карте Памяти (MC) для "PlayStation 2"</LINE>
+	<LINE>  (8МБ) и на Карте Памяти (MC) для "PlayStation" (SCPH-1020).</LINE>
+	<LINE></LINE>
+	<LINE>・Директория</LINE>
+	<LINE>  Управляйте сохранениями на отдельном разделе "PlayStation</LINE>
+	<LINE>  BB Unit". Данный раздел используетсядля хранения резервных</LINE>
+	<LINE>  копий сохранений. Сохранения можно хранить в нескольких</LINE>
+	<LINE>  директориях</LINE>
+	<LINE></LINE>
+	<LINE>Сохранения в любом месте можно копировать, перемещать</LINE>
+	<LINE>и удалять, используя меню "Опции".</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Совет】</LINE>
+	<LINE>Для размера файла и места используются следующие значения:</LINE>
+	<LINE>・1 Гигабайт (ГБ, GB) = 1,024 Мегабайта (МБ, MB)</LINE>
+	<LINE>・1 Мегабайт (МБ, MB) = 1,024 Килобайта (КБ, KB)</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Внимание!】</LINE>
+	<LINE>・Некоторые данные нельзя скопировать или удалить.</LINE>
+	<LINE>・При использовании Карты Памяти для для "PlayStation" (SCPH-1020)</LINE>
+	<LINE>  убедитесь, что светодиод кнопки ON/RESET/STANDBY "PlayStation 2"</LINE>
+	<LINE>  во включенном состоянии горит зеленым, а в режиме ожидания (StandBy)</LINE>
+	<LINE>  перед выключением горит красным.</LINE>
+	<LINE>・При использовании адаптера Multitap для "PlayStation 2"</LINE>
+	<LINE>  (SCPH-10090), будут отображаться Карты Памяти</LINE>
+	<LINE>  только в слотах 1-A и 2-A.</LINE>
+	<LINE></LINE>
+	<LINE>Директории можно создаавть, копировать, перемещать</LINE>
+	<LINE>и удалять, используя меню "Опции".</LINE>
+	<LINE></LINE>
+	<LINE>Для создания новой директории нажмите кнопку △ при выборе</LINE>
+	<LINE>пункта "Директория" на экране выбора, где пункты "Карта Памяти"</LINE>
+	<LINE>и "Директория" отображены слева. Выберите пункт "Новая директория"</LINE>
+	<LINE>в меню "Опции".</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Внимание!】</LINE>
+	<LINE>Вы не можете скопировать директорию внутрь другой директории. </LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_53.xml" LnkNum="4"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Менеджер сохранений" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

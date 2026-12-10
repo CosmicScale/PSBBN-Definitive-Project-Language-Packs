@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+    <SCRIPT id="dialogbox"   src="../dialogbox.amx"          type="binary/small" />
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+        <LINE>Puedes introducir caracteres usando el teclado que aparece</LINE>
+        <LINE>en pantalla (teclado en pantalla). Usa el Mando Analógico</LINE>
+        <LINE>(DUALSHOCK 2) para operar el teclado en pantalla.</LINE>
+        <LINE>La visualización y funciones básicas del teclado</LINE>
+        <LINE>en pantalla son las siguientes:</LINE>
+        <LINE></LINE>
+        <LINE>@@IMG src="../images/SW_KBD_A.png" x="0" y="0" w="498" h="419"@@</LINE>
+        <LINE></LINE>
+        <LINE></LINE>
+        <LINE></LINE>
+        <LINE></LINE>
+        <LINE></LINE>
+        <LINE></LINE>
+        <LINE></LINE>
+        <LINE></LINE>
+        <LINE></LINE>
+        <LINE></LINE>
+        <LINE></LINE>
+        <LINE></LINE>
+        <LINE></LINE>
+        <LINE></LINE>
+        <LINE></LINE>
+        <LINE></LINE>
+        <LINE></LINE>
+        <LINE></LINE>
+        <LINE></LINE>
+        <LINE></LINE>
+        <LINE></LINE>
+        <LINE></LINE>
+        <LINE></LINE>
+        <LINE></LINE>
+        <LINE>・Lista de funciones con el Mando Analógico (DUALSHOCK 2):</LINE>
+        <LINE>@@IMG src="../images/SW_KBD_B_&btn_enter_name;.png" x="0" y="0" w="502" h="608"@@</LINE>
+        <LINE></LINE>
+        <LINE></LINE>
+        <LINE></LINE>
+        <LINE></LINE>
+        <LINE></LINE>
+        <LINE></LINE>
+        <LINE></LINE>
+        <LINE></LINE>
+        <LINE></LINE>
+        <LINE></LINE>
+        <LINE></LINE>
+        <LINE></LINE>
+        <LINE></LINE>
+        <LINE></LINE>
+        <LINE></LINE>
+        <LINE></LINE>
+        <LINE></LINE>
+        <LINE></LINE>
+        <LINE></LINE>
+        <LINE></LINE>
+        <LINE></LINE>
+        <LINE></LINE>
+        <LINE></LINE>
+        <LINE></LINE>
+        <LINE></LINE>
+        <LINE></LINE>
+        <LINE></LINE>
+        <LINE></LINE>
+        <LINE></LINE>
+        <LINE></LINE>
+        <LINE></LINE>
+        <LINE></LINE>
+        <LINE></LINE>
+        <LINE>◆Introducir caracteres (para entrada en hiragana)</LINE>
+        <LINE>Selecciona el elemento para introducir caracteres y pulsa el botón &btn_enter;</LINE>
+        <LINE>para mostrar el teclado en pantalla.</LINE>
+        <LINE>Para introducir caracteres, selecciona un carácter (tecla) con las</LINE>
+        <LINE>teclas de dirección y pulsa el botón &btn_enter;. Pulsa el botón START para</LINE>
+        <LINE>confirmar. Para convertir, introduce los caracteres y pulsa el botón △.</LINE>
+        <LINE>Selecciona el kanji correcto y pulsa el botón &btn_enter;. Después de introducir</LINE>
+        <LINE>los caracteres, pulsa el botón START. El teclado en pantalla se cerrará.</LINE>
+        <LINE></LINE>
+        <LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Consejos】</LINE>
+        <LINE>・Si cometes un error, usa el botón □ (borra el carácter inmediatamente</LINE>
+        <LINE>  anterior al cursor) o el botón R1 + □ (borra el carácter inmediatamente</LINE>
+        <LINE>  posterior al cursor) para eliminar el carácter y luego introduce</LINE>
+        <LINE>  el correcto.</LINE>
+        <LINE>・Para introducir katakana, alfabeto, números y símbolos, pulsa</LINE>
+        <LINE>  el botón SELECT para cambiar el tipo de teclas.</LINE>
+        <LINE>・Los kanji que no aparecen en la lista de candidatos de conversión</LINE>
+        <LINE>  se pueden seleccionar desde la lista de teclas「☆」.</LINE>
+        <LINE></LINE>
+        <LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Tenga en cuenta】</LINE>
+        <LINE>・Si el tipo de carácter aparece en rojo, no se puede convertir.</LINE>
+        <LINE>・Cuando escribes caracteres con un teclado USB, el teclado en pantalla</LINE>
+        <LINE>  desaparece. Si quieres volver a mostrar el teclado en pantalla,</LINE>
+        <LINE>  pulsa el botón &btn_enter; en la pantalla de introducción de caracteres.</LINE>
+        <LINE>・El método de operación del teclado en pantalla es diferente solo</LINE>
+        <LINE>  en los ajustes del router en Ajustes de red.</LINE>
+        <LINE>  Para detalles acerca de la operación del teclado en pantalla al</LINE>
+        <LINE>  configurar el router, consulta "Ajustes de red" en</LINE>
+        <LINE>  "Configuración del sistema" de esta Guía de operaciones.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_8.xml" LnkNum="2"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Teclado en pantalla" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

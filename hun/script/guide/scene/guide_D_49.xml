@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Azoknak a személyeknek az e-mail címe, akikkel levelezel,</LINE>
+	<LINE>felvehető a címjegyzékbe. Levél írásakor a címzett a</LINE>
+	<LINE>címjegyzékből is kiválasztható.</LINE>
+	<LINE></LINE>
+	<LINE>A címjegyzék szerkesztéséhez válaszd a "Címjegyzék</LINE>
+	<LINE>szerkesztése" lehetőséget az E-mail menüben, majd nyomd</LINE>
+	<LINE>meg az &btn_enter; gombot. Megjelenik a címjegyzék szerkesztő képernyő.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Hozzáadás a címjegyzékhez◆</LINE>
+	<LINE>A címjegyzék szerkesztő képernyőn nyomd meg a △ gombot.</LINE>
+	<LINE>A Lehetőségek menüben válaszd az "Új hozzáadása" menüpontot.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Tippek】</LINE>
+	<LINE>A feladó e-mail címe a beérkezett levélből is felvehető a</LINE>
+	<LINE>címjegyzékbe. Válaszd ki a beérkezett e-mailt, nyomd meg</LINE>
+	<LINE>a △ gombot, majd a Lehetőségek menüben válaszd a</LINE>
+	<LINE>"Hozzáadás a címjegyzékhez" menüpontot.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Név vagy e-mail cím szerkesztése◆</LINE>
+	<LINE>Válaszd ki a szerkeszteni kívánt nevet vagy e-mail címet,</LINE>
+	<LINE>majd nyomd meg az &btn_enter; gombot.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Törlés a címjegyzékből◆</LINE>
+	<LINE>Válaszd ki a törölni kívánt e-mail címet, nyomd meg a △ gombot,</LINE>
+	<LINE>majd a Lehetőségek menüben válaszd a "Törlés" menüpontot.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Megjegyzés】</LINE>
+	<LINE>A fontos e-mail címeket jegyezd fel külön is.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_43.xml" LnkNum="7"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Címjegyzék használata" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

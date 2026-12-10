@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド・用語解説(feega)　2003.5.7  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="200" z="0" fontsize="12"  valign="center">
+	<LINE>Compre contenido/servicios compatibles con feega.</LINE>
+	<LINE>Sony Finance International Co. Ltd. cobrará tarifas por</LINE>
+	<LINE>contenido/servicios de pago que se puedan comprar usando</LINE>
+	<LINE>feega en nombre del proveedor de contenido/servicio.</LINE>
+	<LINE>Cuando compre contenido/servicios, siga las</LINE>
+	<LINE>instrucciones en pantalla.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Consejos】</LINE>
+	<LINE>Cuando compre contenido/servicios, será</LINE>
+	<LINE>notificado el número de recibo y Número de Consulta</LINE>
+	<LINE>Común en pantalla y por correo. Es necesario para</LINE>
+	<LINE>realizar consultas al centro de atención al cliente de feega,</LINE>
+	<LINE>así que tome nota de ello y guárdelo en un lugar seguro.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Seleccione Contenido/Servicios para Comprar◆</LINE>
+	<LINE>Lista de contenido/servicios disponibles para comprar.</LINE>
+	<LINE>Uno de los siguientes iconos se mostrará en</LINE>
+	<LINE>la pantalla de selección de contenido/servicios.</LINE>
+	<LINE>@@IMG src="../images/feegaicon.png" x="0" y="0" w="430" h="165"@@</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Elija un Curso◆</LINE>
+	<LINE>La caducidad y las tarifas del contenido/servicio se determinan</LINE>
+	<LINE>según la selección del curso.</LINE>
+	<LINE>Los tipos de cursos incluyen cursos continuos y cursos de</LINE>
+	<LINE>duración determinada.</LINE>
+	<LINE></LINE>
+	<LINE>・Cursos Continuos</LINE>
+	<LINE>  Se debitará un importe fijo cada mes hasta que canceles,</LINE>
+	<LINE>  independientemente de cómo uses el contenido/servicio.</LINE>
+	<LINE>  El único método de pago es por tarjeta de crédito, y necesitas</LINE>
+	<LINE>  resgistrar tu información de tarjeta de crédito con feega.</LINE>
+	<LINE>  El mes pagado es gratuito desde la fecha de</LINE>
+	<LINE>  compra hasta el final del mes. Se cobrará el</LINE>
+	<LINE>  mes completo independientemente de la fecha</LINE>
+	<LINE>  de cancelación. Si compra o cancela el mismo</LINE>
+	<LINE>  curso continuo varias veces en el mismo mes,</LINE>
+	<LINE>  se le cobrará el mes completo.</LINE>
+	<LINE>・Cursos de Duración Determinada</LINE>
+	<LINE>  La tarifa se deducirá según el período establecido.</LINE>
+	<LINE>  Las tarjetas de crédito y WebMoney son aceptadas.</LINE>
+	<LINE>  Los contenidos/servicios no podrán utilizarse después de</LINE>
+	<LINE>  la fecha de vencimiento, pero puede extender el plazo</LINE>
+	<LINE>  comprando el mismo contenido/servicio durante el período</LINE>
+	<LINE>  especificado. Una vez comprado, los cursos de duración</LINE>
+	<LINE>  determinada no se pueden cancelar.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Ver el historial de uso del servicio◆</LINE>
+	<LINE>Puede consultar el historial de uso del contenido</LINE>
+	<LINE>/servicios adquiridos en "Confirmar detalles de uso del servicio".</LINE>
+	<LINE></LINE>
+	<LINE>En el caso del curso continuo, el mes de inicio</LINE>
+	<LINE>de uso es gratuito, así se puede consultar el historial de uso</LINE>
+	<LINE>desde el mes siguiente al mes en que se</LINE>
+	<LINE>inició la facturación. Además, la cantidad utilizada</LINE>
+	<LINE>para el mes actual se mostrará a partir del último día</LINE>
+	<LINE>del mes actual.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Ver Servicios Disponibles◆</LINE>
+	<LINE>Puede consultar el contenido/servicios disponibles dentro de la</LINE>
+	<LINE>fecha de vencimiento en la "Lista de Servicios Disponibles".</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="term_C_6.xml" LnkNum="2"/>
+
+    <TEXT  id="menu_item_03" group="menu_item"  value="Compra Contenido/Servicios" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

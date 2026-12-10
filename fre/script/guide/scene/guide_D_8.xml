@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Les opérations suivantes peuvent être effectuées à l'aide de la</LINE>
+	<LINE>manette analogique (DUALSHOCK 2) :</LINE>
+	<LINE></LINE>
+	<LINE>@@IMG src="../images/anakon2_&btn_enter_name;.png" x="0" y="0" w="498" h="240"@@</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Conseils】</LINE>
+	<LINE>・Pour passer des éléments affichés sur le côté gauche de l'écran</LINE>
+	<LINE>  ("Bibliothèque", "Favoris", etc.) aux jeux, albums, etc. affichés sur le</LINE>
+	<LINE>  côté droit, appuyez sur la touche &btn_enter;. Appuyez sur la touche &btn_back; pour</LINE>
+	<LINE>  revenir à l'élément de gauche.</LINE>
+	<LINE>・Si plusieurs jeux ou albums sont affichés sur le côté droit</LINE>
+	<LINE>  de l'écran, vous pouvez les faire défiler avec les touches</LINE>
+	<LINE>  directionnelles gauche et droite.</LINE>
+	<LINE>・Sélectionnez un élément qui permet la saisie de caractères</LINE>
+	<LINE>  et appuyez sur la touche &btn_enter; pour afficher le clavier à l'écran.</LINE>
+	<LINE>・Lorsque vous définissez une valeur numérique sur un écran de paramètres</LINE>
+	<LINE>  tel que les paramètres réseau, sélectionnez la valeur numérique avec</LINE>
+	<LINE>  les touches directionnelles haut et bas. Utilisez les touches directionnelles</LINE>
+	<LINE>  gauche et droite pour basculer entre les paramètres, définissez toutes les</LINE>
+	<LINE>  valeurs de l'élément, puis appuyez sur la touche &btn_enter;.</LINE>
+	</TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_8.xml" LnkNum="1"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Manette analogique (DUALSHOCK 2)" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Sie können Einstellungen für Discs im PlayStation-Format</LINE>
+	<LINE>ändern. Legen Sie dazu eine PlayStation-Disc in das</LINE>
+	<LINE>Laufwerk der PlayStation 2 Konsole ein. Wählen Sie nun auf</LINE>
+	<LINE>dem Bildschirm, auf dem Sie zwischen Bibliothek und Disc</LINE>
+	<LINE>wählen können, Disc aus und drücken Sie die △-Taste.</LINE>
+	<LINE>Über das Optionsmenü können folgende Einstellungen</LINE>
+	<LINE>geändert werden:</LINE>
+	<LINE></LINE>
+	<LINE>◆Disc-Geschwindigkeit</LINE>
+	<LINE>  ・Standard: Discs werden mit Standardgeschwindigkeit gelesen.</LINE>
+	<LINE>  ・Schnell: Discs werden mit erhöhter Geschwindigkeit gelesen.</LINE>
+	<LINE>    Je nach Software können durch die erhöhte Lesegeschwindigkeit</LINE>
+	<LINE>    Fehler beim Laden entstehen oder Software nicht gestartet</LINE>
+	<LINE>    werden. Wählen Sie in diesem Fall "Standard".</LINE>
+	<LINE></LINE>
+	<LINE>◆Texture Mapping</LINE>
+	<LINE>  ・Standard: Texture Mapping Grundeinstellung.</LINE>
+	<LINE>  ・Smooth: Wählen Sie diese Option, wenn Sie die Rauheit von</LINE>
+	<LINE>    Texturen bei Spielen im PlayStation Format reduzieren</LINE>
+	<LINE>    möchten. Je nach Software kann der Effekt nur schwer</LINE>
+	<LINE>    erkennbar sein oder die Textur verzerrt wirken.</LINE>
+	<LINE>    Wählen Sie in diesem Fall "Standard". </LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Hinweis】</LINE>
+	<LINE>Sie haben folgende Möglichkeiten, die PlayStation®-Treiber</LINE>
+	<LINE>Einstellungen zurückzusetzen:</LINE>
+	<LINE>・Drücken Sie die ON/STANDBY/RESET Taste an der Vorderseite</LINE>
+	<LINE>  der PlayStation 2 um die Konsole neu zu starten.</LINE>
+	<LINE>・Schalten Sie die PlayStation 2 in den Standby-Modus.</LINE>
+	<LINE>・Schalten Sie die PlayStation 2 Konsole aus.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_15.xml" LnkNum="7"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value='PlayStation®-Treiber einrichten' />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

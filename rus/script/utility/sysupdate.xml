@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+	<!-- スクリプト -->
+	<SCRIPT id="main" src="sysupdate.amx" type="binary/small"/>
+	<SCRIPT id="focus" src="../parts/focus.amx" type="binary/small"/>
+	<SCRIPT id="dialog" src="../parts/dialog.amx" type="binary/small"/>
+	<SCRIPT id="textarea" src="../parts/textarea.amx" type="binary/small"/>
+
+	<!-- リンク -->
+	<LINK id="bg" href="../common/bg.xml"/>
+	<LINK id="top" href="../top.xml"/>
+	<LINK id="utility_top" href="../top.xml"/>
+	<LINK id="init_setup" href="init_setup.xml"/>
+	<LINK id="ispconf" href="ispconf.xml"/>
+
+	<!-- dialog:アップデート開始確認 -->
+	<dialog id="sysupdate_start" type="confirm">
+		<msg id="msgutil_sysupdate_check"/>
+		<btn id="msgutil_sysupdate_start"/>
+	</dialog>
+
+	<!-- dialog:アップデート確認 -->
+	<dialog id="sysupdate_ask" type="confirm">
+		<msg id="msgutil_sysupdate_ask"/>
+		<btn id="msgutil_common_yes"/>
+		<btn id="msgutil_common_no"/>
+	</dialog>
+
+	<!-- dialog:使用許諾確認 -->
+	<dialog id="sysupdate_eura" type="confirm" mode="textarea">
+		<title id="msgutil_sysupdate_start_term"/>
+		<btn id="msgutil_sysupdate_start_term_yes"/>
+		<btn id="msgutil_sysupdate_start_term_no"/>
+	</dialog>
+
+	<!-- dialog:再起動(システムアップデート) -->
+	<dialog id="sysupdate_system_reboot" type="confirm">
+		<msg id="msgutil_sysupdate_complete_reboot"/>
+		<btn id="msgutil_sysupdate_reboot"/>
+	</dialog>
+
+	<!-- dialog:再起動(CD-ROMアップデート) -->
+	<dialog id="sysupdate_cdrom_reboot" type="confirm">
+		<msg id="msgutil_sysupdate_disc_copycomplete"/>
+		<btn id="msgutil_sysupdate_reboot"/>
+	</dialog>
+
+	<!-- dialog:バージョンチェック -->
+	<dialog id="sysupdate_checking" type="progress">
+		<msg id="msgutil_sysupdate_checking"/>
+		<cancel id="msgutil_common_cancel"/>
+	</dialog>
+
+	<!-- dialog:使用許諾ダウンロード中 -->
+	<dialog id="sysupdate_geteura" type="progress">
+		<msg id="msgutil_sysupdate_start_term_get"/>
+		<cancel id="msgutil_common_cancel"/>
+	</dialog>
+
+	<!-- dialog:ダウンロード中(ネットワーク) -->
+	<dialog id="sysupdate_download" type="progress">
+		<msg id="msgutil_sysupdate_download"/>
+		<cancel id="msgutil_common_cancel"/>
+	</dialog>
+
+	<!-- dialog:ダウンロード中(CD-ROM) -->
+	<dialog id="sysupdate_disccopy" type="progress">
+		<msg id="msgutil_sysupdate_disc_copywait"/>
+		<cancel id="msgutil_common_cancel"/>
+	</dialog>
+
+	<!-- dialog:アップデート中(system) -->
+	<dialog id="sysupdate_updateing" type="progress">
+		<msg id="msgutil_sysupdate_updateing"/>
+	</dialog>
+
+	<!-- dialog:アップデート中(topmenu) -->
+	<dialog id="sysupdate_topmenu" type="progress">
+		<msg id="msgutil_sysupdate_topmenu"/>
+		<cancel id="msgutil_common_cancel"/>
+	</dialog>
+
+	<!-- テキスト -->
+	<TEXT id="msgutil_btn_enter" value='Ввод'/>
+	<TEXT id="msgutil_btn_back" value='Назад'/>
+	<TEXT id="msgutil_common_yes" value='Да'/>
+	<TEXT id="msgutil_common_no" value='Нет'/>
+	<TEXT id="msgutil_common_cancel" value='Отмена'/>
+	<TEXT id="msgutil_common_ok" value='ОК'/>
+	<TEXT id="msgutil_sysupdate_check" value='Начинается обновление\nPlayStation®BB Navigator.'/>
+	<TEXT id="msgutil_sysupdate_start" value='Начать'/>
+	<TEXT id="msgutil_sysupdate_checking" value='Получение информации о версии...'/>
+	<TEXT id="msgutil_sysupdate_check_cancel" value='Получение информации о версии было прервано.'/>
+	<TEXT id="msgutil_sysupdate_error_notnetsetting" value='Информация с сервера не получена.\nДля получения информации, перейдите во вкладку "настройка сетевого подключения"\n меню "Конфигурация сети".'/>
+	<TEXT id="msgutil_sysupdate_error_notgetver" value='Ошибка при получении информации о версии.\nПроверьте настройки подключения.'/>
+	<TEXT id="msgutil_sysupdate_latestver" value='Установлена последняя версия.\nОбновление не требуется.'/>
+	<TEXT id="msgutil_sysupdate_error_nospace" value='Недостаточно свободного места\nдля обновления PlayStation®BB Navigator.\nПожалуйста, свяжитесь с технической поддержкой\nSony Computer \nEntertainment.'/>
+	<TEXT id="msgutil_sysupdate_ask" value='Обновление доступно.\nНачать?'/>
+	<TEXT id="msgutil_sysupdate_download" value='Идет скачивание\nобновления PlayStation®BB Navigator... \nНе выключайте систему PlayStation®2\nи не вытаскивайте сетевой кабель.'/>
+	<TEXT id="msgutil_sysupdate_error_download" value='Ошибка при скачивании\nPlayStation®BB Navigator.'/>
+	<TEXT id="msgutil_sysupdate_fail_download" value='Ошибка при скачивании\nPlayStation®BB Navigator.\nНедостаточно места.\nУдалите ненужные данные и повторите попытку.'/>
+	<TEXT id="msgutil_sysupdate_download_cancel" value='Прервано скачивание\nPlayStation®BB Navigator.'/>
+	<TEXT id="msgutil_sysupdate_updateing" value='Идет обновление\nPlayStation®BB Navigator...\nНе выключайте систему PlayStation®2.'/>
+	<TEXT id="msgutil_sysupdate_fail_update" value='Ошибка при обновлении\nPlayStation®BB Navigator.\nНедостаточно места.\nУдалите ненужные данные и повторите попытку.'/>
+	<TEXT id="msgutil_sysupdate_fail" value='Ошибка при обновлении.\nДанные PlayStation®BB Navigator\nмогут быть повреждены.\nИсправьте ошибку и повторите попытку обновления.'/>
+	<TEXT id="msgutil_sysupdate_cannot" value='Некорректная информация о версии.\nПожалуйста, свяжитесь с технической поддержкой\nSony Computer \nEntertainment.'/>
+	<TEXT id="msgutil_sysupdate_complete" value='Обновление выполнено.'/>
+	<TEXT id="msgutil_sysupdate_complete_reboot" value='Обновление выполнено.\nДля дальнейшей работы\nтребуется перезагрузка.'/>
+	<TEXT id="msgutil_sysupdate_reboot" value='Перезагрузить'/>
+	<TEXT id="msgutil_sysupdate_rebootwait" value='Идет перезагрузка PlayStation®BB Navigator,\nпожалуйста, подождите.\nНе выключайте систему PlayStation®2.'/>
+	<TEXT id="msgutil_sysupdate_disc" value='Невозможно обновить, используя данный диск.'/>
+	<TEXT id="msgutil_sysupdate_disc_copywait" value='Идет копирование\nPlayStation®BB Navigator...\nНе открывайте лоток дисковода.\nНе выключайте систему PlayStation®2.'/>
+	<TEXT id="msgutil_sysupdate_disc_copycancel" value='Копирование PlayStation®BB Navigator\nбыло прервано.'/>
+	<TEXT id="msgutil_sysupdate_disc_copyfailnospace" value='Ошибка при копировании\nPlayStation®BB Navigator.\nНедостаточно места.\nУдалите ненужные данные и повторите попытку.'/>
+	<TEXT id="msgutil_sysupdate_disc_copyfail" value='Ошибка при копировании\nPlayStation®BB Navigator.'/>
+	<TEXT id="msgutil_sysupdate_disc_copycomplete" value='Обновление выполнено.\nДля дальнейшей работы вытащите\nдиск и перезагрузите систему.'/>
+	<TEXT id="msgutil_sysupdate_topmenu" value='Идет обновление меню... \nНе выключайте систему PlayStation®2\nи не вытаскивайте сетевой кабель.'/>
+	<TEXT id="msgutil_sysupdate_topmenu_cancel" value='Обновление прервано.'/>
+	<TEXT id="msgutil_sysupdate_topmenu_fail" value='Ошибка обновления.'/>
+	<TEXT id="msgutil_sysupdate_start_term" value='Лицензионное соглашение'/>
+	<TEXT id="msgutil_sysupdate_start_term_yes" value='Принять'/>
+	<TEXT id="msgutil_sysupdate_start_term_no" value='Отклонить'/>
+	<TEXT id="msgutil_sysupdate_start_term_get" value='Получение лицензионного соглашения...'/>
+	<TEXT id="msgutil_sysupdate_start_term_get_fail" value='Ошибка при получении лицензионного соглашения.'/>
+	<TEXT id="msgutil_sysupdate_start_term_get_cancel" value='Получение лицензионного соглашения было прервано.'/>
+	<!-- RUS Translation by Pey, 2022-2023, 2026, based on jap scripts -->
+</RESOURCE>

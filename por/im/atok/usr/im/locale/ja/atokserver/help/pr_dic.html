@@ -1,0 +1,111 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<html>
+<head>
+<META http-equiv="Content-Type" content="text/html; charset=Shift_JIS">
+<title>Dicionarios/aprendizagem</title>
+</head>
+
+<body bgcolor="#ffffff" text="#000000" link="#0000bb" alink="#ff0000" vlink="#800080">
+<a name="top"></a>
+
+<table><tr>
+<td align="center" valign="top">
+<font size="+1" color="#0000bb"><b>Dicionario/aprendizagem</b></font>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td align="center" valign="top"><a href="index.html">
+<img src="to.gif" width="53" height="18" border="0" alt=""></a></td>
+</tr></table>
+
+<p>
+Defina o arquivo de dicionario usado para conversao e o aprendizado para cadastro de resultados. <br>
+Uma combinacao de um dicionario de sistema somente leitura, um dicionario de usuario de escrita, e um a quatro dicionarios auxiliares e definida como um conjunto de dicionario. Voce pode definir ate 10 conjuntos de dicionarios. <BR>O nome do arquivo de dicionario tera .dic anexado a ele. </p>
+<p>
+&#9632;Explicacao dos itens de definicao</p>
+<ol>
+<li>Lista de conjunto de dicionario<br>
+Uma lista de arquivos de dicionario que compoem o conjunto de dicionario na posicao do cursor e exibida sob Conteudo a direita. <br>
+Um conjunto de dicionario consiste em um dicionario de usuario para escrita e uma combinacao de dicionario de sistema e dicionario auxiliar para leitura.
+<p>
+<li>[Conjunto de dicionario basico]<br>
+Defina o conjunto de dicionario selecionado na lista de conjunto de dicionario como o conjunto de dicionario basico.
+<p>
+<LI>[Mudar nome do conjunto de dicionario]<BR>
+Mude o nome do conjunto de dicionario selecionado na lista de conjunto de dicionario. Clique para mudar o nome em Nome do Conjunto de Dicionario na caixa de dialogo Renomear Conjunto de Dicionario que aparece.
+<P>
+<li>Dicionario do sistema/[Referencia]<br>
+Defina o dicionario principal entre os dicionarios usados para conversao. Voce pode clicar em [Procurar] e selecionar um arquivo de dicionario da lista que aparece.
+<p>
+<li>Dicionario do usuario/[Referencia]<br>
+Defina um dicionario para aprender os resultados de conversao e escrever as palavras registradas. Voce pode clicar em [Procurar] e selecionar um arquivo de dicionario da lista que aparece.
+<p>
+<li>Dicionario Auxiliar 1 a Dicionario Auxiliar 4/[Referencia] <br>
+Configure dicionarios para campos especializados, como dicionarios de terminologia medica, dicionarios de terminologia legal/financeira, etc. Ao usar multiplos dicionarios em combinacao, voce pode melhorar a precisao de conversao de palavras que nao podem ser cobertas apenas pelo dicionario do sistema.
+Voce pode clicar em [Procurar] e selecionar um arquivo de dicionario da lista que aparece.
+<p>
+<li>Cabecalho<br>
+O cabecalho do dicionario e exibido.
+<p>
+<li>Aprendizagem<br>
+Selecione se deve ou nao aprender os resultados de conversao. A aprendizagem e feita em unidades de conjuntos de dicionario e escrita no dicionario do usuario. Se voce quiser fazer definicoes detalhadas para o tipo de aprendizagem, clique em [Definicoes Avancadas].
+<dl>
+<dt>Fazer<dd>Escrever o que voce aprendeu no dicionario.
+<dt>Nao <dd> Aprendizagem nao sera realizada.
+</dl>
+<p>
+<li><a href="#shosai">[Definicoes avancadas]</a><br>
+Configure o conteudo de aprendizagem em detalhe, como cadastrar palavras aprendidas atraves de pos-conversao no dicionario e aprender exemplos de uso de IA.
+</ol>
+<p> <p>
+
+<table><tr>
+<td align="center" valign="top"><a href="#top">
+<img src="to_top.gif" width="16" height="18" border="0" align="bottom" alt="">
+<b>Topo desta pagina</b></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td align="center" valign="top"><a href="index.html">
+<img src="to.gif" width="53" height="18" border="0" alt=""></a></td>
+</tr></table>
+
+<p><hr><p>
+
+<a name="shosai"></a>
+<img src="button2.gif" width="12" height="11" border="0" align="top" alt="">
+<font size="+1"><b>[Definicoes avancadas]</b></font>
+<p>
+&#9632;Explicacao dos itens de definicao</p>
+<ol>
+<li>Cadastro automatico<br>
+Baseado nos resultados de aprendizagem, defina se deve ou nao cadastrar automaticamente cada item no dicionario. <br>
+Ao realizar cadastro automatico, voce pode escolher entre tres niveis.
+<dl>
+<dt>Temporario <dd> Aprende na memoria e nao registra no dicionario.
+<dt>Sim (fraco) <dd> Aprende palavras na memoria e registra as palavras usadas novamente no dicionario.
+<dt>Sim (forte) <dd> Registra no dicionario.
+</dl>
+<p>
+<li>Distinguir o caso de caracteres alfabeticos durante o cadastro<br>
+Ao cadastrar palavras ou cadastrar automaticamente resultados de aprendizagem, se a pronuncia da palavra for um caractere alfabetico, selecione se deve registra-la sensivel a maiusculas e minusculas.
+<p>
+<li>Aprendizagem IA<br>
+Baseado nos resultados de conversao/confirmacao, escolha se deve cadastrar o relacionamento entre a frase alvo e as frases antes e depois dela no dicionario como um novo exemplo de uso de IA.
+<dl>
+<dt>Nao <dd> Aprendizagem IA nao sera realizada.
+<dt>Fazer (simples) <dd> Apenas exemplos de uso de IA que sao substantivos compostos (substantivos, nomes proprios, etc.) sao cadastrados no dicionario, reduzindo o numero de exemplos de uso a serem cadastrados. Selecione isso se voce nao quiser aumentar o tamanho do dicionario.
+<dt>Sim (detalhes) <dd>Registra todos os exemplos de IA no dicionario.
+</dl>
+<p>
+<li>[Retornar ao valor inicial]<br>
+Retorna o conteudo da caixa de dialogo Definicoes Detalhadas de Aprendizagem/Cadastro para o estado imediatamente apos a instalacao.
+</ol>
+
+<p> <p>
+
+<table><tr>
+<td align="center" valign="top"><a href="#top">
+<img src="to_top.gif" width="16" height="18" border="0" align="bottom" alt="">
+<b>Topo desta pagina</b></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td align="center" valign="top"><a href="index.html">
+<img src="to.gif" width="53" height="18" border="0" alt=""></a></td>
+</tr></table>
+
+</body>
+</html>

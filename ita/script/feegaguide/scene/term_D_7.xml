@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド・用語解説(feega)　2003.5.7  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="200" z="0" fontsize="12"  valign="center">
+	<LINE>Acquista contenuti/servizi compatibili con feega. </LINE>
+	<LINE>Sony Finance International Co. Ltd. riscuoterà le</LINE>
+	<LINE>commissioni per i contenuti/servizi a pagamento</LINE>
+	<LINE>acquistabili tramite feega per conto del fornitore</LINE>
+	<LINE>di contenuti/servizi. Quando acquisti contenuti/servizi,</LINE>
+	<LINE>segui le istruzioni visualizzate sullo schermo.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Suggerimenti】</LINE>
+	<LINE>Quando acquisti contenuti/servizi, ti verranno</LINE>
+	<LINE>comunicati il ​​numero di ricevuta e il numero di</LINE>
+	<LINE>richiesta comune sullo schermo e via e-mail. Sono</LINE>
+	<LINE>necessari per le richieste al centro clienti feega,</LINE>
+	<LINE>quindi ti preghiamo di annotarli e conservarli in un</LINE>
+	<LINE>luogo sicuro.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Seleziona i Contenuti/Servizi da acquistare◆</LINE>
+	<LINE>Elenca i contenuti/servizi disponibili per l'acquisto.</LINE>
+	<LINE>Una delle seguenti icone verrà visualizzata nella</LINE>
+	<LINE>schermata di selezione dei contenuti/servizi.</LINE>
+	<LINE>@@IMG src="../images/feegaicon.png" x="0" y="0" w="430" h="165"@@</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Scegli un corso◆</LINE>
+	<LINE>La scadenza e le tariffe dei contenuti/servizi sono</LINE>
+	<LINE>determinate dalla selezione del corso.</LINE>
+	<LINE>Le tipologie di corso includono corsi continuativi</LINE>
+	<LINE>e corsi a tempo determinato.</LINE>
+	<LINE></LINE>
+	<LINE>・Corso continuo</LINE>
+	<LINE> Un importo fisso verrà addebitato ogni mese fino alla</LINE>
+	<LINE> disdetta, indipendentemente dalle modalità di utilizzo del</LINE>
+	<LINE> contenuto/servizio. L'unico metodo di pagamento è la carta</LINE>
+	<LINE> di credito, ed è necessario registrare i dati della carta</LINE>
+	<LINE> di credito su feega.  Il mese acquistato è gratuito dalla</LINE>
+	<LINE> data di acquisto fino alla fine del mese. Verrà addebitato</LINE>
+	<LINE> l'intero importo del mese, indipendentemente dalla data di</LINE>
+	<LINE> disdetta.  Se si acquista o si annulla lo stesso corso</LINE>
+	<LINE> continuativo più volte nello stesso mese, verrà addebitato</LINE>
+	<LINE> l'intero importo del mese.</LINE>
+	<LINE>・Corso a tempo determinato</LINE>
+	<LINE> La quota verrà detratta in base al periodo stabilito.</LINE>
+	<LINE> Sono accettate carte di credito e WebMoney. I contenuti/</LINE>
+	<LINE> servizi non possono essere utilizzati dopo la data di</LINE>
+	<LINE> scadenza, ma è possibile estendere il periodo acquistando</LINE>
+	<LINE> gli stessi contenuti/servizi durante il periodo specificato.</LINE>
+	<LINE> Una volta acquistati, i corsi a tempo determinato non possono</LINE>
+	<LINE> essere annullati.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Visualizza la cronologia di utilizzo del servizio◆</LINE>
+	<LINE>Puoi controllare la cronologia di utilizzo dei contenuti/</LINE>
+	<LINE>servizi acquistati in "Conferma dettagli utilizzo servizio".</LINE>
+	<LINE></LINE>
+	<LINE>Nel caso del corso continuativo, il mese di inizio</LINE>
+	<LINE>utilizzo è gratuito, quindi lo storico dei consumi può</LINE>
+	<LINE>essere consultato a partire dal mese successivo a quello</LINE>
+	<LINE>di inizio fatturazione. Inoltre, l'importo utilizzato</LINE>
+	<LINE>per il mese in corso verrà visualizzato a partire</LINE>
+	<LINE>dall'ultimo giorno del mese in corso.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Vedi i servizi disponibili◆</LINE>
+	<LINE>Puoi controllare i contenuti/servizi disponibili entro la</LINE>
+	<LINE>data di scadenza nell'"Elenco dei servizi disponibili".</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="term_C_6.xml" LnkNum="2"/>
+
+    <TEXT  id="menu_item_03" group="menu_item"  value="Acquista Contenuti/Servizi" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

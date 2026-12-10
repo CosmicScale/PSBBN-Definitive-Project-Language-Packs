@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE version="1.1" xmlns="http://www.scei.co.jp/bn/2002/" screen_w="640" screen_h="480" >
+	<SCRIPT id="main" src="cdl.amx" type="binary/small"/>
+	<SCRIPT id="focus" src="../parts/focus.amx" type="binary/small"/>
+	<SCRIPT id="window" src="../parts/window.amx" type="binary/small"/>
+	<SCRIPT id="confirm_err" src="../parts/confirm_err.amx" type="binary/small"/>
+	<SCRIPT id="confirm_ok" src="../parts/confirm_ok.amx" type="binary/small"/>
+	<SCRIPT id="confirm_d" src="../parts/confirm_d.amx" type="binary/small"/>
+	<SCRIPT id="confirm_yesno" src="../parts/confirm_yesno.amx" type="binary/small"/>
+	<SCRIPT id="confirm_moment" src="../parts/confirm_moment.amx" type="binary/small"/>
+	<SCRIPT id="progress_bar" src="../parts/progress_bar.amx" type="binary/small"/>
+	<SCRIPT id="scroll_bar" src="../parts/scroll_bar.amx" type="binary/small"/>
+	<SCRIPT id="confirm_yesno2" src="../game/confirm_yesno2.amx" type="binary/small"/>
+	<SCRIPT id="notice" src="../game/notice.amx" type="binary/small"/>
+
+	<TEXT id="text_inst_check_samever" value="Os mesmos dados já existem. Não é necessário instalar." />
+	<TEXT id="text_inst_check_lowver" value="Uma versão mais nova dos mesmos dados já existe.\nNão é necessário instalar." />
+	<TEXT id="text_inst_check_nospc_dl" value="Não há espaço livre suficiente para baixar." />
+	<TEXT id="text_inst_check_nospc_pat" value="Não há espaço livre suficiente para instalar. \nPor favor, apague jogos desnecessários." />
+	<TEXT id="text_inst_check_nospc_inst" value="Não há espaço livre suficiente para instalar." />
+
+	<TEXT id="text_inst_check_unknown" value="Ocorreu um erro durante a preparação do download." />
+
+	<TEXT id="text_download_error" value="Falha ao baixar." />
+	<TEXT id="text_install_error" value="Falha ao instalar." />
+	<TEXT id="text_auth_error" value='Erro de autenticação DNAS.' />
+	<TEXT id="text_dlabort_error" value="Falha ao cancelar o download." />
+
+	<TEXT id="text_download_not_completed" value="Tempo esgotado.\n(%ERRORNO)" />
+	<TEXT id="msgcom_error_network_timeout" value="Tempo esgotado." />
+
+	<TEXT id="text_error_type_download" value="Erro de download " />
+	<TEXT id="text_error_type_install" value="Erro de instalação " />
+	<TEXT id="msgcom_error_http" value="Erro HTTP " />
+	<TEXT id="msgcom_error_internal" value="Erro interno " />
+	<TEXT id="msgcom_error_dnas" value='Erro de autenticação "DNAS"' />
+
+	<TEXT id="text_megabyte" value="MB" />
+	<TEXT id="text_kilobyte" value="KB" />
+	<TEXT id="text_download" value="Baixando" />
+
+	<TEXT id="text_download_caution0" value="Por favor, não desligue o PlayStation®2" />
+	<TEXT id="text_download_caution1" value="ou a conexão de rede." />
+	<TEXT id="text_lefttime" value="Restante" />
+	<TEXT id="text_hour" value="Horas" />
+	<TEXT id="text_minute" value="Minutos" />
+	<TEXT id="text_second" value="Segundos" />
+	<TEXT id="text_percent" value="％" />
+
+	<TEXT id="text_install" value="Instalando....." />
+	<TEXT id="text_install_caution0" value="Não desligue o" />
+	<TEXT id="text_install_caution1" value="PlayStation®2." />
+
+	<TEXT id="text_install_finished_game_playnow" value="A instalação foi concluída.\nVocê pode iniciar pela Coleção de Jogos.\n\nDeseja iniciar agora?" />
+	<TEXT id="text_install_finished_movie_playnow" value="A instalação foi concluída.\nVocê pode iniciar pelo Canal de Filmes.\n\nDeseja iniciar agora?" />
+	<TEXT id="text_install_finished" value="A instalação foi concluída." />
+	<TEXT id="text_confirm_quit" value="Parar de baixar\n%TITLE?" />
+
+	<TEXT id="text_yes" value="Sim" />
+	<TEXT id="text_no" value="Não" />
+	<TEXT id="text_quit" value="Cancelar" />
+
+	<TEXT id="msggame_exechdd_disc"	value='Este jogo requer um disco para iniciar.' />
+	<TEXT id="msggame_execdisc_insertdisc"	value='Por favor, insira um disco.' />
+
+	<TEXT id="msggame_detecting_disc1"	value='Lendo o disco.' />
+	<TEXT id="msggame_detecting_disc2"	value='Por favor, selecione o jogo novamente' />
+	<TEXT id="msggame_detecting_disc3"	value='após um momento.' />
+
+	<TEXT id="msggame_execdisc_wrongdisc"	value='Disco incorreto' />
+
+	<TEXT id="msggame_warn_wait"	value='Por favor, aguarde até' />
+	<TEXT id="msggame_warn_wait2"	value='o jogo iniciar.' />
+	<TEXT id="msggame_warn_console_power"	value='Não desligue o PlayStation®2.'/>
+	<TEXT id="msggame_warn_console_disctray"	value='Não abra a bandeja do disco.' />
+	<TEXT id="msggame_execdisc_dataerr1"	value='Dados corrompidos' />
+	<TEXT id="msggame_execdisc_dataerr2"	value='Por favor, apague-os.' />
+
+	<TEXT id="msggame_execdisc_nostart"	value='Este jogo não pode ser iniciado.' />
+
+	<TEXT id="msggame_notice_play"		value='Jogar' />
+	<TEXT id="msggame_notice_notplay"	value='Não Jogar' />
+	<TEXT id="msggame_execdisc_loadingfail"	value='Falha ao ler o disco.' />
+
+</RESOURCE>

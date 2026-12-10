@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  困ったときは(feega)　2003.4.22  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" scrollbar="false" width="380.0" visible="13" x="270" y="110" z="0" fontsize="12"  >
+	<LINE>P.01</LINE>
+	<LINE>  Não recebi o e-mail notificando que meu cadastro feega</LINE>
+	<LINE>  foi concluído ou que minha adesão foi</LINE>
+	<LINE>  cancelada</LINE>
+	<LINE></LINE>
+	<LINE>R.01</LINE>
+	<LINE>  → Se você não o receber dentro de dois dias após</LINE>
+	<LINE>    concluir o procedimento, o procedimento pode não</LINE>
+	<LINE>    ter sido concluído corretamente. Por favor, entre em contato com a</LINE>
+	<LINE>    central de atendimento ao cliente feega.</LINE>
+	<LINE></LINE>
+	<LINE>    Central de Atendimento ao Cliente feega</LINE>
+	<LINE>    TEL 045-650-2386 10:00～18:00 (aberto o ano todo)</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="trouble_B_3.xml" LnkNum="1"/>
+
+    <TEXT  id="menu_item_0" group="menu_item" value="P.01" />
+    <TEXT  id="menu_item_1" group="menu_item" value="" />
+    <TEXT  id="menu_item_2" group="menu_item" value="" />
+    <TEXT  id="menu_item_3" group="menu_item" value="" />
+    <TEXT  id="menu_item_4" group="menu_item" value="" />
+    <TEXT  id="menu_item_5" group="menu_item" value="" />
+
+</RESOURCE>

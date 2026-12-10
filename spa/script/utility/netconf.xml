@@ -1,0 +1,356 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+	<!-- メインスクリプト -->
+	<SCRIPT id="main" src="netconf.amx" type="binary/small"/>
+	<SCRIPT id="netconf_page" src="netconf_page.amx" type="binary/small"/>
+	<SCRIPT id="netconf_list" src="netconf_list.amx" type="binary/small"/>
+	<SCRIPT id="netconf_item" src="netconf_item.amx" type="binary/small"/>
+	<SCRIPT id="netconf_info" src="netconf_info.amx" type="binary/small"/>
+	<SCRIPT id="netconf_menu" src="netconf_menu.amx" type="binary/small"/>
+	<SCRIPT id="focus" src="../parts/focus.amx" type="binary/small"/>
+	<SCRIPT id="button" src="../parts/button.amx" type="binary/small"/>
+	<SCRIPT id="edit_box" src="../parts/edit_box.amx" type="binary/small"/>
+	<SCRIPT id="ipaddr_set" src="../parts/ipaddr_set.amx" type="binary/small"/>
+	<SCRIPT id="scroll_bar" src="../parts/scroll_bar.amx" type="binary/small"/>
+	<SCRIPT id="progress_bar" src="../parts/progress_bar.amx" type="binary/small"/>
+	<SCRIPT id="dialog" src="../parts/dialog.amx" type="binary/small"/>
+
+	<!-- リンクリソース -->
+	<LINK id="bg" href="../common/bg.xml"/>
+	<LINK id="Init" href="init_setup.xml"/>
+	<LINK id="Ispconf" href="ispconf.xml"/>
+	<LINK id="Back" href="../top.xml"/>
+
+	<!-- テクスチャ -->
+	<IMG id="prev" src="texture/prev_dark.tm2"/>
+	<IMG id="next" src="texture/next_dark.tm2"/>
+	<IMG id="next_hi" src="texture/next_hi.tm2"/>
+	<IMG id="page" src="texture/page.tm2"/>
+
+	<!-- list:設定名 -->
+	<list id="setting">
+		<item id="4" value="msgutil_netconf_tcpip_ipadr"/>
+		<item id="5" value="msgutil_netconf_tcpip_netmask"/>
+		<item id="6" value="msgutil_netconf_tcpip_defaultrouter"/>
+		<item id="7" value="msgutil_netconf_tcpip_dns_primary"/>
+		<item id="8" value="msgutil_netconf_tcpip_dns_secondary"/>
+		<item id="9" value="msgutil_netconf_usrid"/>
+		<item id="10" value="msgutil_netconf_usrpasswd"/>
+	</list>
+
+	<!-- dialog:設定中断 -->
+	<dialog id="dialog_cancel" type="confirm">
+		<msg id="msgutil_netconf_connect_cancel_ask"/>
+		<btn id="msgutil_common_yes"/>
+		<btn id="msgutil_common_no"/>
+	</dialog>
+
+	<!-- dialog:未フォーマット -->
+	<dialog id="dialog_error_unformat" type="confirm">
+		<msg id="msgutil_netconf_mc_unformat_ask"/>
+		<btn id="msgutil_common_yes"/>
+		<btn id="msgutil_common_no"/>
+	</dialog>
+
+	<!-- dialog:上書き -->
+	<dialog id="dialog_error_overwrite" type="confirm">
+		<msg id="msgutil_netconf_mc_samedata_ask"/>
+		<btn id="msgutil_common_yes"/>
+		<btn id="msgutil_common_no"/>
+	</dialog>
+
+	<!-- page:初回設定 -->
+	<page id="page_0">
+		<item type="window" width="432.0" height="236.0" pad="ox"/>
+		<item x="-176" y="-50" align="left" value="msgutil_netconf_setting_start"/>
+		<item x="0" y="72" type="button" value="msgutil_netconf_setting_start_start"/>
+	</page>
+
+	<!-- page:PPPoE選択 -->
+	<page id="page_1">
+		<item type="window" width="432.0" height="236.0" pad="x"/>
+		<item x="0" y="-54" value="msgutil_netconf_ethdev_ask"/>
+		<item x="-37" y="0" id="0" type="radio">
+			<data value="msgutil_netconf_ethdev_pppoeoff"/>
+			<data value="msgutil_netconf_ethdev_pppoeon"/>
+		</item>
+	</page>
+
+	<!-- page:ユーザーID・パスワード入力 -->
+	<page id="page_2">
+		<item type="window" width="432.0" height="236.0" pad="x"/>
+		<item x="-115" y="-60" value="msgutil_netconf_usrid"/>
+		<item x="-168" y="-28" id="9" type="edit" mode="userid"/>
+		<item x="-123" y="16" value="msgutil_netconf_usrpasswd"/>
+		<item x="-168" y="48" id="10" type="edit" mode="secret"/>
+	</page>
+
+	<!-- page:DHCP選択 -->
+	<page id="page_3">
+		<item type="window" width="432.0" height="236.0" pad="x"/>
+		<item x="0" y="-54" value="msgutil_netconf_tcpip_ipadr_setting"/>
+		<item x="-57" y="0" id="1" type="radio">
+			<data value="msgutil_netconf_tcpip_ipadr_auto"/>
+			<data value="msgutil_netconf_tcpip_ipadr_manual"/>
+		</item>
+	</page>
+
+	<!-- page:アドレス入力 -->
+	<page id="page_4">
+		<item type="window" width="432.0" height="236.0" pad="x"/>
+		<item x="-100" y="-76" align="left" value="msgutil_netconf_tcpip_ipadr"/>
+		<item x="0" y="-46" id="4" type="ip"/>
+		<item x="-100" y="-14" align="left" value="msgutil_netconf_tcpip_netmask"/>
+		<item x="0" y="16" id="5" type="ip"/>
+		<item x="-100" y="50" align="left" value="msgutil_netconf_tcpip_defaultrouter"/>
+		<item x="0" y="80" id="6" type="ip"/>
+	</page>
+
+	<!-- page:DNS選択 -->
+	<page id="page_5">
+		<item type="window" width="432.0" height="236.0" pad="x"/>
+		<item x="0" y="-54" value="msgutil_netconf_tcpip_dns"/>
+		<item x="-57" y="0" id="2" type="radio">
+			<data value="msgutil_netconf_tcpip_dns_auto"/>
+			<data value="msgutil_netconf_tcpip_dns_manual"/>
+		</item>
+	</page>
+
+	<!-- page:DNSサーバー入力 -->
+	<page id="page_6">
+		<item type="window" width="432.0" height="236.0" pad="x"/>
+		<item x="-100" y="-56" align="left" value="msgutil_netconf_tcpip_dns_primary"/>
+		<item x="0" y="-26" id="7" type="ip"/>
+		<item x="-100" y="22" align="left" value="msgutil_netconf_tcpip_dns_secondary"/>
+		<item x="0" y="52" id="8" type="ip"/>
+	</page>
+
+	<!-- page:設定内容一覧 -->
+	<page id="page_7">
+		<item type="window" width="432.0" height="236.0" pad="x"/>
+		<item x="0" y="-74" value="msgutil_netconf_list"/>
+		<item x="0" y="24" type="list"/>
+	</page>
+
+	<!-- page:ルータ設定 -->
+	<page id="page_8">
+		<item type="window" width="432.0" height="236.0" pad="x"/>
+		<item x="0" y="-54" value="msgutil_netconf_router"/>
+		<item x="-87" y="0" id="3" type="radio">
+			<data value="msgutil_netconf_router_yes"/>
+			<data value="msgutil_netconf_router_no"/>
+		</item>
+	</page>
+
+	<!-- page:終了 -->
+	<page id="page_9">
+		<item type="window" width="432.0" height="236.0" pad="ox"/>
+		<item x="-127" y="-30" align="left" value="msgutil_netconf_end"/>
+		<item x="0" y="72" type="button" value="msgutil_common_ok"/>
+	</page>
+
+	<!-- page:バックアップ -->
+	<page id="page_10">
+		<item type="window" width="432.0" height="236.0" pad="x"/>
+		<item x="0" y="-68" value="msgutil_netconf_setting_copymc"/>
+		<item x="-104" y="0" id ="11" type="radio">
+			<data value="msgutil_netconf_mc_slot1"/>
+			<data value="msgutil_netconf_mc_slot2"/>
+		</item>
+	</page>
+
+	<!-- page:バックアップ開始 -->
+	<page id="page_11">
+		<item type="window" width="432.0" height="236.0" pad="ox"/>
+		<item x="0" y="-22" value="msgutil_netconf_start_backup"/>
+		<item x="0" y="72" type="button" value="msgutil_common_ok"/>
+	</page>
+
+	<!-- page:リストア -->
+	<page id="page_12">
+		<item type="window" width="432.0" height="236.0" pad="x"/>
+		<item x="0" y="-68" value="msgutil_netconf_setting_copyhdd"/>
+		<item x="-104" y="0" id ="11" type="radio">
+			<data value="msgutil_netconf_mc_slot1"/>
+			<data value="msgutil_netconf_mc_slot2"/>
+		</item>
+	</page>
+
+	<!-- page:リストア開始 -->
+	<page id="page_13">
+		<item type="window" width="432.0" height="236.0" pad="ox"/>
+		<item x="0" y="-22" value="msgutil_netconf_start_restore"/>
+		<item x="0" y="72" type="button" value="msgutil_common_ok"/>
+	</page>
+
+	<!-- page:転送中 -->
+	<page id="page_14">
+		<item type="window" width="432.0" height="236.0"/>
+		<item x="0" y="-64" value="msgutil_netconf_copymc"/>
+		<item x="0" y="48" type="progress"/>
+	</page>
+
+	<!-- page:転送終了 -->
+	<page id="page_15">
+		<item type="window" width="432.0" height="236.0" pad="x"/>
+		<item x="0" y="0" value="msgutil_netconf_copyendmc"/>
+	</page>
+
+	<!-- page:接続テスト -->
+	<page id="page_16">
+		<item type="window" width="432.0" height="236.0" pad="ox"/>
+		<item x="0" y="-18" value="msgutil_netconf_nettest"/>
+		<item x="0" y="72" type="button" value="msgutil_netconf_nettest_start"/>
+	</page>
+
+	<!-- page:接続テスト中 -->
+	<page id="page_17">
+		<item type="window" width="432.0" height="236.0" pad="x"/>
+		<item x="0" y="0" value="msgutil_netconf_nettest_testing"/>
+	</page>
+
+	<!-- page:接続テスト成功 -->
+	<page id="page_18">
+		<item type="window" width="432.0" height="236.0" pad="x"/>
+		<item x="-126" y="-54" align="left" value="msgutil_netconf_nettest_complete"/>
+		<item x="-126" y="-34" align="left" value="msgutil_netconf_nettest_adrlist"/>
+		<item x="0" y="64" type="list"/>
+	</page>
+
+	<!-- page:接続テスト失敗 -->
+	<page id="page_19">
+		<item type="window" width="432.0" height="236.0" pad="x"/>
+		<item x="-126" y="-54" align="left" value="msgutil_netconf_nettest_fail"/>
+		<item x="-126" y="-34" align="left" value="msgutil_netconf_nettest_adrlist"/>
+		<item x="0" y="64" type="list"/>
+	</page>
+
+	<!-- page:接続中 -->
+	<page id="page_20">
+		<item type="window" width="432.0" height="236.0" pad="x"/>
+		<item x="0" y="0" value="msgutil_netconf_connecting"/>
+	</page>
+
+	<!-- page:接続成功 -->
+	<page id="page_21">
+		<item type="window" width="432.0" height="236.0" pad="x"/>
+		<item x="0" y="0" value="msgutil_netconf_connect"/>
+	</page>
+
+	<!-- page:ルータ設定へ -->
+	<page id="page_22">
+		<item type="window" width="432.0" height="236.0" pad="xo"/>
+		<item x="-157" y="-40" align="left" value="msgutil_netconf_startx_warn"/>
+		<item x="0" y="72" type="button" value="msgutil_netconf_btn_start"/>
+	</page>
+
+	<!-- page:i-linkIDエラー -->
+	<page id="page_23">
+		<item type="window" width="432.0" height="236.0" pad="ox"/>
+		<item x="-197" y="-50" align="left" value="msgutil_netconf_detect_otherps"/>
+		<item x="0" y="72" type="button" value="msgutil_netconf_setting_start_start"/>
+	</page>
+
+	<!-- page:ホスト解決エラー -->
+	<page id="page_24">
+		<item type="window" width="432.0" height="236.0" pad="x"/>
+		<item x="-126" y="-54" align="left" value="msgutil_netconf_nettest_warn_notfound"/>
+		<item x="-126" y="-34" align="left" value="msgutil_netconf_nettest_adrlist"/>
+		<item x="0" y="64" type="list"/>
+	</page>
+
+	<!-- page:到達不能エラー -->
+	<page id="page_25">
+		<item type="window" width="432.0" height="236.0" pad="x"/>
+		<item x="-126" y="-54" align="left" value="msgutil_netconf_nettest_warn_notconnect"/>
+		<item x="-126" y="-34" align="left" value="msgutil_netconf_nettest_adrlist"/>
+		<item x="0" y="64" type="list"/>
+	</page>
+
+	<!-- page:接続拒否エラー -->
+	<page id="page_26">
+		<item type="window" width="432.0" height="236.0" pad="x"/>
+		<item x="-126" y="-54" align="left" value="msgutil_netconf_nettest_warn_deny"/>
+		<item x="-126" y="-34" align="left" value="msgutil_netconf_nettest_adrlist"/>
+		<item x="0" y="64" type="list"/>
+	</page>
+
+	<!-- page:接続タイムアウトエラー -->
+	<page id="page_27">
+		<item type="window" width="432.0" height="236.0" pad="x"/>
+		<item x="-126" y="-54" align="left" value="msgutil_netconf_nettest_warn_timeout"/>
+		<item x="-126" y="-34" align="left" value="msgutil_netconf_nettest_adrlist"/>
+		<item x="0" y="64" type="list"/>
+	</page>
+
+	<!-- 文字列リソース -->
+	<TEXT id="msgutil_common_yes" value='Sí'/>
+	<TEXT id="msgutil_common_no" value='No'/>
+	<TEXT id="msgutil_common_cancel" value='Cancelar'/>
+	<TEXT id="msgutil_common_ok" value='Ok'/>
+	<TEXT id="msgutil_netconf_setting_start" value='Iniciando configuración de red.\n\nAsegúrese de que el cable de red está\nconectado.'/>
+	<TEXT id="msgutil_netconf_detect_otherps" value='El sistema PlayStation®BB puede haberse\nconectado a otra PlayStation®2.\n\nInicie la configuración de red nuevamente.'/>
+	<TEXT id="msgutil_netconf_setting_start_start" value='Comenzar'/>
+	<TEXT id="msgutil_netconf_ethdev_ask" value='¿Quieres usar PPPoE?'/>
+	<TEXT id="msgutil_netconf_ethdev_pppoeoff" value='Usar'/>
+	<TEXT id="msgutil_netconf_ethdev_pppoeon" value='No usar'/>
+	<TEXT id="msgutil_netconf_usrid" value='ID de usuario'/>
+	<TEXT id="msgutil_netconf_usrpasswd" value='Contraseña'/>
+	<TEXT id="msgutil_netconf_tcpip_ipadr_setting" value='¿Configurar dirección IP automáticamente?'/>
+	<TEXT id="msgutil_netconf_tcpip_ipadr_auto" value='Automático'/>
+	<TEXT id="msgutil_netconf_tcpip_ipadr_manual" value='Manual'/>
+	<TEXT id="msgutil_netconf_tcpip_dns" value='¿Configurar DNS automáticamente?'/>
+	<TEXT id="msgutil_netconf_tcpip_dns_auto" value='Automático'/>
+	<TEXT id="msgutil_netconf_tcpip_dns_manual" value='Manual'/>
+	<TEXT id="msgutil_netconf_tcpip_ipadr" value='Dirección IP'/>
+	<TEXT id="msgutil_netconf_tcpip_netmask" value='Máscara de red'/>
+	<TEXT id="msgutil_netconf_tcpip_defaultrouter" value='Router por defecto'/>
+	<TEXT id="msgutil_netconf_tcpip_dns_primary" value='DNS primaria'/>
+	<TEXT id="msgutil_netconf_tcpip_dns_secondary" value='DNS secundaria'/>
+	<TEXT id="msgutil_netconf_list" value='Resumen de configuración'/>
+	<TEXT id="msgutil_netconf_autosetting" value='Automático'/>
+	<TEXT id="msgutil_netconf_router" value='¿Desea configurar su router?'/>
+	<TEXT id="msgutil_netconf_router_yes" value='Configurar router'/>
+	<TEXT id="msgutil_netconf_router_no" value='Omitir'/>
+	<TEXT id="msgutil_netconf_end" value='Guardando ajustes de red y\nconectándose a la red.'/>
+	<TEXT id="msgutil_netconf_connecting" value='Conectándose a la red...'/>
+	<TEXT id="msgutil_netconf_connect" value='Conexión satisfactoria.'/>
+	<TEXT id="msgutil_netconf_connect_fail" value='Conexión fallida.'/>
+	<TEXT id="msgutil_netconf_connect_cancel" value='Conexión abortada.'/>
+	<TEXT id="msgutil_netconf_connect_cancel_ask" value='¿Seguro que quieres cancelar?'/>
+	<TEXT id="msgutil_netconf_startx_warn" value='Iniciando configuración del router.\n\nLa pantalla se oscurecerá durante\nvarios segundos.'/>
+	<TEXT id="msgutil_netconf_btn_start" value='Comenzar'/>
+	<TEXT id="msgutil_netconf_warn_setting" value='Error de ajustes'/>
+	<TEXT id="msgutil_netconf_setting_copymc" value='Copie los ajustes de red a una memory card (PS2).\n\nPor favor seleccione un destino de copia.'/>
+	<TEXT id="msgutil_netconf_mc_slot1" value='Ranura Memory Card  1'/>
+	<TEXT id="msgutil_netconf_mc_slot2" value='Ranura Memory Card  2'/>
+	<TEXT id="msgutil_netconf_start_backup" value='Comenzar copia.'/>
+	<TEXT id="msgutil_netconf_setting_copyhdd" value='Copie los ajustes de red al sistema PlayStation®BB.\n\nPor favor seleccione una fuente de copia.'/>
+	<TEXT id="msgutil_netconf_start_restore" value='Comenzar restauración.'/>
+	<TEXT id="msgutil_netconf_copymc" value='Copiando...\n\nNo quitar la memory card (PS2).'/>
+	<TEXT id="msgutil_netconf_copyendmc" value='Copia completada.'/>
+	<TEXT id="msgutil_netconf_mc_unformat_ask" value='Sin inicializar. ¿Inicializar?'/>
+	<TEXT id="msgutil_netconf_mc_samedata_ask" value='Mismos datos encontrados en la memory card (PS2). ¿Quieres sobreescribirlos?'/>
+	<TEXT id="msgutil_netconf_mc_warn_settingdata" value='Por favor inserte una memory card (PS2) que contenga los ajustes de red para esta PlayStation®2.'/>
+	<TEXT id="msgutil_netconf_mc_warn_space" value='No hay suficiente espacio en la memory card (PS2). Se requieren 40 KB o más de espacio libre para guardar estos datos.'/>
+	<TEXT id="msgutil_netconf_mc_warn_insertmc" value='Por favor inserte una Memory Card (PS2).'/>
+	<TEXT id="msgutil_netconf_hdd_warn_setting_notfound" value='Ningún ajuste de red encontrado en el sistema PlayStation®BB.'/>
+	<TEXT id="msgutil_netconf_mc_warn_setting_notfound" value='Ningún ajuste de red encontrado en la Memory Card (PS2).'/>
+	<TEXT id="msgutil_netconf_nettest" value='Iniciar prueba de conexión.'/>
+	<TEXT id="msgutil_netconf_nettest_start" value='Comenzar'/>
+	<TEXT id="msgutil_netconf_nettest_testing" value='Probando conexión...'/>
+	<TEXT id="msgutil_netconf_nettest_complete" value='Prueba de conexión satisfactoria.'/>
+	<TEXT id="msgutil_netconf_nettest_fail" value='Prueba de conexión fallida.'/>
+	<TEXT id="msgutil_netconf_nettest_cancel" value='Prueba de conexión abortada.'/>
+	<TEXT id="msgutil_netconf_nettest_error" value='Ha ocurrido un error.'/>
+	<TEXT id="msgutil_netconf_nettest_error_setting" value='Este ajuste no está disponible.'/>
+	<TEXT id="msgutil_netconf_nettest_warn_notfound" value='Servidor no encontrado.'/>
+	<TEXT id="msgutil_netconf_nettest_warn_deny" value='Conexión denegada.'/>
+	<TEXT id="msgutil_netconf_nettest_warn_timeout" value='Tiempo de espera expirado.'/>
+	<TEXT id="msgutil_netconf_nettest_warn_notconnect" value='No se pudo conectar al servidor.'/>
+	<TEXT id="msgutil_netconf_nettest_adrlist" value='La dirección es la siguiente.'/>
+	<TEXT id="msgutil_netconf_nettest_warn_providerinfo" value='No se recuperó la información del servidor.\n\nPara obtener información del servidor, ve a "Comprobar/Cambiar" en el menú de ajustes de red.'/>
+	<TEXT id="msgutil_netconf_nettest_fail_netconnect" value='Prueba de conexión fallida.\n\nComprueba los ajustes desde "Confirmar/Cambiar" y conéctate a la red.'/>
+
+</RESOURCE>

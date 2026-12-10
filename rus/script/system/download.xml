@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE version="1.1" xmlns="http://www.scei.co.jp/bn/2002/" screen_w="640" screen_h="480" >
+	<SCRIPT id="main" src="download.amx" type="binary/small"/>
+	<SCRIPT id="focus" src="../parts/focus.amx" type="binary/small"/>
+	<SCRIPT id="window" src="../parts/window.amx" type="binary/small"/>
+	<SCRIPT id="confirm_err" src="../parts/confirm_err.amx" type="binary/small"/>
+	<SCRIPT id="confirm_ok" src="../parts/confirm_ok.amx" type="binary/small"/>
+	<SCRIPT id="confirm_d" src="../parts/confirm_d.amx" type="binary/small"/>
+	<SCRIPT id="confirm_yesno" src="../parts/confirm_yesno.amx" type="binary/small"/>
+	<SCRIPT id="progress_bar" src="../parts/progress_bar.amx" type="binary/small"/>
+
+	<LINK id="movie_player" href="../movie/pssmovie.xml" />
+	<LINK id="photo_viewer" href="../photo/slideshow.xml" />
+	<LINK id="music_player" href="../music/music_player.xml" />
+	
+	<TEXT id="text_download_error" value="Ошибка скачивания." />
+	<TEXT id="text_dlabort_error" value="Ошибка отмены скачивания." />
+
+	<TEXT id="text_download_no_space" value="Недостаточно места для скачивания, удалите ненужные данные." />
+	<TEXT id="text_download_not_completed" value="Время истекло.\n(%ERRORNO)" />
+	<TEXT id="msgcom_error_network_timeout" value="Время истекло." />
+	
+	<TEXT id="msgisp_photo_warn_albumcnt_max" value="Количество альбомов в фото канале достигло маскимального значения. \n Удалите ненужные альбомы." />
+	<TEXT id="msgisp_photo_warn_datacnt_max" value="Количество фотографий в альбоме %ALBUM достигло максимального значения. \n Удалите ненужные фотографии в %ALBUM." />
+	<TEXT id="msgisp_movie_warn_albumcnt_max" value="Количество альбомов в видео канале достигло маскимального значения. \n Удалите ненужные альбомы." />
+	<TEXT id="msgisp_movie_warn_datacnt_max" value="Количество видеороликов в альбоме %ALBUM достигло максимального значения. \n Удалите ненужные видеоролики в %ALBUM." />
+	<TEXT id="msgisp_music_warn_albumcnt_max" value="Количество альбомов в музыкальном канале достиго маскимального значения. \n Удалите ненужные альбомы." />
+	<TEXT id="msgisp_music_warn_datacnt_max" value="Количество музыкальных треков в альбоме %ALBUM достигло максимального значения. \n Удалите ненужные музыкальные треки в %ALBUM." />
+	
+	<TEXT id="msgcom_error_http" value="Ошибка HTTP " />
+	<TEXT id="msgcom_error_internal" value="Внутренняя ошибка " />
+
+	<TEXT id="text_megabyte" value="Мегабайт(а)" />
+	<TEXT id="text_kilobyte" value="Килобайт(а)" />
+	<TEXT id="text_download" value="Идет скачивание..." />
+	<TEXT id="text_download_caution0" value="Не выключайте питание, не вытаскивайте" />
+	<TEXT id="text_download_caution1" value="сетевой кабель из PlayStation®2." />
+	<TEXT id="text_download_cdvd_caution0" value="Не перезагружайте и не выключайте" />
+	<TEXT id="text_download_cdvd_caution1" value="питание системы PlayStation®2." />
+	<TEXT id="text_lefttime" value="Осталось:" />
+	<TEXT id="text_hour" value="час" />
+	<TEXT id="text_minute" value="минут" />
+	<TEXT id="text_second" value="секунд" />
+	<TEXT id="text_percent" value="％" />
+	<TEXT id="text_default_album_name" value="Скачивание" />
+
+	<TEXT id="text_install_finished_movie_playnow">
+Скачивание завершено.
+Видеоролик был добавлен в альбом
+%ALBUM видео канала.
+Хотите просмотреть видео сейчас?
+	</TEXT>
+	
+	
+	<TEXT id="text_install_finished_photo_playnow">
+Скачивание завершено.
+Изображение было добавлено
+в альбом %ALBUM фото канала.
+Хотите просмотреть
+изображение сейчас?
+	</TEXT>
+
+	<TEXT id="text_install_finished_music_playnow">
+Скачивание завершено.
+Дорожка была добавлена в альбом
+%ALBUM музыкального канала.
+Хотите прослушать дорожку сейчас?
+	</TEXT>
+
+	<TEXT id="text_confirm_quit">
+Вы действительно хотите преврать
+скачивание?
+	</TEXT>
+
+	<TEXT id="text_yes" value="Да" />
+	<TEXT id="text_no" value="Нет" />
+	<TEXT id="text_quit" value="Отмена" />
+
+	<IMG id="default_icon_movie" src="../../data/tex/default_icon/Movie.tm2" />
+	<IMG id="default_icon_photo" src="../../data/tex/default_icon/Photo.tm2" />
+	<IMG id="default_icon_music" src="../../data/tex/default_icon/Music_Track.tm2" />
+	<IMG id="default_icon_other" src="../../data/tex/default_icon/Game_broken.tm2" />
+<!-- RUS Translation by Pey, 2022-2023, 2026, based on jap scripts -->
+</RESOURCE>

@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Sie können die Netzwerk-Einstellungen Ihrer PlayStation 2</LINE>
+	<LINE>ändern oder einen Verbindungstest durchführen.</LINE>
+	<LINE>Bitte stellen Sie sicher, dass Sie die Netzwerk-Einstellungen</LINE>
+	<LINE>konfiguriert haben, mit dem Netzwerk verbunden sind und die</LINE>
+	<LINE>neueste Version des PlayStation BB Navigators verwenden, um</LINE>
+	<LINE>alle Funktionen nutzen zu können.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Bestätigen/Ändern◆</LINE>
+	<LINE>Vorgenommenen Einstellungen können überprüft oder geändert</LINE>
+	<LINE>werden. Sie können die Netzwerk-Einstellungen, die Sie beim</LINE>
+	<LINE>Einrichten des PlayStation BB Navigators vorgenommen haben,</LINE>
+	<LINE>rückgängig machen oder erneut einrichten.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Hinweis】</LINE>
+	<LINE>・Bitte konfigurieren Sie Ihre Netzwerk-Einstellungen</LINE>
+	<LINE>  entsprechend den Angaben Ihres ISP.</LINE>
+	<LINE>・Je nach Software müssen Sie möglicherweise die Netzwerk-</LINE>
+	<LINE>  Einstellungen in der Software selbst konfigurieren.</LINE>
+	<LINE>  Weitere Informationen finden Sie im Handbuch der Software.</LINE>
+	<LINE>・Die Router-Einstellungen werden auf Ihrem Router gespeichert.</LINE>
+	<LINE>  Wenn Sie die Einstellungen überprüfen oder ändern möchten,</LINE>
+	<LINE>	rufen Sie die Router-Einstellungen auf.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Router-Einstellungen◆</LINE>
+	<LINE>Bei Bedarf können Sie Ihren Router über den PlayStation BB</LINE>
+	<LINE>Navigator konfigurieren. Einzelheiten zu den Einstellungen</LINE>
+	<LINE>finden Sie in der Bedienungsanleitung Ihres Geräts und in</LINE>
+	<LINE>den Angaben Ihres ISP.</LINE>
+	<LINE>Um die Router-Einstellungen abzuschließen, wählen Sie "Beenden"</LINE>
+	<LINE>unter "Datei" in der oberen linken Ecke der Router-</LINE>
+	<LINE>Einstellungen.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Hinweis】</LINE>
+	<LINE>Die vom PlayStation BB Navigator hauptsächlich verwendeten</LINE>
+	<LINE>Portnummern sind 80, 443 und 8080. Manche Software, die das</LINE>
+	<LINE>Netzwerk nutzen, benötigen möglicherweise eine eigene</LINE>
+	<LINE>Portnummer. Weitere Informationen finden Sie in der</LINE>
+	<LINE>Bedienungsanleitung der jeweiligen Software.</LINE>
+	<LINE></LINE>
+	<LINE>◆Zeicheneingabe in den Router-Einstellungen</LINE>
+	<LINE>Verwenden Sie den Analog-Controller (DUALSHOCK 2), um die</LINE>
+	<LINE>Bildschirmtastatur zu bedienen.</LINE>
+	<LINE></LINE>
+	<LINE>・Analog-Controller (DUALSHOCK 2)</LINE>
+	<LINE>@@IMG src="../images/router_controller_&btn_enter_name;.png" x="0" y="0" w="502" h="169"@@</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE>・Bildschirmtastatur</LINE>
+	<LINE>@@IMG src="../images/router_SW_KBD.png" x="0" y="0" w="502" h="240"@@</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Tipps】</LINE>
+	<LINE>Sie können die Bildschirmtastatur auch mit einer USB-Maus</LINE>
+	<LINE>bedienen, indem Sie auf die Tasten der Tastatur klicken.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Verbindungstest◆</LINE>
+	<LINE>Sie können einen Verbindungstest durchführen, um zu prüfen,</LINE>
+	<LINE>ob eine Verbindung zum Netzwerk herstellt werden kann.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Hinweis】</LINE>
+	<LINE>Falls Sie einen Verbindungstest über ein Modem starten,</LINE>
+	<LINE>kann dieser fehlschlagen, wenn die Leitung besetzt ist.</LINE>
+	<LINE>Warten Sie in diesem Fall einen Moment und versuchen Sie</LINE>
+	<LINE>es dann erneut.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_53.xml" LnkNum="2"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="ISP-Einstellungen" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

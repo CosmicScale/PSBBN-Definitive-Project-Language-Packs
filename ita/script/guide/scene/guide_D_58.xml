@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2003.4.11  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>I dati musicali salvati sull'unità "PlayStation BB" possono</LINE>
+	<LINE>essere trasferiti (Checked-Out) su un lettore audio, ad esempio</LINE>
+	<LINE>un dispositivo compatibile con Net MD (di seguito denominato</LINE>
+	<LINE>"Net MD"), e riprodotti sul lettore audio. È anche possibile</LINE>
+	<LINE>trasferire (Check-In) dati musicali dal lettore audio alla</LINE>
+	<LINE>l'unità "PlayStation BB". Collegare il lettore audio alla porta</LINE>
+	<LINE>USB sulla parte anteriore della "PlayStation 2".</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Note】</LINE>
+	<LINE>・Prima di effettuare il check-in/check-out, assicurati che</LINE>
+	<LINE> il tuo lettore audio sia nei seguenti stati:</LINE>
+	<LINE>  ・L'alimentazione è accesa.</LINE>
+	<LINE>  ・È stato inserito un supporto scrivibile.</LINE>
+	<LINE>・Non collegare più lettori audio alla "PlayStation 2".</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Check-Out◆</LINE>
+	<LINE>Seleziona l'album o il brano che desideri estrarre da "Raccolta"</LINE>
+	<LINE>o "Preferiti" in "Raccolta" e premi il tasto △. Seleziona</LINE>
+	<LINE>"Check-Out" nel menu Opzioni. I dati musicali verranno estratti</LINE>
+	<LINE>(Checked-Out) con la qualità audio impostata al momento della</LINE>
+	<LINE>registrazione sull'unità "PlayStation BB".</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Note】</LINE>
+	<LINE>・Se ci sono molte tracce o la dimensione dei dati musicali</LINE>
+	<LINE> è elevata, il Check-Out richiederà del tempo.</LINE>
+	<LINE>・Quando si effettua il check-out di tutte le tracce di un</LINE>
+	<LINE> album, se c'è una traccia che non può essere sottoposta a</LINE>
+	<LINE> check-out, il check-out si interromperà a partire da quella</LINE>
+	<LINE> traccia. Se si desidera effettuare il check-out delle tracce</LINE>
+	<LINE> dopo l'interruzione, procedere con il check-out di una</LINE>
+	<LINE> traccia alla volta.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Check-In◆</LINE>
+	<LINE>Seleziona l'album o la traccia che desideri registrare</LINE>
+	<LINE>(Check-In) da "Lettore audio" in "Raccolta" e premi il</LINE>
+	<LINE>pulsante △. Puoi selezionare "Check-In" nel menu Opzioni.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Note】</LINE>
+	<LINE>・Non è possibile effettuare il check-in dei dati musicali</LINE>
+	<LINE> estratti da un'altra l'unità "PlayStation BB" o da un altro</LINE>
+	<LINE> computer.</LINE>
+	<LINE>・Il check-in non può essere interrotto.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Suggerimenti】</LINE>
+	<LINE>Per i lettori audio compatibili con Canale della Musica,</LINE>
+	<LINE>consultare la pagina di supporto sul nostro sito web.</LINE>
+	<LINE>(http://www.playstation.jp/info/)</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_22.xml" LnkNum="5"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Check-In/Check-Out" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

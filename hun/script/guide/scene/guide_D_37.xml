@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆DVD-videó megtekintése◆</LINE>
+	<LINE>Helyezz be egy DVD-videót a "PlayStation 2" elülső részén</LINE>
+	<LINE>található lemeztálcába, majd a "Gyűjtemény" menüben válaszd</LINE>
+	<LINE>a "Lemez" elemet.</LINE>
+	<LINE>Elindul a "PlayStation 2" beépített DVD-lejátszója.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Megjegyzés】</LINE>
+	<LINE>・Ne távolítsd el a "PlayStation 2" dedikált (8 MB-os)</LINE>
+	<LINE>  memóriakártyát a DVD-videólejátszásának megkezdése</LINE>
+	<LINE>  előtt.</LINE>
+	<LINE>・A DVD-Videóból kilépéskor vedd ki a lemezt, majd miután</LINE>
+	<LINE>  megjelenik a "PlayStation BB Navigátor" főmenüje,</LINE>
+	<LINE>  kapcsold készenléti módba a rendszert.</LINE>
+	<LINE>  A készenléti módba lépésről a jelen útmutató "Alapműveletek" fejezetének</LINE>
+	<LINE>  "A PlayStation 2" kikapcsolása részében találsz információt.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆A "PlayStation BB Egység"-re mentett filmek megtekintése◆</LINE>
+	<LINE>Válaszd a "Gyűjtemény" vagy a "Kedvencek" menüpontot.</LINE>
+	<LINE>Az album filmjeinek listájából válaszd ki a</LINE>
+	<LINE>megtekinteni kívánt filmet.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Lejátszási Müveletek◆</LINE>
+	<LINE>Filmlejátszás közben használd a műveleti menüt</LINE>
+	<LINE>a (SELECT gombbal be/ki) az analóg vezérlőn</LINE>
+	<LINE>(DUALSHOCK 2).</LINE>
+	<LINE></LINE>
+	<LINE>・Műveleti Menü</LINE>
+	<LINE>@@IMG src="../images/moviemenu.png" x="0" y="0" w="502" h="153"@@</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE>・Analóg Vezérlő (DUALSHOCK 2)</LINE>
+	<LINE>@@IMG src="../images/movieacon.png" x="0" y="0" w="502" h="254"@@</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_36.xml" LnkNum="2"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Film megtekintése" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

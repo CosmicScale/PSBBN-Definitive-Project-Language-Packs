@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+	<SCRIPT id="main" src="psbbdisc.amx" type="binary/small"/>
+	<SCRIPT id="focus" src="../parts/focus.amx" type="binary/small"/>
+	<SCRIPT id="confirm_err" src="../parts/confirm_err.amx" type="binary/small"/>
+	<SCRIPT id="confirm_d" src="../parts/confirm_d.amx" type="binary/small"/>
+	<SCRIPT id="confirm_moment" src="../parts/confirm_moment.amx" type="binary/small"/>
+
+	<TEXT id="msggame_error_nodisc"	value='Aucun disque.' />
+	<TEXT id="msggame_error_notplaydisc"	value='Impossible de lire le disque.' />
+	<TEXT id="msggame_warn_wait"	value='Lancement du jeu en cours, veuillez patienter.' />
+	<TEXT id="msggame_warn_wait2"	value='' />
+	<TEXT id="msggame_warn_console_power"	value='Ne pas éteindre le système PlayStation®2.' />
+	<TEXT id="msggame_warn_console_disctray"	value='Ne pas ouvrir le lecteur de disque.' />
+	<TEXT id="msggame_input_fail_noname"	value='Aucun nom saisi.' />
+	<TEXT id="msggame_execdisc_loadingfail"	value='Échec de la lecture du disque.' />
+	<TEXT id="msggame_execdisc_insertdisc"	value='Veuillez insérer le disque.' />
+	<TEXT id="msggame_execdisc_wrongdisc"	value='Disque incorrect.' />
+
+	<TEXT id="msgmovie_dvd_none"	value='Aucun disque' />
+	<TEXT id="msgmovie_dvd_error"	value='Le disque ne peut pas être lu.' />
+	<TEXT id="msgmovie_dvd_notplay"	value='Le disque ne peut pas être lu.' />
+	<TEXT id="msgmovie_dvd_noboot"	value='Le lecteur DVD n&apos;a pas pu démarrer.' />
+	<TEXT id="msgmovie_warn_wait"	value='Veuillez patienter un instant, le film va démarrer.' />
+	<TEXT id="msgmovie_warn_wait2"	value='' />
+	<TEXT id="msgmovie_warn_console_power"	value='Ne pas éteindre le système PlayStation®2.' />
+	<TEXT id="msgmovie_warn_console_disctray"	value='Ne pas ouvrir le lecteur de disque.' />
+
+	<TEXT id="msgtop_localdisk_nodisc">
+Aucun disque.
+	</TEXT>
+
+	<TEXT id="text_error_not_psbbdisc">
+Disque incorrect.
+Veuillez insérer un disque PlayStation®BB.
+	</TEXT>
+
+	<TEXT id="text_error_unknown">
+Une erreur s'est produite lors de la lecture du disque.
+(%ERRORNO)
+	</TEXT>
+
+	<LINK id="top" href="../top.xml" />
+
+</RESOURCE>

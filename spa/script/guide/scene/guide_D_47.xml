@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+    <SCRIPT id="dialogbox"   src="../dialogbox.amx"          type="binary/small" />
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+        <LINE>Para recibir correo, selecciona "Enviar/Recibir" desde el Menú de correo</LINE>
+        <LINE>y pulsa el botón &btn_enter;. Selecciona "Recibir".</LINE>
+        <LINE></LINE>
+        <LINE>Los correos recibidos se guardan en la lista de correos recibidos. Selecciona</LINE>
+        <LINE>el correo que quieres leer con las teclas de flecha arriba/abajo</LINE>
+        <LINE>y pulsa el botón &btn_enter;.</LINE>
+        <LINE></LINE>
+        <LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Tenga en cuenta】</LINE>
+        <LINE>・Algunos elementos pueden no mostrarse correctamente en correos HTML.</LINE>
+        <LINE>・Los correos escritos en idiomas distintos al japonés o inglés</LINE>
+        <LINE>  pueden no mostrarse correctamente.</LINE>
+        <LINE>・Los correos mayores de 512 kilobytes no se pueden recibir.</LINE>
+        <LINE>・Si un correo recibido tiene un archivo adjunto, no puedes abrir</LINE>
+        <LINE>  el archivo adjunto ni responder con el adjunto. Puedes reenviarlo</LINE>
+        <LINE>  con el adjunto incluido. Sin embargo, si lo guardas como borrador,</LINE>
+        <LINE>  se elimina el adjunto. Si quieres reenviar con adjuntos, no lo</LINE>
+        <LINE>  guardes como borrador.</LINE>
+        <LINE></LINE>
+        <LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Consejos】</LINE>
+        <LINE>Los correos recibidos, enviados y no enviados se pueden ampliar</LINE>
+        <LINE>y mostrar en tamaño mayor.</LINE>
+        <LINE>Selecciona el correo que quieres leer de la lista de correos y</LINE>
+        <LINE>pulsa el botón &btn_enter;. Pulsa el botón △ para seleccionar "Tamaño del texto"</LINE>
+        <LINE>en el menú de Opciones. Puedes mostrar el texto en tamaño mayor o</LINE>
+        <LINE>restaurarlo al tamaño original.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_43.xml" LnkNum="5"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Recibir/Leer correo" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

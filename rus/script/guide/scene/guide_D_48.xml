@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Вы можете посмотреть или изменить настройки, используемые</LINE>
+	<LINE>в почтовом клиенте, при написании письма и при обращению</LINE>
+	<LINE>к серверу.</LINE>
+	<LINE>Выберите пункт "Настройки" в почтовом клиенте.</LINE>
+	<LINE></LINE>
+	<LINE>◆Настройка получения</LINE>
+	<LINE>・Проверять почту</LINE>
+	<LINE>  Укажите время проверки наличия новых писем на сервере эл. почты.</LINE>
+	<LINE>  Если вы получите новое письмо, то в правом верхнем углу экрана</LINE>
+	<LINE>  отобразиться значок письма.</LINE>
+	<LINE>・Проигрывать звук</LINE>
+	<LINE>  При появлении нового письма на сервере эл. почты будет</LINE>
+	<LINE>  проигрываться звуковое уведомление.</LINE>
+	<LINE>・Размер письма</LINE>
+	<LINE>  Вы сможете получать письма, размер которых не превышает</LINE>
+	<LINE>  установленное ограничение.</LINE>
+	<LINE></LINE>
+	<LINE>◆Настройки письма</LINE>
+	<LINE>・Подпись</LINE>
+	<LINE>  Добавьте подпись, которая будет подставлятся в конце каждого</LINE>
+	<LINE>  отправляемого вами письма.</LINE>
+	<LINE>  В качестве подписи вы можете указать любой текст, который захотите.</LINE>
+	<LINE>・Цитировать письмо при ответе</LINE>
+	<LINE>  При отправке в письмо будет добавлен текст письма, на которое вы ответили.</LINE>
+	<LINE></LINE>
+	<LINE>◆Настройки сервера</LINE>
+	<LINE>・Способ аутентификации</LINE>
+	<LINE>  Выберите APOP, если хотите получать и отправлять письма, используя</LINE>
+	<LINE>  протокол APOP.</LINE>
+	<LINE>・Сохранять почту на сервере получения</LINE>
+	<LINE>  При получении писем они не будут удалены на сервере.</LINE>
+	<LINE>・Порт SMTP</LINE>
+	<LINE>・Порт POP3</LINE>
+	<LINE>・POP до SMTP</LINE>
+	<LINE>・SMTP AUTH</LINE>
+	<LINE>　　・Логин SMTP AUTH</LINE>
+	<LINE>　　・Пароль</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Совет】</LINE>
+	<LINE>Используемый по-умолчанию порт SMTP - 25.</LINE>
+	<LINE>Используемый по-умолчанию порт POP3 - 110.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_43.xml" LnkNum="6"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Изменение настроек" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

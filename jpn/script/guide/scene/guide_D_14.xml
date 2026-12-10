@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2003.4.11  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="15" margin="5" valign="center">
+	<LINE>必ず以下の方法でスタンバイ状態にしてから、"PlayStation 2"本体</LINE>
+	<LINE>背面のMAIN POWER(主電源)スイッチで電源を切ってください。</LINE>
+	<LINE></LINE>
+	<LINE>・"PlayStation BB Unit"(EXPANSION BAYタイプ)の場合</LINE>
+	<LINE>  "PlayStation 2"本体前面通風孔の中にあるHDDアクセスランプが</LINE>
+	<LINE>  点滅していないことを確認し、"PlayStation 2"本体前面の</LINE>
+	<LINE>  オン/スタンバイ/RESETボタンを1回押してください。</LINE>
+	<LINE>  "PlayStation 2"本体前面のオン/スタンバイランプが赤色に</LINE>
+	<LINE>  点灯し、スタンバイ状態になります。それでも終了できない場合</LINE>
+	<LINE>  は、"PlayStation 2"本体前面のオン/スタンバイ/RESETボタン</LINE>
+	<LINE>  をしばらく押してください。</LINE>
+	<LINE></LINE>
+	<LINE>・"PlayStation BB Unit"(外付型)の場合</LINE>
+	<LINE>  "PlayStation BB Unit"のハードディスクアクセスランプが点滅し</LINE>
+	<LINE>  ていないことを確認し、"PlayStation 2"本体前面のオン/スタンバ</LINE>
+	<LINE>  イ/RESETボタンをしばらく押してください。"PlayStation 2"本体</LINE>
+	<LINE>  前面のオン/スタンバイランプが赤色に点灯し、スタンバイ状態に</LINE>
+	<LINE>  なります。</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【ご注意】</LINE>
+	<LINE>"PlayStation 2"本体背面のMAIN POWER(主電源)スイッチで、</LINE>
+	<LINE>いきなり電源を切らないでください。"PlayStation BB Unit"の</LINE>
+	<LINE>故障、保存されているデータやソフトウェアの破損や消失の原因</LINE>
+	<LINE>となります。</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_8.xml" LnkNum="7"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value='"PlayStation 2"を終了する' />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

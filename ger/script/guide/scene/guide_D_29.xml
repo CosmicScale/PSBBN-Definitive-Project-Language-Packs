@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Schließen Sie eine Digitalkamera für die Übertragung an den</LINE>
+	<LINE>USB-Anschluss an der Vorderseite der PlayStation 2 Konsole an.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Hinweis】</LINE>
+	<LINE>・Stellen Sie vor dem Übertragungsvorgang sicher, dass Ihre</LINE>
+	<LINE>  Digitalkamera:</LINE>
+	<LINE>  ・Eingeschaltet ist.</LINE>
+	<LINE>  ・Ein Speichermedium enthält.</LINE>
+	<LINE>・Je nach Bildformat ist eine Übertragung möglicherweise</LINE>
+	<LINE>  nicht möglich.</LINE>
+	<LINE>・Schließen Sie nicht mehrere Digitalkameras gleichzeitig</LINE>
+	<LINE>  an Ihre PlayStation 2 Konsole an.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Bilder von einer Digitalkamera übertragen◆</LINE>
+	<LINE>Wählen Sie in Ihrer Bibliothek den Punkt "Digitalkamera" aus</LINE>
+	<LINE>und wählen Sie「●」(Übertragen) auf dem Bildschirm, auf dem</LINE>
+	<LINE>Ihre Bilder aufgelistet werden.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Hinweis】</LINE>
+	<LINE>・Je nach Größe und Anzahl der Bilder kann die Übertragung</LINE>
+	<LINE>  einige Zeit dauern.</LINE>
+	<LINE>・Bilder auf dem PlayStation BB Adapter können nicht auf</LINE>
+	<LINE>  eine Digitalkamera übertragen werden.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Tipps】</LINE>
+	<LINE>Informationen zu Digitalkameras, die mit dem Photo Channel</LINE>
+	<LINE>kompatibel sind, finden Sie auf unserer Webseite</LINE>
+	<LINE>(http://www.playstation.jp/info/).</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_28.xml" LnkNum="2"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Bilder übertragen" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

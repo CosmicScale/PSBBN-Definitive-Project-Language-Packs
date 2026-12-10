@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  必ずお読みください　2003.4.14  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="15" margin="5" valign="center">
+	<LINE>OpenMG Xでの著作権保護による制限事項</LINE>
+	<LINE></LINE>
+	<LINE>ミュージックチャンネルは、音楽コンテンツの著作権保護の仕組みと</LINE>
+	<LINE>して、ソニー株式会社の開発した著作権保護技術「OpenMG X」を</LINE>
+	<LINE>採用しております。著作権保護された音楽データを"PlayStation 2"</LINE>
+	<LINE>で取り扱うために、OpenMG Xは、SDMIの取り決めに従って高度な</LINE>
+	<LINE>暗号化技術を用いています。このため、ご利用いただくにあたり以下</LINE>
+	<LINE>のような制限があることをご理解ください。</LINE>
+	<LINE></LINE>
+	<LINE>・ミュージックチャンネルを用いて"PlayStation BB Unit"に保</LINE>
+	<LINE>　存した音楽データを、他の"PlayStation 2"等にコピーしても再生</LINE>
+	<LINE>　することはできません。</LINE>
+	<LINE></LINE>
+	<LINE>・"PlayStation 2"から外部機器・メディアに転送(チェックアウト)</LINE>
+	<LINE>  した音楽データを、他の"PlayStation 2"等にコピーしても再生す</LINE>
+	<LINE>  ることはできません。</LINE>
+	<LINE></LINE>
+	<LINE>・外部機器・メディアに転送(チェックアウト)した音楽データは、転</LINE>
+	<LINE>  送元である"PlayStation 2"以外に転送(チェックイン)することは</LINE>
+	<LINE>  できません。</LINE>
+	<LINE></LINE>
+	<LINE>・音楽データの利用方法に関する条件(Usage Rule)について著作</LINE>
+	<LINE>　権者やサービス事業者の意志により、音楽データに利用条件</LINE>
+	<LINE>　(Usage Rule)が付加されている場合、この条件に従った操作のみ</LINE>
+	<LINE>  が可能になります。音楽CD等で利用条件が付加されていない音楽</LINE>
+	<LINE>  データの場合は、SDMIの基本ルール(Default Usage Rule)に</LINE>
+	<LINE>  従った操作のみ可能です。この基本ルールでは、「ひとつの音楽</LINE>
+	<LINE>  データにつき、チェックアウトの回数制限は3回まで」となっています。</LINE>
+	<LINE></LINE>
+	<LINE>・ミュージックチャンネルにて取り扱えない音楽データについて</LINE>
+	<LINE>  ミュージックチャンネルでは、SDMIの取り決めにより、コピー禁止</LINE>
+	<LINE>  信号が埋め込まれている音楽データを取り扱うことはできません。</LINE>
+	<LINE></LINE>
+	<LINE>・ミュージックチャンネルのバージョンアップについて</LINE>
+	<LINE>  ミュージックチャンネルはSDMIの現在の取り決めに基づいて作られ</LINE>
+	<LINE>  ています。この規定が将来、新規定に移行した場合､ミュージック</LINE>
+	<LINE>  チャンネルの一部の機能は使えなくなる可能性があります。この</LINE>
+	<LINE>  場合には、アップグレードにて対応させていただく予定です。</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="kanarazu_B_3.xml" LnkNum="6"/>
+
+    <TEXT  id="menu_item_01" group="menu_item"  value="著作権保護による制限事項" />
+    <TEXT  id="menu_item_02" group="menu_item"  value="" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  困ったときは(feega)　2003.4.22  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" scrollbar="true" skipline="1" width="380.0" visible="13" x="270" y="110" z="0" fontsize="12"  >
+	<LINE>Q.05</LINE>
+	<LINE>  Über die feega Webseite</LINE>
+	<LINE></LINE>
+	<LINE>A.05</LINE>
+	<LINE>  → Über die feega Webseite können Sie einen</LINE>
+	<LINE>    Account erstellen, löschen, Ihre Accountdaten</LINE>
+	<LINE>    ändern oder Dienste kündigen.</LINE>
+	<LINE>    Für das Löschen Ihres Accounts, die Änderung</LINE>
+	<LINE>    von Accountdaten sowie die Kündigung von</LINE>
+	<LINE>    Diensten benötigen Sie Ihre feega-ID und Ihr</LINE>
+	<LINE>    Passwort.</LINE>
+	<LINE></LINE>
+	<LINE>    feega Webseite</LINE>
+	<LINE>    http://www.sonyfinance.co.jp/feega/</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0"@@   【Wichtig】</LINE>
+	<LINE>    Die feega Webseite kann nicht auf</LINE>
+	<LINE>    Mobiltelefonen aufgerufen werden.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="trouble_B_3.xml" LnkNum="5"/>
+
+    <TEXT  id="menu_item_0" group="menu_item" value="Q.05" />
+    <TEXT  id="menu_item_1" group="menu_item" value="" />
+    <TEXT  id="menu_item_2" group="menu_item" value="" />
+    <TEXT  id="menu_item_3" group="menu_item" value="" />
+    <TEXT  id="menu_item_4" group="menu_item" value="" />
+    <TEXT  id="menu_item_5" group="menu_item" value="" />
+
+</RESOURCE>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  用語解説　2004 5.28  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="false" width="346.0" visible="9" x="270" y="200" z="0" fontsize="13" valign="center">
+    <LINE>Il s'agit de la version 3 du protocole POP (Post Office Protocol).</LINE>
+    <LINE>POP est un protocole (protocole de communication) utilisé</LINE>
+    <LINE>entre le serveur de messagerie du destinataire et le logiciel de</LINE>
+    <LINE>messagerie du destinataire lors de l'échange d'e-mails.</LINE>
+    <LINE>Avec POP3, après avoir d'abord envoyé un nom d'utilisateur et</LINE>
+    <LINE>un mot de passe et avoir été authentifié, des opérations sont</LINE>
+    <LINE>effectuées telles que la récupération des e-mails entrants, le</LINE>
+    <LINE>logiciel de messagerie recevant l'e-mail, l'e-mail étant réellement</LINE>
+    <LINE>reçu et la suppression de l'e-mail une fois qu'il est reçu.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="term_B_3.xml" LnkNum="5"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="POP3" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

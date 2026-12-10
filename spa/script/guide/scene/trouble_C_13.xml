@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  困ったときは　2004.5.28  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+    <SCRIPT id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" scrollbar="false" width="380.0" visible="13" x="270" y="110" z="0" fontsize="13" >
+    <LINE>P.11</LINE>
+    <LINE>  El dispositivo externo conectado al puerto USB no se reconoce</LINE>
+    <LINE></LINE>
+    <LINE>R.11</LINE>
+    <LINE>・El dispositivo externo no está conectado correctamente, o</LINE>
+    <LINE>  la alimentación del dispositivo externo no está encendida.</LINE>
+    <LINE>  →Comprueba la conexión y la alimentación del dispositivo externo.</LINE>
+    <LINE>・Está conectado un dispositivo que no es compatible con</LINE>
+    <LINE>  "PlayStation BB Navigator".</LINE>
+    <LINE>  →Conecta un dispositivo compatible con "PlayStation BB</LINE>
+    <LINE>   Navigator". Puedes consultar la información más reciente acerca</LINE>
+    <LINE>   de dispositivos compatibles en la página de soporte de nuestro</LINE>
+    <LINE>   sitio web (http://www.playstation.jp/info/).</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="trouble_B_3.xml" LnkNum="11"/>
+
+    <TEXT  id="menu_item_0" group="menu_item" value="P.11" />
+    <TEXT  id="menu_item_1" group="menu_item" value="" />
+    <TEXT  id="menu_item_2" group="menu_item" value="" />
+    <TEXT  id="menu_item_3" group="menu_item" value="" />
+    <TEXT  id="menu_item_4" group="menu_item" value="" />
+    <TEXT  id="menu_item_5" group="menu_item" value="" />
+
+</RESOURCE>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  用語解説　2003 4.14  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="false" width="346.0" visible="12" x="270" y="200" z="0"  valign="center">
+	<LINE>1秒あたりの情報量を表す数字のことです。単位は「bps」</LINE>
+	<LINE>(bit per second)で、「ビーピーエス」と読みます。</LINE>
+	<LINE></LINE>
+	<LINE>ビットレートにより、音質と音楽データのサイズが異なります。</LINE>
+	<LINE>ミュージックチャンネルでは、オーディオプレーヤーにチェックアウト</LINE>
+	<LINE>する音楽データのビットレートを、132kbps/105kbps/</LINE>
+	<LINE>66kbpsから選ぶことができます。例えば、105kbpsは、1秒間に</LINE>
+	<LINE>105,000bitの情報を持っているということを表します。この数字が</LINE>
+	<LINE>大きいほど、音楽を再現するために多くの情報を持っているということ</LINE>
+	<LINE>になるため、一般的に66kbpsよりも105kbps、105kbpsよりも</LINE>
+	<LINE>132kbpsの方が良い音で楽しめるということになります。</LINE>
+	<LINE>ただし、数字が大きいほど音楽データのサイズは大きくなります。</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="term_B_3.xml" LnkNum="18"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="ビットレート" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

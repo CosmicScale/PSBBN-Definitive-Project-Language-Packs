@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+    <SCRIPT id="dialogbox"   src="../dialogbox.amx"          type="binary/small" />
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+        <LINE>Hasta 4 accesos directos a juegos instalados en el "Sistema PlayStation BB"</LINE>
+        <LINE>pueden añadirse al Menú de Navegación.</LINE>
+        <LINE>Los juegos añadidos al Menú de Navegación se pueden iniciar desde</LINE>
+        <LINE>cualquier lugar donde se muestre el Menú de Navegación.</LINE>
+        <LINE></LINE>
+        <LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Añadir un acceso directo◆</LINE>
+        <LINE>Añade el acceso directo al Menú de Navegación desde "Colección" en</LINE>
+        <LINE>la "Colección de juegos".</LINE>
+        <LINE>Selecciona el juego que quieres jugar y pulsa el botón △.</LINE>
+        <LINE>Selecciona "Añadir al menú de navegación" en el menú de Opciones.</LINE>
+        <LINE></LINE>
+        <LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Iniciar juego desde acceso directo◆</LINE>
+        <LINE>Pulsa el botón SELECT para mostrar el Menú de Navegación.</LINE>
+        <LINE>Selecciona el juego que quieres iniciar y pulsa el botón &btn_enter;.</LINE>
+        <LINE></LINE>
+        <LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Eliminar acceso directo◆</LINE>
+        <LINE>Selecciona el acceso directo que quieres eliminar del Menú</LINE>
+        <LINE>de Navegación y pulsa el botón △. Selecciona "Eliminar del Menú</LINE>
+        <LINE>de Navegación" en el menú de Opciones.</LINE>
+        <LINE></LINE>
+        <LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Tenga en cuenta】</LINE>
+        <LINE>・Esta acción no elimina el juego en sí.</LINE>
+        <LINE>・Si el juego tiene función de desinstalación, el acceso directo no</LINE>
+        <LINE>  se eliminará aunque el juego registrado en el Menú de Navegación</LINE>
+        <LINE>  se desinstale del "Sistema PlayStation BB".</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_15.xml" LnkNum="5"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Añadir acceso directo al juego" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

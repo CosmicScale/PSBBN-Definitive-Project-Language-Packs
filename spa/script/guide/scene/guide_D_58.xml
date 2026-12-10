@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2003.4.11  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+    <SCRIPT id="dialogbox"   src="../dialogbox.amx"          type="binary/small" />
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+    <LINE>Los datos musicales guardados en el "Sistema PlayStation BB" pueden</LINE>
+    <LINE>transferirse a un reproductor de audio como un dispositivo</LINE>
+    <LINE>compatible con Net MD (en adelante, "Net MD") y disfrutarse en el</LINE>
+    <LINE>reproductor. También puedes transferir al sistema datos musicales</LINE>
+    <LINE>desde el reproductor de audio al "Sistema PlayStation BB". Conecta</LINE>
+    <LINE>el reproductor de audio al puerto USB frontal de la "PlayStation 2".</LINE>
+    <LINE></LINE>
+    <LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Tenga en cuenta】</LINE>
+    <LINE>・Antes de hacer transferencia al sistema/reproductor, asegúrate de que</LINE>
+    <LINE>  tu reproductor de audio esté en los siguientes estados:</LINE>
+    <LINE>  ・Encendido.</LINE>
+    <LINE>  ・Con medio grabable insertado.</LINE>
+    <LINE>・No conectes varios reproductores de audio a la "PlayStation 2".</LINE>
+    <LINE></LINE>
+    <LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Transferir al reproductor◆</LINE>
+    <LINE>Selecciona el álbum o pista que quieres transferir desde "Colección"</LINE>
+    <LINE>o "Favoritos" en "Colección" y pulsa el botón △. Selecciona</LINE>
+    <LINE>"Transferir al reproductor" en el menú de Opciones. Los datos musicales se</LINE>
+    <LINE>transferirán con la calidad de sonido que se estableció al grabarlos en el</LINE>
+    <LINE>"Sistema PlayStation BB".</LINE>
+    <LINE></LINE>
+    <LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Tenga en cuenta】</LINE>
+    <LINE>・Si hay muchas pistas o los datos musicales son grandes, la transferencia</LINE>
+    <LINE>  al reproductor tardará tiempo.</LINE>
+    <LINE>・Al transferir todas las pistas de un álbum, si hay una pista que no</LINE>
+    <LINE>  se puede transferir, el proceso se detendrá en esa pista. Si quieres</LINE>
+    <LINE>  transferir pistas después de la interrupción, hazlo una pista a la vez.</LINE>
+    <LINE></LINE>
+    <LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Transferir al sistema◆</LINE>
+    <LINE>Selecciona el álbum o pista que quieres transferir de vuelta desde</LINE>
+    <LINE>"Reproductor de audio" en "Colección" y pulsa el botón △. Puedes</LINE>
+    <LINE>seleccionar "Transferir al sistema" en el menú de Opciones.</LINE>
+    <LINE></LINE>
+    <LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Tenga en cuenta】</LINE>
+    <LINE>・Los datos musicales transferidos desde otro "Sistema PlayStation BB"</LINE>
+    <LINE>  o desde un ordenador no se pueden transferir de vuelta al sistema.</LINE>
+    <LINE>・La transferencia al sistema no se puede interrumpir.</LINE>
+    <LINE></LINE>
+    <LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Consejo】</LINE>
+    <LINE>Para ver los reproductores de audio compatibles con el Canal de música,</LINE>
+    <LINE>consulta la página de soporte en nuestro sitio web.</LINE>
+    <LINE>(http://www.playstation.jp/info/)</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_22.xml" LnkNum="5"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Transferir al sistema/reproductor" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

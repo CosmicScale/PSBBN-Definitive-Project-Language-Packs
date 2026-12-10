@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド・用語解説(feega)　2003.5.7  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="200" z="0" fontsize="12"  valign="center">
+	<LINE>Avant d’utiliser feega, veuillez vérifier les points suivants.</LINE>
+	<LINE>Lorsque vous utilisez feega, la "PlayStation 2" doit être connectée à</LINE>
+	<LINE>Internet au préalable.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Préparez votre adresse e-mail◆</LINE>
+	<LINE>Une adresse e-mail est requise afin que nous puissions vous notifier</LINE>
+	<LINE>de votre inscription et d'autres informations. Vous pouvez également</LINE>
+	<LINE>vous inscrire avec votre adresse e-mail de téléphone mobile, mais en raison</LINE>
+	<LINE>des restrictions sur le nombre de caractères ou</LINE>
+	<LINE>de réception, il se peut qu'elle ne soit pas notifiée correctement.</LINE>
+	<LINE>Veuillez ne pas utiliser votre adresse e-mail de téléphone mobile si possible.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Préparez une carte de crédit ou WebMoney◆</LINE>
+	<LINE>・Carte de crédit</LINE>
+	<LINE>  À partir de juin 2003, les cartes de crédit avec les logos VISA, Master,</LINE>
+	<LINE>  JCB, et Diners sont acceptées.</LINE>
+	<LINE>・WebMoney</LINE>
+	<LINE>  WebMoney est une monnaie électronique prépayée qui peut être</LINE>
+	<LINE>  facilement utilisée pour les paiements sur Internet.</LINE>
+	<LINE>  Vous pouvez l'acheter dans des magasins de proximité, des magasins</LINE>
+	<LINE>  d'informatique, des magasins de jeux, etc. près de chez vous. 1 point</LINE>
+	<LINE>  WebMoney = 1 EUR.</LINE>
+	<LINE></LINE>
+	<LINE>  Pour plus d'informations sur WebMoney, veuillez visiter le</LINE>
+	<LINE>  site Web de WebMoney.</LINE>
+	<LINE>      Page d'accueil WebMoney</LINE>
+	<LINE>      https://www.webmoney.com/</LINE>
+	<LINE></LINE>
+	<LINE>  Si vous avez des questions sur WebMoney, veuillez</LINE>
+	<LINE>  contacter le support utilisateur de WebMoney.</LINE>
+	<LINE>      Support utilisateur WebMoney</LINE>
+	<LINE>      Numéro gratuit  0120-364-033</LINE>
+	<LINE>      Heures d'ouverture Du lundi au vendredi 10:00-18:00</LINE>
+	<LINE>      (hors week-ends et jours fériés)</LINE>
+	<LINE>      Adresse e-mail support@webmoney.com</LINE>
+	<LINE></LINE>
+	<LINE>      Émetteur WebMoney</LINE>
+	<LINE>      WebMoney Co. Ltd.</LINE>
+	<LINE>      Head Office 2-24-9 Kamiosaki, Shinagawa-ku,</LINE>
+	<LINE>      Tokyo</LINE>
+	<LINE></LINE>
+	<LINE>  Impossible de répondre immédiatement aux demandes par e-mail.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆À propos des paramètres du routeur◆</LINE>
+	<LINE>Veuillez effectuer les paramètres du routeur à partir de "PlayStation BB</LINE>
+	<LINE>Navigator" si nécessaire. Le numéro de port utilisé par feega</LINE>
+	<LINE>est 14020. Si vous ne pouvez pas vous connecter au réseau, définissez</LINE>
+	<LINE>votre routeur pour autoriser le passage du port 14020.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Conseils】</LINE>
+	<LINE>Lors de la configuration des paramètres du routeur, vous devrez peut-être</LINE>
+	<LINE>configurer les paramètres à partir de votre ordinateur. Pour plus de détails,</LINE>
+	<LINE>reportez-vous au manuel d'instructions fourni avec votre</LINE>
+	<LINE>appareil de communication.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="term_C_3.xml" LnkNum="3"/>
+
+	<TEXT  id="menu_item_03" group="menu_item"  value="Préparation avant utilisation" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

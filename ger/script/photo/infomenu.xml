@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+	<SCRIPT id="main" src="infomenu.amx" type="binary/small"/>
+
+	<SCRIPT id="general_menu" src="../parts/general_menu.amx" type="binary/small"/>
+	<SCRIPT id="info_item" src="../parts/info_item.amx" type="binary/small"/>
+	<SCRIPT id="info_thumb" src="../parts/info_thumb.amx" type="binary/small"/>
+	<SCRIPT id="scroll_bar" src="../parts/scroll_bar.amx" type="binary/small"/>
+	<SCRIPT id="focus" src="../parts/focus.amx" type="binary/small"/>
+	<SCRIPT id="progress_bar" src="../parts/progress_bar.amx" type="binary/small"/>
+	<SCRIPT id="progress_window" src="../parts/progress_window.amx" type="binary/small"/>
+	<SCRIPT id="confirm_ok" src="../parts/confirm_ok.amx" type="binary/small"/>
+	<SCRIPT id="confirm_d" src="../parts/confirm_d.amx" type="binary/small"/>
+	<SCRIPT id="confirm_yesno" src="../parts/confirm_yesno.amx" type="binary/small"/>
+	<SCRIPT id="window" src="../parts/window.amx" type="binary/small"/>
+
+	<TEXT id="INFO_ALBUM"	group="menu_title"  value="Info"  subgroup="info_album_item" />
+	<TEXT id="INFO_THUMB"	group="menu_title"  value="Info"  subgroup="info_thumb_item" />
+	<TEXT id="INFO_USBTMB"	group="menu_title"  value="Info"  subgroup="info_usbtmb_item" />
+
+	<TEXT id="INFO_ALBUM_TITLE"	group="info_album_item" value="Albumname" edit="string"
+					retgroup="menu_title" retid="info_album" />
+	<TEXT id="INFO_ALBUM_SIZE"	group="info_album_item" value="Größe" edit="disable"
+					retgroup="menu_title" retid="info_album" />
+	<TEXT id="INFO_ALBUM_DATE"	group="info_album_item" value="Erstellt am" edit="disable"
+					retgroup="menu_title" retid="info_album" />
+	<TEXT id="INFO_ALBUM_NUM"	group="info_album_item" value="Anz. an Bildern" edit="disable"
+					retgroup="menu_title" retid="info_album" />
+
+	<TEXT id="INFO_THUMB_NAME"	group="info_thumb_item" value="Name" edit="string"
+					retgroup="menu_title" retid="info_thumb" />
+	<TEXT id="INFO_THUMB_TITLE"	group="info_thumb_item" value="Albumname" edit="disable"
+					retgroup="menu_title" retid="info_thumb" />
+	<TEXT id="INFO_THUMB_SIZE"	group="info_thumb_item" value="Größe" edit="disable"
+					retgroup="menu_title" retid="info_thumb" />
+	<TEXT id="INFO_THUMB_RESO"	group="info_thumb_item" value="Auflösung" edit="disable"
+					retgroup="menu_title" retid="info_thumb" />
+	<TEXT id="INFO_THUMB_TYPE"	group="info_thumb_item" value="Dateityp" edit="disable"
+					retgroup="menu_title" retid="info_thumb" />
+	<TEXT id="INFO_THUMB_DATE"	group="info_thumb_item" value="Erstellt am" edit="disable"
+					retgroup="menu_title" retid="info_thumb" />
+
+	<TEXT id="INFO_USBTMB_NAME"	group="info_usbtmb_item" value="Name" edit="disable"
+					retgroup="menu_title" retid="info_thumb" />
+	<TEXT id="INFO_USBTMB_SIZE"	group="info_usbtmb_item" value="Größe" edit="disable"
+					retgroup="menu_title" retid="info_thumb" />
+	<TEXT id="INFO_USBTMB_RESO"	group="info_usbtmb_item" value="Auflösung" edit="disable"
+					retgroup="menu_title" retid="info_thumb" />
+	<TEXT id="INFO_USBTMB_TYPE"	group="info_usbtmb_item" value="Dateityp" edit="disable"
+					retgroup="menu_title" retid="info_thumb" />
+
+	<TEXT id="text_USBMOUNT"	value="file:/mnt/storage0" />
+	<TEXT id="text_USBPSBB"		value="PSBB" />
+	<TEXT id="text_USBPHOTO"	value="PHOTO" />
+<!-- -->
+	<TEXT id="msgutil_info_datatype"	value='Type (TEST)' />
+<!-- -->
+	<TEXT id="BMP" value="BMP" />	
+	<TEXT id="GIF" value="GIF" />	
+	<TEXT id="PNG" value="PNG" />	
+	<TEXT id="TIFF" value="TIFF" />	
+	<TEXT id="JPEG" value="JPEG" />	
+	<TEXT id="FMT_ERR" value="Dateitypfehler" />	
+
+  <TEXT id="msgphoto_input_fail_noname" value="Kein Name eingegeben." /> 
+  <TEXT id="msgphoto_input_fail_character" value="Eingabe beinhaltet unzulässige Zeichen." /> 
+  <TEXT id="msgphoto_input_fail_longname" value="Der eingegebene Name ist zu lang." /> 
+  <TEXT id="msgphoto_input_fail_none" value="Keine Eingabe." /> 
+  <TEXT id="msgphoto_input_fail_nochange" value="Dieses Objekt kann nicht bearbeitet werden." /> 
+
+  <TEXT id="msgphoto_albuminfo_album" value="Albumname" /> 
+  <TEXT id="msgphoto_albuminfo_date" value="Erstellt am" /> 
+  <TEXT id="msgphoto_albuminfo_time" value="Erstellt um" /> 
+  <TEXT id="msgphoto_albuminfo_filesize" value="Größe" /> 
+  <TEXT id="msgphoto_albuminfo_album_number" value="Anz. an Bildern" /> 
+  <TEXT id="msgphoto_photoinfo_pict" value="Name" /> 
+  <TEXT id="msgphoto_photoinfo_album" value="Albumname" /> 
+  <TEXT id="msgphoto_photoinfo_data" value="Erstellt am" /> 
+  <TEXT id="msgphoto_photoinfo_size" value="Größe" /> 
+  <TEXT id="msgphoto_photoinfo_resolution" value="Auflösung" /> 
+  <TEXT id="msgphoto_photoinfo_pixel" value="Pixel" /> 
+  <TEXT id="msgphoto_photoinfo_fileform" value="Dateityp" /> 
+  <TEXT id="msgphoto_pict_form_bmp" value="BMP" /> 
+  <TEXT id="msgphoto_pict_form_gif" value="GIF" /> 
+  <TEXT id="msgphoto_pict_form_png" value="PNG" /> 
+  <TEXT id="msgphoto_pict_form_tiff" value="TIFF" /> 
+  <TEXT id="msgphoto_pict_form_jpeg" value="JPEG" /> 
+  <TEXT id="msgphoto_info_size_kbyte1" value="%d KB" /> 
+  <TEXT id="msgphoto_info_size_kbyte2" value="%d,%03d KB" /> 
+  <TEXT id="msgphoto_info_size_mbyte1" value="%d MB" /> 
+  <TEXT id="msgphoto_info_size_mbyte2" value="%d,%03d MB" /> 
+  <TEXT id="msgphoto_info_size_err" value="Größe konnte nicht berechnet werden." /> 
+  <TEXT id="msgphoto_info_space" value="Speicherplatz" /> 
+  <TEXT id="msgphoto_info_freespace" value="Freier Speicherplatz" /> 
+  <TEXT id="msgphoto_info_freespace_kbyte1" value="%4d KB Freier Speicherplatz" /> 
+  <TEXT id="msgphoto_info_freespace_kbyte2" value="%d,%03d KB Freier Speicherplatz" /> 
+  <TEXT id="msgphoto_info_freespace_mbyte1" value="%4d MB Freier Speicherplatz" /> 
+  <TEXT id="msgphoto_info_freespace_mbyte2" value="%d,%03d MB Freier Speicherplatz" /> 
+  <TEXT id="msgphoto_info_pict_num" value="%d Bilder" /> 
+
+</RESOURCE>

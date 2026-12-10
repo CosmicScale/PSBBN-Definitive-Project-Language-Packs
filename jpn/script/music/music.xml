@@ -1,0 +1,316 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+	<SCRIPT id="main" src="music.amx" type="binary/small"/>
+
+	<SCRIPT id="general_menu" src="../parts/general_menu.amx" type="binary/small"/>
+	<SCRIPT id="general_menu_item" src="../parts/general_menu_item.amx" type="binary/small"/>
+	<SCRIPT id="label_item" src="../parts/label_item.amx" type="binary/small"/>
+	<SCRIPT id="album_item" src="../parts/album_item.amx" type="binary/small"/>
+	<SCRIPT id="scroll_bar" src="../parts/scroll_bar.amx" type="binary/small"/>
+	<SCRIPT id="radio_button_v" src="../parts/radio_button_v.amx" type="binary/small"/>
+	<SCRIPT id="focus" src="../parts/focus.amx" type="binary/small"/>
+	<SCRIPT id="focus_box" src="../parts/focus_box.amx" type="binary/small"/>
+	<SCRIPT id="device_image" src="../parts/device_image.amx" type="binary/small"/>
+	<SCRIPT id="window" src="../parts/window.amx" type="binary/small"/>
+	<SCRIPT id="progress_bar" src="../parts/progress_bar.amx" type="binary/small"/>
+	<SCRIPT id="progress_window" src="progress_window.amx" type="binary/small"/>
+	<SCRIPT id="confirm_ok" src="../parts/confirm_ok.amx" type="binary/small"/>
+	<SCRIPT id="confirm_yesno" src="../parts/confirm_yesno.amx" type="binary/small"/>
+	<SCRIPT id="confirm_d" src="../parts/confirm_d.amx" type="binary/small"/>
+
+	<SCRIPT id="music_dialog" src="music_dialog.amx" type="binary/small"/>
+	<SCRIPT id="music_import" src="music_import.amx" type="binary/small"/>
+
+	<IMG id="default_icon" group="" src="../../data/test/tex/default_icon/Music_Album.tm2"/>
+	<IMG id="favorite_icon" group="" src="../../data/test/tex/default_icon/Favor_Album.tm2"/>
+	<IMG id="disc_icon" group="" src="../../data/test/tex/disc_icon.tm2"/>
+
+	<LINK id="bg" href="../common/bg.xml" />
+	<LINK id="top" href="file://opt0/bn/script/top.xml"/>
+	<LINK id="help" href="file://opt0/bn/script/help/help.xml"/>
+	<LINK id="manual" href="file://opt0/bn/script/help/help.xml"/>
+	<LINK id="info" href="file://opt0/bn/script/music/infomenu.xml"/>
+	<LINK id="player" href="file://opt0/bn/script/music/music_player.xml"/>
+
+
+	<TEXT id="text_CDLABEL" value="ディスク" />
+	<TEXT id="text_PDLABEL" value="オーディオプレーヤー" />
+
+	<TEXT id="text_YES"	value="はい" />
+	<TEXT id="text_NO"	value="いいえ" />
+	<TEXT id="text_OK"	value="OK" />
+	<TEXT id="text_CANCEL"	value="中断" />
+	<TEXT id="text_PERCENT"	value="%3d％" />
+
+	<TEXT id="color_name_0"	value="Blue" />
+	<TEXT id="color_name_1"	value="Green" />
+	<TEXT id="color_name_2"	value="Yellow" />
+	<TEXT id="color_name_3"	value="Orange" />
+	<TEXT id="color_name_4"	value="Red" />
+	<TEXT id="color_name_5"	value="Pink" />
+	<TEXT id="color_name_6"	value="Purple" />
+
+	<TEXT id="albummenu_favo"	group="album_menu" value="お気に入り" />
+	<TEXT id="albummenu_library"	group="album_menu" value="コレクション" />
+	<TEXT id="albummenu_disc"	group="album_menu" value="ディスク" />
+	<TEXT id="albummenu_pd"		group="album_menu" value="オーディオプレーヤー" />
+
+
+	<MENUGROUP id="optmenu0" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="optmenu0_title" label="オプション" />
+	    <ITEM id="command_checkout" label="チェックアウト" />
+	    <ITEM id="command_delete" label="削除" />
+	    <ITEM id="command_info" label="情報" />
+	</MENUGROUP>
+
+	<MENUGROUP id="optmenu1" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="optmenu1_title" label="オプション" />
+	    <ITEM id="command_checkout" label="チェックアウト" />
+	    <ITEM id="command_info" label="情報" />
+	</MENUGROUP>
+
+	<MENUGROUP id="optmenu2" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="optmenu2_title" label="オプション" />
+	    <ITEM id="command_info" label="情報" />
+	</MENUGROUP>
+
+	<MENUGROUP id="optmenu3" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="optmenu3_title" label="オプション" />
+	    <ITEM id="command_checkin" label="チェックイン" />
+	    <ITEM id="command_delete" label="削除" />
+	    <ITEM id="command_info" label="情報" />
+	</MENUGROUP>
+
+	<MENUGROUP id="optmenu4" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="optmenu4_title" label="オプション" />
+		<ITEM id="submenu_preference" label="設定" subgroup="optmenu5" />
+	</MENUGROUP>
+
+	<MENUGROUP id="optmenu5" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="optmenu5_title" label="設定" />
+		<ITEM id="submenu_quality" label="録音音質" subgroup="optmenu6" />
+	</MENUGROUP>
+
+	<MENUGROUP id="optmenu6" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="optmenu6_title" label="録音音質" />
+		<ITEM id="radio_quality_high" label="132kbps" />
+		<ITEM id="radio_quality_norm" label="105kbps" />
+		<ITEM id="radio_quality_low" label="66kbps" />
+	</MENUGROUP>
+
+
+	<TEXT id="chmenu0" group="chmenu" subgroup="chmenu0" value="チャンネル" />
+	<TEXT id="chmenu_pref" group="chmenu0" value="設定" />
+	<TEXT id="chmenu_select" group="chmenu0" value="チャンネル選択" />
+
+	<TEXT id="optmenu0" group="optmenu" subgroup="optmenu0" value="オプション" />
+	<TEXT id="optmenu_checkout" group="optmenu0" value="チェックアウト" />
+	<TEXT id="optmenu_delete" group="optmenu0" value="削除" />
+	<TEXT id="optmenu_info" group="optmenu0" value="情報" />
+
+	<TEXT id="optmenu1" group="optmenu" subgroup="optmenu1" value="オプション" />
+	<TEXT id="optmenu_checkout" group="optmenu1" value="チェックアウト" />
+	<TEXT id="optmenu_info" group="optmenu1" value="情報" />
+
+	<TEXT id="optmenu2" group="optmenu" subgroup="optmenu2" value="オプション" />
+	<TEXT id="optmenu_info" group="optmenu2" value="情報" />
+
+	<TEXT id="optmenu3" group="optmenu" subgroup="optmenu3" value="オプション" />
+	<TEXT id="optmenu_checkin" group="optmenu3" value="チェックイン" />
+	<TEXT id="optmenu_delete" group="optmenu3" value="削除" />
+	<TEXT id="optmenu_info" group="optmenu3" value="情報" />
+
+	<TEXT id="dialog_pref" group="chmenu_pref" value="設定" />
+	<TEXT id="pref_quality" group="dialog_pref" value="録音音質" />
+	<TEXT id="quality_high" group="pref_quality" value="132kbps" />
+	<TEXT id="quality_norm" group="pref_quality" value="105kbps" />
+	<TEXT id="quality_low" group="pref_quality" value="66kbps" />
+
+	<TEXT id="msgmusic_btn_enter"	value='決定' />
+	<TEXT id="msgmusic_btn_back"	value='戻る' />
+	<TEXT id="msgmusic_btn_option"	value='オプション' />
+	<TEXT id="msgmusic_common_yes"	value='はい' />
+	<TEXT id="msgmusic_common_no"	value='いいえ' />
+	<TEXT id="msgmusic_common_cancel"	value='中断' />
+	<TEXT id="msgmusic_common_ok"	value='OK' />
+	<TEXT id="msgmusic_ch_music"	value='ミュージックチャンネル' />
+	<TEXT id="msgmusic_menu_favorite"	value='お気に入り' />
+	<TEXT id="MUSIC-PSBBNOW"	value='新譜情報' />
+	<TEXT id="msgmusic_menu_library"	value='コレクション' />
+	<TEXT id="msgmusic_menu_cd"	value='ディスク' />
+	<TEXT id="msgmusic_menu_pd"	value='オーディオプレーヤー' />
+	<TEXT id="msgmusic_optmenut_library_favorite"	value='お気に入り' />
+	<TEXT id="msgmusic_settting"	value='設定' />
+	<TEXT id="msgmusic_settting_rec_quality"	value='録音音質' />
+	<TEXT id="msgmusic_settting_rec_quality_high"	value='132kbps' />
+	<TEXT id="msgmusic_settting_rec_quality_normal"	value='105kbps' />
+	<TEXT id="msgmusic_settting_rec_quality_low"	value='66kbps' />
+	<TEXT id="msgmusic_tracktop_shuffle"	value='Shuffle' />
+	<TEXT id="msgmusic_tracktop_shuffle_on"	value='On' />
+	<TEXT id="msgmusic_tracktop_shuffle_off"	value='Off' />
+	<TEXT id="msgmusic_plymod_repeat"	value='Repeat' />
+	<TEXT id="msgmusic_tracktop_shuffle_all"	value='All' />
+	<TEXT id="msgmusic_tracktop_shuffle_single"	value='1' />
+	<TEXT id="msgmusic_optmenu_album_option"	value='オプション' />
+	<TEXT id="msgmusic_optmenu_album_checkout"	value='チェックアウト' />
+	<TEXT id="msgmusic_optmenu_album_delete"	value='削除' />
+	<TEXT id="msgmusic_optmenu_album_info"	value='情報' />
+	<TEXT id="msgmusic_optmenu_favorite_option"	value='オプション' />
+	<TEXT id="msgmusic_optmenu_favorite_checkout"	value='チェックアウト' />
+	<TEXT id="msgmusic_optmenu_favorite_info"	value='情報' />
+	<TEXT id="msgmusic_optmenu_cd_option"	value='オプション' />
+	<TEXT id="msgmusic_optmenu_cd_info"	value='情報' />
+	<TEXT id="msgmusic_optmenu_pd_option"	value='オプション' />
+	<TEXT id="msgmusic_optmenu_pd_checkin"	value='チェックイン' />
+	<TEXT id="msgmusic_optmenu_pd_info"	value='情報' />
+	<TEXT id="msgmusic_optmenut_library_option"	value='オプション' />
+	<TEXT id="msgmusic_optmenut_library_addfavorite"	value='お気に入りへ追加' />
+	<TEXT id="msgmusic_optmenut_library_checkout"	value='チェックアウト' />
+	<TEXT id="msgmusic_optmenut_library_delete"	value='削除' />
+	<TEXT id="msgmusic_optmenut_library_info"	value='情報' />
+	<TEXT id="msgmusic_optmenut_tfavorite_option"	value='オプション' />
+	<TEXT id="msgmusic_optmenut_tfavorite_checkout"	value='チェックアウト' />
+	<TEXT id="msgmusic_optmenut_tfavorite_delete"	value='お気に入りから削除' />
+	<TEXT id="msgmusic_optmenut_tfavorite_info"	value='情報' />
+	<TEXT id="msgmusic_optmenut_cdda_option"	value='オプション' />
+	<TEXT id="msgmusic_optmenut_cdda_info"	value='情報' />
+	<TEXT id="msgmusic_optmenut_pd_option"	value='オプション' />
+	<TEXT id="msgmusic_optmenut_pd_checkin"	value='チェックイン' />
+	<TEXT id="msgmusic_optmenut_pd_info"	value='情報' />
+	<TEXT id="msgmusic_ainfo_audiocd"	value='音楽CD' />
+	<TEXT id="msgmusic_ainfo_album"	value='アルバム名' />
+	<TEXT id="msgmusic_ainfo_album_default"	value='アルバム' />
+	<TEXT id="msgmusic_ainfo_artist"	value='アーティスト' />
+	<TEXT id="msgmusic_ainfo_artist_default"	value='不明' />
+	<TEXT id="msgmusic_ainfo_data"	value='年' />
+	<TEXT id="msgmusic_ainfo_genre"	value='ジャンル' />
+	<TEXT id="msgmusic_ainfo_time"	value='再生時間' />
+	<TEXT id="msgmusic_ainfo_filesize"	value='サイズ' />
+	<TEXT id="msgmusic_tinfo_album"	value='アルバム名' />
+	<TEXT id="msgmusic_tinfo_album_default"	value='アルバム' />
+	<TEXT id="msgmusic_tinfo_track"	value='トラック名' />
+	<TEXT id="msgmusic_tinfo_track_default"	value='トラック' />
+	<TEXT id="msgmusic_tinfo_artist"	value='アーティスト' />
+	<TEXT id="msgmusic_tinfo_artist_unknown"	value='不明' />
+	<TEXT id="msgmusic_tinfo_data"	value='年' />
+	<TEXT id="msgmusic_tinfo_genre"	value='ジャンル' />
+	<TEXT id="msgmusic_tinfo_time"	value='再生時間' />
+	<TEXT id="msgmusic_tinfo_size"	value='サイズ' />
+	<TEXT id="msgmusic_tinfo_size_MB"	value='%dメガバイト' />
+	<TEXT id="msgmusic_tinfo_size_KB"	value='%dキロバイト' />
+	<TEXT id="msgmusic_tinfo_size_fileformat"	value='ファイル形式' />
+	<TEXT id="msgmusic_tinfo_format_pcm"	value='PCM' />
+	<TEXT id="msgmusic_tinfo_format_lp2"	value='（LP2ステレオ）' />
+	<TEXT id="msgmusic_tinfo_format_lp4"	value='（LP4ステレオ）' />
+	<TEXT id="msgmusic_tinfo_format_mono"	value='（モノラル）' />
+	<TEXT id="msgmusic_tinfo_format_stereo"	value='（ステレオ）' />
+	<TEXT id="msgmusic_tinfo_format_atrac"	value='ATRAC3' />
+	<TEXT id="msgmusic_tinfo_filetype_atrac"	value='ATRAC' />
+	<TEXT id="msgmusic_tinfo_132k"	value='(132kbps)' />
+	<TEXT id="msgmusic_tinfo_105k"	value='(105kbps)' />
+	<TEXT id="msgmusic_tinfo_66k"	value='(66kbps)' />
+	<TEXT id="msgmusic_tinfo_slash"	value='/' />
+	<TEXT id="msgmusic_info_playcnt"	value='チェックアウト' />
+	<TEXT id="msgmusic_info_playcnt_n"	value='残り%d回' />
+	<TEXT id="msgmusic_addalbum_ask"	value='ＣＤを録音しますか？' />
+	<TEXT id="msgmusic_addalbum_recarea"	value='録音に必要な領域を確保中です...' />
+	<TEXT id="msgmusic_addalbum_rec"	value='録音中です...' />
+	<TEXT id="msgmusic_addalbum_percent"	value='%3d％' />
+	<TEXT id="msgmusic_addalbum_rec_cancel_complete"	value='録音が中断されました。' />
+	<TEXT id="msgmusic_addalbum_complete"	value='録音が完了しました。' />
+	<TEXT id="msgmusic_addalbum_fail"	value='録音に失敗しました。' />
+	<TEXT id="msgmusic_addalbum_recarea_full"	value='録音に必要な領域を確保できませんでした。不要なゲームを削除してください。' />
+	<TEXT id="msgmusic_addalbum_nospace"	value='空き容量が不足しています。コレクションから不要なトラックを削除してください。' />
+	<TEXT id="msgmusic_addalbum_warn_max"	value='コレクション内のアルバム枚数が上限を超えるため録音できません。不要なアルバムを削除してください。' />
+	<TEXT id="msgmusic_regtrack_ask"	value='追加先の選択' />
+	<TEXT id="msgmusic_regtrack_add"	value='追加中です...' />
+	<TEXT id="msgmusic_regtrack_complete"	value='追加が完了しました。' />
+	<TEXT id="msgmusic_regtrack_fail"	value='追加に失敗しました。' />
+	<TEXT id="msgmusic_regtrack_nospace"	value='空き容量が不足しています。' />
+	<TEXT id="msgmusic_regtrack_max"	value='これ以上追加できません。お気に入りから不要なトラックを削除してください。' />
+	<TEXT id="msgmusic_album_del_ask"	value='このアルバム内のすべてのトラックを削除しますか？' />
+	<TEXT id="msgmusic_album_del_ask_entity"	value='アルバムをPlayStation®BB Unitから削除します。お気に入りに登録したトラックも同時に削除されます。' />
+	<TEXT id="msgmusic_album_del_ask_entity2"	value='よろしいですか？' />
+	<TEXT id="msgmusic_album_del"	value='削除中です...' />
+	<TEXT id="msgmusic_album_del_complete"	value='削除が完了しました｡' />
+	<TEXT id="msgmusic_album_del_fail"	value='削除に失敗しました｡' />
+	<TEXT id="msgmusic_track_del_ask"	value='トラックを削除しますか？' />
+	<TEXT id="msgmusic_track_del_ask_entity"	value='トラックをPlayStation®BB Unitから削除します。お気に入りに登録したトラックも同時に削除されます。' />
+	<TEXT id="msgmusic_track_del_ask_entity2"	value='よろしいですか？' />
+	<TEXT id="msgmusic_track_del"	value='削除中です...' />
+	<TEXT id="msgmusic_track_del_complete"	value='削除が完了しました｡' />
+	<TEXT id="msgmusic_track_del_fail"	value='削除に失敗しました｡' />
+	<TEXT id="msgmusic_track_warn_track_none"	value='削除できるトラックがありません。' />
+	<TEXT id="msgmusic_track_del_favorite_ask"	value='お気に入りから削除しますか？' />
+	<TEXT id="msgmusic_album_chkin_ask"	value='すべてのトラックをチェックインしますか？' />
+	<TEXT id="msgmusic_album_chkin_cannot"	value='このPlayStation®BB Unitからチェックアウトしたトラックのみチェックインできます。' />
+	<TEXT id="msgmusic_album_chkin"	value='チェックイン中です...' />
+	<TEXT id="msgmusic_album_chkin_complete"	value='チェックインが完了しました｡' />
+	<TEXT id="msgmusic_album_chkin_fail_cinfonone"	value='チェックインできなかったトラックが%dトラックあります。' />
+	<TEXT id="msgmusic_album_chkin_fail"	value='チェックインに失敗しました｡' />
+	<TEXT id="msgmusic_album_chkin_fail_otherdev"	value='このPlayStation®BB Unitからチェックアウトしたトラックでないか、元のトラックが見つかりませんでした。' />
+	<TEXT id="msgmusic_album_chkin_track_none"	value='チェックインできるトラックがありません。' />
+	<TEXT id="msgmusic_track_chkin_ask"	value='トラックをチェックインしますか？' />
+	<TEXT id="msgmusic_track_chkin_cannot"	value='このPlayStation®BB Unitからチェックアウトしたトラックのみチェックインできます。' />
+	<TEXT id="msgmusic_track_chkin"	value='チェックイン中です...' />
+	<TEXT id="msgmusic_track_chkin_complete"	value='チェックインが完了しました｡' />
+	<TEXT id="msgmusic_track_chkin_fail"	value='チェックインに失敗しました｡' />
+	<TEXT id="msgmusic_track_chkin_fail_cinfonone"	value='このPlayStation®BB Unitからチェックアウトしたトラックでないか、元のトラックが見つかりませんでした。' />
+	<TEXT id="msgmusic_chkin_wdisable"	value='オーディオプレーヤーのメディアが書き込み禁止になっている可能性があります。' />
+	<TEXT id="msgmusic_album_chkout_ask"	value='すべてのトラックをチェックアウトしますか？' />
+	<TEXT id="msgmusic_album_chkout_announce_md"	value='トラックのチェックアウト回数、オーディオプレーヤーのメディアの空き容量を確認してください。' />
+	<TEXT id="msgmusic_album_chkout"	value='チェックアウト中です...' />
+	<TEXT id="msgmusic_album_chkout_complete"	value='チェックアウトが完了しました｡' />
+	<TEXT id="msgmusic_album_chkout_fail_cntlimit"	value='チェックアウト回数制限を超えているトラックが見つかりました。%dトラック目まで完了しています。' />
+	<TEXT id="msgmusic_album_chkout_fail"	value='チェックアウトに失敗しました｡' />
+	<TEXT id="msgmusic_album_chkout_fail_cntover"	value='チェックアウト回数制限を超えています｡' />
+	<TEXT id="msgmusic_chkout_fail_halfway"	value='オーディオプレーヤーのメディアの空き容量が不足しています。%dトラック目まで完了しています。' />
+	<TEXT id="msgmusic_album_chkout_fail_trkcp_prohibit"	value='チェックアウトできないトラックが見つかりました。%dトラック目まで完了しています。' />
+	<TEXT id="msgmusic_album_chkout_prohibit"	value='チェックアウトできるトラックがありません。' />
+	<TEXT id="msgmusic_track_chkout_ask"	value='トラックをチェックアウトしますか？' />
+	<TEXT id="msgmusic_track_chkout_announce_md"	value='トラックのチェックアウト回数、オーディオプレーヤーのメディアの空き容量を確認してください。' />
+	<TEXT id="msgmusic_track_chkout"	value='チェックアウト中です...' />
+	<TEXT id="msgmusic_track_chkout_complete"	value='チェックアウトが完了しました｡' />
+	<TEXT id="msgmusic_track_chkout_fail"	value='チェックアウトに失敗しました｡' />
+	<TEXT id="msgmusic_track_chkout_fail_cntlimit"	value='チェックアウト回数制限を超えています｡' />
+	<TEXT id="msgmusic_track_chkout_prohibit"	value='このトラックはチェックアウトできません。' />
+	<TEXT id="msgmusic_chkout_cancel"	value='チェックアウトの中断処理中です...' />
+	<TEXT id="msgmusic_chkout_cancel_complete"	value='チェックアウトが中断されました。' />
+	<TEXT id="msgmusic_track_chkout_progress"	value='%dトラック目まで完了しています。' />
+	<TEXT id="msgmusic_chkout_fail_wdisable"	value='オーディオプレーヤーのメディアが書き込み禁止になっている可能性があります。' />
+	<TEXT id="msgmusic_chkout_fail_space"	value='オーディオプレーヤーのメディアの空き容量が不足しています。' />
+	<TEXT id="msgmusic_device_connect_confirm"	value='オーディオプレーヤーが正しく接続されていることを確認してください。' />
+	<TEXT id="msgmusic_icon_corrupt"	value='データが壊れています｡' />
+	<TEXT id="msgmusic_icon_notsupport"	value='このデータはサポートされていません｡' />
+	<TEXT id="msgmusic_notsupport"	value='このファイル形式はサポートされていません｡' />
+	<TEXT id="msgmusic_album_getinfo"	value='データ読み込み中…' />
+	<TEXT id="msgmusic_album_none"	value='データがありません｡' />
+	<TEXT id="msgmusic_album_corrupt"	value='コンテンツ管理情報が壊れています｡修復してください｡' />
+	<TEXT id="msgmusic_track_none"	value='トラックがありません。' />
+	<TEXT id="msgmusic_disc_reading"	value='ディスク読み込み中...' />
+	<TEXT id="msgmusic_disc_none"	value='ディスクがありません｡' />
+	<TEXT id="msgmusic_disc_notreading"	value='再生できないディスクです。' />
+	<TEXT id="msgmusic_disc_wrong"	value='ディスクが違います。' />
+	<TEXT id="msgmusic_usb_connect_confirm"	value='接続確認中...' />
+	<TEXT id="msgmusic_usb_nodevice"	value='オーディオプレーヤーが' />
+	<TEXT id="msgmusic_usb_nodevice2"	value='接続されていません。' />
+	<TEXT id="msgmusic_usb_insert1"	value='オーディオプレーヤーに' />
+	<TEXT id="msgmusic_usb_insert2"	value='メディアを差し込んでください。' />
+	<TEXT id="msgmusic_warn_external_device_eject"	value='オーディオプレーヤーを抜かないでください。' />
+	<TEXT id="msgmusic_warn_console_power"	value='PlayStation®2の電源を切らないでください。' />
+	<TEXT id="msgmusic_warn_wait"	value='しばらくお待ちください。' />
+	<TEXT id="msgmusic_warn_console_disctray"	value='ディスクトレイを開けないでください。' />
+	<TEXT id="msgmusic_warn_unitwrong1"	value='PlayStation®BB Unitの内容に異常があります。' />
+	<TEXT id="msgmusic_warn_unitwrong2"	value='株式会社ソニー・コンピュータエンタテインメントのインフォメーションセンターへお問い合わせください。' />
+	<TEXT id="msgmusic_input_fail_noname"	value='名前が入力されていません。' />
+	<TEXT id="msgmusic_input_fail_character"	value='使用できない文字が含まれています｡' />
+	<TEXT id="msgmusic_input_fail_longname"	value='名前が長すぎます｡' />
+	<TEXT id="msgmusic_input_fail_none"	value='名前がありません｡' />
+	<TEXT id="msgmusic_input_fail_nochange"	value='この項目は変更できません｡' />
+	<TEXT id="msgmusic_hddimport_copy_found1"	value='ネットワークからダウンロードした' />
+	<TEXT id="msgmusic_hddimport_copy_found2"	value='コンテンツが見つかりました。' />
+	<TEXT id="msgmusic_hddimport_copy_ask1"	value='取り込みますか？' />
+	<TEXT id="msgmusic_hddimport_copy"	value='取り込み中です...' />
+	<TEXT id="msgmusic_hddimport_copy_complete"	value='取り込みが完了しました。' />
+	<TEXT id="msgmusic_hddimport_copy_fail"	value='取り込みに失敗しました。' />
+</RESOURCE>

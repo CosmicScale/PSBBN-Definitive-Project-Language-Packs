@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+	<SCRIPT id="main" src="hddclear.amx" type="binary/small"/>
+	<SCRIPT id="focus" src="../parts/focus.amx" type="binary/small"/>
+	<SCRIPT id="window" src="../parts/window.amx" type="binary/small"/>
+	<SCRIPT id="label_item" src="../parts/label_item.amx" type="binary/small"/>
+	<SCRIPT id="confirm_ok" src="../parts/confirm_ok.amx" type="binary/small"/>
+	<SCRIPT id="confirm_d" src="../parts/confirm_d.amx" type="binary/small"/>
+	<SCRIPT id="confirm_yesno" src="../parts/confirm_yesno.amx" type="binary/small"/>
+	<SCRIPT id="confirm_moment" src="../parts/confirm_moment.amx" type="binary/small"/>
+
+	<LINK id="bg" href="../common/bg.xml" />
+	<LINK id="top" href="../top.xml"/>
+	<LINK id="utility_top" href="../top.xml"/>
+
+	<TEXT id="msgutil_btn_enter"	value='Belép' />
+	<TEXT id="msgutil_btn_back"	value='Vissza' />
+	<TEXT id="msgutil_common_yes"	value='Igen' />
+	<TEXT id="msgutil_common_no"	value='Nem' />
+	<TEXT id="msgutil_common_start"	value='Indítás' />
+	<TEXT id="msgutil_common_cancel_ask"	value='Megszakításra kerül. Biztos vagy benne?' />
+
+	<TEXT id="msgutil_maintanance_hdd_erase_start_1"	value='A PlayStation®BB egységen tárolt adatok törlésének indítása. ' />
+	<TEXT id="msgutil_maintanance_hdd_erase_start_2"	value='Kérlek, olvasd el a PlayStation®BB útmutatóját, mielőtt ezt megtennéd. ' />
+	<TEXT id="msgutil_maintanance_hdd_erase_notice_1"	value='A PlayStation®BB egységen található összes szoftver és adat törlődik. A törölt adatok nem állíthatók vissza. ' />
+	<TEXT id="msgutil_maintanance_hdd_erase_notice_2"	value='Biztos vagy benne?' />
+	<TEXT id="msgutil_maintanance_hdd_erase_ask"	value='Ez körülbelül 70 percet vesz igénybe. Szeretnéd elindítani a törlési folyamatot? ' />
+	<TEXT id="msgutil_maintanance_hdd_erase_wait1"	value='Kérlek várj, amíg megkezdődik a PlayStation®BB egység adatainak törlése. ' />
+	<TEXT id="msgutil_maintanance_hdd_erase_wait2"	value='Ne kapcsold ki a PlayStation®2-t. ' />
+	<TEXT id="msgutil_maintanance_hdd_erase_1"	value='PlayStation®BB egység adatainak törlése. ' />
+	<TEXT id="msgutil_maintanance_hdd_erase_2"	value='Ne kapcsold ki a PlayStation®2-t, és ne húzd ki a PlayStation®BB egység csatlakozóját a konnektorból. ' />
+	<TEXT id="msgutil_maintanance_hdd_erase_complete_1"	value='A PlayStation®BB egység adatainak törlése befejeződött. ' />
+	<TEXT id="msgutil_maintanance_hdd_erase_complete_2"	value=' A befejezéshez nyomd meg a &btn_enter; gombot. ' />
+	<TEXT id="msgutil_maintanance_hdd_erase_fail_1"	value='Nem sikerült törölni a PlayStation®BB egység adatait. ' />
+	<TEXT id="msgutil_maintanance_hdd_erase_fail_2"	value='Kérlek, vedd fel a kapcsolatot a Sony Computer Entertainment Inc. információs központjával. ' />
+
+</RESOURCE>

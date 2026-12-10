@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Você pode adicionar o endereço de e-mail da pessoa com quem</LINE>
+	<LINE>troca e-mails ao catálogo de endereços. Ao escrever um e-mail,</LINE>
+	<LINE>você pode especificar o destino a partir do catálogo de endereços.</LINE>
+	<LINE></LINE>
+	<LINE>Para editar o catálogo de endereços, selecione "Editar Catálogo</LINE>
+	<LINE>de Endereços" no Menu de E-mail e pressione o botão &btn_enter;. Uma</LINE>
+	<LINE>tela para editar o catálogo de endereços aparecerá.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Adicionar ao Catálogo de Endereços◆</LINE>
+	<LINE>Pressione o botão △ na tela de edição do catálogo de</LINE>
+	<LINE>endereços.</LINE>
+	<LINE>Selecione "Adicionar Novo" no Menu de Opções.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Dicas】</LINE>
+	<LINE>Você também pode adicionar o endereço de e-mail do remetente a</LINE>
+	<LINE>partir do e-mail recebido ao seu catálogo de endereços. Selecione</LINE>
+	<LINE>o e-mail recebido e pressione o botão △. Selecione "Adicionar ao</LINE>
+	<LINE>Catálogo de Endereços" no Menu de Opções.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Editar Nome ou Endereço de E-mail◆</LINE>
+	<LINE>Selecione o nome/endereço de e-mail que deseja editar e pressione</LINE>
+	<LINE>o botão &btn_enter;.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Remover do Catálogo de Endereços◆</LINE>
+	<LINE>Selecione o endereço de e-mail que deseja excluir e pressione o</LINE>
+	<LINE>botão △. Selecione "Excluir" no Menu de Opções.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Observação】</LINE>
+	<LINE>Por favor, tome nota dos endereços de e-mail importantes.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_43.xml" LnkNum="7"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Usar o Catálogo de Endereços" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

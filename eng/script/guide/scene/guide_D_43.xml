@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>You can send and receive e-mails with "PlayStation 2".</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆To Start◆</LINE>
+	<LINE>Select "Mail" from the "Navigator Menu" and press the &btn_enter; button.</LINE>
+	<LINE></LINE>
+	<LINE>When using the e-mail for the first time, the basic settings</LINE>
+	<LINE>screen will be displayed. Follow the on-screen instructions</LINE>
+	<LINE>to complete setup.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Please Note】</LINE>
+	<LINE>・The following information is required to set up e-mail.</LINE>
+	<LINE>  Please use the details provided by your e-mail service</LINE>
+	<LINE>  provider:</LINE>
+	<LINE>　・E-mail address</LINE>
+	<LINE>　・Outgoing e-mail (SMTP) server</LINE>
+	<LINE>　・Incoming e-mail (POP3) server</LINE>
+	<LINE>　・E-mail account</LINE>
+	<LINE>　・Password</LINE>
+	<LINE>・Depending on your e-mail address, in addition to the basic</LINE>
+	<LINE>  settings, you may need to configure advanced settings such</LINE>
+	<LINE>  as the authentication method. These settings can be found in</LINE>
+	<LINE>  "Advanced Server Settings" under "Settings" in the E-mail Menu.</LINE>
+	<LINE></LINE>
+	<LINE>◆Basic Settings◆</LINE>
+	<LINE>・Name</LINE>
+	<LINE>  Your display name. </LINE>
+	<LINE>・E-mail address</LINE>
+	<LINE>・Outgoing e-mail (SMTP) server</LINE>
+	<LINE>・Incoming e-mail (POP3) server</LINE>
+	<LINE>・E-mail account</LINE>
+	<LINE>  Also known as "user ID" or "e-mail username".</LINE>
+	<LINE>  The name varies depending on the company that provides</LINE>
+	<LINE>  the e-mail address.</LINE>
+	<LINE>・Password</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Tips】</LINE>
+	<LINE>You can change the basic settings later. For details, please refer</LINE>
+	<LINE>to "Settings" in the "Mail Application" section of this Operation Guide.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Exit◆</LINE>
+	<LINE>Press the SELECT button to display the E-mail Menu, select</LINE>
+	<LINE>"Exit" and press the &btn_enter; button. Or press the &btn_back; button while the</LINE>
+	<LINE>e-mail list is displayed.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_43.xml" LnkNum="1"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Start/Exit" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

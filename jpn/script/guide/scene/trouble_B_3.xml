@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  困ったときは　2003.4.11  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../qa.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" scrollbar="true" width="380.0" visible="13" x="270" y="100" z="0" value="4;3;3;5;4;3;4;4;3;4;3;3;3;4;4;3;4;3;3;3;4;4;3;5;3;13;" >
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.01</LINE>
+	<LINE>  "PlayStation BB Unit"にインストールしたゲームが起動できな</LINE>
+	<LINE>  い</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.02</LINE>
+	<LINE>  ネットワークに接続できない、アップデートできない</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.03</LINE>
+	<LINE>  ネットワーク上のコンテンツを閲覧できない</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.04</LINE>
+	<LINE>  「空き容量が不足しています」という主旨のメッセージが表示さ</LINE>
+	<LINE>  れ、コンテンツのダウンロードやインストール、メール機能の起</LINE>
+	<LINE>  動ができない</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.05</LINE>
+	<LINE>  「"DNAS"認証エラー」または「サーバー情報の取得に失敗しまし</LINE>
+	<LINE>  た。」というメッセージが表示される</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.06</LINE>
+	<LINE>  「"DNAS"認証に失敗しました。」というメッセージが表示される</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.07</LINE>
+	<LINE>  ネットワーク接続で使用しているIPアドレスやDNSアドレスがわ</LINE>
+	<LINE>  からない</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.08</LINE>
+	<LINE>  システム設定メニュー「本体設定」の「MACアドレス」に、「取得</LINE>
+	<LINE>  エラー」と表示される</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.09</LINE>
+	<LINE>  アルバムやゲームなどのコンテンツが表示されない</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.10</LINE>
+	<LINE>  "PlayStation BB Navigator"の操作に対して、反応が遅れること</LINE>
+	<LINE>  がある</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.11</LINE>
+	<LINE>  USB端子に接続した外部機器が認識されない</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.12</LINE>
+	<LINE>  ミュージックチャンネルで選んだトラックが再生できない</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.13</LINE>
+	<LINE>  ミュージックチャンネルでチェックアウトできない</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.14</LINE>
+	<LINE>  ミュージックチャンネルで、トラックの残りチェックアウト回数</LINE>
+	<LINE>  が表示されない</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.15</LINE>
+	<LINE>  ミュージックチャンネルでチェックアウトしたトラックのトラッ</LINE>
+	<LINE>  ク名が、MDに記録されない(Net MDをお使いの場合)</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.16</LINE>
+	<LINE>  ミュージックチャンネルでチェックインできない</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.17</LINE>
+	<LINE>  ミュージックチャンネルで、トラックをチェックインしたのに残</LINE>
+	<LINE>  りチェックアウト回数が増えない</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.18</LINE>
+	<LINE>  メールの送受信に失敗する</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.19</LINE>
+	<LINE>  メールの送信に失敗する</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.20</LINE>
+	<LINE>  受信メールの一覧で表示される日付がおかしい</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.21</LINE>
+	<LINE>  ゲームソフトウェアメーカーの提供するページなどで、「メール</LINE>
+	<LINE>  の設定を行ってください。」と表示される</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.22</LINE>
+	<LINE>  "PlayStation BB Navigator"起動時に、「対応していない日付が</LINE>
+	<LINE>  設定されている」という主旨のメッセージが表示される</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.23</LINE>
+	<LINE>  "PlayStation BB Navigator"のディスクが起動しない</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.24</LINE>
+	<LINE>  "PlayStation BB Navigator"のディスク起動時に、</LINE>
+	<LINE>  「"PlayStation BB Unit"が故障している」という主旨のメッ</LINE>
+	<LINE>  セージが表示される</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.25</LINE>
+	<LINE>  "PlayStation BB Navigator"のディスクの破損について</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.26</LINE>
+	<LINE>  Q.01に該当する症状に対応する操作を行っても状況が改善されな</LINE>
+	<LINE>  い、あるいはいずれの症状にも該当しない場合</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="support_top.xml" LnkNum="1"/>
+    <LINK id="ln_1"   href="trouble_C_3.xml" />
+    <LINK id="ln_2"   href="trouble_C_4.xml" />
+    <LINK id="ln_3"   href="trouble_C_5.xml" />
+    <LINK id="ln_4"   href="trouble_C_6.xml" />
+    <LINK id="ln_5"   href="trouble_C_7.xml" />
+    <LINK id="ln_6"   href="trouble_C_8.xml" />
+    <LINK id="ln_7"   href="trouble_C_9.xml" />
+    <LINK id="ln_8"   href="trouble_C_10.xml" />
+    <LINK id="ln_9"   href="trouble_C_11.xml" />
+    <LINK id="ln_10"   href="trouble_C_12.xml" />
+    <LINK id="ln_11"   href="trouble_C_13.xml" />
+    <LINK id="ln_12"   href="trouble_C_23.xml" />
+    <LINK id="ln_13"   href="trouble_C_24.xml" />
+    <LINK id="ln_14"   href="trouble_C_25.xml" />
+    <LINK id="ln_15"   href="trouble_C_26.xml" />
+    <LINK id="ln_16"   href="trouble_C_27.xml" />
+    <LINK id="ln_17"   href="trouble_C_28.xml" />
+    <LINK id="ln_18"   href="trouble_C_14.xml" />
+    <LINK id="ln_19"   href="trouble_C_15.xml" />
+    <LINK id="ln_20"   href="trouble_C_16.xml" />
+    <LINK id="ln_21"   href="trouble_C_17.xml" />
+    <LINK id="ln_22"   href="trouble_C_18.xml" />
+    <LINK id="ln_23"   href="trouble_C_19.xml" />
+    <LINK id="ln_24"   href="trouble_C_20.xml" />
+    <LINK id="ln_25"   href="trouble_C_21.xml" />
+    <LINK id="ln_26"   href="trouble_C_22.xml" />
+
+    <TEXT  id="menu_item_0" group="menu_item" value="困ったときは" />
+    <TEXT  id="menu_item_1" group="menu_item" value="" />
+    <TEXT  id="menu_item_2" group="menu_item" value="" />
+    <TEXT  id="menu_item_3" group="menu_item" value="" />
+    <TEXT  id="menu_item_4" group="menu_item" value="" />
+    <TEXT  id="menu_item_5" group="menu_item" value="" />
+
+</RESOURCE>

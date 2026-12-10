@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Válaszd a "Lemez" elemet a "Gyűjtemény" menüben.</LINE>
+	<LINE>Az Audio CD számlistáját megjelenítő képernyőn válaszd</LINE>
+	<LINE>a képernyő jobb alsó sarkában lévő「●」(Felvétel)</LINE>
+	<LINE>lehetőséget.</LINE>
+	<LINE>Egy új album jön létre a "Gyűjteményben", és</LINE>
+	<LINE>az Audio CD összes száma elmentésre kerül.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Megjegyzés】</LINE>
+	<LINE>・Ha a "PlayStation BB Navigátor" telepítése után</LINE>
+	<LINE>  először rögzítesz Audio CD-t, a felvétel megkezdése</LINE>
+	<LINE>  előtt létrejön a Zenecsatornához használt partíció</LINE>
+	<LINE>  ba "PlayStation BB Egység"-en.</LINE>
+	<LINE>  Ha a létrehozás a szabad hely hiánya miatt sikertelen,</LINE>
+	<LINE>  töröld a "PlayStation BB Egység"-re telepített játékokat</LINE>
+	<LINE>  a Játék csatornából, és növeld a szabad helyet.</LINE>
+	<LINE>  A partíciókkal kapcsolatos további információkért lásd a</LINE>
+	<LINE>  "Partíció" részt a "PlayStation BB" útmutató</LINE>
+	<LINE>  Fogalomtárában.</LINE>
+	<LINE>・Ha felvétel közben megnyomod az &btn_back; gombot,</LINE>
+	<LINE>  a rögzítés megszakad.</LINE>
+	<LINE>  Új album nem jön létre a "PlayStation BB Egység"-en.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆A kivitt zenék hangminőségének beállítása◆</LINE>
+	<LINE>Amikor Audio CD-t rögzítesz a "PlayStation BB Egység"-re,</LINE>
+	<LINE>beállíthatod a zenei adatok hangminőségét (bitráta).</LINE>
+	<LINE>Az itt megadott érték lesz az audiolejátszóra átvitt.</LINE>
+	<LINE>(kivitt) zenék hangminősége.</LINE>
+	<LINE>A bitráta alapértelmezett értéke 132 kb/s. A "Gyűjtemény"</LINE>
+	<LINE>föképernyőjén válaszd ki a bal oldalon az "Audiolejátszó" elemet,</LINE>
+	<LINE>majd nyomd meg a △ gombot. A Lehetőségek menüben válaszd a</LINE>
+	<LINE>"Beállítások" menüpontot.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Megjegyzés】</LINE>
+	<LINE>A "PlayStation BB Egység"-re rögzített zenék bitrátája</LINE>
+	<LINE>a felvétel után nem módosítható.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Tippek】</LINE>
+	<LINE>・A magasabb bitrátával rögzített és kivitt zenék</LINE>
+	<LINE>  hangminősége jobb, mint az alacsonyabb minőségüeké,</LINE>
+	<LINE>  viszont a fájlméret nagyobb.</LINE>
+	<LINE></LINE>
+	<LINE>・A "PlayStation BB Egység"-en történö lejátszáskor</LINE>
+	<LINE>  a hangminőség a bitráta beállításától függetlenül</LINE>
+	<LINE>  azonos.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_22.xml" LnkNum="2"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value='Audio CD rögzítése a "Playstation BB Egység"-re' />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

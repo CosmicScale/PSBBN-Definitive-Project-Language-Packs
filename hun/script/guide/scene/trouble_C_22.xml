@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  困ったときは　2004.5.28  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" scrollbar="true" skipline="1" width="380.0" visible="13" x="270" y="110" z="0" fontsize="13" >
+	<LINE>Q.26</LINE>
+	<LINE>  Ha a tünetnek megfelelő művelet elvégzése után sem</LINE>
+	<LINE>  javul a helyzet, a Q.01-hez hasonló eset áll fenn, vagy</LINE>
+	<LINE>  egyik tünet sem illik rá</LINE>
+	<LINE></LINE>
+	<LINE>A.26</LINE>
+	<LINE>A segédprogram menüből végezd el az alábbi műveleteket:</LINE>
+	<LINE></LINE>
+	<LINE>→Futtasd a hibadiagnosztikát és javítást a "PlayStation BB</LINE>
+	<LINE> Egység diagnosztikája és javítása" menüpontból.</LINE>
+	<LINE></LINE>
+	<LINE>A javítás során a sérült mappák és adatok törlődhetnek.</LINE>
+	<LINE></LINE>
+	<LINE>Ha a diagnosztika és javítás nem segít:</LINE>
+	<LINE>→Telepítsd újra a "PlayStation BB Navigátor"-t a</LINE>
+	<LINE> "PlayStation BB Navigátor" telepítése menüpontból.</LINE>
+	<LINE></LINE>
+	<LINE>A "PlayStation BB Navigátor" újratelepítése nem törli és</LINE>
+	<LINE>nem módosítja a "PlayStation BB Egység"-en mentett adatokat</LINE>
+	<LINE>és beállításokat.</LINE>
+	<LINE></LINE>
+	<LINE>Ha még mindig nem működik:</LINE>
+	<LINE>→Inicializáld a "PlayStation BB Egység"-et a "PlayStation BB</LINE>
+	<LINE> Egység" előkészítése menüpontból.</LINE>
+	<LINE></LINE>
+	<LINE>Ha inicializálod a "PlayStation BB Egység”-et, a rajta tárolt</LINE>
+	<LINE>összes adat és szoftver törlődni fog.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0"@@【Megjegyzés】</LINE>
+	<LINE>A segédprogram menü használatának részleteiért és az</LINE>
+	<LINE>óvintézkedésekért nézd meg a "PlayStation BB Navigátor"</LINE>
+	<LINE>használati útmutatóját.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="trouble_B_3.xml" LnkNum="26"/>
+
+    <TEXT  id="menu_item_0" group="menu_item" value="Q.26" />
+    <TEXT  id="menu_item_1" group="menu_item" value="" />
+    <TEXT  id="menu_item_2" group="menu_item" value="" />
+    <TEXT  id="menu_item_3" group="menu_item" value="" />
+    <TEXT  id="menu_item_4" group="menu_item" value="" />
+    <TEXT  id="menu_item_5" group="menu_item" value="" />
+
+</RESOURCE>

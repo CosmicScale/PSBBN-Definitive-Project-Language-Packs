@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+	<SCRIPT id="main" src="movie.amx" type="binary/small"/>
+
+	<SCRIPT id="general_menu" src="../parts/general_menu.amx" type="binary/small"/>
+	<SCRIPT id="general_menu_item" src="../parts/general_menu_item.amx" type="binary/small"/>
+	<SCRIPT id="label_item" src="../parts/label_item.amx" type="binary/small"/>
+	<SCRIPT id="album_item" src="../parts/album_item.amx" type="binary/small"/>
+	<SCRIPT id="scroll_bar" src="../parts/scroll_bar.amx" type="binary/small"/>
+	<SCRIPT id="radio_button_v" src="../parts/radio_button_v.amx" type="binary/small"/>
+	<SCRIPT id="toolbar" src="../parts/toolbar.amx" type="binary/small"/>
+	<SCRIPT id="focus" src="../parts/focus.amx" type="binary/small"/>
+	<SCRIPT id="focus_box" src="../parts/focus_box.amx" type="binary/small"/>
+
+	<SCRIPT id="progress_bar" src="../parts/progress_bar.amx" type="binary/small"/>
+	<SCRIPT id="progress_window" src="progress_window.amx" type="binary/small"/>
+	<SCRIPT id="confirm_ok" src="../parts/confirm_ok.amx" type="binary/small"/>
+	<SCRIPT id="confirm_yesno" src="../parts/confirm_yesno.amx" type="binary/small"/>
+	<SCRIPT id="window" src="../parts/window.amx" type="binary/small"/>
+	<SCRIPT id="edit_box" src="../parts/edit_box.amx" type="binary/small"/>
+	<SCRIPT id="device_image" src="../parts/device_image.amx" type="binary/small"/>
+	<SCRIPT id="confirm_d" src="../parts/confirm_d.amx" type="binary/small"/>
+	<SCRIPT id="confirm_moment" src="../parts/confirm_moment.amx" type="binary/small"/>
+
+	<SCRIPT id="movie_dialog" src="movie_dialog.amx" type="binary/small"/>
+	<SCRIPT id="movie_import" src="movie_import.amx" type="binary/small"/>
+
+	<IMG id="default_icon" group="" src="../../data/tex/default_icon/Movie.tm2"/>
+	<IMG id="default_album_icon" group="" src="../../data/tex/default_icon/Movie_Album.tm2"/>
+	<IMG id="disc_icon" group="" src="../../data/tex/disc_icon.tm2"/>
+
+	<LINK id="bg" href="../common/bg.xml" />
+	<LINK id="top" href="../top.xml"/>
+	<LINK id="help" href="../help/help.xml"/>
+	<LINK id="info" href="../bn/info.xml"/>
+	<LINK id="infomenu" href="infomenu.xml" />
+	<LINK id="movie" href="movie.xml"/>
+	<LINK id="movie_player" href="movie_player.xml"/>
+
+	<MENUGROUP id="chmenu1" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="chmenu1_title" label="Канал" />
+	    <ITEM id="msgmovie_chmenu_returntop" label="Выбрать канал" />
+	</MENUGROUP>
+
+	<MENUGROUP id="optmenu1" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="optmenu1_title" label="Опции" />
+	    <ITEM id="msgmovie_optmenu_add_favorite" label="Добавить в избранное" />
+	    <ITEM id="msgmovie_optmenu_delete" label="Удалить" />
+	    <ITEM id="msgmovie_optmenu_info" label="Подробнее" />
+	</MENUGROUP>
+	<MENUGROUP id="optmenu2" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="optmenu2_title" label="Опции" />
+	    <ITEM id="msgmovie_optmenu_info" label="Подробнее" />
+	</MENUGROUP>
+	<MENUGROUP id="optmenu3" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="optmenu3_title" label="Опции" />
+	    <ITEM id="msgmovie_optmenu_info" label="Подробнее" />
+	</MENUGROUP>
+
+	<MENUGROUP id="optmenu4" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="optmenu4_title" label="Опции" />
+	    <ITEM id="msgmovie_optmenu_new_album" label="Опции" />
+<!--
+	    <ITEM id="msgmovie_sort" label="並び順の変更" />
+-->
+	</MENUGROUP>
+
+<!--
+	<MENUGROUP id="optmenu_sort" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="optmenu_sort_title" label="並び順" />
+	    <ITEM id="msgmovie_sort_new" label="新しい順" />
+	    <ITEM id="msgmovie_sort_old" label="古い順" />
+	</MENUGROUP>
+-->
+
+	<MENUGROUP id="optmenu_favorite" datatype="xml" menutype="label" menustyle="right" >
+		<TITLE id="optmenu_favorite_title" label="Выбрать место сохранения" />
+	</MENUGROUP>
+
+	<TEXT id="msgmovie_menu_hdd" group="albummenu" value='Коллекция' />
+	<TEXT id="msgmovie_menu_dvd" group="albummenu" value='Диск' />
+	<TEXT id="msgmovie_menu_fav" group="albummenu" value='Избранное' />
+	<TEXT id="msgmovie_favalbum"	value='Мое избранное видео' />
+	<TEXT id="msgmovie_libalbum"	value='Альбом' />
+	<TEXT id="msgmovie_albumname"	value='Навзание альбома' />
+	<TEXT id="msgmovie_album_del_ask"	value='Вы действительно хотите удалить альбом?' />
+	<TEXT id="msgmovie_album_del_ask_entity" value="В данном альбоме есть избранные видео, которые будут удалены с PlayStation®BB Unit." /> 
+	<TEXT id="msgmovie_album_del_ask_entity2" value="Продолжить?" /> 
+	<TEXT id="msgmovie_album_del"	value="Идет удаление..." />
+	<TEXT id="msgmovie_album_del_complete"	value="Удаление завершено." />
+	<TEXT id="msgmovie_album_del_fail" value="Ошибка при удалении." /> 
+	<TEXT id="msgmovie_regmovie_empty" value="Нечего добавить в альбом." /> 
+	<TEXT id="msgmovie_move_noalbum"	value='Не выбрано место сохранения.' />
+
+	<TEXT id="msgmovie_btn_enter"	value='Ввод' />
+	<TEXT id="msgmovie_btn_back"	value='Назад' />
+	<TEXT id="msgmovie_btn_option"	value='Опции' />
+	<TEXT id="msgmovie_btn_display"	value='Канал' />
+	<TEXT id="msgmovie_common_yes"	value='Да' />
+	<TEXT id="msgmovie_common_no"	value='Нет' />
+	<TEXT id="msgmovie_common_cancel"	value='Отмена' />
+	<TEXT id="msgmovie_common_ok"	value='ОК' />
+	<TEXT id="msgmovie_ch_movie"	value='Видео канал' />
+	<TEXT id="MOVIE-FAVORITE"	value='Мои избранные видео' />
+	<TEXT id="MOVIE-NEWCOMMER"	value='Новые видео' />
+	<TEXT id="msgmovie_menu_hdd"	value='Коллекция' />
+	<TEXT id="msgmovie_menu_dvd"	value='Диск' />
+	<TEXT id="msgmovie_menuhdd_option"	value='Создать альбом' />
+	<TEXT id="msgmovie_menuhdd_add_favorite"	value='Добавить в избранное' />
+	<TEXT id="msgmovie_menuhdd_move"	value='Перенести' />
+	<TEXT id="msgmovie_menuhdd_delete"	value='Удалить' />
+	<TEXT id="msgmovie_menuhdd_info"	value='Подробнее' />
+	<TEXT id="msgmovie_movie_del_ask"	value='Удалить видео?' />
+	<TEXT id="msgmovie_movie_del_ask_entity"	value='Видео находится в избранном и будет удалено с PlayStation®BB Unit.' />
+	<TEXT id="msgmovie_movie_del_ask_entity2"	value='Продолжить?' />
+	<TEXT id="msgmovie_movie_del_ask_wrong"	value='Вы действительно хотите удалить поврежденные данные?' />
+	<TEXT id="msgmovie_movie_del"	value='Идет удаление...' />
+	<TEXT id="msgmovie_movie_del_complete"	value='Удаление завершено.' />
+	<TEXT id="msgmovie_movie_del_fail"	value='Ошибка при удалении.' />
+	<TEXT id="msgmovie_movie_del_cannot"	value='Невозможно удалить видео.' />
+	<TEXT id="msgmovie_album_del_ask"	value='Вы действительно хотите удалить альбом?' />
+	<TEXT id="msgmovie_album_del_ask_entity1"	value='В данном альбоме есть избранные видео, которые будут удалены с PlayStation®BB Unit.' />
+	<TEXT id="msgmovie_album_del_ask_entity2"	value='Продолжить?' />
+	<TEXT id="msgmovie_album_del"	value='Идет удаление...' />
+	<TEXT id="msgmovie_album_del_complete"	value='Удаление завершено.' />
+	<TEXT id="msgmovie_album_del_fail"	value='Ошибка при удалении' />
+	<TEXT id="msgmovie_move_title"	value='Выберите место сохранения' />
+	<TEXT id="msgmovie_move_ask"	value='Вы действительно хотите перенести видео?' />
+	<TEXT id="msgmovie_move"	value='Идет перемешение...' />
+	<TEXT id="msgmovie_move_complete"	value='Перемещение завершено.' />
+	<TEXT id="msgmovie_move_fail"	value='Ошибка при перемещении.' />
+	<TEXT id="msgmovie_move_fail_max"	value='Перенос невозможно, удалите ненужные видео в альбоме.' />
+	<TEXT id="msgmovie_move_nodevice"	value='Не выбрано место сохранения.' />
+	<TEXT id="msgmovie_add_title"	value='Выберите место сохранения' />
+	<TEXT id="msgmovie_add"	value='Идет добавление...' />
+	<TEXT id="msgmovie_add_complete"	value='Добавление завершено.' />
+	<TEXT id="msgmovie_add_fail"	value='Ошибка при добавлении' />
+	<TEXT id="msgmovie_add_warn_filemax"	value='Добавление невозможно, удалите ненужные видео из избранного.' />
+	<TEXT id="msgmovie_add_warn_data_none"	value='Нечего добавлять.' />
+	<TEXT id="msgmovie_add_album_title"	value='Создать альбом' />
+	<TEXT id="msgmovie_add_album"	value='Идет создание альбома...' />
+	<TEXT id="msgmovie_add_album_complete"	value='Создание альбома завершено.' />
+	<TEXT id="msgmovie_add_album_fail"	value='Ошибка при создании альбома' />
+	<TEXT id="msgmovie_add_album_fail_max"	value='Невозможно создать альбом, удалите ненужные альбомы.' />
+	<TEXT id="msgmovie_add_album_new"	value='Новый альбом' />
+	<TEXT id="msgmovie_hdd_reading"	value='Идет загрузка...' />
+	<TEXT id="msgmovie_hdd_none"	value='Данные отсутствуют.' />
+	<TEXT id="msgmovie_hdd_none_album"	value='Данные в альбоме отсутствуют.' />
+	<TEXT id="msgmovie_hdd_corrupt"	value='Найдено поврежденное видео.' />
+	<TEXT id="msgmovie_hdd_nosupport"	value='Формат видео не поддерживается.' />
+	<TEXT id="msgmovie_execdisc_dataerr1"	value='Данные повреждены.' />
+	<TEXT id="msgmovie_execdisc_dataerr2"	value='Пожалуйста, удалите.' />
+	<TEXT id="msgmovie_dvd_reading"	value='Идет загрузка...' />
+	<TEXT id="msgmovie_dvd_none"	value='Диск отсутствует.' />
+	<TEXT id="msgmovie_dvd_error"	value='Невозможно прочитать диск.' />
+	<TEXT id="msgmovie_dvd_notplay"	value='Невозможно проиграть диск.' />
+	<TEXT id="msgmovie_dvd_noboot"	value='Невозможно запустить проигрыватель DVD.' />
+	<TEXT id="msgmovie_warn_wait"	value='Пожалуйста, подождите.' />
+	<TEXT id="msgmovie_warn_wait2"	value='Идет загрузка Видео DVD.' />
+	<TEXT id="msgmovie_warn_console_power"	value='Не выключайте систему PlayStation®2.' />
+	<TEXT id="msgmovie_warn_console_disctray"	value='Не открывайте лоток дисковода.' />
+	<TEXT id="msgmovie_input_fail_noname"	value='Строка для названия пустая.' />
+	<TEXT id="msgmovie_input_trackname"	value='Введите информацию о видео.' />
+	<TEXT id="msgmovie_input_movie_name"	value='Введите название видео.' />
+	<TEXT id="msgmovie_input_fail_charcter"	value='Используются неподдерживаемые символы.' />
+	<TEXT id="msgmovie_input_fail_longname"	value='Слишком длинное название.' />
+	<TEXT id="msgmovie_input_fail_none"	value='Строка для ввода пустая.' />
+	<TEXT id="msgmovie_input_fail_nochange"	value='Нельзя изменить.' />
+	<TEXT id="msgmovie_hddimport_copy_found1"	value='Контент найден и' />
+	<TEXT id="msgmovie_hddimport_copy_found2"	value='скачан из сети.' />
+	<TEXT id="msgmovie_hddimport_copy_ask1"	value='Хотите скопировать?' />
+	<TEXT id="msgmovie_hddimport_copy"	value='Идет копирование...' />
+	<TEXT id="msgmovie_hddimport_copy_complete"	value='Копирование завершено.' />
+	<TEXT id="msgmovie_hddimport_copy_fail"	value='Ошибка при копировании.' />
+	<TEXT id="msgmovie_dev_dvdvideo"	value='Видео DVD' />
+	<TEXT id="msgmovie_dev_dvdplayer"	value='Проигрыватель DVD' />
+	<TEXT id="msgmovie_add_ask"	value='#Добавить в избранное？' />
+	<TEXT id="msgmovie_add_album_ask"	value='#Создать альбом?' />
+
+</RESOURCE>

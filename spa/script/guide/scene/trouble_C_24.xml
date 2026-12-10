@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  困ったときは　2003.4.11  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+    <SCRIPT id="dialogbox"   src="../dialogbox.amx"          type="binary/small" />
+
+    <TEXTAREA id="textvalue" scrollbar="true" width="380.0" visible="13" x="270" y="110" z="0" fontsize="13" >
+    <LINE>P.13</LINE>
+    <LINE>  No puedo transferir música al reproductor en el Canal de música</LINE>
+    <LINE></LINE>
+    <LINE>R.13</LINE>
+    <LINE>・El reproductor de audio no está conectado correctamente</LINE>
+	<LINE> o no está encendido.</LINE>
+    <LINE>  →Verifica la conexión y el encendido del reproductor de audio.</LINE>
+    <LINE>・No hay medio insertado en el reproductor de audio.</LINE>
+    <LINE>  →Por favor, inserta un medio grabable.</LINE>
+    <LINE>・El medio en el reproductor de audio está protegido contra escritura.</LINE>
+    <LINE>  →Cancela la protección contra escritura del medio.</LINE>
+    <LINE>・No hay suficiente espacio libre en el medio del reproductor de audio.</LINE>
+    <LINE>  →Elimina datos innecesarios del medio. También, si usas un</LINE>
+    <LINE>   reproductor de audio que permite cambiar medios (como Net MD),</LINE>
+    <LINE>   reemplázalo por uno con suficiente espacio libre.</LINE>
+    <LINE>・Has excedido el número de transferencias permitidas al reproductor.</LINE>
+    <LINE>  →En el caso de datos musicales sin condiciones de uso</LINE>
+    <LINE>   especiales adjuntas, puedes transferir hasta 3 veces.</LINE>
+    <LINE>・Esta pista está prohibida para transferirse.</LINE>
+    <LINE>  →Las pistas para las que la transferencia está prohibida no se pueden</LINE>
+    <LINE>   transferir al reproductor.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="trouble_B_3.xml" LnkNum="13"/>
+
+    <TEXT  id="menu_item_0" group="menu_item" value="P.13" />
+    <TEXT  id="menu_item_1" group="menu_item" value="" />
+    <TEXT  id="menu_item_2" group="menu_item" value="" />
+    <TEXT  id="menu_item_3" group="menu_item" value="" />
+    <TEXT  id="menu_item_4" group="menu_item" value="" />
+    <TEXT  id="menu_item_5" group="menu_item" value="" />
+
+</RESOURCE>

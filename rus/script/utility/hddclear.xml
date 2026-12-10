@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+	<SCRIPT id="main" src="hddclear.amx" type="binary/small"/>
+	<SCRIPT id="focus" src="../parts/focus.amx" type="binary/small"/>
+	<SCRIPT id="window" src="../parts/window.amx" type="binary/small"/>
+	<SCRIPT id="label_item" src="../parts/label_item.amx" type="binary/small"/>
+	<SCRIPT id="confirm_ok" src="../parts/confirm_ok.amx" type="binary/small"/>
+	<SCRIPT id="confirm_d" src="../parts/confirm_d.amx" type="binary/small"/>
+	<SCRIPT id="confirm_yesno" src="../parts/confirm_yesno.amx" type="binary/small"/>
+	<SCRIPT id="confirm_moment" src="../parts/confirm_moment.amx" type="binary/small"/>
+
+	<LINK id="bg" href="../common/bg.xml" />
+	<LINK id="top" href="../top.xml"/>
+	<LINK id="utility_top" href="../top.xml"/>
+
+	<TEXT id="msgutil_btn_enter"	value='Ввод' />
+	<TEXT id="msgutil_btn_back"	value='Назад' />
+	<TEXT id="msgutil_common_yes"	value='Да' />
+	<TEXT id="msgutil_common_no"	value='Нет' />
+	<TEXT id="msgutil_common_start"	value='Начать' />
+	<TEXT id="msgutil_common_cancel_ask"	value='Вы хотите прервать?' />
+
+	<TEXT id="msgutil_maintanance_hdd_erase_start_1"	value='Начать удаление данных с PlayStation®BB Unit.' />
+	<TEXT id="msgutil_maintanance_hdd_erase_start_2"	value='Пожалуйста, прочитайте руководство по PlayStation®BB перед удалением данных.' />
+	<TEXT id="msgutil_maintanance_hdd_erase_notice_1"	value='Все данные с PlayStation®BB Unit будут удалены без возможности восстановления.' />
+	<TEXT id="msgutil_maintanance_hdd_erase_notice_2"	value='Продолжить?' />
+	<TEXT id="msgutil_maintanance_hdd_erase_ask"	value='Данная операция займет около 70 минут. Хотите начать удаление? ' />
+	<TEXT id="msgutil_maintanance_hdd_erase_wait1"	value='Пожалуйста, подождите, пока начнется процесс удаления данных с PlayStation®BB Unit.' />
+	<TEXT id="msgutil_maintanance_hdd_erase_wait2"	value='Не выключайте систему PlayStation®2.' />
+	<TEXT id="msgutil_maintanance_hdd_erase_1"	value='Идет удаление данных с PlayStation®BB Unit.' />
+	<TEXT id="msgutil_maintanance_hdd_erase_2"	value='Не выключайте систему PlayStation®2 и не отключайте PlayStation®BB Unit.' />
+	<TEXT id="msgutil_maintanance_hdd_erase_complete_1"	value='Удаление данных PlayStation®BB Unit завершено.' />
+	<TEXT id="msgutil_maintanance_hdd_erase_complete_2"	value='Нажмите &btn_enter; для выхода.' />
+	<TEXT id="msgutil_maintanance_hdd_erase_fail_1"	value='Ошибка удаления данных с PlayStation®BB Unit.' />
+	<TEXT id="msgutil_maintanance_hdd_erase_fail_2"	value='Пожалуйста, свяжитесь с технической поддержкой Sony Computer Entertainment.' />
+<!-- RUS Translation by Pey, 2022-2023, 2026, based on jap scripts -->
+</RESOURCE>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Vous pouvez modifier les paramètres des disques "PlayStation" standard.</LINE>
+	<LINE>Insérez le disque "PlayStation" standard dans le tiroir à disque sur le</LINE>
+	<LINE>devant de la console "PlayStation 2". Sur l'écran où "Bibliothèque"</LINE>
+	<LINE>et "Disque" sont affichés sur le côté gauche, sélectionnez</LINE>
+	<LINE>"Disque" et appuyez sur la touche △.</LINE>
+	<LINE>Vous pouvez modifier les paramètres depuis le menu Options.</LINE>
+	<LINE></LINE>
+	<LINE>◆Vitesse de lecture du disque</LINE>
+	<LINE>  ・Standard : Normalement, sélectionnez "Standard".</LINE>
+	<LINE>  ・Rapide : Sélectionnez cette option pour une lecture à grande</LINE>
+	<LINE>    vitesse. Selon le logiciel, l'effet peut être difficile à voir,</LINE>
+	<LINE>    et certains peuvent ne pas prendre en charge le chargement à</LINE>
+	<LINE>    grande vitesse. Dans ce cas, sélectionnez "Standard".</LINE>
+	<LINE></LINE>
+	<LINE>◆Lissage de texture</LINE>
+	<LINE>  ・Standard : Normalement, sélectionnez "Standard".</LINE>
+	<LINE>  ・Lisse : Traitement d'interpolation. Sélectionnez cette option</LINE>
+	<LINE>    lorsque vous souhaitez réduire la rugosité de l'écran lors de</LINE>
+	<LINE>    la lecture d'un disque "PlayStation" standard. Selon le logiciel,</LINE>
+	<LINE>    l'effet peut être difficile à voir ou l'image peut être</LINE>
+	<LINE>    distordue. Dans ce cas, sélectionnez "Standard".</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Veuillez noter】</LINE>
+	<LINE>Le paramètre "PlayStation®Driver" sera annulé dans les cas</LINE>
+	<LINE>suivants :</LINE>
+	<LINE>・Appuyez légèrement sur le bouton ON/STANDBY/RESET sur le</LINE>
+	<LINE>  devant de la "PlayStation 2" pour la réinitialiser.</LINE>
+	<LINE>・Mettez la "PlayStation 2" en mode veille.</LINE>
+	<LINE>・Éteignez la "PlayStation 2".</LINE>
+	</TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_15.xml" LnkNum="7"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value='Configurer le "PlayStation®Driver"' />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Menu pour gérer les albums, le contenu, les données de</LINE>
+	<LINE>sauvegarde, etc. Appuyez sur la touche △ pour afficher le</LINE>
+	<LINE>menu Options.</LINE>
+	<LINE></LINE>
+	<LINE>Les opérations de base sont les suivantes. Selon l'endroit</LINE>
+	<LINE>où vous l'utilisez, différentes opérations peuvent être</LINE>
+	<LINE>effectuées.</LINE>
+	<LINE></LINE>
+	<LINE>・Ajouter aux Favoris</LINE>
+	<LINE>  Vous pouvez sélectionner votre contenu favori parmi les</LINE>
+	<LINE>  contenus enregistrés dans l'unité PlayStation BB" et</LINE>
+	<LINE>  l'ajouter aux "Favoris".</LINE>
+	<LINE></LINE>
+	<LINE>・Copier</LINE>
+	<LINE>  Copier le contenu et les données de sauvegarde.</LINE>
+	<LINE></LINE>
+	<LINE>・Déplacer</LINE>
+	<LINE>  Déplacer le contenu et les données de sauvegarde.</LINE>
+	<LINE></LINE>
+	<LINE>・Informations</LINE>
+	<LINE>  Vérifier les informations de l'album, du contenu et des</LINE>
+	<LINE>  données de sauvegarde. Vous pouvez également modifier les</LINE>
+	<LINE>  informations. Les éléments modifiables sont affichés en bleu.</LINE>
+	<LINE></LINE>
+	<LINE>・Supprimer</LINE>
+	<LINE>  Supprimer le contenu et les données de sauvegarde.</LINE>
+	<LINE></LINE>
+	<LINE>・Retirer des Favoris</LINE>
+	<LINE>  Retirer le contenu des Favoris.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Veuillez noter】</LINE>
+	<LINE>La suppression d'un album ou d'un contenu de "Bibliothèque"</LINE>
+	<LINE>retirera également le contenu ajouté des "Favoris". La</LINE>
+	<LINE>suppression d'un contenu des Favoris ne supprime pas le</LINE>
+	<LINE>contenu d'origine dans les Bibliothèques.</LINE>
+	</TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_8.xml" LnkNum="4"/>
+
+	<TEXT  id="menu_item_02" group="menu_item"  value="Menu Options" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

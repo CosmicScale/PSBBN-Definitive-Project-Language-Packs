@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  必ずお読みください　2004.5.28  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>A "PlayStation BB Navigátor" (a továbbiakban: "jelen</LINE>
+	<LINE>termék") több egymástól független szoftvert tartalmaz, és</LINE>
+	<LINE>mindegyik szoftver eltérő szerzői jogi tulajdonossal és</LINE>
+	<LINE>licencfeltételekkel rendelkezik. Kérlek, mindenképpen olvasd</LINE>
+	<LINE>el az alábbiakat.</LINE>
+	<LINE></LINE>
+	<LINE>1) A szoftverrel és az adatokkal kapcsolatos minden jog a</LINE>
+	<LINE>   Sony Computer Entertainment Inc.-et vagy az adott</LINE>
+	<LINE>   jogosultakat illeti.</LINE>
+	<LINE>2) A termékről személyes használatra egyetlen másolatot</LINE>
+	<LINE>   (telepítést) készíthetsz egyetlen, "PlayStation 2"-höz</LINE>
+	<LINE>   készült merevlemez-meghajtóra.</LINE>
+	<LINE>3) A termék használata során tartsd be a szerzői jogi</LINE>
+	<LINE>   törvényeket és az egyéb vonatkozó jogszabályokat.</LINE>
+	<LINE>4) A terméket a jogosult engedélye nélkül nem szabad</LINE>
+	<LINE>   elemezni vagy visszafejteni.</LINE>
+	<LINE>5) Ha a "PlayStation BB Navigátor" lemezén vagy a termék</LINE>
+	<LINE>   használati útmutatójában fizikai hiba található, azt</LINE>
+	<LINE>   díjmentesen kicseréljük.</LINE>
+	<LINE>6) Az előző pontban foglaltakon túl vállalatunk és a</LINE>
+	<LINE>   jogosultak semmilyen garanciát nem vállalnak a termékkel</LINE>
+	<LINE>   kapcsolatban, beleértve annak hasznosságát, adott célra</LINE>
+	<LINE>   való alkalmasságát, illetve a szoftver hibamentességét.</LINE>
+	<LINE>7) A termék használatából vagy hibájából eredő károkért</LINE>
+	<LINE>   vállalt felelősségünk – szándékos vagy súlyos gondatlanság</LINE>
+	<LINE>   kivételével – legfeljebb a termék árának összegéig terjed,</LINE>
+	<LINE>   és kizárólag a ténylegesen felmerült közvetlen, szokásos</LINE>
+	<LINE>   károkra korlátozódik.</LINE>
+	<LINE>8) A termék müszaki jellemzői fejlesztési célból előzetes</LINE>
+	<LINE>   értesítés nélkül megváltozhatnak.</LINE>
+	<LINE>9) E megállapodás – eltérő rendelkezés hiányában – a</LINE>
+	<LINE>   vállalatunk által a jövőben kiadott frissített verziókra is</LINE>
+	<LINE>   vonatkozik.</LINE>
+	<LINE>10) Ha frissített verzió jelenik meg, kérlek azonnal frissíts.</LINE>
+	<LINE>    Ha nem frissítesz, előfordulhat, hogy a funkciók egy része</LINE>
+	<LINE>    vagy egésze nem lesz használható.</LINE>
+	<LINE>11) Ha a jelen megállapodás egyes rendelkezései jogilag</LINE>
+	<LINE>    érvénytelenné válnak, az a többi rendelkezés érvényességét</LINE>
+	<LINE>    nem érinti.</LINE>
+	<LINE>12) A jelen megállapodással kapcsolatos vitákban a Tokiói</LINE>
+	<LINE>    Kerületi Bíróság rendelkezik kizárólagos illetékességgel.</LINE>
+	<LINE>13) Ha a termékben található egyes szoftverekre külön</LINE>
+	<LINE>    rendelkezések vonatkoznak, akkor azok elsőbbséget</LINE>
+	<LINE>    élveznek a jelen megállapodás rendelkezéseivel szemben.</LINE>
+	<LINE></LINE>
+	<LINE>Megjegyzés 1) Az egyes részletes szabályokat a "PlayStation</LINE>
+	<LINE>BB Navigátor" lemez megfelelő fájljában vagy a Sony</LINE>
+	<LINE>Computer Entertainment Inc. hivatalos weboldalán</LINE>
+	<LINE>(http://www.scei.co.jp/bn/), találod.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="kanarazu_B_3.xml" LnkNum="1"/>
+
+    <TEXT  id="menu_item_01" group="menu_item"  value='"PlayStation BB Navigátor" licencfeltételei' />
+    <TEXT  id="menu_item_02" group="menu_item"  value="" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

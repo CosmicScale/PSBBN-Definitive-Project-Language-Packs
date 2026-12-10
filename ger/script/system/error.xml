@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE version="1.1" xmlns="http://www.scei.co.jp/bn/2002/" screen_w="640" screen_h="480">
+
+	<SCRIPT id="main" src="error.amx" type="binary/small"/>
+	<SCRIPT id="confirm_err" src="../parts/confirm_err.amx" type="binary/small"/>
+	<SCRIPT id="confirm_d" src="../parts/confirm_d.amx" type="binary/small"/>
+
+	<TEXT id="msgcom_error_read" value="Seite konnte nicht geladen werden.\n(%ERRORNO)" />
+	<TEXT id="msgcom_error_reload" value="Fehler beim aktualisieren der Seite.\n(%ERRORNO)" />
+	<TEXT id="msgcom_error_description" value="Fehler in der Seitenbeschreibung.\n(%ERRORNO)" />
+	<TEXT id="msgcom_error_runtime" value="Fehler beim darstellen der Seite." />
+	<TEXT id="msgcom_error_old_version" value="Eine neue Version des PlayStation®BB Navigators ist verfügbar.\nFühren Sie eine System-Aktualisierung durch, um auf diese Seite zuzugreifen.\n(%ERRORNO)" />
+	<TEXT id="msgcom_error_network_connect_verify" value="Seite konnte nicht geladen werden.\nÜberprüfen Sie das Netzwerkkabel.\nWählen Sie danach &quot;ISP-Einstellungen&quot; in den Netzwerk-Einstellungen und verbinden Sie mit dem Netzwerk."/>
+	<TEXT id="msgcom_error_network_update" value="Seite konnte nicht geladen werden.\nBitte aktualisieren Sie den PlayStation®BB Navigator."/>
+
+	<TEXT id="msgcom_error_read_cancel" value="Laden der Seite wurde unterbrochen." />
+	<TEXT id="msgcom_error_network_timeout" value="Netzwerk-Zeitüberschreitung." />
+
+	<TEXT id="msgcom_error_http" value="HTTP Fehler" />
+	<TEXT id="msgcom_error_system" value="Systemfehler" />
+	<TEXT id="msgcom_error_internal" value="Interner Fehler" />
+
+    <TEXT id="text_error_solution-1006" value="Stellen Sie sicher, dass Ihre ISP-Einstellungen korrekt sind." />
+
+</RESOURCE>

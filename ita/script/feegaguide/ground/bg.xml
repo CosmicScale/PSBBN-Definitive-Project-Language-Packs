@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE version="1.1" xmlns="http://www.scei.co.jp/bn/">
+	<SCRIPT 	id="main" 			src="bg.amx" 						type="binary/small"/>
+	<SCRIPT		id="focus"			src="../common/focus.amx" 			type="binary/small"/>
+
+    <!-- イメージ -->
+	<IMG	id="img_Ring_WNew"	src="../images/whats.tm2"   x="440.0" y="139.0" z="-83.0"  premovex=""      premovey=""      premovez=""       rotx="-0.606397" roty="-0.783056" rotz="2.490289"  alpha="3.0"  scale="1.25"  extension_x="-443.999969"  extension_y="-55.999969" extension_z="184.000061" menunum="1" moveSpeedTo="100.0" moveSpeedRet="100.0" />
+	<IMG	id="img_Ring_Guid"	src="../images/guide.tm2"   x="581.0" y="205.0" z="-160.0" premovex=""      premovey=""      premovez=""       rotx="-0.278297" roty="0.136320"  rotz="0.509913"  alpha="3.0"  scale="1.23" extension_x="-409.0" extension_y="-50.0"       extension_z="529.999"    menunum="3" moveSpeedTo="100.0" moveSpeedRet="100.0" />
+	<IMG	id="img_Ring_Sprt"	src="../images/support.tm2" x="464.0" y="270.0" z="-244.0" premovex="32.0000" premovey="-36.0000"       premovez="161.0000" rotx="-0.561910" roty="-0.795347" rotz="-1.660888" alpha="3.0"  scale="1.2"  extension_x="-290.295624" extension_y="-110.999986"      extension_z="434.0"      menunum="3" moveSpeedTo="100.0" moveSpeedRet="100.0" />
+	<IMG	id="img_Ring_Rdme"	src="../images/readme.tm2"  x="649.0" y="388.0" z="-559.0" premovex="-66.000000" premovey="-161.000000"       premovez="352.000000" rotx="-0.409355" roty="0.093471"  rotz="-1.596458" alpha="3.0"  scale="1.2"  extension_x="-503.0" extension_y="-198.999985" extension_z="808.971375" menunum="2" moveSpeedTo="100.0" moveSpeedRet="100.0" />
+
+
+    <IMG    id="win_WNew" color_r1 = "0.0"    color_g1 = "0.3294" color_b1 = "0.4549" color_a1 = "0.8" />
+    <IMG    id="win_Guid" color_r1 = "0.2666" color_g1 = "0.5490" color_b1 = "0.7960" color_a1 = "0.5"  color_r2 = "0.0" color_g2 = "0.5066" color_b2 = "0.7325" color_a2 = "0.65" color_r3 = "0.0" color_g3 = "0.3294" color_b3 = "0.4549" color_a3 = "0.8" />
+    <IMG    id="win_Sprt" color_r1 = "0.2666" color_g1 = "0.5490" color_b1 = "0.7960" color_a1 = "0.5"  color_r2 = "0.0" color_g2 = "0.5066" color_b2 = "0.7325" color_a2 = "0.65" color_r3 = "0.0" color_g3 = "0.3294" color_b3 = "0.4549" color_a3 = "0.8" />
+    <IMG    id="win_Rdme" color_r1 = "0.0"    color_g1 = "0.5066" color_b1 = "0.7325" color_a1 = "0.65" color_r2 = "0.0" color_g2 = "0.3294" color_b2 = "0.4549" color_a2 = "0.8"  />
+
+
+
+	<IMG	id="setting"	src="../images/support.tm2" fltAnimDelayTime="5.0" fltAnimLinkDelay="0.01" cloudR="0.3" cloudG="0.5" cloudB="1.0" cloudA="0.7"  />
+    
+
+
+</RESOURCE>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Sie können die Grundeinstellungen für die Verwendung der E-Mail</LINE>
+	<LINE>Funktion, die Einstellungen zum Erstellen von E-Mails und die</LINE>
+	<LINE>Servereinstellungen ändern oder überprüfen.</LINE>
+	<LINE>Rufen Sie dazu im E-Mail Menü den Punkt "Einstellungen" auf.</LINE>
+	<LINE></LINE>
+	<LINE>◆Empfangseinstellungen</LINE>
+	<LINE>・Aktualisierungsrate</LINE>
+	<LINE>  Legen Sie fest, wann automatisch überprüft werden soll, ob neue</LINE>
+	<LINE>  E-Mails auf dem Server eingegangen sind. Wenn neue E-Mails</LINE>
+	<LINE>  eingegangen sind, wird dies durch ein Symbol oben rechts auf</LINE>
+	<LINE>	dem Bildschirm angezeigt</LINE>
+	<LINE>・Benachrichtigungston</LINE>
+	<LINE>  Legen Sie fest, ob ein Ton abgespielt werden soll, wenn neue</LINE>
+	<LINE>  E-Mails auf dem Server eintreffen.</LINE>
+	<LINE>・E-Mail Größenlimit</LINE>
+	<LINE>  Sie können nur E-Mails empfangen, die kleiner als die von Ihnen</LINE>
+	<LINE>  festgelegte Größe sind.</LINE>
+	<LINE></LINE>
+	<LINE>◆E-Mail Einstellungen</LINE>
+	<LINE>・Signatur</LINE>
+	<LINE>  Legen Sie eine Signatur fest, die automatisch zu gesendeten</LINE>
+	<LINE>  E-Mails hinzugefügt wird. Sie können den Inhalt der Signatur</LINE>
+	<LINE>  selbst erstellen.</LINE>
+	<LINE>・E-Mail zitieren</LINE>
+	<LINE>  Legen Sie fest, ob der Text der ursprünglichen E-Mail in Ihre</LINE>
+	<LINE>  Antwort aufgenommen werden soll.</LINE>
+	<LINE></LINE>
+	<LINE>◆Erweiterte Servereinstellungen</LINE>
+	<LINE>・Authentifizierungsmethode</LINE>
+	<LINE>  Legen Sie fest, ob Sie E-Mails via APOP senden oder empfangen</LINE>
+	<LINE>	möchten.</LINE>
+	<LINE>・E-Mails auf dem Server Speichern</LINE>
+	<LINE>  Legen Sie fest, ob empfangene E-Mails auf dem Server gespeichert</LINE>
+	<LINE>	bleiben sollen.</LINE>
+	<LINE>・SMTP Portnummer</LINE>
+	<LINE>・POP3 Portnummer</LINE>
+	<LINE>・POP before SMTP</LINE>
+	<LINE>・SMTP AUTH</LINE>
+	<LINE>　　・SMTP AUTH Benutzername</LINE>
+	<LINE>　　・Passwort</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Tipps】</LINE>
+	<LINE>Die SMTP-Portnummer ist standardmäßig auf 25 und die POP3 Portnummer</LINE>
+	<LINE>auf 110 eingestellt.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_43.xml" LnkNum="6"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Einstellungen ändern" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+	<SCRIPT	id="main"		src="../text_nofocus.amx"		type="binary/small"/>
+	<SCRIPT	id="focus"		src="../common/focus.amx"		type="binary/small"/>
+	<SCRIPT	id="scroll_bar"		src="../common/scroll_bar.amx"	type="binary/small"/>
+	<SCRIPT	id="textarea"		src="../common/textarea.amx"	type="binary/small"/>
+	<SCRIPT id="trim_tex"		src="../common/trim_tex.amx"    	type="binary/small" />
+   	<SCRIPT	id="dialogbox"		src="../dialogbox.amx"		type="binary/small" />
+
+	
+	<!-- TXTAREA -->
+	<!-- Skipline は下、上を押した際に一度に動かすカーソルの量 -->
+	<!-- Widthはテキストエリアの幅、画面を超えると、画面外にWindowが飛び出すので注意 -->
+	<!-- Visibleは、テキストエリアの表示行数、画面を越えて表示可能なので注意 -->
+	<!-- また、Visibleは空白行も含むので、空白行も1行として数えること -->
+	<!-- 感覚的に、今のフォントサイズだとMAX14行かなあ -->
+	<TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="82" y="100" z="0" valign="center">
+	<LINE></LINE>
+	<LINE>@@IMG src="../images/new.png" x="130" y="-5" w="51" h="23"@@■11.11.2002</LINE>
+	<LINE>@@ACTION number="1"@@Canal Namco Atualizado.</LINE>
+	<LINE>Boletim das últimas novidades da série Ridge Racer!</LINE>
+	<LINE></LINE>
+	<LINE>■11.09.2002</LINE>
+	<LINE>@@ACTION number="2"@@Canal SCEJ Atualizado.</LINE>
+	<LINE>Inscrições abertas para a versão beta online de MinGOL!</LINE>
+	<LINE></LINE>
+	<LINE>■11.03.2002</LINE>
+	<LINE>@@ACTION number="3"@@Canal Konami Atualizado.</LINE>
+	<LINE>Comece a baixar a versão de teste do novo "Metal Gear Solid 4"!</LINE>
+	<LINE></LINE>
+	<LINE>Teste de Caracteres Especiais</LINE>
+	<LINE>©®æúĎĢĶËßó</LINE>
+	<LINE></LINE>
+	</TEXTAREA>
+
+	<!-- リンク -->
+	<LINK	id="ln_back"		href="../main.xml" LnkNum="1" />
+
+	<!-- アクション設定 -->
+	<ACTION number="1" group="link" href="http://psbb.rd-namco.com/namco-ch/namco.xml" />
+    	<ACTION number="2" group="link" href="http://bb-scej.scei.co.jp/scej/main.xml" />
+    	<ACTION number="3" group="link" href="http://ch0.konami-psbb.net/ch0/konami.xml" />
+
+	<!-- Ringに記述するラベル、MAX 3行 -->
+	<TEXT	id="menu_item_0"	group="menu_item"	value="Informações Recentes (*Esta página é apenas para amostra)"   />
+	
+</RESOURCE>

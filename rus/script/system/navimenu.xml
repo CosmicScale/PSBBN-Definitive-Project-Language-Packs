@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE version="1.1" screen_w="640" screen_h="480" xmlns="http://www.scei.co.jp/bn/2002/">
+
+	<SCRIPT id="main" src="navimenu/navimenu.amx" type="binary/small"/>
+	<SCRIPT id="focus" src="../parts/focus.amx" type="binary/small"/>
+	<SCRIPT id="list" src="navimenu/list.amx" type="binary/small"/>
+	<SCRIPT id="earth" src="navimenu/earth.amx" type="binary/small"/>
+
+	<!-- テクスチャ - текстуры -->
+
+	<IMG id="title_tex" src="navimenu/texture/title.tm2" />
+	<IMG id="earth_tex" src="navimenu/texture/earth128.tm2" />
+	<IMG id="earth_back" src="navimenu/texture/earth_back.tm2" />
+	<IMG id="earth_fore" src="navimenu/texture/earth_fore.tm2" />
+
+	<!-- リンク - линк (што) ака Адрес -->
+	<LINK id="home" href="../top.xml" />
+	<LINK id="mailer" href="../mailer/main.xml" />
+	<LINK id="mailerwrite" href="../mailer/write.xml" />
+	<LINK id="about" href="about.xml" />
+
+	<!-- トップメニューも飛び先 - прыжок на главный экран -->
+	<TEXT id="top_menu_id" value="GROUP-TOPMENU" />
+
+	<!-- メニュー -->
+	<LIST id="navi_menu" >
+		<!--TEXT id="msgcom_navi_reload" value="Перезагрузить/Обновить" /-->
+		<TEXT id="msgcom_navi_topmenu" value="На главный экран" />
+		<TEXT id="msgcom_navi_mailer" value="Почтовый клиент" />
+		<TEXT id="msgcom_navi_about" value="О PlayStation®BB Navigator" />
+	</LIST>
+
+	<LIST id="option_menu" >
+		<TEXT id="msgcom_navi_remove_shortcut" value="Удалить из меню навигации" />
+	</LIST>
+
+	<LIST id="category" >
+		<TEXT id="msgcom_navi_shortcut_category_game" value="Игровой канал" />
+	</LIST>
+
+	<TEXT id="msgcom_navi_optionmenu_title" value="Опции" />
+	<TEXT id="msgcom_navi_delete_ask" value="Убрать из меню навигации?" />
+	<TEXT id="megcom_common_yes" value="Да" />
+	<TEXT id="megcom_common_no" value="Нет" />
+<!-- RUS Translation by Pey, 2022-2023, based on jap scripts -->
+</RESOURCE>
+

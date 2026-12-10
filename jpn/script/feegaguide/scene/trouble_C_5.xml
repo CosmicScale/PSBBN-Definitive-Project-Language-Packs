@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  困ったときは(feega)　2003.4.22  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" scrollbar="true" skipline="1" width="380.0" visible="13" x="270" y="110" z="0"  >
+	<LINE>Q.03</LINE>
+	<LINE>  feegaに関するお問い合わせ、サービス購入手続きに</LINE>
+	<LINE>  ついて(Q.01～Q.02に該当しない場合)</LINE>
+	<LINE></LINE>
+	<LINE>A.03</LINE>
+	<LINE>  →feegaカスタマーセンターへお問い合わせください。</LINE>
+	<LINE></LINE>
+	<LINE>    feegaカスタマーセンター</LINE>
+	<LINE>    ◆電話でお問い合わせの場合</LINE>
+	<LINE>    TEL 045-650-2386 10:00～18:00(年中無休)</LINE>
+	<LINE>    ※feega-ID、共通問合せ番号、受付番号およびエラー</LINE>
+	<LINE>      表示の内容などをお手元にご用意ください。</LINE>
+	<LINE></LINE>
+	<LINE>    ◆メールでお問い合わせの場合</LINE>
+	<LINE>    メールアドレス feega@sfi.sony.co.jp</LINE>
+	<LINE>    ※必ず、共通問合せ番号、氏名、ご連絡先(自宅また</LINE>
+	<LINE>      は携帯電話番号)、およびメールアドレスを記載し</LINE>
+	<LINE>      てください。</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0"@@    【ご注意】</LINE>
+	<LINE>    ・ゲームの内容や"PlayStation 2"についてのお問</LINE>
+	<LINE>      い合わせには対応できません。</LINE>
+	<LINE>    ・feega-IDおよびパスワードを忘れた場合は、メール</LINE>
+	<LINE>      ではなく、必ず電話でお問い合わせください。</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="trouble_B_3.xml" LnkNum="3"/>
+
+    <TEXT  id="menu_item_0" group="menu_item" value="Q.03" />
+    <TEXT  id="menu_item_1" group="menu_item" value="" />
+    <TEXT  id="menu_item_2" group="menu_item" value="" />
+    <TEXT  id="menu_item_3" group="menu_item" value="" />
+    <TEXT  id="menu_item_4" group="menu_item" value="" />
+    <TEXT  id="menu_item_5" group="menu_item" value="" />
+
+</RESOURCE>

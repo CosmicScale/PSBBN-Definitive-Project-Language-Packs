@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Um E-Mails zu empfangen, wählen Sie im E-Mail-Menü "Senden/</LINE>
+	<LINE>Empfangen" und drücken Sie die &btn_enter;-Taste. Wählen Sie dann den</LINE>
+	<LINE>Punkt "Empfangen" aus.</LINE>
+	<LINE></LINE>
+	<LINE>Empfangene E-Mails werden in der Liste der empfangenen E-Mails</LINE>
+	<LINE>gespeichert. Wählen Sie mit der Oberen oder Unteren Pfeiltaste</LINE>
+	<LINE>die E-Mail aus, die Sie lesen möchten, und drücken Sie die</LINE>
+	<LINE>&btn_enter;-Taste.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Hinweis】</LINE>
+	<LINE>・Bei HTML E-Mails werden einige Inhalte möglicherweise nicht</LINE>
+	<LINE>  korrekt angezeigt.</LINE>
+	<LINE>・E-Mails, die in einer anderen Sprache als Japanisch oder</LINE>
+	<LINE>  Englisch verfasst sind, werden möglicherweise nicht korrekt</LINE>
+	<LINE>	angezeigt.</LINE>
+	<LINE>・E-Mails mit einer Größe von mehr als 512 Kilobyte können nicht</LINE>
+	<LINE>	empfangen werden.</LINE>
+	<LINE>・Wenn eine empfangene E-Mail einen Anhang enthält, können Sie</LINE>
+	<LINE>  den Anhang weder öffnen noch mit einem Anhang antworten. Sie</LINE>
+	<LINE>  können die E-Mail jedoch mit dem Anhang weiterleiten. Wenn</LINE>
+	<LINE>  Wenn Sie die E-Mail jedoch als Entwurf speichern, wird der</LINE>
+	<LINE>  Anhang gelöscht. Wenn Sie eine E-Mail mit einem Anhang</LINE>
+	<LINE>	weiterleiten möchten, speichern Sie diese nicht als Entwurf.</LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Tipps】</LINE>
+	<LINE>Sie können den Text empfangener, gesendeter und nicht gesendeter</LINE>
+	<LINE>E-Mails vergrößern. Wählen Sie dafür die gewünschte E-Mail aus der</LINE>
+	<LINE>E-Mail-Liste aus und drücken Sie die &btn_enter;-Taste. Drücken Sie die</LINE>
+	<LINE>△-Taste und wählen Sie im Optionsmenü den Punkt "Zeichendarstellung</LINE>
+	<LINE>umschalten". Sie können nun die Schriftgröße des Textes vergrößern</LINE>
+	<LINE>oder auf die ursprüngliche Größe zurücksetzen.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_43.xml" LnkNum="5"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="E-mails empfangen/lesen" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Realize configurações de rede e teste de conexão para o</LINE>
+	<LINE>"PlayStation 2".</LINE>
+	<LINE>Para aproveitar plenamente as funções do "PlayStation BB</LINE>
+	<LINE>Navigator", certifique-se de fazer as configurações, conectar-se à</LINE>
+	<LINE>rede e usar sempre a versão mais recente.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Confirmar/Alterar◆</LINE>
+	<LINE>Você pode verificar e alterar as configurações que fez.</LINE>
+	<LINE>Se você quiser cancelar as configurações de rede que foram feitas</LINE>
+	<LINE>na primeira inicialização após a instalação do "PlayStation BB</LINE>
+	<LINE>Navigator" e configurá-las mais tarde, use este item.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Observação】</LINE>
+	<LINE>・Faça as configurações de rede de acordo com os materiais</LINE>
+	<LINE>  fornecidos pelo seu Provedor de Serviços de Internet.</LINE>
+	<LINE>・Dependendo do software que utiliza a rede, como jogos, pode ser</LINE>
+	<LINE>  necessário configurar a rede com esse software.</LINE>
+	<LINE>  Para detalhes, consulte o manual de instruções de cada</LINE>
+	<LINE>  software.</LINE>
+	<LINE>・As configurações do roteador são armazenadas no roteador. Se</LINE>
+	<LINE>  desejar verificar ou alterar o conteúdo, use a tela de configuração</LINE>
+	<LINE>  do roteador.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Sobre as Configurações do Roteador◆</LINE>
+	<LINE>Se necessário, você pode configurar o roteador a partir do</LINE>
+	<LINE>"PlayStation BB Navigator". Para detalhes sobre as configurações,</LINE>
+	<LINE>consulte o manual de instruções do seu dispositivo e os materiais</LINE>
+	<LINE>fornecidos pelo seu Provedor de Serviços de Internet.</LINE>
+	<LINE>Para encerrar a configuração do roteador, selecione "Arquivo" no</LINE>
+	<LINE>canto superior esquerdo da tela de configuração do roteador. </LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Observação】</LINE>
+	<LINE>Os números de porta usados principalmente pelo "PlayStation BB</LINE>
+	<LINE>Navigator" são 80, 443, 8080. Alguns softwares, como jogos que</LINE>
+	<LINE>usam a rede, podem exigir um número de porta dedicado. Para</LINE>
+	<LINE>detalhes, consulte o manual de instruções de cada software. </LINE>
+	<LINE></LINE>
+	<LINE>◆Sobre a entrada de caracteres nas configurações do roteador</LINE>
+	<LINE>Opere o teclado na tela com um Controle Analógico</LINE>
+	<LINE>(DUALSHOCK 2)</LINE>
+	<LINE></LINE>
+	<LINE>・Controle Analógico (DUALSHOCK 2)</LINE>
+	<LINE>@@IMG src="../images/router_controller_&btn_enter_name;.png" x="0" y="0" w="502" h="169"@@</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE>・Teclado na tela</LINE>
+	<LINE>@@IMG src="../images/router_SW_KBD.png" x="0" y="0" w="502" h="240"@@</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Dicas】</LINE>
+	<LINE>Também pode ser operado com um mouse USB. Clique em uma</LINE>
+	<LINE>tecla no teclado na tela com um mouse USB.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Teste de Conexão◆</LINE>
+	<LINE>Você pode fazer um teste de conexão para ver se consegue se</LINE>
+	<LINE>conectar à rede corretamente.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Observação】</LINE>
+	<LINE>O teste de conexão pode falhar se a linha estiver ocupada. Se isso</LINE>
+	<LINE>acontecer, aguarde um pouco e tente novamente.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_53.xml" LnkNum="2"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Configurações de Rede" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

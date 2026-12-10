@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+	<SCRIPT id="main" src="file:/opt0/bn/script/game/boot_game3.amx" type="binary/small"/>
+	<SCRIPT id="focus" src="file:/opt0/bn/script/parts/focus.amx" type="binary/small"/>
+	<SCRIPT id="confirm_d" src="file:/opt0/bn/script/parts/confirm_d.amx" type="binary/small"/>
+	<SCRIPT id="confirm_moment" src="file:/opt0/bn/script/parts/confirm_moment.amx" type="binary/small"/>
+	<SCRIPT id="scroll_bar" src="file:/opt0/bn/script/parts/scroll_bar.amx" type="binary/small"/>
+	<SCRIPT id="confirm_yesno2" src="file:/opt0/bn/script/game/confirm_yesno2.amx" type="binary/small"/>
+	<SCRIPT id="notice" src="file:/opt0/bn/script/game/notice.amx" type="binary/small"/>
+
+	<TEXT id="msggame_warn_wait"	value='Kérlek várj, amíg a játék elindul...' />
+	<TEXT id="msggame_warn_wait2"	value='' />
+	<TEXT id="msggame_warn_console_power"	value='Ne kapcsold ki a PlayStation®2-t.' />
+	<TEXT id="msggame_warn_console_disctray"	value='Ne nyisd ki a lemez tálcát.' />
+	<TEXT id="msggame_execdisc_loadingfail"	value='A lemez betöltése sikertelen.' />
+	<TEXT id="msggame_execdisc_insertdisc"	value='Kérlek tegyél be egy lemezt.' />
+	<TEXT id="msggame_execdisc_wrongdisc"	value='Hibás lemez.' />
+	<TEXT id="msggame_execdisc_nostart"	value='Ez a játék nem indul.' />
+	<TEXT id="msggame_execdisc_dataerr1"	value='Ez az adat hibás.' />
+	<TEXT id="msggame_execdisc_dataerr2"	value='Kérlek töröld.' />
+	<TEXT id="msggame_execdisc_nodisc"	value='Nincs lemez.' />
+	<TEXT id="msggame_exechdd_fail_illigal"	value='Érvénytelen adat.' />
+	<TEXT id="msggame_exechdd_disc"	value='A játék indításához lemez szükséges.' />
+	<TEXT id="msggame_detecting_disc1"	value='Lemez betöltése...' />
+	<TEXT id="msggame_detecting_disc2"	value='Egy idő után válassza ki újra a játékot.' />
+	<TEXT id="msggame_detecting_disc3"	value='' />
+	<TEXT id="msggame_navimenu_game_notfound"	value='Játék nem található.' />
+
+	<TEXT id="msggame_notice_play"		value='Lejátszás' />
+	<TEXT id="msggame_notice_notplay"	value='Ne játszd le' />
+
+</RESOURCE>

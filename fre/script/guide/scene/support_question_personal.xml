@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+	<SCRIPT	id="main"	src="../text_nofocus.amx"		type="binary/small"/>
+	<SCRIPT	id="focus"	src="../common/focus.amx"		type="binary/small"/>
+	<SCRIPT	id="scroll_bar"	src="../common/scroll_bar.amx"	type="binary/small"/>
+	<SCRIPT	id="textarea"	src="../common/textarea.amx"	type="binary/small"/>
+   	<SCRIPT	id="dialogbox"	src="../dialogbox.amx"		type="binary/small" />
+
+		<TEXTAREA id="textvalue" skipline="1" scrollbar="false" width="346.0" visible="9" x="82" y="100" z="0" fontsize="13">
+			<LINE>En ce qui concerne le traitement des informations personnelles,</LINE>
+			<LINE>veuillez consulter le "Manuel d'instructions" joint à l'unité</LINE>
+			<LINE>PlayStation BB", notre site web (http://www.playstation.jp/info/)</LINE>
+			<LINE>ou contacter le centre d'information.</LINE>
+			<LINE></LINE>
+			<LINE>Sony Computer Entertainment Inc.</LINE>
+			<LINE>Centre d'information    0570-000-929</LINE>
+			<LINE>Pour les téléphones portables et PHS 03-3475-7444</LINE>
+			<LINE>(horaires d'ouverture : 10h00 à 18h00)</LINE>
+		</TEXTAREA>
+
+	<!-- リンク -->
+	<LINK	id="ln_back"		href="support_question.xml" LnkNum = "2" />
+	
+	<!-- Ringに記述するラベル、MAX 3行 -->
+	<TEXT	id="menu_item_2"	group="menu_item"	value="À propos des informations personnelles"  />
+	
+</RESOURCE>

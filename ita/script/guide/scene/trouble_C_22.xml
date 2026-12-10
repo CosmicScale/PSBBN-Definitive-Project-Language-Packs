@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  困ったときは　2004.5.28  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" scrollbar="true" skipline="1" width="380.0" visible="13" x="270" y="110" z="0" fontsize="13" >
+	<LINE>Domanda. 26</LINE>
+	<LINE>Se la situazione non migliora anche dopo aver eseguito</LINE>
+	<LINE>l'operazione corrispondente al sintomo, corrispondente</LINE>
+	<LINE>al Domanda. 01, o se nessuno dei sintomi si applica</LINE>
+	<LINE></LINE>
+	<LINE>Risposta. 26</LINE>
+	<LINE>Dal menu utilità, eseguire le seguenti operazioni:</LINE>
+	<LINE></LINE>
+	<LINE>→Eseguire la diagnosi e la riparazione da "Diagnosi e riparazione</LINE>
+	<LINE> di PlayStation BB Unit"</LINE>
+	<LINE></LINE>
+	<LINE>Durante la riparazione, le cartelle e i dati danneggiati</LINE>
+	<LINE>potrebbero essere eliminati.</LINE>
+	<LINE></LINE>
+	<LINE>Se la diagnosi e la riparazione non aiutano</LINE>
+	<LINE>→Reinstallare da "Installazione di "PlayStation BB Navigator"".</LINE>
+	<LINE></LINE>
+	<LINE>La reinstallazione di "PlayStation BB Navigator" non eliminerà né</LINE>
+	<LINE>modificherà i dati o le impostazioni salvati nell'unità "PlayStation BB".</LINE>
+	<LINE></LINE>
+	<LINE>Ancora non funziona?</LINE>
+	<LINE>→Inizializza da "Inizializza l'unità "PlayStation BB"".</LINE>
+	<LINE></LINE>
+	<LINE>Se si inizializza l'unità "PlayStation BB", tutti i dati e il</LINE>
+	<LINE>software salvati nell'unità "PlayStation BB" verranno eliminati.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0"@@【Note】</LINE>
+	<LINE>Per maggiori dettagli sulle operazioni del menu utilità e sulle precauzioni,</LINE>
+	<LINE>fare riferimento al manuale di istruzioni di "PlayStation BB Navigator".</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="trouble_B_3.xml" LnkNum="26"/>
+
+    <TEXT  id="menu_item_0" group="menu_item" value="Domanda. 26" />
+    <TEXT  id="menu_item_1" group="menu_item" value="" />
+    <TEXT  id="menu_item_2" group="menu_item" value="" />
+    <TEXT  id="menu_item_3" group="menu_item" value="" />
+    <TEXT  id="menu_item_4" group="menu_item" value="" />
+    <TEXT  id="menu_item_5" group="menu_item" value="" />
+
+</RESOURCE>

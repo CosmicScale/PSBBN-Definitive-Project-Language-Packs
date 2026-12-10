@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  必ずお読みください　2004.5.28  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Neste guia do "PlayStation BB", a unidade de disco rígido</LINE>
+	<LINE>dedicada para "PlayStation 2" e o adaptador de rede dedicado</LINE>
+	<LINE>para "PlayStation 2" são coletivamente referidos como</LINE>
+	<LINE>"PlayStation BB Unit".</LINE>
+	<LINE></LINE>
+	<LINE>・Ao usar, por favor, cumpra os "Termos de Uso do</LINE>
+	<LINE>  'PlayStation BB Navigator'" neste guia ou o "Contrato de</LINE>
+	<LINE>  Licença" no verso da embalagem do disco do "PlayStation BB</LINE>
+	<LINE>  Navigator".</LINE>
+	<LINE>・Para proteger seus dados contra perda ou danos, faça uma</LINE>
+	<LINE>  cópia do Memory Card (8MB) dedicado ao "PlayStation 2" ou</LINE>
+	<LINE>  de quaisquer dados que possam ser salvos em um Memory Card.</LINE>
+	<LINE>・A reprodução total ou parcial do "PlayStation BB Navigator"</LINE>
+	<LINE>　(incluindo manuais de instrução, etc.) e obras fornecidas para</LINE>
+	<LINE>　este, bem como a modificação e distribuição destas obras sem a</LINE>
+	<LINE>　permissão do detentor dos direitos, adaptação, exibição pública,</LINE>
+	<LINE>　execução pública, transmissão pública (incluindo radiodifusão,</LINE>
+	<LINE>　transmissão por fio e disponibilização para transmissão),</LINE>
+	<LINE>  comunicação pública de tal obra transmitida publicamente</LINE>
+	<LINE>  ou empréstimo é proibida por lei.</LINE>
+	<LINE>・Observe que, se os dados forem perdidos ou danificados por</LINE>
+	<LINE>  algum motivo, eles não poderão ser recuperados ou reparados.</LINE>
+	<LINE>  Não seremos responsabilizados por qualquer perda ou dano</LINE>
+	<LINE>  de dados.</LINE>
+	<LINE>・A menos que aprovado de outra forma pela Empresa ou quando</LINE>
+	<LINE>  a isenção de responsabilidade não for permitida por lei, a</LINE>
+	<LINE>  Empresa não será responsável por quaisquer danos ou despesas</LINE>
+	<LINE>  incorridos pelo cliente.</LINE>
+    </TEXTAREA>
+
+    <LINK id="ln_back" href="kanarazu_B_3.xml" LnkNum="2"/>
+
+    <TEXT  id="menu_item_01" group="menu_item"  value="Antes de Usar" />
+    <TEXT  id="menu_item_02" group="menu_item"  value="" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

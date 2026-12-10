@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>È possibile immettere caratteri utilizzando la tastiera</LINE>
+	<LINE>visualizzata sullo schermo (tastiera su schermo).</LINE>
+	<LINE>Utilizzare un controller analogico (DUALSHOCK 2) per</LINE>
+	<LINE>utilizzare la tastiera su schermo. Le funzioni di base</LINE>
+	<LINE>della tastiera su schermo sono le seguenti:</LINE>
+	<LINE></LINE>
+	<LINE>@@IMG src="../images/SW_KBD_A.png" x="0" y="0" w="498" h="419"@@</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE>・Elenco delle operazioni del controller analogico (DUALSHOCK 2):</LINE>
+	<LINE>@@IMG src="../images/SW_KBD_B_&btn_enter_name;.png" x="0" y="0" w="502" h="608"@@</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE>◆Inserimento caratteri (per l'inserimento di caratteri hiragana)</LINE>
+	<LINE> Selezionare la voce per l'inserimento dei caratteri e premere</LINE>
+	<LINE> il pulsante &btn_enter; per visualizzare la tastiera su schermo. Per inserire</LINE>
+	<LINE> i caratteri, selezionare un carattere (tasto) con i tasti freccia</LINE>
+	<LINE> e premere il pulsante &btn_enter;. Premere il pulsante START per confermare.</LINE>
+	<LINE> Per convertire, inserire i caratteri e premere il pulsante △.</LINE>
+	<LINE> Selezionare il kanji corretto e premere il pulsante &btn_enter;.</LINE>
+	<LINE> Dopo aver inserito i caratteri, premere il pulsante START.</LINE>
+	<LINE> La tastiera su schermo si chiude.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Suggerimenti】</LINE>
+	<LINE>・Se commetti un errore, usa il pulsante □ (elimina il carattere</LINE>
+	<LINE> immediatamente prima del cursore) o il pulsante R1 + il pulsante □</LINE>
+	<LINE> (elimina il carattere immediatamente dopo il cursore) per eliminare</LINE>
+	<LINE> il carattere, quindi inserisci il carattere corretto.</LINE>
+	<LINE>・Per inserire katakana, lettere, numeri e simboli, premere il</LINE>
+	<LINE> pulsante SELECT per cambiare la parte superiore del tasto.</LINE>
+	<LINE>・I kanji non visualizzati nell'elenco dei candidati alla conversione</LINE>
+	<LINE> possono essere selezionati dall'elenco dei tasti 「☆」.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Note】</LINE>
+	<LINE>・Se il tipo di carattere è visualizzato in rosso, non può</LINE>
+	<LINE> essere convertito.</LINE>
+	<LINE>・Quando si digitano caratteri con la tastiera USB, la tastiera</LINE>
+	<LINE> su schermo scompare. Per visualizzarla nuovamente, premere</LINE>
+	<LINE> il pulsante &btn_enter; nella schermata di inserimento dei caratteri.</LINE>
+	<LINE>・Il metodo di funzionamento della tastiera su schermo è diverso</LINE>
+	<LINE> solo per le impostazioni del router nelle Impostazioni Rete.</LINE>
+	<LINE> Per maggiori dettagli sulle operazioni della tastiera su schermo</LINE>
+	<LINE> durante la configurazione delle impostazioni del router, vedere</LINE>
+	<LINE> "Impostazioni Rete" in "Configurazione del Sistema" in</LINE>
+	<LINE> questa Guida operativa.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_8.xml" LnkNum="2"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Tastiera su schermo" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

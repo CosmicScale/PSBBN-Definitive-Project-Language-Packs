@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2003.4.11  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="15" margin="5" valign="center">
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆新規でメールを作成して送信する◆</LINE>
+	<LINE>メールメニューで「メールの作成」を選び、&btn_enter;ボタンを押します。宛</LINE>
+	<LINE>先、件名、本文を設定します。メールが完成したら、「送信」を選び</LINE>
+	<LINE>&btn_enter;ボタンを押します。</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆返信/転送する◆</LINE>
+	<LINE>メールを選び、△ボタンを押します。オプションメニューの「返信」</LINE>
+	<LINE>または「転送」から操作します。</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆メールを編集する◆</LINE>
+	<LINE>ドラフトとして保存したメールを編集するには、ドラフトの一覧で編</LINE>
+	<LINE>集したいメールを選び、&btn_enter;ボタンを押します。</LINE>
+	<LINE>送信済みまたは未送信のメールを編集するには、編集したいメールを</LINE>
+	<LINE>選び、△ボタンを押します。オプションメニューの「編集」から操作</LINE>
+	<LINE>します。</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆未送信メールを送信する◆</LINE>
+	<LINE>送信に失敗したメールは、未送信メールの一覧に保存されます。</LINE>
+	<LINE>未送信メールを送信するには、メールを選び△ボタンを押します。</LINE>
+	<LINE>オプションメニューの「送信」から操作します。</LINE>
+	<LINE>未送信のメールをまとめて送信することもできます。メールメニュー</LINE>
+	<LINE>で「送受信」を選び、&btn_enter;ボタンを押します。「未送信メールの全件送</LINE>
+	<LINE>信」から操作します。</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【ヒント】</LINE>
+	<LINE>・アドレス帳から宛先を指定するには、宛先を設定するフィールドを</LINE>
+	<LINE>  選んだ状態で△ボタンを押します。オプションメニューの「アドレ</LINE>
+	<LINE>  ス帳の参照」から操作します。</LINE>
+	<LINE>・宛先に複数のメールアドレスを入力する場合は、半角のカンマで区</LINE>
+	<LINE>  切ってください。</LINE>
+	<LINE>・編集中のメールをドラフトとして保存するには、メールの作成また</LINE>
+	<LINE>  は編集画面で&btn_back;ボタンを押します。作業を中断するか確認する画面</LINE>
+	<LINE>  で「はい」を選び、&btn_enter;ボタンを押します。次にドラフトとして保存</LINE>
+	<LINE>  するか確認する画面で「はい」を選び、&btn_enter;ボタンを押します。メー</LINE>
+	<LINE>  ルがドラフトの一覧に保存されます。</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_43.xml" LnkNum="4"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="メールを書く/送信する" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

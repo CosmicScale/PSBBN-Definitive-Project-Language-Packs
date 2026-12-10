@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  必ずお読みください　2003.5.1  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Restrictions due to copyright protection in OpenMG X</LINE>
+	<LINE></LINE>
+	<LINE>Music Channel uses the copyright protection technology</LINE>
+	<LINE>"OpenMG X" developed by Sony Corporation as a mechanism</LINE>
+	<LINE>for copyright protection of music content. In order to handle</LINE>
+	<LINE>copyrighted music data on "PlayStation 2", OpenMG X uses</LINE>
+	<LINE>advanced encryption technology according to SDMI</LINE>
+	<LINE>conventions. Therefore, please understand that there are the</LINE>
+	<LINE>following restrictions when using this service.</LINE>
+	<LINE></LINE>
+	<LINE>・Music data saved to the "PlayStation BB Unit" using Music</LINE>
+	<LINE>　Channel cannot be played back even if copied to another</LINE>
+	<LINE>　"PlayStation 2".</LINE>
+	<LINE></LINE>
+	<LINE>・Music data transferred (checked out) from a "PlayStation</LINE>
+	<LINE>  2" to an external device/media cannot be played back even if</LINE>
+	<LINE>  copied to another "PlayStation 2".</LINE>
+	<LINE></LINE>
+	<LINE>・Music data that has been transferred (checked out) to an</LINE>
+	<LINE>  external device/media can only be transferred (checked in)</LINE>
+	<LINE>  to the original PlayStation 2.</LINE>
+	<LINE></LINE>
+	<LINE>・Regarding usage rules for music data If usage rules are</LINE>
+	<LINE>　added to music data at the will of the copyright holder or</LINE>
+	<LINE>　service provider, only operations that comply with these</LINE>
+	<LINE>  rules will be possible. In the case of music data such as</LINE>
+	<LINE>  music CDs that do not have usage conditions attached, only</LINE>
+	<LINE>  operations according to the SDMI Basic Rules (Default</LINE>
+	<LINE>  Usage Rules) are possible.</LINE>
+	<LINE>  According to this basic rule, "the number of check-outs per</LINE>
+	<LINE>  piece of music data is limited to 3".</LINE>
+	<LINE></LINE>
+	<LINE>・Music data that cannot be handled by MUSIC CHANNEL</LINE>
+	<LINE>  due to SDMI regulations, MUSIC CHANNEL cannot handle</LINE>
+	<LINE>  music data embedded with copy prohibition signals.</LINE>
+	<LINE></LINE>
+	<LINE>・Music Channel Upgrade Music Channel is based on the</LINE>
+	<LINE>  current SDMI conventions. If this rule changes to a new one</LINE>
+	<LINE>  in the future, some features of Music Channel may not be</LINE>
+	<LINE>  available. In this case, we plan to provide an upgrade.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="kanarazu_B_3.xml" LnkNum="6"/>
+
+    <TEXT  id="menu_item_01" group="menu_item"  value="Restrictions Due to Copyright Protection" />
+    <TEXT  id="menu_item_02" group="menu_item"  value="" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

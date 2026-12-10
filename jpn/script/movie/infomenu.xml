@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+	<SCRIPT id="main" src="infomenu.amx" type="binary/small"/>
+
+	<SCRIPT id="general_menu" src="../parts/general_menu.amx" type="binary/small"/>
+	<SCRIPT id="info_item" src="../parts/info_item.amx" type="binary/small"/>
+	<SCRIPT id="info_thumb" src="../parts/info_thumb.amx" type="binary/small"/>
+	<SCRIPT id="scroll_bar" src="../parts/scroll_bar.amx" type="binary/small"/>
+	<SCRIPT id="focus" src="../parts/focus.amx" type="binary/small"/>
+	<SCRIPT id="progress_bar" src="../parts/progress_bar.amx" type="binary/small"/>
+	<SCRIPT id="progress_window" src="../parts/progress_window.amx" type="binary/small"/>
+	<SCRIPT id="window" src="../parts/window.amx" type="binary/small"/>
+	<SCRIPT id="confirm_d" src="../parts/confirm_d.amx" type="binary/small"/>
+
+	<IMG id="default_icon" group="" src="../../data/tex/default_icon/Movie.tm2"/>
+	<IMG id="default_album_icon" group="" src="../../data/tex/default_icon/Movie_Album.tm2"/>
+	<IMG id="disc_icon" group="" src="../../data/tex/disc_icon.tm2"/>
+
+	<TEXT id="album_info"	group="menu_title"  value="情報"  subgroup="ainfo_item" />
+	<TEXT id="INFO_TITLE"	group="ainfo_item" value="アルバム名" clickable="on" edit="string" 					retgroup="menu_title" retid="album_info" />
+	<TEXT id="INFO_SIZE"	group="ainfo_item" value="サイズ" edit="disable"
+					retgroup="menu_title" retid="album_info" />
+	<TEXT id="INFO_DATE"	group="ainfo_item" value="作成日時" edit="disable"
+					retgroup="menu_title" retid="album_info" />
+	<TEXT id="INFO_CONT"	group="ainfo_item" value="ムービー数" edit="disable"
+					retgroup="menu_title" retid="album_info" />
+
+	<TEXT id="favalbum_info"	group="menu_title"  value="情報"  subgroup="fainfo_item" />
+	<TEXT id="INFO_TITLE"	group="fainfo_item" value="アルバム名" clickable="on" edit="string" 					retgroup="menu_title" retid="favalbum_info" />
+	<TEXT id="INFO_SIZE"	group="fainfo_item" value="サイズ" edit="disable"
+					retgroup="menu_title" retid="favalbum_info" />
+	<TEXT id="INFO_DATE"	group="fainfo_item" value="作成日時" edit="disable"
+					retgroup="menu_title" retid="favalbum_info" />
+	<TEXT id="INFO_CONT"	group="fainfo_item" value="ムービー数" edit="disable"
+					retgroup="menu_title" retid="favalbum_info" />
+
+	<TEXT id="info"	group="menu_title"  value="情報"  subgroup="info_item" />
+	<TEXT id="INFO_ALBUM"	group="info_item" value="アルバム名" edit="disable"
+					retgroup="menu_title" retid="info" />
+	<TEXT id="INFO_TITLE"	group="info_item" value="タイトル" clickable="on" edit="string" 					retgroup="menu_title" retid="info" />
+	<TEXT id="INFO_SIZE"	group="info_item" value="サイズ" edit="disable"
+					retgroup="menu_title" retid="info" />
+	<TEXT id="INFO_DATE"	group="info_item" value="作成日時" edit="disable"
+					retgroup="menu_title" retid="album_info" />
+	<TEXT id="INFO_PTIME"	group="info_item" value="再生時間" edit="disable"
+					retgroup="menu_title" retid="info" />
+
+	<TEXT id="fav_info"	group="menu_title"  value="情報"  subgroup="finfo_item" />
+	<TEXT id="INFO_ALBUM"	group="finfo_item" value="アルバム名" edit="disable"
+					retgroup="menu_title" retid="fav_info" />
+	<TEXT id="INFO_TITLE"	group="finfo_item" value="タイトル" edit="disable"
+					retgroup="menu_title" retid="fav_info" />
+	<TEXT id="INFO_SIZE"	group="finfo_item" value="サイズ" edit="disable"
+					retgroup="menu_title" retid="fav_info" />
+	<TEXT id="INFO_DATE"	group="finfo_item" value="作成日時" edit="disable"
+					retgroup="menu_title" retid="fav_info" />
+	<TEXT id="INFO_PTIME"	group="finfo_item" value="再生時間" edit="disable"
+					retgroup="menu_title" retid="fav_info" />
+
+	<TEXT id="msgutil_info_datatype_unknown"	value='未分類' />
+	<TEXT id="msgutil_info_datatype_broken"	value='破損データ' />
+	<TEXT id="msgutil_info_datatype"	value='一般データ' />
+	<TEXT id="msgutil_info_datatype_picture"	value='画像データ' />
+	<TEXT id="msgutil_info_datatype_movie"	value='動画データ' />
+
+	<TEXT id="msgmovie_info_size_byte"	value='%d バイト' />
+	<TEXT id="msgmovie_info_size_kiro"	value='%d キロバイト' />
+	<TEXT id="msgmovie_info_size_mega1"	value='%d メガバイト' />
+	<TEXT id="msgmovie_info_size_mega2"	value='%d,%03d メガバイト' />
+
+	<TEXT id="msgmovie_menu_hdd" group="albummenu" value='コレクション' />
+	<TEXT id="msgmovie_menu_dvd" group="albummenu" value='ディスク' />
+	<TEXT id="msgmovie_menu_fav" group="albummenu" value='お気に入り' />
+	<TEXT id="msgmovie_favalbum"	value='お気に入り' />
+	<TEXT id="msgmovie_libalbum"	value='アルバム' />
+	<TEXT id="msgmovie_albumname"	value='アルバム名' />
+	<TEXT id="msgmovie_album_del_ask"	value='アルバムを削除しますか？' />
+	<TEXT id="msgmovie_album_del_ask_entity" value="アルバムをPlayStation®BB Unitから削除します。お気に入りに登録したムービーも同時に削除されます。" /> 
+	<TEXT id="msgmovie_album_del_ask_entity2" value="よろしいですか？" /> 
+	<TEXT id="msgmovie_album_del" value="削除中です..." /> 
+	<TEXT id="msgmovie_album_del_complete" value="削除が完了しました｡" /> 
+	<TEXT id="msgmovie_album_del_fail" value="削除に失敗しました｡" /> 
+	<TEXT id="msgmovie_regmovie_empty" value="追加するムービーがありません。" /> 
+	<TEXT id="msgmovie_move_noalbum"	value='移動先がありません。' />
+
+	<TEXT id="msgmovie_btn_enter"	value='決定' />
+	<TEXT id="msgmovie_btn_back"	value='戻る' />
+	<TEXT id="msgmovie_btn_option"	value='オプション' />
+	<TEXT id="msgmovie_btn_display"	value='チャンネル' />
+	<TEXT id="msgmovie_common_yes"	value='はい' />
+	<TEXT id="msgmovie_common_no"	value='いいえ' />
+	<TEXT id="msgmovie_common_cancel"	value='中断' />
+	<TEXT id="msgmovie_common_ok"	value='OK' />
+	<TEXT id="msgmovie_ch_movie"	value='ムービーチャンネル' />
+	<TEXT id="MOVIE-FAVORITE"	value='お気に入り' />
+	<TEXT id="MOVIE-NEWCOMMER"	value='新作情報' />
+	<TEXT id="msgmovie_menu_hdd"	value='コレクション' />
+	<TEXT id="msgmovie_menu_dvd"	value='ディスク' />
+	<TEXT id="msgmovie_menuhdd_option"	value='オプション' />
+	<TEXT id="msgmovie_menuhdd_add_favorite"	value='お気に入りへ追加' />
+	<TEXT id="msgmovie_menuhdd_move"	value='移動' />
+	<TEXT id="msgmovie_menuhdd_delete"	value='削除' />
+	<TEXT id="msgmovie_menuhdd_info"	value='情報' />
+	<TEXT id="msgmovie_movie_del_ask"	value='ムービーを削除しますか？' />
+	<TEXT id="msgmovie_movie_del_ask_entity"	value='ムービーをPlayStation®BB Unitから削除します。お気に入りに登録したムービーも同時に削除されます。' />
+	<TEXT id="msgmovie_movie_del_ask_entity2"	value='よろしいですか？' />
+	<TEXT id="msgmovie_movie_del_ask_wrong"	value='この破損データを削除しますか？' />
+	<TEXT id="msgmovie_movie_del"	value='削除中です...' />
+	<TEXT id="msgmovie_movie_del_complete"	value='削除が完了しました。' />
+	<TEXT id="msgmovie_movie_del_fail"	value='削除に失敗しました。' />
+	<TEXT id="msgmovie_movie_del_cannot"	value='ムービーの削除ができません。' />
+	<TEXT id="msgmovie_album_del_ask"	value='このアルバム内のすべてのムービーを削除しますか？' />
+	<TEXT id="msgmovie_album_del_ask_entity1"	value='アルバムをPlayStation®BB Unitから削除します。お気に入りに登録したムービーも同時に削除されます。' />
+	<TEXT id="msgmovie_album_del_ask_entity2"	value='よろしいですか？' />
+	<TEXT id="msgmovie_album_del"	value='削除中です...' />
+	<TEXT id="msgmovie_album_del_complete"	value='削除が完了しました｡' />
+	<TEXT id="msgmovie_album_del_fail"	value='削除に失敗しました｡' />
+	<TEXT id="msgmovie_move_title"	value='移動先の選択' />
+	<TEXT id="msgmovie_move_ask"	value='移動しますか？' />
+	<TEXT id="msgmovie_move"	value='移動中です...' />
+	<TEXT id="msgmovie_move_complete"	value='移動が完了しました。' />
+	<TEXT id="msgmovie_move_fail"	value='移動に失敗しました。' />
+	<TEXT id="msgmovie_move_fail_max"	value='これ以上移動できません。移動先のアルバムから不要なムービーを削除してください。' />
+	<TEXT id="msgmovie_move_nodevice"	value='移動先がありません。' />
+	<TEXT id="msgmovie_add_title"	value='追加先の選択' />
+	<TEXT id="msgmovie_add"	value='追加中です...' />
+	<TEXT id="msgmovie_add_complete"	value='追加が完了しました。' />
+	<TEXT id="msgmovie_add_fail"	value='追加に失敗しました。' />
+	<TEXT id="msgmovie_add_warn_filemax"	value='これ以上追加できません。お気に入りから不要なムービーを削除してください。' />
+	<TEXT id="msgmovie_add_warn_data_none"	value='追加するムービーがありません。' />
+	<TEXT id="msgmovie_add_album_title"	value='アルバムの作成' />
+	<TEXT id="msgmovie_add_album"	value='アルバムの作成中です...' />
+	<TEXT id="msgmovie_add_album_complete"	value='アルバムの作成が完了しました。' />
+	<TEXT id="msgmovie_add_album_fail"	value='アルバムの作成に失敗しました。' />
+	<TEXT id="msgmovie_add_album_fail_max"	value='これ以上アルバムを作成できません。不要なアルバムを削除してください。' />
+	<TEXT id="msgmovie_add_album_new"	value='新しいアルバム' />
+	<TEXT id="msgmovie_hdd_reading"	value='データ読み込み中...' />
+	<TEXT id="msgmovie_hdd_none"	value='データがありません｡' />
+	<TEXT id="msgmovie_hdd_none_album"	value='このアルバムにはデータがありません。' />
+	<TEXT id="msgmovie_hdd_corrupt"	value='壊れているムービーが見つかりました｡' />
+	<TEXT id="msgmovie_hdd_nosupport"	value='このフォーマットはサポートされていません｡' />
+	<TEXT id="msgmovie_execdisc_dataerr1"	value='このデータには異常があります。' />
+	<TEXT id="msgmovie_execdisc_dataerr2"	value='削除してください。' />
+	<TEXT id="msgmovie_dvd_reading"	value='ディスク読み込み中...' />
+	<TEXT id="msgmovie_dvd_none"	value='ディスクがありません｡' />
+	<TEXT id="msgmovie_dvd_error"	value='ディスクが読めません｡' />
+	<TEXT id="msgmovie_dvd_notplay"	value='再生できないディスクです。' />
+	<TEXT id="msgmovie_dvd_noboot"	value='DVDプレーヤーが起動できませんでした。' />
+	<TEXT id="msgmovie_warn_wait"	value='ムービーが再生されるまでしばらくお待ち' />
+	<TEXT id="msgmovie_warn_wait2"	value='ください。' />
+	<TEXT id="msgmovie_warn_console_power"	value='PlayStation®2の電源を切らないでください。' />
+	<TEXT id="msgmovie_warn_console_disctray"	value='ディスクトレイを開けないでください。' />
+	<TEXT id="msgmovie_input_fail_noname"	value='名前が入力されていません。' />
+	<TEXT id="msgmovie_input_trackname"	value='ムービー情報を入れてください｡' />
+	<TEXT id="msgmovie_input_movie_name"	value='ムービー名を入れてください。' />
+	<TEXT id="msgmovie_input_fail_charcter"	value='使用できない文字が含まれています｡' />
+	<TEXT id="msgmovie_input_fail_longname"	value='名前が長すぎます｡' />
+	<TEXT id="msgmovie_input_fail_none"	value='名前がありません｡' />
+	<TEXT id="msgmovie_input_fail_nochange"	value='この項目は変更できません｡' />
+	<TEXT id="msgmovie_hddimport_copy_found1"	value='ネットワークからダウンロードした' />
+	<TEXT id="msgmovie_hddimport_copy_found2"	value='コンテンツが見つかりました。' />
+	<TEXT id="msgmovie_hddimport_copy_ask1"	value='取り込みますか？' />
+	<TEXT id="msgmovie_hddimport_copy"	value='取り込み中です...' />
+	<TEXT id="msgmovie_hddimport_copy_complete"	value='取り込みが完了しました。' />
+	<TEXT id="msgmovie_hddimport_copy_fail"	value='取り込みに失敗しました。' />
+	<TEXT id="msgmovie_dev_dvdvideo"	value='DVDビデオ' />
+	<TEXT id="msgmovie_dev_dvdplayer"	value='DVDプレーヤー' />
+	<TEXT id="msgmovie_add_ask"	value='#お気に入りへ追加しますか？' />
+	<TEXT id="msgmovie_add_album_ask"	value='#アルバムを作成しますか？' />
+
+</RESOURCE>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>You can change or check the basic settings for using the Mail</LINE>
+	<LINE>application, settings related to e-mail creation, and server</LINE>
+	<LINE>settings.</LINE>
+	<LINE>Select "Settings" in the E-mail Menu.</LINE>
+	<LINE></LINE>
+	<LINE>◆Receive Settings</LINE>
+	<LINE>・Check for mail</LINE>
+	<LINE>  Set the timing for automatically checking whether new e-mail</LINE>
+	<LINE>  has arrived at the server. If there is new e-mail, an icon will be</LINE>
+	<LINE>  displayed on the upper right of the screen to notify you.</LINE>
+	<LINE>・Notification sound</LINE>
+	<LINE>  Set whether to notify with sound when new e-mail arrives at</LINE>
+	<LINE>  the server. </LINE>
+	<LINE>・Mail size limit</LINE>
+	<LINE>  Only e-mails with a size smaller than the set size can be</LINE>
+	<LINE>  received.</LINE>
+	<LINE></LINE>
+	<LINE>◆Compose Settings</LINE>
+	<LINE>・Signature</LINE>
+	<LINE>  Set a signature that is automatically added to outgoing</LINE>
+	<LINE>  e-mails.</LINE>
+	<LINE>  You can also create your own custom signature.</LINE>
+	<LINE>・Quote original message</LINE>
+	<LINE>  Sets whether replies includes the body of the original</LINE>
+	<LINE>  e-mail.</LINE>
+	<LINE></LINE>
+	<LINE>◆Advanced Server Settings</LINE>
+	<LINE>・Authentication method</LINE>
+	<LINE>  Set when you want to send and receive e-mail using APOP.</LINE>
+	<LINE>・Keep incoming mail on server</LINE>
+	<LINE>  Set whether to leave received e-mail on the server.</LINE>
+	<LINE>・SMTP port number</LINE>
+	<LINE>・POP3 port number</LINE>
+	<LINE>・POP before SMTP</LINE>
+	<LINE>・SMTP AUTH</LINE>
+	<LINE>　　・SMTP AUTH username</LINE>
+	<LINE>　　・Password</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Tips】</LINE>
+	<LINE>By default, the SMTP port number is set to 25 and the POP3</LINE>
+	<LINE>port number is set to 110.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_43.xml" LnkNum="6"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Change Settings" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

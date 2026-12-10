@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド・用語解説(feega)　2003.5.7  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="false" width="346.0" visible="14" x="270" y="200" z="0" fontsize="12"  valign="center">
+    <LINE>Informations de carte de crédit utilisées pour le paiement. Si vous</LINE>
+    <LINE>achetez un forfait continu, vous devez enregistrer les informations</LINE>
+    <LINE>de votre carte de crédit auprès de feega. Sony Finance</LINE>
+    <LINE>International Co. Ltd. confirmera auprès de la compagnie de carte</LINE>
+    <LINE>de crédit si la carte de crédit enregistrée est valide ou</LINE>
+    <LINE>invalide au moment de l'enregistrement et à intervalles réguliers</LINE>
+    <LINE>après l'enregistrement.</LINE>
+    <LINE>Si la carte de crédit enregistrée s'avère invalide pendant que vous</LINE>
+    <LINE>utilisez le forfait continu, votre utilisation du contenu/service pour</LINE>
+    <LINE>ce forfait continu sera suspendue jusqu'à ce que vous</LINE>
+    <LINE>enregistriez une autre carte de crédit valide.</LINE>
+    <LINE>De plus, vous pouvez vérifier/modifier les informations de votre carte</LINE>
+    <LINE>de crédit à tout moment en sélectionnant "Vérifier/Modifier</LINE>
+    <LINE>les détails d'inscription feega" dans le menu feega.</LINE>
+    </TEXTAREA>
+    
+    <!-- リンク -->
+    <LINK id="ln_back" href="term_C_12.xml" LnkNum="5"/>
+
+    <TEXT  id="menu_item_03" group="menu_item"  value="Informations de carte de crédit" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

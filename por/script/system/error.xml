@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE version="1.1" xmlns="http://www.scei.co.jp/bn/2002/" screen_w="640" screen_h="480">
+
+	<SCRIPT id="main" src="error.amx" type="binary/small"/>
+	<SCRIPT id="confirm_err" src="../parts/confirm_err.amx" type="binary/small"/>
+	<SCRIPT id="confirm_d" src="../parts/confirm_d.amx" type="binary/small"/>
+
+	<TEXT id="msgcom_error_read" value="Falha ao carregar a página.\n(%ERRORNO)" />
+	<TEXT id="msgcom_error_reload" value="Falha ao recarregar a página.\n(%ERRORNO)" />
+	<TEXT id="msgcom_error_description" value="Há um erro na descrição da página.\n(%ERRORNO)" />
+	<TEXT id="msgcom_error_runtime" value="Ocorreu um erro ao exibir a página." />
+	<TEXT id="msgcom_error_old_version" value="O PlayStation®BB Navigator não é o mais recente.\nPor favor, atualize para visualizar a página.\n(%ERRORNO)" />
+	<TEXT id="msgcom_error_network_connect_verify" value="Falha ao carregar a página.\nCertifique-se de que o cabo de rede esteja conectado.\nVerifique os dados em &quot;Confirmar/Alterar&quot; no menu de rede e tente a conexão."/>
+	<TEXT id="msgcom_error_network_update" value="Falha ao carregar a página.\nPor favor, atualize o PlayStation®BB Navigator."/>
+
+	<TEXT id="msgcom_error_read_cancel" value="O carregamento da página foi interrompido." />
+	<TEXT id="msgcom_error_network_timeout" value="Tempo esgotado." />
+
+	<TEXT id="msgcom_error_http" value="Erro HTTP" />
+	<TEXT id="msgcom_error_system" value="Erro do sistema" />
+	<TEXT id="msgcom_error_internal" value="Erro interno" />
+
+    <TEXT id="text_error_solution-1006" value="Certifique-se de que suas configurações de rede estão corretas." />
+
+</RESOURCE>

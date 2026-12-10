@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  用語解説　2003 5.8  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="false" width="346.0" visible="13" x="270" y="200" z="0" fontsize="13" valign="center">
+	<LINE>Die Bitrate gibt die Informationsrate pro Sekunde an. Diese</LINE>
+	<LINE>wird in "bps" (Bits per second) gemessen.</LINE>
+	<LINE></LINE>
+	<LINE>Die Klangqualität und Größe eines Titels variiert je nach</LINE>
+	<LINE>Bitrate. Im Music Channel können Sie beim exportieren von</LINE>
+	<LINE>Titeln zwischen folgenden Bitraten wählen:132 kbit/s, 105 kbit/s</LINE>
+	<LINE>oder 66 kbit/s. Beispielsweise bedeutet 105 kbps, dass pro</LINE>
+	<LINE>Sekunde 105.000 Bit an Informationen übertragen werden.</LINE>
+	<LINE>Je höher diese Zahl ist, desto mehr Informationen stehen für</LINE>
+	<LINE>die Wiedergabe der Musik zur Verfügung. Somit bietet im Allgemeinen</LINE>
+	<LINE>105 kbps eine bessere Audioqualität als 66 kbps und 132 kbps</LINE>
+	<LINE>eine bessere Audioqualität als 105 kbps.</LINE>
+	<LINE>Je höher die Bitrate, desto größer ist jedoch die Musikdatei.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="term_B_3.xml" LnkNum="18"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Bitrate" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

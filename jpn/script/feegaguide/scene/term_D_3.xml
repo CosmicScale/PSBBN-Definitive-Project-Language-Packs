@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド・用語解説(feega)　2003.5.7  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="false" width="346.0" visible="13" x="270" y="200" z="0"  valign="center">
+	<LINE>「feega(フィーガ)」とは、株式会社ソニーファイナンス</LINE>
+	<LINE>インターナショナルが提供する簡単・便利な会員制認証</LINE>
+	<LINE>サービスおよびネットワーク課金サービスです。</LINE>
+	<LINE>feegaに入会すると、feegaに対応したゲームなどのコン</LINE>
+	<LINE>テンツ/サービスに対して、簡単に料金の支払いを行うこ</LINE>
+	<LINE>とができます。なお、feegaを利用して購入できる有料</LINE>
+	<LINE>コンテンツ/サービスの料金の回収は、株式会社ソニー</LINE>
+	<LINE>ファイナンスインターナショナルがコンテンツ/サービス</LINE>
+	<LINE>提供元から受託して行います。</LINE>
+	<LINE></LINE>
+	<LINE>「feega」およびfeegaロゴは、株式会社ソニー</LINE>
+	<LINE>ファイナンスインターナショナルの登録申請中の商標です</LINE>
+	<LINE>(2003年6月現在)。</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="term_C_3.xml" LnkNum="1"/>
+
+    <TEXT  id="menu_item_03" group="menu_item"  value="feegaとは" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

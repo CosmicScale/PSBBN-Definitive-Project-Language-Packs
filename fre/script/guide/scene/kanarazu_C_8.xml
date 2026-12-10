@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  必ずお読みください　2003.5.1  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Restrictions dues à la protection des droits d'auteur dans OpenMG X</LINE>
+	<LINE></LINE>
+	<LINE>La chaîne musicale utilise la technologie de protection des</LINE>
+	<LINE>droits d'auteur "OpenMG X" développée par Sony Corporation</LINE>
+	<LINE>comme mécanisme de protection des droits d'auteur sur le</LINE>
+	<LINE>contenu musical. Afin de gérer les données musicales protégées</LINE>
+	<LINE>par des droits d'auteur sur la "PlayStation 2", OpenMG X utilise</LINE>
+	<LINE>une technologie de cryptage avancée conforme aux conventions</LINE>
+	<LINE>SDMI. Par conséquent, veuillez comprendre qu'il existe les</LINE>
+	<LINE>restrictions suivantes lors de l'utilisation de ce service.</LINE>
+	<LINE></LINE>
+	<LINE>・Les données musicales enregistrées sur l'unité "PlayStation BB"</LINE>
+	<LINE>  via la chaîne musicale ne peuvent pas être lues même si elles sont</LINE>
+	<LINE>  copiées sur une autre "PlayStation 2".</LINE>
+	<LINE></LINE>
+	<LINE>・Les données musicales transférées (extraites) d'une "PlayStation 2"</LINE>
+	<LINE>  vers un appareil/média externe ne peuvent pas être lues même si</LINE>
+	<LINE>  elles sont copiées sur une autre "PlayStation 2".</LINE>
+	<LINE></LINE>
+	<LINE>・Les données musicales qui ont été transférées (extraites) vers</LINE>
+	<LINE>  un appareil/média externe ne peuvent être transférées (enregistrées)</LINE>
+	<LINE>  que sur la "PlayStation 2" d'origine.</LINE>
+	<LINE></LINE>
+	<LINE>・Concernant les règles d'utilisation des données musicales : si des</LINE>
+	<LINE>  règles d'utilisation sont ajoutées à des données musicales à la</LINE>
+	<LINE>  volonté du titulaire des droits d'auteur ou du fournisseur de services,</LINE>
+	<LINE>  seules les opérations qui respectent ces règles seront possibles. Dans</LINE>
+	<LINE>  le cas de données musicales telles que les CD de musique qui n'ont</LINE>
+	<LINE>  pas de conditions d'utilisation, seules les opérations conformes aux</LINE>
+	<LINE>  règles de base SDMI (règles d'utilisation par défaut) sont possibles.</LINE>
+	<LINE>  Selon cette règle de base, "le nombre d'extractions par morceau de</LINE>
+	<LINE>  musique est limité à 3".</LINE>
+	<LINE></LINE>
+	<LINE>・Données musicales non gérables par la CHAÎNE MUSICALE en</LINE>
+	<LINE>  raison des réglementations SDMI : la CHAÎNE MUSICALE ne peut</LINE>
+	<LINE>  pas gérer les données musicales contenant des signaux d'interdiction de copie.</LINE>
+	<LINE></LINE>
+	<LINE>・Mise à jour de la chaîne musicale : la chaîne musicale est basée sur</LINE>
+	<LINE>  les conventions SDMI actuelles. Si cette règle passe à une nouvelle</LINE>
+	<LINE>  version à l'avenir, certaines fonctionnalités de la chaîne musicale</LINE>
+	<LINE>  pourraient ne pas être disponibles. Dans ce cas, nous prévoyons</LINE>
+	<LINE>  de fournir une mise à jour.</LINE>
+	</TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="kanarazu_B_3.xml" LnkNum="6"/>
+
+	<TEXT  id="menu_item_01" group="menu_item"  value="Restrictions dues à la protection des droits d'auteur" />
+    <TEXT  id="menu_item_02" group="menu_item"  value="" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

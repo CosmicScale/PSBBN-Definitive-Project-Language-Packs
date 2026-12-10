@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+	<SCRIPT id="main" src="browser_thumb.amx" type="binary/small"/>
+	<LINK id="bg" href="../common/bg.xml" />
+	<LINK id="infomenu" href="browser_infomenu.xml" />
+	<TEXT id="box" group="" value="■" />
+
+	<SCRIPT id="general_menu"		src="../parts/general_menu.amx"		type="binary/small"/>
+	<SCRIPT id="label_item"			src="browser_label_item.amx"		type="binary/small"/>
+	<SCRIPT id="label_texture"		src="browser_label_texture.amx"		type="binary/small"/>
+	<SCRIPT id="scroll_bar"			src="browser_scroll_bar.amx"		type="binary/small"/>
+	<SCRIPT id="radio_button_v"		src="../parts/radio_button_v.amx"	type="binary/small"/>
+	<SCRIPT id="toolbar"			src="../parts/toolbar.amx"			type="binary/small"/>
+	<SCRIPT id="focus"				src="../parts/focus.amx"			type="binary/small"/>
+	<SCRIPT id="focus_box"			src="browser_focus_box.amx"		type="binary/small"/>
+	<SCRIPT id="device_image" src="../parts/device_image.amx" type="binary/small"/>
+
+	<SCRIPT id="progress_bar"		src="../parts/progress_bar.amx"		type="binary/small"/>
+	<SCRIPT id="progress_window"	src="browser_progress_window.amx"	type="binary/small"/>
+	<SCRIPT id="window"				src="../parts/window.amx"			type="binary/small"/>
+	<SCRIPT id="confirm_ok"			src="browser_confirm_d.amx"			type="binary/small"/>
+	<SCRIPT id="confirm_yesno"		src="browser_confirm_yesno.amx"		type="binary/small"/>
+
+	<SCRIPT id="grid" src="browser_grid.amx" type="binary/small"/>
+	<SCRIPT id="fileinfo" src="browser_fileinfo.amx" type="binary/small"/>
+
+	<IMG id="album_icon" src="texture/album.tm2" />
+	<IMG id="song_icon" src="texture/song.tm2" />
+
+	<LINK id="Back"	href="file:/opt0/bn/script/utility/browser.xml" />
+
+	<MENUGROUP id="option_menu" datatype="xml" menutype="label" menustyle="right" >
+	    <TITLE id="option_menu" label="Options" />
+	    <ITEM id="ccopy" label="Copy" />
+	    <ITEM id="cmove" label="Move" />
+	    <ITEM id="cdelete" label="Delete" />
+	    <ITEM id="cinfomation" label="Information" />
+	</MENUGROUP>
+
+	<TEXT id="text_MKDIR"		value="Create Folder" />
+<!-- -->
+	<TEXT id="label_TITLE"		value="Title" />
+<!-- -->
+
+	<TEXT id="msgtop_btn_enter"	value='Enter'/>
+	<TEXT id="msgutil_btn_enter"	value='Enter'/>
+	<TEXT id="msgutil_btn_back"	value='Back'/>
+	<TEXT id="msgutil_btn_ver"	value='Options'/>
+	<TEXT id="msgutil_common_yes"	value='Yes'/>
+	<TEXT id="msgutil_common_no"	value='No'/>
+	<TEXT id="msgutil_common_cancel"	value='Cancel'/>
+	<TEXT id="msgutil_common_ok"	value='OK'/>
+	<TEXT id="msgutil_topmenu_mcmanager"	value='Save Data Utility'/>
+
+	<TEXT id="msgutil_savedata_menu_hdd"	value='Folders'/>
+	<TEXT id="msgutil_savedata_menu_mc"	value='Memory Cards'/>
+	<TEXT id="msgutil_savedata_chmenu_makefolder"	value='Create Folder'/>
+	<TEXT id="msgutil_savedata_optmenuhdd_option"	value='Options'/>
+	<TEXT id="msgutil_savedata_optmenuhdd_delete"	value='Delete'/>
+	<TEXT id="msgutil_savedata_optmenuhdd_info"	value='Information'/>
+	<TEXT id="msgutil_savedata_optmenumc_option"	value='Options'/>
+	<TEXT id="msgutil_savedata_optmenumc_copy"	value='Copy'/>
+	<TEXT id="msgutil_savedata_optmenumc_rename"	value='Rename'/>
+	<TEXT id="msgutil_savedata_optmenumc_move"	value='Move'/>
+	<TEXT id="msgutil_savedata_optmenumc_delete"	value='Delete'/>
+	<TEXT id="msgutil_savedata_optmenumc_info"	value='Information'/>
+	<TEXT id="msgutil_savedata_optmenuvmc_option"	value='Options'/>
+	<TEXT id="msgutil_savedata_optmenuvmc_copy"	value='Copy'/>
+	<TEXT id="msgutil_savedata_optmenuvmc_move"	value='Move'/>
+	<TEXT id="msgutil_savedata_optmenuvmc_delete"	value='Delete'/>
+	<TEXT id="msgutil_savedata_optmenuvmc_info"	value='Information'/>
+
+	<TEXT id="msgutil_mcdel_wait"	value='Do not remove the Memory Card.'/>
+	<TEXT id="msgutil_hddcopy_overwrite_wait"	value='Do not turn off the PlayStation®2.'/>
+	<TEXT id="msgutil_warn_wait"	value='Please wait...'/>
+	<TEXT id="msgutil_vmccopy_device_select"	value='Select Destination'/>
+	<TEXT id="msgutil_vmccopy_ask"	value='Copy this data?'/>
+	<TEXT id="msgutil_vmccopy"	value='Copying...'/>
+	<TEXT id="msgutil_vmccopy_complete"	value='Copy completed.'/>
+	<TEXT id="msgutil_vmccopy_fail"	value='Copy failed.'/>
+	<TEXT id="msgutil_vmccopy_nospace"	value='Cannot copy to this destination due to insufficient free space.'/>
+	<TEXT id="msgutil_vmccopy_nospace_delete"	value='Insufficient free space. Please delete some data.'/>
+	<TEXT id="msgutil_vmccopy_morefile"	value='Cannot copy any more data.'/>
+	<TEXT id="msgutil_mccopy_decision"	value='Please select a destination.'/>
+	<TEXT id="msgutil_mccopy_prohibit_"	value='This data cannot be copied.'/>
+	<TEXT id="msgutil_mccopy_overwrite"	value='This data already exists at the selected destination. Do you want to overwrite it?'/>
+	<TEXT id="msgutil_mccopy_prohibit_media"	value='Cannot copy to this destination.'/>
+	<TEXT id="msgutil_mcform_ask"	value='Do you want to format this Memory Card?'/>
+	<TEXT id="msgutil_mcform_wait"	value='Formatting Memory Card...'/>
+	<TEXT id="msgutil_mcform_fail"	value='Failed to format Memory Card.'/>
+	<TEXT id="msgutil_mcform_unform"	value='Memory Card is not formatted.'/>
+	<TEXT id="msgutil_mcform_unform_ask"	value='Do you want to format this Memory Card?'/>
+	<TEXT id="msgutil_mcform_unform_wait"	value='Formatting Memory Card...'/>
+	<TEXT id="msgutil_mcform_unform_complete"	value='Memory Card formatted.'/>
+	<TEXT id="msgutil_hddcopy_datamany"	value='Cannot copy this amount of data.'/>
+	<TEXT id="msgutil_hddcopy_longname"	value='This title is too long.'/>
+	<TEXT id="msgutil_hddcopy_rename"	value='Please enter a different title.'/>
+	<TEXT id="msgutil_hddcopy_samedata"	value='Data with this title already exists.'/>
+	<TEXT id="msgutil_hddcopy_nodevice"	value='No destination available.'/>
+	<TEXT id="msgutil_hddcopy_error1"	value='%s'/>
+	<TEXT id="msgutil_hddcopy_error4"	value='to proceed.'/>
+	<TEXT id="msgutil_hddcopy_error2"	value='is corrupted.'/>
+	<TEXT id="msgutil_hddcopy_error3"	value='You must delete it in order'/>
+	<TEXT id="msgutil_hddcopy_complete_prohibit"	value='Copy prohibited data could not be copied.'/>
+	<TEXT id="msgutil_hddcopy_fail_media"	value='Cannot copy to this destination.'/>
+	<TEXT id="msgutil_hddcopy_overwrite_ask"	value='This data already exists at the selected destination. Do you want to overwrite it?'/>
+	<TEXT id="msgutil_vmcmove_device_select"	value='Select Destination'/>
+	<TEXT id="msgutil_vmcmove_ask"	value='Move this data?'/>
+	<TEXT id="msgutil_vmcmove"	value='Moving...'/>
+	<TEXT id="msgutil_vmcmove_complete"	value='Move completed.'/>
+	<TEXT id="msgutil_vmcmove_fail"	value='Move failed.'/>
+	<TEXT id="msgutil_vmcmove_nospace"	value='Cannot move to this destination due to insufficient free space.'/>
+	<TEXT id="msgutil_vmcmove_morefile"	value='Cannot move any more data.'/>
+	<TEXT id="msgutil_hddmove_datamany"	value='Cannot move this amount of data.'/>
+	<TEXT id="msgutil_hddmove_rename"	value='Please enter a new title.'/>
+	<TEXT id="msgutil_hddmove_prohibit"	value='This data cannot be moved.'/>
+	<TEXT id="msgutil_hddmove_prohibit_media"	value='Cannot move to this destination.'/>
+	<TEXT id="msgutil_hddmove_nodevice"	value='No destination available.'/>
+	<TEXT id="msgutil_hddmove_overwrite_ask"	value='This data already exists at the selected destination. Do you want to overwrite it?'/>
+	<TEXT id="msgutil_hddmove_overwrite_form_ask"	value='Do you want to initialize this destination?'/>
+	<TEXT id="msgutil_hddmove_overwrite_form_wait"	value='Initializing destination...'/>
+	<TEXT id="msgutil_vmcdel_ask"	value='Are you sure you want to delete this data?'/>
+	<TEXT id="msgutil_vmcdel"	value='Deleting...'/>
+	<TEXT id="msgutil_vmcdel_complete"	value='Delete completed.'/>
+	<TEXT id="msgutil_vmcdel_fail"	value='Delete failed.'/>
+	<TEXT id="msgutil_mcdel_prohibit"	value='This data cannot be deleted.'/>
+	<TEXT id="msgutil_hddrename_input"	value='Please enter a title.'/>
+	<TEXT id="msgutil_hddrename_wait"	value='Renaming...'/>
+	<TEXT id="msgutil_hddrename_complete"	value='Rename completed.'/>
+	<TEXT id="msgutil_hddrename_fail" value='Rename failed.'/>
+	<TEXT id="msgutil_hddrename_nodata"	value='No title has been entered.'/>
+	<TEXT id="msgutil_hddrename_samedata"	value='A folder with this title already exists.'/>
+	<TEXT id="msgutil_hddrename_illigaldata"	value='This title contains invalid characters.'/>
+	<TEXT id="msgutil_hddrename_samesysdata"	value='System data with this title already exists.'/>
+	<TEXT id="msgutil_hdddelete1"	value='Delete this folder and all its data.'/>
+	<TEXT id="msgutil_hdddelete2"	value=''/>
+	<TEXT id="msgutil_hdddir_make_ask"	value='Create folder?'/>
+	<TEXT id="msgutil_hdddir_make_inputname"	value='Please enter a folder title.'/>
+	<TEXT id="msgutil_hdddir_make_wait"	value='Creating folder...'/>
+	<TEXT id="msgutil_hdddir_make_complete"	value='Folder created.'/>
+	<TEXT id="msgutil_hdddir_make_fail"	value='Failed to create folder.'/>
+	<TEXT id="msgutil_hdddir_make_max"	value='Cannot create any more folders. Please delete some folders.'/>
+	<TEXT id="msgutil_hdddir_rename_prohibit"	value='This folder cannot be renamed.'/>
+	<TEXT id="msgutil_hdddir_delete_prohibit"	value='This folder cannot be deleted.'/>
+	<TEXT id="msgutil_hdddir_new"	value='New Folder %d'/>
+	<TEXT id="msgutil_hdddir_copy"	value='Copy %d%s'/>
+	<TEXT id="msgutil_hdddir_delete_complete"	value='Delete completed.'/>
+	<TEXT id="msgutil_hdddir_delete_fail"	value='Delete failed.'/>
+	<TEXT id="msgutil_hdddir_nospace"	value='Cannot create this folder due to insufficient free space.'/>
+	<TEXT id="msgutil_hdddir_foldername"	value='Folder Title'/>
+	<TEXT id="msgutil_hddform_wait"	value='Initializing...'/>
+<!-- -->
+	<TEXT id="msgutil_devinfo_title"	value='Title'/>
+	<TEXT id="msgutil_devinfo_location"	value='Location'/>
+<!-- -->
+	<TEXT id="msgutil_devinfo_location_ps2"	value='PS2'/>
+	<TEXT id="msgutil_devinfo_location_mc"	value='Memory Card/'/>
+	<TEXT id="msgutil_devinfo_location_mcps2"	value='Memory Card (PS2)/'/>
+	<TEXT id="msgutil_devinfo_location_pocket"	value='PocketStation®/'/>
+	<TEXT id="msgutil_devinfo_location_vmc_e"	value='Virtual Memory Card/'/>
+	<TEXT id="msgutil_devinfo_location1"	value='1'/>
+	<TEXT id="msgutil_devinfo_location2"	value='2'/>
+	<TEXT id="msgutil_devinfo_location1a"	value='1-A'/>
+	<TEXT id="msgutil_devinfo_location2a"	value='2-A'/>
+	<TEXT id="msgutil_devinfo_nodata"	value='No data.'/>
+	<TEXT id="msgutil_devinfo_folder_none"	value='No folders.'/>
+	<TEXT id="msgutil_devinfo_mc_none1"	value='No Memory Cards'/>
+	<TEXT id="msgutil_devinfo_mc_none2"	value='are inserted.'/>
+	<TEXT id="msgutil_devinfo_unformat"	value='Uninitialized'/>
+	<TEXT id="msgutil_devinfo_audiocd"	value='Audio CD'/>
+<!-- -->
+	<TEXT id="msgutil_info_size"	value='File Size'/>
+<!-- -->
+	<TEXT id="msgutil_info_size_kbyte1"	value='%d KB'/>
+	<TEXT id="msgutil_info_size_kbyte2"	value='%d,%03d KB'/>
+	<TEXT id="msgutil_info_size_mbyte1"	value='%d MB'/>
+	<TEXT id="msgutil_info_size_mbyte2"	value='%d,%03d MB'/>
+	<TEXT id="msgutil_info_size_err"	value='Error Retrieving Size'/>
+	<TEXT id="msgutil_info_space"	value='Capacity'/>
+	<TEXT id="msgutil_info_freespace"	value='Free Space'/>
+	<TEXT id="msgutil_info_freespace_kbyte1"	value='Free Space: %4d KB'/>
+	<TEXT id="msgutil_info_freespace_kbyte2"	value='Free Space: %d,%03d KB'/>
+	<TEXT id="msgutil_info_freespace_mbyte1"	value='Free Space: %4d MB'/>
+	<TEXT id="msgutil_info_freespace_mbyte2"	value='Free Space: %d,%03d MB'/>
+	<TEXT id="msgutil_info_conting"	value='Calculating...'/>
+<!-- -->
+	<TEXT id="msgutil_info_datatype"	value='File Type'/>
+<!-- -->
+	<TEXT id="msgutil_info_datatype_saveps1"	value='Saved Data (PlayStation®)'/>
+	<TEXT id="msgutil_info_datatype_saveps2"	value='Saved Data (PlayStation®2)'/>
+	<TEXT id="msgutil_info_datatype_pocket"	value='Application (PocketStation®)'/>
+	<TEXT id="msgutil_info_datatype_setting"	value='Settings File (PlayStation®2)'/>
+	<TEXT id="msgutil_info_datatype_yourpsbb"	value='Your PlayStation®BB Navigator'/>
+	<TEXT id="msgutil_info_datatype_ps2software"	value='PlayStation®2 Software'/>
+	<TEXT id="msgutil_info_datatype_systemdrv_title"	value='System Driver'/>
+	<TEXT id="msgutil_info_datatype_systemdrv"	value='System Driver (PlayStation®2)'/>
+	<TEXT id="msgutil_info_datatype_systemdata"	value='System Data'/>
+	<TEXT id="msgutil_info_datatype_unknown"	value='Unknown'/>
+	<TEXT id="msgutil_info_datatype_broken"	value='Corrupted Data'/>
+	<TEXT id="msgutil_info_datatype_general"	value='General Data'/>
+	<TEXT id="msgutil_info_datatype_picture"	value='Image Data'/>
+	<TEXT id="msgutil_info_datatype_movie"	value='Video Data'/>
+	<TEXT id="msgutil_info_datatype_audio"	value='Music Data'/>
+	<TEXT id="msgutil_info_datatype_text"	value='Text Data'/>
+	<TEXT id="msgutil_info_datatype_html"	value='HTML'/>
+<!-- -->
+	<TEXT id="msgutil_info_date"	value='Last Updated'/>
+<!-- -->
+	<TEXT id="msgutil_info_date_num1"	value='%04d/%02d/%02d  %2d:%02d:%02d'/>
+	<TEXT id="msgutil_info_date_bar1"	value='----/--/--  --:--:--'/>
+	<TEXT id="msgutil_info_date_num2"	value='%02d/%02d/%04d  %2d:%02d:%02d'/>
+	<TEXT id="msgutil_info_date_bar2"	value='--/--/----  --:--:--'/>
+	<TEXT id="msgutil_info_date_num3"	value='%02d/%02d/%04d  %2d:%02d:%02d'/>
+	<TEXT id="msgutil_info_date_bar3"	value='--/--/----  --:--:--'/>
+	<TEXT id="msgutil_info_date_num11"	value='%04d/%02d/%02d  %2d:%02d:%02d %s'/>
+	<TEXT id="msgutil_info_date_bar11"	value='----/--/-- --:--:-- --'/>
+	<TEXT id="msgutil_info_date_num12"	value='%02d/%02d/%04d  %2d:%02d:%02d %s'/>
+	<TEXT id="msgutil_info_date_bar12"	value='--/--/---- --:--:-- --'/>
+	<TEXT id="msgutil_info_date_num13"	value='%02d/%02d/%04d  %2d:%02d:%02d %s'/>
+	<TEXT id="msgutil_info_date_bar13"	value='--/--/---- --:--:-- --'/>
+<!-- -->
+	<TEXT id="msgutil_info_ope"	value='File Protection'/>
+<!-- -->
+	<TEXT id="msgutil_info_ope_none"	value='None'/>
+	<TEXT id="msgutil_info_ope_copy_prohibit"	value='Copy Prohibited'/>
+	<TEXT id="msgutil_info_ope_move_prohibit"	value='Move Prohibited'/>
+	<TEXT id="msgutil_info_ope_delete_prohibit"	value='Delete Prohibited'/>
+	<TEXT id="msgutil_status_reading_data"	value='Loading data...'/>
+	<TEXT id="msgutil_status_reading_disc"	value='Reading disc...'/>
+	<TEXT id="msgutil_status_loading"	value='Loading...'/>
+	<TEXT id="msgutil_status_loading_fail"	value='The disc could not be read.'/>
+	<TEXT id="msgutil_status_dvdplayer"	value='DVD Player'/>
+	<TEXT id="msgutil_status_dvdplayer_fail"	value='The DVD Player could not be started.'/>
+
+	<TEXT id="msgutil_error_macadr"	value='Error Retrieving Data'/>
+	<TEXT id="msgutil_error_hdd2"	value='the PlayStation®BB Unit.'/>
+	<TEXT id="msgutil_error_hdd3"	value='Please restart the system.'/>
+	<TEXT id="msgutil_error_hdd1"	value='An error occurred while accessing'/>
+	<TEXT id="msgutil_error_fsck1" value='An error has occurred with the'/>
+	<TEXT id="msgutil_error_fsck2" value='contents of the PlayStation®BB Unit.'/>
+	<TEXT id="msgutil_error_fsck3" value='Please insert the PlayStation®BB Navigator'/>
+	<TEXT id="msgutil_error_fsck4" value='disc and run the diagnosis.'/>
+	<TEXT id="msgutil_error_copy"	value='Cannot copy this amount of data.'/>
+	<TEXT id="msgutil_error_smart1"	value='The PlayStation®BB Unit may be'/>
+	<TEXT id="msgutil_error_smart2"	value='damaged or malfunctioning.'/>
+	<TEXT id="msgutil_error_reinstall1"	value='An error has occurred with the'/>
+	<TEXT id="msgutil_error_reinstall2"	value='contents of the PlayStation®BB Unit.'/>
+	<TEXT id="msgutil_error_reinstall3"	value='Please reinstall using the'/>
+	<TEXT id="msgutil_error_reinstall4"	value='PlayStation®BB Navigator disc.'/>
+	<TEXT id="msgutil_error_data1"	value='This data is corrupted.'/>
+	<TEXT id="msgutil_error_data2"	value='Please delete it.'/>
+
+	<TEXT id="msgmusic_album_getinfo"	value='Loading data...'/>
+
+</RESOURCE>

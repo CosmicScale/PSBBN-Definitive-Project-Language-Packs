@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  困ったときは　2004.5.28  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" scrollbar="true" skipline="1" width="380.0" visible="13" x="270" y="110" z="0" fontsize="13" >
+	<LINE>Q.26</LINE>
+	<LINE>  Q.01 konnte durch die Anweisungen nicht gelöst werden oder</LINE>
+	<LINE>  das Problem passt zu keiner beschriebenen Situation.</LINE>
+	<LINE></LINE>
+	<LINE>A.26</LINE>
+	<LINE>Führen Sie im Utility-Menü folgende Schritte aus:</LINE>
+	<LINE></LINE>
+	<LINE>→Führen Sie eine Systemdiagnose über den Punkt "PlayStation</LINE>
+	<LINE> BB Adapter überprüfen und reparieren" aus.</LINE>
+	<LINE></LINE>
+	<LINE>Während der Reparatur können beschädigte Ordner und Daten</LINE>
+	<LINE>gelöscht werden.</LINE>
+	<LINE></LINE>
+	<LINE>Wenn die Systemdiagnose das Problem nicht behebt:</LINE>
+	<LINE>→Installieren Sie den PlayStation BB Navigator über den Punkt</LINE>
+	<LINE>"PlayStation BB Navigator installieren" erneut.</LINE>
+	<LINE></LINE>
+	<LINE>Bei einer Neuinstallation des PlayStation BB Navigators</LINE>
+	<LINE>werden die auf dem PlayStation BB Adapter gespeicherten Daten</LINE>
+	<LINE>und Einstellungen nicht gelöscht.</LINE>
+	<LINE></LINE>
+	<LINE>Wenn das Problem weiterhin besteht:</LINE>
+	<LINE>→Setzen Sie Ihren PlayStation BB Adapter über den Punkt</LINE>
+	<LINE> "PlayStation BB Navigator initialisieren" zurück.</LINE>
+	<LINE></LINE>
+	<LINE>Wenn Sie den PlayStation BB Adapter zurücksetzen, werden alle</LINE>
+	<LINE>auf dem PlayStation BB Adapter gespeicherten Daten und Einstellungen</LINE>
+	<LINE>gelöscht.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0"@@【Hinweis】</LINE>
+	<LINE>Weitere Informationen und Hinweise zur Bedienung des Utility-Menüs</LINE>
+	<LINE>finden Sie in der Bedienungsanleitung des PlayStation BB Navigators.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="trouble_B_3.xml" LnkNum="26"/>
+
+    <TEXT  id="menu_item_0" group="menu_item" value="Q.26" />
+    <TEXT  id="menu_item_1" group="menu_item" value="" />
+    <TEXT  id="menu_item_2" group="menu_item" value="" />
+    <TEXT  id="menu_item_3" group="menu_item" value="" />
+    <TEXT  id="menu_item_4" group="menu_item" value="" />
+    <TEXT  id="menu_item_5" group="menu_item" value="" />
+
+</RESOURCE>

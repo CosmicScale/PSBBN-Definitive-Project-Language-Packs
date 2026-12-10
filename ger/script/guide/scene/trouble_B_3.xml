@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  困ったときは　2004.5.28  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../qa.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" scrollbar="true" width="380.0" visible="13" x="270" y="100" z="0" fontsize="13" value="4;3;3;6;5;4;3;4;3;4;4;4;3;4;4;3;4;4;3;3;4;4;3;4;3;13;" >
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.01</LINE>
+	<LINE>  Ein auf meinem PlayStation BB Adapter installiertes Spiel</LINE>
+	<LINE>  kann nicht gestartet werden.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.02</LINE>
+	<LINE>  Verbindung zum Netzwerk oder Update nicht möglich</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.03</LINE>
+	<LINE>  Die Inhalte im Netzwerk können nicht angezeigt werden.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.04</LINE>
+	<LINE>  Die Meldung "Nicht genügend Speicherplatz verfügbar" wird</LINE>
+	<LINE>  angezeigt und es können keine Inhalte herunterladen oder</LINE>
+	<LINE>  installiert werden. Außerdem kann die E-Mail-Funktion nicht</LINE>
+	<LINE>	gestartet werden.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.05</LINE>
+	<LINE>  Die Meldung "DNAS-Authentifizierungsfehler" oder</LINE>
+	<LINE>  "Serverinformationen konnten nicht abgerufen werden" wird</LINE>
+	<LINE>	angezeigt.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.06</LINE>
+	<LINE>  Die Meldung "DNAS-Authentifizierung fehlgeschlagen" wird</LINE>
+	<LINE>	angezeigt.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.07</LINE>
+	<LINE>  Die verwendete IP- oder DNS-Adresse ist unbekannt.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.08</LINE>
+	<LINE>  In den Grundeinstellungen wird die Meldung "Fehler</LINE>
+	<LINE>  beim Abrufen der MAC-Adresse" angezeigt.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.09</LINE>
+	<LINE>  Alben, Spiele oder andere Inhalte werden nicht angezeigt</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.10</LINE>
+	<LINE>  Beim Nutzen des PlayStation BB Navigators sind manche</LINE>
+	<LINE>  Eingaben verzögert.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.11</LINE>
+	<LINE>  Das an den USB-Anschluss angeschlossene Gerät wird</LINE>
+	<LINE>  nicht erkannt.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.12</LINE>
+	<LINE>  Der im Music Channel ausgewählte Titel kann nicht</LINE>
+	<LINE>	wiedergegeben werden.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.13</LINE>
+	<LINE>  Es können keine Titel aus dem Music Channel exportiert werden.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.14</LINE>
+	<LINE>  Im Music Channel wird nicht angezeigt, wie viele Exports eines</LINE>
+	<LINE>  Titels noch verfügbar sind.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.15</LINE>
+	<LINE>  Die Titelnamen der aus dem Music Channel exportierten Titel</LINE>
+	<LINE>  wurde nicht auf die MD übertragen (bei Net MD).</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.16</LINE>
+	<LINE>  Titel können nicht in den Music Channel importiert werden.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.17</LINE>
+	<LINE>  Nach dem importieren eines Titels wurde die Anzahl an verfügbaren</LINE>
+	<LINE>  Exports nicht erhöht.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.18</LINE>
+	<LINE>  Beim Senden oder Empfangen von E-Mails ist ein Fehler</LINE>
+	<LINE>	aufgetreten.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.19</LINE>
+	<LINE>  Die E-Mail konnte nicht gesendet werden.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.20</LINE>
+	<LINE>  Das in der Liste der E-Mails angezeigte Datum ist falsch.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.21</LINE>
+	<LINE>  Beim nutzen eines Publisher Channels wird die Meldung</LINE>
+	<LINE>  "Bitte richten Sie Ihre E-Mail ein" angezeigt.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.22</LINE>
+	<LINE>  Beim Starten des PlayStation BB Navigators wird die Meldung</LINE>
+	<LINE>  "Es wurde ein inkompatibles Datum festgelegt." angezeigt.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.23</LINE>
+	<LINE>  Die PlayStation BB Navigator Disc kann nicht gestartet werden.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.24</LINE>
+	<LINE>  Beim Starten der PlayStation BB Navigator Disc wird die</LINE>
+	<LINE>  Meldung "Der PlayStation BB Adapter ist defekt" angezeigt.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.25</LINE>
+	<LINE>  Die PlayStation BB Navigator Disc ist defekt.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="55" g="180" b="255" a="1.0"@@ Q.26</LINE>
+	<LINE>  Q.01 konnte durch die Anweisungen nicht gelöst werden oder</LINE>
+	<LINE>  das Problem passt zu keiner beschriebenen Situation.</LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+	<LINE></LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="support_top.xml" LnkNum="1"/>
+    <LINK id="ln_1"   href="trouble_C_3.xml" />
+    <LINK id="ln_2"   href="trouble_C_4.xml" />
+    <LINK id="ln_3"   href="trouble_C_5.xml" />
+    <LINK id="ln_4"   href="trouble_C_6.xml" />
+    <LINK id="ln_5"   href="trouble_C_7.xml" />
+    <LINK id="ln_6"   href="trouble_C_8.xml" />
+    <LINK id="ln_7"   href="trouble_C_9.xml" />
+    <LINK id="ln_8"   href="trouble_C_10.xml" />
+    <LINK id="ln_9"   href="trouble_C_11.xml" />
+    <LINK id="ln_10"   href="trouble_C_12.xml" />
+    <LINK id="ln_11"   href="trouble_C_13.xml" />
+    <LINK id="ln_12"   href="trouble_C_23.xml" />
+    <LINK id="ln_13"   href="trouble_C_24.xml" />
+    <LINK id="ln_14"   href="trouble_C_25.xml" />
+    <LINK id="ln_15"   href="trouble_C_26.xml" />
+    <LINK id="ln_16"   href="trouble_C_27.xml" />
+    <LINK id="ln_17"   href="trouble_C_28.xml" />
+    <LINK id="ln_18"   href="trouble_C_14.xml" />
+    <LINK id="ln_19"   href="trouble_C_15.xml" />
+    <LINK id="ln_20"   href="trouble_C_16.xml" />
+    <LINK id="ln_21"   href="trouble_C_17.xml" />
+    <LINK id="ln_22"   href="trouble_C_18.xml" />
+    <LINK id="ln_23"   href="trouble_C_19.xml" />
+    <LINK id="ln_24"   href="trouble_C_20.xml" />
+    <LINK id="ln_25"   href="trouble_C_21.xml" />
+    <LINK id="ln_26"   href="trouble_C_22.xml" />
+    <TEXT  id="menu_item_0" group="menu_item" value="Fehlerbehebung" />
+    <TEXT  id="menu_item_1" group="menu_item" value="" />
+    <TEXT  id="menu_item_2" group="menu_item" value="" />
+    <TEXT  id="menu_item_3" group="menu_item" value="" />
+    <TEXT  id="menu_item_4" group="menu_item" value="" />
+    <TEXT  id="menu_item_5" group="menu_item" value="" />
+
+</RESOURCE>

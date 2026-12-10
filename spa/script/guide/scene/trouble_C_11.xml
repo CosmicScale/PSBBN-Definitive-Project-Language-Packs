@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  困ったときは　2004.5.28  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+    <SCRIPT id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" scrollbar="true" skipline="1" width="380.0" visible="13" x="270" y="110" z="0" fontsize="13" >
+    <LINE>P.09</LINE>
+    <LINE>  No puedo ver contenido como álbumes o juegos</LINE>
+    <LINE></LINE>
+    <LINE>R.09</LINE>
+    <LINE>・"PlayStation BB Navigator" no muestra el contenido correctamente.</LINE>
+    <LINE>  →Por favor, reinicia. Si el problema persiste, realiza el</LINE>
+    <LINE>   diagnóstico y reparación desde "Diagnóstico y reparación</LINE>
+    <LINE>   del 'Sistema PlayStation BB'" en el menú de utilidades.</LINE>
+    <LINE>   Si el problema continúa, es posible que la información que gestiona</LINE>
+    <LINE>   el contenido almacenado en el "Sistema PlayStation BB" esté dañada.</LINE>
+    <LINE>   Por favor, ponte en contacto con el centro de información.</LINE>
+    <LINE></LINE>
+    <LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Tenga en cuenta】</LINE>
+    <LINE>Para detalles acerca de las operaciones y precauciones del</LINE>
+    <LINE>menú de utilidades consulta el manual de instrucciones</LINE>
+	<LINE>de "PlayStation BB Navigator".</LINE>
+    <LINE></LINE>
+    <LINE>@@ACTION number="1"@@Haz clic aquí para información de contacto</LINE>
+    </TEXTAREA>
+
+    <!-- ダイアログ -->
+    <ACTION number="1" group="dialogbox" src="../images/info_d.png" close="Cerrar"/>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="trouble_B_3.xml" LnkNum="9"/>
+
+    <TEXT  id="menu_item_0" group="menu_item" value="P.09" />
+    <TEXT  id="menu_item_1" group="menu_item" value="" />
+    <TEXT  id="menu_item_2" group="menu_item" value="" />
+    <TEXT  id="menu_item_3" group="menu_item" value="" />
+    <TEXT  id="menu_item_4" group="menu_item" value="" />
+    <TEXT  id="menu_item_5" group="menu_item" value="" />
+
+</RESOURCE>

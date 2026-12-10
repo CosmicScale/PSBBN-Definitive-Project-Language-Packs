@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド・用語解説(feega)　2003.5.7  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="200" z="0" fontsize="12"  valign="center">
+	<LINE>Ihre feega-ID und Ihr Passwort können auf dem</LINE>
+	<LINE>PlayStation BB Adapter oder einer PlayStation 2</LINE>
+	<LINE>Memory Card (8MB) gespeichert werden.</LINE>
+	<LINE>Einmal gespeichert, müssen Sie Ihre feega-ID und</LINE>
+	<LINE>Ihr Passwort bei der Nutzung von Inhalten oder Diensten</LINE>
+	<LINE>nicht mehr eingeben. Die feega-ID und das Passwort</LINE>
+	<LINE>werden unter dem Namen "feega-ID Informationen"</LINE>
+	<LINE>gespeichert. Sie können Ihre gespeicherten</LINE>
+	<LINE>feega-ID Informationen jederzeit über den Punkt</LINE>
+	<LINE>"feega-ID und Passwort speichern" im feega-Menü</LINE>
+	<LINE>einsehen, ändern oder löschen.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Hinweis】</LINE>
+	<LINE>・Es kann jeweils nur eine feega-ID mit Passwort</LINE>
+	<LINE>  pro PlayStation BB Adapter bzw. PlayStation</LINE>
+	<LINE>  Memory Card (8MB) gespeichert werden. Je nach</LINE>
+	<LINE>  Inhalt/Dienst können die Informationen nur von dem</LINE>
+	<LINE>  PlayStation BB Adapter oder einer PlayStation 2</LINE>
+	<LINE>  Memory Card (8MB) gelesen werden.</LINE>
+	<LINE>・Zum Speichern der feega-ID Informationen werden</LINE>
+	<LINE>  mindestens 25 KB freier Speicherplatz auf dem</LINE>
+	<LINE>  PlayStation BB Adapter oder der PlayStation 2</LINE>
+	<LINE>	Memory Card (8MB) benötigt.</LINE>
+	<LINE>・Stellen Sie vor dem Speichern sicher, dass der</LINE>
+	<LINE>  Playstation BB Adapter korrekt mit der Konsole</LINE>
+	<LINE>  verbunden ist und eine PlayStation 2 Memory Card</LINE>
+	<LINE>	(8MB) in Steckplatz 1 oder 2 eingelegt ist.</LINE>
+	<LINE></LINE>
+	<LINE>◆Neue Informationen speichern</LINE>
+	<LINE>feega-ID und Passwort speichern.</LINE>
+	<LINE>Auch wenn Sie beim Beitritt auf das Speichern</LINE>
+	<LINE>Ihrer Informationen verzichtet haben, können Sie</LINE>
+	<LINE>sie hier speichern.</LINE>
+	<LINE></LINE>
+	<LINE>◆Bestätigen/Ändern</LINE>
+	<LINE>Gespeicherte feega-ID Informationen können</LINE>
+	<LINE>überprüft oder geändert werden.</LINE>
+	<LINE></LINE>
+	<LINE>◆Löschen</LINE>
+	<LINE>Gespeicherte feega-ID Informationen können</LINE>
+	<LINE>gelöscht werden.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Hinweis】</LINE>
+	<LINE>・Das Löschen Ihrer gespeicherten feega Informationen</LINE>
+	<LINE>  führt nicht zur Kündigung Ihrer feega Mitgliedschaft.</LINE>
+	<LINE>  Auch aktuell genutzte Inhalte oder Dienste werden</LINE>
+	<LINE>  dadurch nicht gekündigt. Informationen zur Kündigung</LINE>
+	<LINE>  Ihres Abonnements finden Sie unter "Inhalte/Dienste</LINE>
+	<LINE>	kündigen" im feega Guide.</LINE>
+	<LINE>・Zum Schutz Ihrer persönlichen Daten können Ihre</LINE>
+	<LINE>  feega-ID Informationen nur auf der PlayStation 2</LINE>
+	<LINE>  überprüft oder geändert werden, auf der sie</LINE>
+	<LINE>	gespeichert wurden.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="term_C_6.xml" LnkNum="3"/>
+
+    <TEXT  id="menu_item_03" group="menu_item"  value="feega-ID und Passwort speichern" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

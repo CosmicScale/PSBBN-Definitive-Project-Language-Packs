@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<RESOURCE version="1.1" xmlns="http://www.scei.co.jp/bn/2002/" screen_w="640" screen_h="480" >
+	<SCRIPT id="main" src="fg.amx" type="binary/small"/>
+	<SCRIPT id="busy" src="busy.amx" type="binary/small"/>
+
+	<TEXT id="msgtop_btn_enter" value="Eingabe" />
+	<TEXT id="msgtop_btn_back" value="Zurück" />
+	<TEXT id="fg:btn_l" value="" />
+	<TEXT id="msgtop_btn_option" value="Optionen" />
+	<TEXT id="skb_btn_delete" value="Löschen" />
+    <TEXT id="skb_btn_convert" value="Konvertieren" />
+
+    <LINK id="bg" href="../common/bg.xml" />
+
+</RESOURCE>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+    <SCRIPT id="dialogbox"   src="../dialogbox.amx"          type="binary/small" />
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+    <LINE>Puedes verificar y gestionar los datos guardados</LINE>
+	<LINE>en "Gestionar datos guardados".</LINE>
+    <LINE>Los datos guardados se gestionan en los siguientes dos lugares.</LINE>
+    <LINE></LINE>
+    <LINE>・Memory Card</LINE>
+    <LINE>  Gestiona los datos guardados en la Memory Card dedicada de</LINE>
+    <LINE>  "PlayStation 2" (8 MB) y en la Memory Card de PlayStation (SCPH-1020).</LINE>
+    <LINE></LINE>
+    <LINE>・Carpeta</LINE>
+    <LINE>  Gestiona los datos guardados en la partición de datos guardados del</LINE>
+    <LINE>  "Sistema PlayStation BB". Se usa para hacer copias de seguridad de</LINE>
+    <LINE>  datos guardados de juegos. Puedes crear múltiples carpetas.</LINE>
+    <LINE></LINE>
+    <LINE>Los datos guardados en cada ubicación se pueden copiar, mover o</LINE>
+    <LINE>eliminar desde el menú de Opciones.</LINE>
+    <LINE></LINE>
+    <LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Consejo】</LINE>
+    <LINE>El tamaño y el espacio libre se muestran en las siguientes unidades:</LINE>
+    <LINE>・1 Gigabyte = 1.024 Megabytes</LINE>
+    <LINE>・1 Megabyte = 1.024 Kilobytes</LINE>
+    <LINE></LINE>
+    <LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Tenga en cuenta】</LINE>
+    <LINE>・Algunos datos pueden no poderse copiar o mover.</LINE>
+    <LINE>・Al usar una Memory Card (SCPH-1020), asegúrate de que el led</LINE>
+    <LINE>  ON/STANDBY en la parte frontal de "PlayStation 2" esté en</LINE>
+    <LINE>  verde (encendido) y en rojo (standby) antes de desconectar.</LINE>
+    <LINE>・Al usar el Multitap dedicado de "PlayStation 2" (SCPH-10090), solo se</LINE>
+    <LINE>  pueden usar las ranuras de Memory Card 1-A y 2-A.</LINE>
+    <LINE></LINE>
+    <LINE>Las carpetas se pueden crear nuevas, copiar, renombrar o eliminar</LINE>
+    <LINE>desde el menú de Opciones.</LINE>
+    <LINE></LINE>
+    <LINE>Para crear una nueva carpeta, pulsa el botón △ mientras seleccionas</LINE>
+    <LINE>"Carpeta" en la pantalla donde se muestran "Memory Card" y "Carpeta"</LINE>
+    <LINE>en el lado izquierdo. Selecciona "Crear carpeta" en el menú de Opciones.</LINE>
+    <LINE></LINE>
+    <LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Tenga en cuenta】</LINE>
+    <LINE>No puedes copiar una carpeta dentro de otra carpeta.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_53.xml" LnkNum="4"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Gestión de datos guardados" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

@@ -1,0 +1,111 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<html>
+<head>
+<META http-equiv="Content-Type" content="text/html; charset=Shift_JIS">
+<title>Dictionnaires/Apprentissage</title>
+</head>
+
+<body bgcolor="#ffffff" text="#000000" link="#0000bb" alink="#ff0000" vlink="#800080">
+<a name="top"></a>
+
+<table><tr>
+<td align="center" valign="top">
+<font size="+1" color="#0000bb"><b>Dictionnaires/Apprentissage</b></font>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td align="center" valign="top"><a href="index.html">
+<img src="to.gif" width="53" height="18" border="0" alt=""></a></td>
+</tr></table>
+
+<p>
+Configurez les paramètres du fichier de dictionnaire utilisé pour la conversion et l'apprentissage afin d'enregistrer les résultats de conversion dans le dictionnaire. <br>
+Un ensemble de dictionnaires se compose d'un dictionnaire système en lecture seule, d'un dictionnaire utilisateur en écriture et d'un à quatre dictionnaires auxiliaires. Vous pouvez définir jusqu'à 10 ensembles de dictionnaires. <BR>Le nom du fichier de dictionnaire se terminera par .dic </p>
+<p>
+&#9632;Explication des éléments de configuration</p>
+<ol>
+<li>Liste des ensembles de dictionnaires<br>
+Une liste des fichiers de dictionnaire qui composent l'ensemble de dictionnaires à la position du curseur s'affiche sous Contenu à droite. <br>
+Un ensemble de dictionnaires se compose d'un dictionnaire utilisateur pour l'écriture et d'une combinaison d'un dictionnaire système et de dictionnaires auxiliaires pour la lecture.
+<p>
+<li>[Ensemble de dictionnaires principal]<br>
+Définissez l'ensemble de dictionnaires sélectionné dans la liste des ensembles comme ensemble principal.
+<p>
+<LI>[Renommer l'ensemble de dictionnaires]<BR>
+Changez le nom de l'ensemble de dictionnaires sélectionné dans la liste. Cliquez pour modifier le nom dans Nom de l'ensemble de dictionnaires dans la boîte de dialogue Renommer l'ensemble de dictionnaires qui s'affiche.
+<P>
+<li>Dictionnaire système/[Référence]<br>
+Définissez le dictionnaire principal parmi les dictionnaires utilisés pour la conversion. Vous pouvez cliquer sur [Parcourir] et sélectionner un fichier de dictionnaire dans la liste qui apparaît.
+<p>
+<li>Dictionnaire utilisateur/[Référence]<br>
+Définissez un dictionnaire pour apprendre les résultats de conversion et écrire les mots enregistrés. Vous pouvez cliquer sur [Parcourir] et sélectionner un fichier de dictionnaire dans la liste qui apparaît.
+<p>
+<li>Dictionnaire auxiliaire 1 à Dictionnaire auxiliaire 4/[Référence] <br>
+Définissez des dictionnaires pour des domaines spécialisés, tels que des dictionnaires de terminologie médicale, juridique/financière, etc. En utilisant plusieurs dictionnaires en combinaison, vous pouvez améliorer la précision de conversion pour les mots non couverts par le dictionnaire système seul.
+Vous pouvez cliquer sur [Parcourir] et sélectionner un fichier de dictionnaire dans la liste qui apparaît.
+<p>
+<li>En-tête<br>
+L'en-tête du dictionnaire est affiché.
+<p>
+<li>Apprentissage<br>
+Sélectionnez si l'on doit ou non apprendre les résultats de conversion. L'apprentissage se fait par ensembles de dictionnaires et est écrit dans le dictionnaire utilisateur. Si vous souhaitez définir en détail le type d'apprentissage, cliquez sur [Paramètres avancés].
+<dl>
+<dt>Oui<dd>Écrire ce qui a été appris dans le dictionnaire.
+<dt>Non <dd>L'apprentissage ne sera pas effectué.
+</dl>
+<p>
+<li><a href="#shosai">[Paramètres avancés]</a><br>
+Configurez en détail le contenu de l'apprentissage, comme l'enregistrement des mots appris après conversion dans le dictionnaire et l'apprentissage d'exemples d'utilisation IA.
+</ol>
+<p> <p>
+
+<table><tr>
+<td align="center" valign="top"><a href="#top">
+<img src="to_top.gif" width="16" height="18" border="0" align="bottom" alt="">
+<b>Haut de cette page</b></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td align="center" valign="top"><a href="index.html">
+<img src="to.gif" width="53" height="18" border="0" alt=""></a></td>
+</tr></table>
+
+<p><hr><p>
+
+<a name="shosai"></a>
+<img src="button2.gif" width="12" height="11" border="0" align="top" alt="">
+<font size="+1"><b>[Paramètres avancés]</b></font>
+<p>
+&#9632;Explication des éléments de configuration</p>
+<ol>
+<li>Enregistrement automatique<br>
+En fonction des résultats d'apprentissage, définissez s'il faut ou non enregistrer automatiquement chaque élément dans le dictionnaire. <br>
+Lors de l'enregistrement automatique, vous pouvez choisir parmi trois niveaux.
+<dl>
+<dt>Temporaire <dd>Apprend en mémoire et n'enregistre pas dans le dictionnaire.
+<dt>Oui (faible) <dd>Apprend les mots en mémoire et enregistre dans le dictionnaire les mots utilisés à nouveau.
+<dt>Oui (fort) <dd>Enregistre dans le dictionnaire.
+</dl>
+<p>
+<li>Distinguer la casse des caractères alphabétiques lors de l'enregistrement<br>
+Lors de l'enregistrement des mots ou de l'enregistrement automatique des résultats d'apprentissage, si la prononciation du mot est un caractère alphabétique, sélectionnez s'il faut l'enregistrer en respectant la casse.
+<p>
+<li>Apprentissage IA<br>
+En fonction des résultats de conversion/confirmation, choisissez s'il faut enregistrer dans le dictionnaire la relation entre la phrase cible et les phrases qui la précèdent et la suivent en tant que nouvel exemple d'utilisation IA.
+<dl>
+<dt>Non <dd>L'apprentissage IA ne sera pas effectué.
+<dt>Oui (simple) <dd>Seuls les exemples d'utilisation IA qui sont des noms composés (noms, noms propres, etc.) sont enregistrés dans le dictionnaire, réduisant le nombre d'exemples à enregistrer. Sélectionnez cela si vous ne souhaitez pas augmenter la taille du dictionnaire.
+<dt>Oui (détaillé) <dd>Enregistrez tous les exemples IA dans le dictionnaire.
+</dl>
+<p>
+<li>[Retour aux valeurs initiales]<br>
+Restaure le contenu de la boîte de dialogue Paramètres détaillés d'apprentissage/enregistrement à l'état immédiatement après l'installation.
+</ol>
+
+<p> <p>
+
+<table><tr>
+<td align="center" valign="top"><a href="#top">
+<img src="to_top.gif" width="16" height="18" border="0" align="bottom" alt="">
+<b>Haut de cette page</b></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td align="center" valign="top"><a href="index.html">
+<img src="to.gif" width="53" height="18" border="0" alt=""></a></td>
+</tr></table>
+
+</body>
+</html>

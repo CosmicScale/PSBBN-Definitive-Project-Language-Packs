@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2003.4.11  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Music data saved on the "PlayStation BB Unit" can be</LINE>
+	<LINE>transferred (checked-out) to an audio player such as a Net</LINE>
+	<LINE>MD compatible device (hereafter referred to as "Net MD")</LINE>
+	<LINE>and enjoyed on the audio player. You can also transfer</LINE>
+	<LINE>(check-in) music data from the audio player to the</LINE>
+	<LINE>"PlayStation BB Unit". Connect the audio player to the USB</LINE>
+	<LINE>port on the front of the "PlayStation 2".</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Please Note】</LINE>
+	<LINE>・Before checking-in/checking-out, make sure your audio</LINE>
+	<LINE>  player is in the following states:</LINE>
+	<LINE>  ・Power is on.</LINE>
+	<LINE>  ・Writable media is inserted.</LINE>
+	<LINE>・Do not connect multiple audio players to "PlayStation 2".</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Check-Out◆</LINE>
+	<LINE>Select the album or track you want to check out from</LINE>
+	<LINE>"Collection" or "Favorites" and press the △ button.</LINE>
+	<LINE>Select "Check-Out" in the Options menu. Music data</LINE>
+	<LINE>will be checked-out with the sound quality that was set when</LINE>
+	<LINE>it was recorded to the "PlayStation BB Unit".</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Please Note】</LINE>
+	<LINE>・If there are many tracks or the music data is large,</LINE>
+	<LINE>  the check-out process may take some time.</LINE>
+	<LINE>・When checking-out all tracks on an album, if there is a track</LINE>
+	<LINE>  that cannot be checked-out, the check-out will stop.</LINE>
+	<LINE>  If you want to check-out additional tracks, do so one </LINE>
+	<LINE>  track at a time.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Check-In◆</LINE>
+	<LINE>Select the album or track you want to check-in from "Audio</LINE>
+	<LINE>Player" in the "Collection" and press the △ button, then select</LINE>
+	<LINE>"Check-In" in the Options menu.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Please Note】</LINE>
+	<LINE>・Music data checked-out from another "PlayStation BB</LINE>
+	<LINE>  Unit" or computer cannot be checked-in.</LINE>
+	<LINE>・Check-in cannot be interrupted.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Tips】</LINE>
+	<LINE>For audio players compatible with the Music Channel, see the</LINE>
+	<LINE>support page on our website.</LINE>
+	<LINE>(http://www.playstation.jp/info/)</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_22.xml" LnkNum="5"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Check-In/Check-Out" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

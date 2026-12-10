@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+	<SCRIPT id="main" src="file:/opt0/bn/script/game/boot_game3.amx" type="binary/small"/>
+	<SCRIPT id="focus" src="file:/opt0/bn/script/parts/focus.amx" type="binary/small"/>
+	<SCRIPT id="confirm_d" src="file:/opt0/bn/script/parts/confirm_d.amx" type="binary/small"/>
+	<SCRIPT id="confirm_moment" src="file:/opt0/bn/script/parts/confirm_moment.amx" type="binary/small"/>
+	<SCRIPT id="scroll_bar" src="file:/opt0/bn/script/parts/scroll_bar.amx" type="binary/small"/>
+	<SCRIPT id="confirm_yesno2" src="file:/opt0/bn/script/game/confirm_yesno2.amx" type="binary/small"/>
+	<SCRIPT id="notice" src="file:/opt0/bn/script/game/notice.amx" type="binary/small"/>
+
+	<TEXT id="msggame_warn_wait"	value='Пожалуйста, подождите.' />
+	<TEXT id="msggame_warn_wait2"	value=' Идет запуск игры.' />
+	<TEXT id="msggame_warn_console_power"	value='Не выключайте систему PlayStation®2.' />
+	<TEXT id="msggame_warn_console_disctray"	value='Не открывайте лоток дисковода.' />
+	<TEXT id="msggame_execdisc_loadingfail"	value='Ошибка чтения диска.' />
+	<TEXT id="msggame_execdisc_insertdisc"	value='Вставьте диск.' />
+	<TEXT id="msggame_execdisc_wrongdisc"	value='Неправильный диск.' />
+	<TEXT id="msggame_execdisc_nostart"	value='Эту игру нельзя запустить.' />
+	<TEXT id="msggame_execdisc_dataerr1"	value='Возникли проблемы с данными.' />
+	<TEXT id="msggame_execdisc_dataerr2"	value='Пожалуйста, удалите их.' />
+	<TEXT id="msggame_execdisc_nodisc"	value='Диск отсутствует.' />
+	<TEXT id="msggame_exechdd_fail_illigal"	value='Некорректные данные.' />
+	<TEXT id="msggame_exechdd_disc"	value='Для запуска нужно вставить диск в дисковод.' />
+	<TEXT id="msggame_detecting_disc1"	value='Идет загрузка...' />
+	<TEXT id="msggame_detecting_disc2"	value='После загрузки, пожалуйста,' />
+	<TEXT id="msggame_detecting_disc3"	value='выберите игру снова.' />
+	<TEXT id="msggame_navimenu_game_notfound"	value='Игра не найдена.' />
+
+	<TEXT id="msggame_notice_play"		value='Играть' />
+	<TEXT id="msggame_notice_notplay"	value='Не играть' />
+	<!-- RUS Translation by Pey, 2022-2023, based on jap scripts -->
+</RESOURCE>

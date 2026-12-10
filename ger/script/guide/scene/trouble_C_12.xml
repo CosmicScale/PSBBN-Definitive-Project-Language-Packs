@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  困ったときは　2004.5.28  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" scrollbar="false" width="380.0" visible="13" x="270" y="110" z="0" fontsize="13" >
+	<LINE>Q.10</LINE>
+	<LINE>  Beim Nutzen des PlayStation BB Navigators sind manche</LINE>
+	<LINE>  Eingaben verzögert.</LINE>
+	<LINE></LINE>
+	<LINE>A.10</LINE>
+	<LINE>・Die PlayStation 2 wurde länger als 20 Minuten nicht genutzt.</LINE>
+	<LINE>  →Wenn Sie das Gerät nach dem anschalten länger als 20 Minuten</LINE>
+	<LINE>   nicht bedienen, kann es vorkommen, dass der PlayStation BB</LINE>
+	<LINE>   Adapter in den Ruhezustand wechselt.</LINE>
+	<LINE>   Wenn Sie den Adapter aus diesem Zustand heraus wieder</LINE>
+	<LINE>   verwenden, kann es zu einer vorübergehenden Verzögerung</LINE>
+    <LINE>   bei der Reaktion auf Ihre Eingaben kommen.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="trouble_B_3.xml" LnkNum="10"/>
+
+    <TEXT  id="menu_item_0" group="menu_item" value="Q.10" />
+    <TEXT  id="menu_item_1" group="menu_item" value="" />
+    <TEXT  id="menu_item_2" group="menu_item" value="" />
+    <TEXT  id="menu_item_3" group="menu_item" value="" />
+    <TEXT  id="menu_item_4" group="menu_item" value="" />
+    <TEXT  id="menu_item_5" group="menu_item" value="" />
+
+</RESOURCE>

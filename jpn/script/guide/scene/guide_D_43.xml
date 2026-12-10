@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2003.4.11  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="15" margin="5" valign="center">
+	<LINE>"PlayStation 2"でメールの送受信を行うことができます。</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆起動する◆</LINE>
+	<LINE>ナビゲータメニューで「メール」を選び、&btn_enter;ボタンを押します。</LINE>
+	<LINE></LINE>
+	<LINE>"PlayStation BB Navigator"をインストールしたあと初めて起動した</LINE>
+	<LINE>ときは、最初に基本設定をする画面が表示されます。画面の指示に</LINE>
+	<LINE>従って設定してください。</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【ご注意】</LINE>
+	<LINE>・メール機能を設定するには、以下の情報が必要です。これらの情報</LINE>
+	<LINE>  は、メールアドレスを入手した事業者から提供される資料などに</LINE>
+	<LINE>  従って設定してください。</LINE>
+	<LINE>　・メールアドレス</LINE>
+	<LINE>　・送信メール(SMTP)サーバー</LINE>
+	<LINE>　・受信メール(POP3)サーバー</LINE>
+	<LINE>　・メールアカウント</LINE>
+	<LINE>　・パスワード</LINE>
+	<LINE>・お使いのメールアドレスによっては、基本設定のほかに、メールの</LINE>
+	<LINE>  送受信に使われるサーバーの認証方式などの設定が必要な場合があ</LINE>
+	<LINE>  ります。設定は、メールメニュー「設定」の「サーバー詳細設定」</LINE>
+	<LINE>  で行います。設定が必要な項目について詳しくは、メールアドレス</LINE>
+	<LINE>  を入手した事業者から提供される資料などをご覧ください。</LINE>
+	<LINE></LINE>
+	<LINE>◆基本設定</LINE>
+	<LINE>・名前</LINE>
+	<LINE>  表示名になります。</LINE>
+	<LINE>・メールアドレス</LINE>
+	<LINE>・送信メール(SMTP)サーバー</LINE>
+	<LINE>・受信メール(POP3)サーバー</LINE>
+	<LINE>・メールアカウント</LINE>
+	<LINE>  「ユーザーID」や「メールユーザー名」などとも呼ばれます。メー</LINE>
+	<LINE>  ルアドレスを提供する事業者によって、名称は異なります。</LINE>
+	<LINE>・パスワード</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【ヒント】</LINE>
+	<LINE>基本設定はあとから変更することができます。詳しくは、本操作ガイ</LINE>
+	<LINE>ド「メール機能」の「設定をする」をご覧ください。</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆終了する◆</LINE>
+	<LINE>SELECTボタンを押してメールメニューを表示し、「終了」を選んで</LINE>
+	<LINE>&btn_enter;ボタンを押します。または、メールの一覧が表示されている状態</LINE>
+	<LINE>で、&btn_back;ボタンを押します。</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_43.xml" LnkNum="1"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="起動する/終了する" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド　2004.5.31  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
+	<LINE>Vous pouvez ajouter l'adresse e-mail de la personne avec</LINE>
+	<LINE>laquelle vous échangez des e-mails au carnet d'adresses.</LINE>
+	<LINE>Lorsque vous écrivez un e-mail, vous pouvez spécifier</LINE>
+	<LINE>le destinataire à partir du carnet d'adresses.</LINE>
+	<LINE></LINE>
+	<LINE>Pour modifier le carnet d'adresses, sélectionnez</LINE>
+	<LINE>"Modifier le carnet d'adresses" dans le menu E-mail</LINE>
+	<LINE>et appuyez sur la touche &btn_enter;. Un écran pour la modification</LINE>
+	<LINE>du carnet d'adresses apparaît.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Ajouter au carnet d'adresses◆</LINE>
+	<LINE>Appuyez sur la touche △ sur l'écran de modification du carnet</LINE>
+	<LINE>d'adresses.</LINE>
+	<LINE>Sélectionnez "Ajouter nouveau" dans le menu Options.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Conseils】</LINE>
+	<LINE>Vous pouvez aussi ajouter l'adresse e-mail de l'expéditeur</LINE>
+	<LINE>d'un e-mail reçu à votre carnet d'adresses. Sélectionnez</LINE>
+	<LINE>l'e-mail reçu et appuyez sur la touche △. Sélectionnez</LINE>
+	<LINE>"Ajouter au carnet d'adresses" dans le menu Options.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Modifier un nom ou une adresse e-mail◆</LINE>
+	<LINE>Sélectionnez le nom/l'adresse e-mail que vous souhaitez</LINE>
+	<LINE>modifier et appuyez sur la touche &btn_enter;.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@◆Supprimer du carnet d'adresses◆</LINE>
+	<LINE>Sélectionnez l'adresse e-mail que vous voulez supprimer</LINE>
+	<LINE>et appuyez sur la touche △. Sélectionnez "Supprimer"</LINE>
+	<LINE>dans le menu Options.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Veuillez noter】</LINE>
+	<LINE>Veuillez noter les adresses e-mail importantes.</LINE>
+	</TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="guide_C_43.xml" LnkNum="7"/>
+
+    <TEXT  id="menu_item_02" group="menu_item"  value="Utiliser le carnet d'adresses" />
+    <TEXT  id="menu_item_03" group="menu_item"  value="" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>

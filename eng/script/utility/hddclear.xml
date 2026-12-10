@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+	<SCRIPT id="main" src="hddclear.amx" type="binary/small"/>
+	<SCRIPT id="focus" src="../parts/focus.amx" type="binary/small"/>
+	<SCRIPT id="window" src="../parts/window.amx" type="binary/small"/>
+	<SCRIPT id="label_item" src="../parts/label_item.amx" type="binary/small"/>
+	<SCRIPT id="confirm_ok" src="../parts/confirm_ok.amx" type="binary/small"/>
+	<SCRIPT id="confirm_d" src="../parts/confirm_d.amx" type="binary/small"/>
+	<SCRIPT id="confirm_yesno" src="../parts/confirm_yesno.amx" type="binary/small"/>
+	<SCRIPT id="confirm_moment" src="../parts/confirm_moment.amx" type="binary/small"/>
+
+	<LINK id="bg" href="../common/bg.xml" />
+	<LINK id="top" href="../top.xml"/>
+	<LINK id="utility_top" href="../top.xml"/>
+
+	<TEXT id="msgutil_btn_enter"	value='Enter' />
+	<TEXT id="msgutil_btn_back"	value='Back' />
+	<TEXT id="msgutil_common_yes"	value='Yes' />
+	<TEXT id="msgutil_common_no"	value='No' />
+	<TEXT id="msgutil_common_start"	value='Start' />
+	<TEXT id="msgutil_common_cancel_ask"	value='Are you sure you want to cancel?' />
+
+	<TEXT id="msgutil_maintanance_hdd_erase_start_1"	value='Start erasing all data from the PlayStation®BB Unit?' />
+	<TEXT id="msgutil_maintanance_hdd_erase_start_2"	value='Please read the PlayStation®BB Guide before you proceed.' />
+	<TEXT id="msgutil_maintanance_hdd_erase_notice_1"	value='Erase all data from the PlayStation®BB Unit? Once data is erased, it cannot be recovered.' />
+	<TEXT id="msgutil_maintanance_hdd_erase_notice_2"	value='Are you sure?' />
+	<TEXT id="msgutil_maintanance_hdd_erase_ask"	value='This will take approximately 70 minutes.\n\nDo you want to proceed?' />
+	<TEXT id="msgutil_maintanance_hdd_erase_wait1"	value='Please wait a moment for all data to be erased from the PlayStation®BB Unit.' />
+	<TEXT id="msgutil_maintanance_hdd_erase_wait2"	value='Do not turn off the PlayStation®2.' />
+	<TEXT id="msgutil_maintanance_hdd_erase_1"	value='Erasing all data from the PlayStation®BB Unit...' />
+	<TEXT id="msgutil_maintanance_hdd_erase_2"	value='Do not turn off the PlayStation®2 or remove the PlayStation®BB Unit.' />
+	<TEXT id="msgutil_maintanance_hdd_erase_complete_1"	value='All data has been erased from the PlayStation®BB Unit.' />
+	<TEXT id="msgutil_maintanance_hdd_erase_complete_2"	value='Press the &btn_back; button to finish.' />
+	<TEXT id="msgutil_maintanance_hdd_erase_fail_1"	value='Failed to erase all data from the PlayStation®BB Unit.' />
+	<TEXT id="msgutil_maintanance_hdd_erase_fail_2"	value='Please contact the Information Center of Sony Computer Entertainment Inc.' />
+
+</RESOURCE>

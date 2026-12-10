@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  操作ガイド・用語解説(feega)　2003.5.7  -->
+
+<RESOURCE screen_w="640" screen_h="480" version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+
+    <SCRIPT id="main"        src="../text_nofocus.amx"       type="binary/small" />
+    <SCRIPT id="focus"       src="../common/focus.amx"       type="binary/small" />
+    <SCRIPT id="scroll_bar"  src="../common/scroll_bar.amx"  type="binary/small" />
+    <SCRIPT id="textarea"    src="../common/textarea.amx"    type="binary/small" />
+    <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
+   	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
+
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="200" z="0" fontsize="12"  valign="center">
+	<LINE>A feega-ID és jelszó elmenthető a</LINE>
+	<LINE>"PlayStation BB Egység"-re vagy a</LINE>
+	<LINE>"PlayStation 2" memóriakártyára (8 MB).</LINE>
+	<LINE>Mentés után nem kell minden alkalommal</LINE>
+	<LINE>újra megadnod őket.</LINE>
+	<LINE>Az adatok "feega-ID adatok" néven kerülnek mentésre.</LINE>
+	<LINE>A mentett adatok megtekinthetők, módosíthatók</LINE>
+	<LINE>és törölhetők.</LINE>
+	<LINE>Válaszd a "feega-ID és jelszó mentése" menüt.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Fontos】</LINE>
+	<LINE>・Csak egy feega-ID és jelszó menthető.</LINE>
+	<LINE>・Egyes tartalmaknál csak az egyik eszköz használható.</LINE>
+	<LINE>・Legalább 25 KB szabad hely szükséges.</LINE>
+	<LINE>・Mentés előtt legyen csatlakoztatva a BB Egység,</LINE>
+	<LINE>  és a memóriakártya legyen behelyezve (1 vagy 2).</LINE>
+	<LINE></LINE>
+	<LINE>◆Mentés újként</LINE>
+	<LINE>Elmentheted a feega-ID-t és jelszót.</LINE>
+	<LINE>Akkor is, ha korábban nemet választottál.</LINE>
+	<LINE></LINE>
+	<LINE>◆Megtekintés/Módosítás</LINE>
+	<LINE>A mentett adatok ellenőrizhetők és módosíthatók.</LINE>
+	<LINE></LINE>
+	<LINE>◆Törlés</LINE>
+	<LINE>A mentett adatok törölhetők.</LINE>
+	<LINE></LINE>
+	<LINE>@@FONT r="246" g="181" b="59" a="1.0""@@【Fontos】</LINE>
+	<LINE>・A törlés nem jelenti a feega lemondását.t</LINE>
+	<LINE>・Az aktív szolgáltatások sem szűnnek meg.</LINE>
+	<LINE>・Lemondáshoz lásd a megfelelő menüpontot.</LINE>
+	<LINE>・Az adatok csak azon a PS2-n kezelhetők,</LINE>
+	<LINE>  amelyen mentetted őket.</LINE>
+    </TEXTAREA>
+
+    <!-- リンク -->
+    <LINK id="ln_back" href="term_C_6.xml" LnkNum="3"/>
+
+    <TEXT  id="menu_item_03" group="menu_item"  value="feega-ID mentése" />
+    <TEXT  id="menu_item_04" group="menu_item"  value="" />
+    <TEXT  id="menu_item_05" group="menu_item"  value="" />
+    <TEXT  id="menu_item_06" group="menu_item"  value="" />
+    <TEXT  id="menu_item_07" group="menu_item"  value="" />
+    <TEXT  id="menu_item_08" group="menu_item"  value="" />
+    <TEXT  id="menu_item_09" group="menu_item"  value="" />
+    <TEXT  id="menu_item_10" group="menu_item"  value="" />
+    <TEXT  id="menu_item_11" group="menu_item"  value="" />
+    <TEXT  id="menu_item_12" group="menu_item"  value="" />
+    <TEXT  id="menu_item_13" group="menu_item"  value="" />
+    <TEXT  id="menu_item_14" group="menu_item"  value="" />
+
+</RESOURCE>
