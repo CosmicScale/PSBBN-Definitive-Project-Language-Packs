@@ -118,11 +118,11 @@
 	<TEXT id="msgutil_sysupdate_topmenu" value='Aggiornamento del menu. Non scollegare la rete e alimentazione della PlayStation®2.'/>
 	<TEXT id="msgutil_sysupdate_topmenu_cancel" value='Aggiornamento è stato interrotto.'/>
 	<TEXT id="msgutil_sysupdate_topmenu_fail" value='Aggiornamento fallito.'/>
-	<TEXT id="msgutil_sysupdate_start_term" value='Contratto di licenza'/>
+	<TEXT id="msgutil_sysupdate_start_term" value='Note di rilascio'/>
 	<TEXT id="msgutil_sysupdate_start_term_yes" value='Accetta'/>
 	<TEXT id="msgutil_sysupdate_start_term_no" value='Rifiuta'/>
-	<TEXT id="msgutil_sysupdate_start_term_get" value='Ottenimento dei termini della licenza...'/>
-	<TEXT id="msgutil_sysupdate_start_term_get_fail" value='Ottenimento dei termini della licenza fallito.'/>
-	<TEXT id="msgutil_sysupdate_start_term_get_cancel" value='Ottenimento dei termini della licenza è stato interrotto.'/>
+	<TEXT id="msgutil_sysupdate_start_term_get" value='Recupero delle note di rilascio...'/>
+	<TEXT id="msgutil_sysupdate_start_term_get_fail" value='Impossibile recuperare le note di rilascio.'/>
+	<TEXT id="msgutil_sysupdate_start_term_get_cancel" value='Il recupero delle note di rilascio è stato annullato.'/>
 
 </RESOURCE>

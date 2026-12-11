@@ -118,11 +118,11 @@
     <TEXT id="msgutil_sysupdate_topmenu" value='Atualizando o Menu. Por favor, não desconecte a rede e a energia do PlayStation®2.'/>
     <TEXT id="msgutil_sysupdate_topmenu_cancel" value='A atualização foi interrompida.'/>
     <TEXT id="msgutil_sysupdate_topmenu_fail" value='Falha ao atualizar.'/>
-    <TEXT id="msgutil_sysupdate_start_term" value='Contrato de licença'/>
+    <TEXT id="msgutil_sysupdate_start_term" value='Notas da versão'/>
     <TEXT id="msgutil_sysupdate_start_term_yes" value='Concordo'/>
     <TEXT id="msgutil_sysupdate_start_term_no" value='Não concordo'/>
-    <TEXT id="msgutil_sysupdate_start_term_get" value='Obtendo os termos da licença...'/>
-    <TEXT id="msgutil_sysupdate_start_term_get_fail" value='Falha ao obter os termos da licença.'/>
-    <TEXT id="msgutil_sysupdate_start_term_get_cancel" value='A aquisição do contrato de licença foi interrompida.'/>
+    <TEXT id="msgutil_sysupdate_start_term_get" value='Obtendo notas da versão...'/>
+    <TEXT id="msgutil_sysupdate_start_term_get_fail" value='Não foi possível obter as notas da versão.'/>
+    <TEXT id="msgutil_sysupdate_start_term_get_cancel" value='A obtenção das notas da versão foi cancelada.'/>
 
 </RESOURCE>

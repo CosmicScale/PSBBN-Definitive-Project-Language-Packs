@@ -118,11 +118,11 @@
 	<TEXT id="msgutil_sysupdate_topmenu" value='Menü frissítése. Kérlek ne válaszd le a PlayStation®2 hálózatát és tápellátását.'/>
 	<TEXT id="msgutil_sysupdate_topmenu_cancel" value='A frissítés megszakadt.'/>
 	<TEXT id="msgutil_sysupdate_topmenu_fail" value='Nem sikerült frissíteni.'/>
-	<TEXT id="msgutil_sysupdate_start_term" value='Licencszerződés'/>
+	<TEXT id="msgutil_sysupdate_start_term" value='Kiadási megjegyzések'/>
 	<TEXT id="msgutil_sysupdate_start_term_yes" value='Egyetért'/>
 	<TEXT id="msgutil_sysupdate_start_term_no" value='Nem ért egyet'/>
-	<TEXT id="msgutil_sysupdate_start_term_get" value='A licencfeltételek beszerzése...'/>
-	<TEXT id="msgutil_sysupdate_start_term_get_fail" value='Nem sikerült beszerezni a licencfeltételeket.'/>
-	<TEXT id="msgutil_sysupdate_start_term_get_cancel" value='A licencszerződés megszerzése megszakadt.'/>
+	<TEXT id="msgutil_sysupdate_start_term_get" value='Kiadási megjegyzések lekérése...'/>
+	<TEXT id="msgutil_sysupdate_start_term_get_fail" value='Nem sikerült lekérni a kiadási megjegyzéseket.'/>
+	<TEXT id="msgutil_sysupdate_start_term_get_cancel" value='A kiadási megjegyzések lekérése megszakadt.'/>
 
 </RESOURCE>

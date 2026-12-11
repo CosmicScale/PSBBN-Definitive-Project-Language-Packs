@@ -118,11 +118,11 @@
 	<TEXT id="msgutil_sysupdate_topmenu" value='Menü wird aktualisiert. Schalten Sie die PlayStation®2 nicht aus und trennen Sie nicht das Netzwerkkabel.'/>
 	<TEXT id="msgutil_sysupdate_topmenu_cancel" value='Aktualisierung wurde abgebrochen.'/>
 	<TEXT id="msgutil_sysupdate_topmenu_fail" value='Aktualisierung fehlgeschlagen.'/>
-	<TEXT id="msgutil_sysupdate_start_term" value='Lizenzvertrag'/>
+	<TEXT id="msgutil_sysupdate_start_term" value='Versionshinweise'/>
 	<TEXT id="msgutil_sysupdate_start_term_yes" value='Akzeptieren'/>
 	<TEXT id="msgutil_sysupdate_start_term_no" value='Ablehnen'/>
-	<TEXT id="msgutil_sysupdate_start_term_get" value='Lizenzvertrag wird heruntergeladen...'/>
-	<TEXT id="msgutil_sysupdate_start_term_get_fail" value='Lizenzvertrag konnte nicht heruntergeladen werden.'/>
-	<TEXT id="msgutil_sysupdate_start_term_get_cancel" value='Laden des Lizenzvertrags wurde unterbrochen.'/>
+	<TEXT id="msgutil_sysupdate_start_term_get" value='Versionshinweise werden abgerufen...'/>
+	<TEXT id="msgutil_sysupdate_start_term_get_fail" value='Versionshinweise konnten nicht abgerufen werden.'/>
+	<TEXT id="msgutil_sysupdate_start_term_get_cancel" value='Der Abruf der Versionshinweise wurde abgebrochen.'/>
 
 </RESOURCE>

@@ -91,9 +91,9 @@
 	<TEXT id="msgutil_sysupdate_check" value='Starting the PlayStation®BB Navigator update.'/>
 	<TEXT id="msgutil_sysupdate_start" value='Start'/>
 	<TEXT id="msgutil_sysupdate_checking" value='Retrieving version information...'/>
-	<TEXT id="msgutil_sysupdate_check_cancel" value='Could not retrieve version information.'/>
+	<TEXT id="msgutil_sysupdate_check_cancel" value='Version information retrieval was cancelled.'/>
 	<TEXT id="msgutil_sysupdate_error_notnetsetting" value='Could not connect to the server.\n\nPlease check your Internet Connection Settings.'/>
-	<TEXT id="msgutil_sysupdate_error_notgetver" value='Could not retrieve version information.\n\nPlease check your Internet Connection Settings.'/>
+	<TEXT id="msgutil_sysupdate_error_notgetver" value='Unable to retrieve version information.\n\nPlease check your Internet Connection Settings.'/>
 	<TEXT id="msgutil_sysupdate_latestver" value='The latest version of the PlayStation®BB Navigator software is already installed.\nThere is no need to update.'/>
 	<TEXT id="msgutil_sysupdate_error_nospace" value='There is insufficient free space to update PlayStation®BB Navigator.'/>
 	<TEXT id="msgutil_sysupdate_ask" value='Update the PlayStation®BB Navigator software.\n\nAre you sure?'/>
@@ -118,11 +118,11 @@
 	<TEXT id="msgutil_sysupdate_topmenu" value='Updating menu...\n\nDo not turn off the PlayStation®2 or\ndisconnect from the network.'/>
 	<TEXT id="msgutil_sysupdate_topmenu_cancel" value='PlayStation®BB Navigator update canceled.'/>
 	<TEXT id="msgutil_sysupdate_topmenu_fail" value='Update failed.'/>
-	<TEXT id="msgutil_sysupdate_start_term" value='License Agreement'/>
+	<TEXT id="msgutil_sysupdate_start_term" value='Release Notes'/>
 	<TEXT id="msgutil_sysupdate_start_term_yes" value='Agree'/>
 	<TEXT id="msgutil_sysupdate_start_term_no" value='Disagree'/>
-	<TEXT id="msgutil_sysupdate_start_term_get" value='Retrieving license terms...'/>
-	<TEXT id="msgutil_sysupdate_start_term_get_fail" value='Failed to retrieve license terms.'/>
-	<TEXT id="msgutil_sysupdate_start_term_get_cancel" value='Retrieval of the licence agreement was canceled.'/>
+	<TEXT id="msgutil_sysupdate_start_term_get" value='Retrieving release notes...'/>
+	<TEXT id="msgutil_sysupdate_start_term_get_fail" value='Failed to retrieve release notes.'/>
+	<TEXT id="msgutil_sysupdate_start_term_get_cancel" value='Release notes retrieval was cancelled.'/>
 
 </RESOURCE>

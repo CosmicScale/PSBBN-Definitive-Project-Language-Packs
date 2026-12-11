@@ -118,11 +118,11 @@
 	<TEXT id="msgutil_sysupdate_topmenu" value='メニューをアップデート中です...\nPlayStation®2の電源、ネットワークの接続を\n切らないでください。'/>
 	<TEXT id="msgutil_sysupdate_topmenu_cancel" value='アップデートが中断されました。'/>
 	<TEXT id="msgutil_sysupdate_topmenu_fail" value='アップデートに失敗しました。'/>
-	<TEXT id="msgutil_sysupdate_start_term" value='使用許諾契約'/>
+	<TEXT id="msgutil_sysupdate_start_term" value='リリースノート'/>
 	<TEXT id="msgutil_sysupdate_start_term_yes" value='同意する'/>
 	<TEXT id="msgutil_sysupdate_start_term_no" value='同意しない'/>
-	<TEXT id="msgutil_sysupdate_start_term_get" value='使用許諾条件を取得中です...'/>
-	<TEXT id="msgutil_sysupdate_start_term_get_fail" value='使用許諾条件の取得に失敗しました。'/>
-	<TEXT id="msgutil_sysupdate_start_term_get_cancel" value='使用許諾条件の取得が中断されました。'/>
+	<TEXT id="msgutil_sysupdate_start_term_get" value='リリースノートを取得しています...'/>
+	<TEXT id="msgutil_sysupdate_start_term_get_fail" value='リリースノートを取得できませんでした。'/>
+	<TEXT id="msgutil_sysupdate_start_term_get_cancel" value='リリースノートの取得がキャンセルされました。'/>
 
 </RESOURCE>

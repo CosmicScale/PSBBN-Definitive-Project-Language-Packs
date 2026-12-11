@@ -118,11 +118,11 @@
 	<TEXT id="msgutil_sysupdate_topmenu" value='Идет обновление меню... \nНе выключайте систему PlayStation®2\nи не вытаскивайте сетевой кабель.'/>
 	<TEXT id="msgutil_sysupdate_topmenu_cancel" value='Обновление прервано.'/>
 	<TEXT id="msgutil_sysupdate_topmenu_fail" value='Ошибка обновления.'/>
-	<TEXT id="msgutil_sysupdate_start_term" value='Лицензионное соглашение'/>
+	<TEXT id="msgutil_sysupdate_start_term" value='Примечания к выпуску'/>
 	<TEXT id="msgutil_sysupdate_start_term_yes" value='Принять'/>
 	<TEXT id="msgutil_sysupdate_start_term_no" value='Отклонить'/>
-	<TEXT id="msgutil_sysupdate_start_term_get" value='Получение лицензионного соглашения...'/>
-	<TEXT id="msgutil_sysupdate_start_term_get_fail" value='Ошибка при получении лицензионного соглашения.'/>
-	<TEXT id="msgutil_sysupdate_start_term_get_cancel" value='Получение лицензионного соглашения было прервано.'/>
+	<TEXT id="msgutil_sysupdate_start_term_get" value='Получение примечаний к выпуску...'/>
+	<TEXT id="msgutil_sysupdate_start_term_get_fail" value='Не удалось получить примечания к выпуску.'/>
+	<TEXT id="msgutil_sysupdate_start_term_get_cancel" value='Получение примечаний к выпуску отменено.'/>
 	<!-- RUS Translation by Pey, 2022-2023, 2026, based on jap scripts -->
 </RESOURCE>

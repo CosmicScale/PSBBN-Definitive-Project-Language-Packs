@@ -118,11 +118,11 @@
 	<TEXT id="msgutil_sysupdate_topmenu" value='Mise à jour du menu. Veuillez ne pas déconnecter le réseau ou éteindre la PlayStation®2.'/>
 	<TEXT id="msgutil_sysupdate_topmenu_cancel" value='La mise à jour a été interrompue.'/>
 	<TEXT id="msgutil_sysupdate_topmenu_fail" value='Échec de la mise à jour.'/>
-	<TEXT id="msgutil_sysupdate_start_term" value='Contrat de licence'/>
+	<TEXT id="msgutil_sysupdate_start_term" value='Notes de version'/>
 	<TEXT id="msgutil_sysupdate_start_term_yes" value='Accepter'/>
 	<TEXT id="msgutil_sysupdate_start_term_no" value='Refuser'/>
-	<TEXT id="msgutil_sysupdate_start_term_get" value='Obtention des termes de la licence...'/>
-	<TEXT id="msgutil_sysupdate_start_term_get_fail" value='Échec de l&apos;obtention des termes de la licence.'/>
-	<TEXT id="msgutil_sysupdate_start_term_get_cancel" value='L&apos;acquisition des termes de la licence a été interrompue.'/>
+	<TEXT id="msgutil_sysupdate_start_term_get" value='Récupération des notes de version...'/>
+	<TEXT id="msgutil_sysupdate_start_term_get_fail" value='Impossible de récupérer les notes de version.'/>
+	<TEXT id="msgutil_sysupdate_start_term_get_cancel" value='La récupération des notes de version a été annulée.'/>
 
 </RESOURCE>
