@@ -241,7 +241,7 @@
 	<!-- page:ルータ設定へ -->
 	<page id="page_22">
 		<item type="window" width="432.0" height="236.0" pad="xo"/>
-		<item x="-162" y="-50" align="left" value="msgutil_netconf_startx_warn"/>
+		<item x="-182" y="-50" align="left" value="msgutil_netconf_startx_warn"/>
 		<item x="0" y="72" type="button" value="msgutil_netconf_btn_start"/>
 	</page>
 
