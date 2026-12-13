@@ -11,19 +11,18 @@
     <SCRIPT id="trim_tex"    src="../common/trim_tex.amx"    type="binary/small" />
    	<SCRIPT	id="dialogbox"	 src="../dialogbox.amx"			 type="binary/small" />
 
-    <TEXTAREA id="textvalue" skipline="1" scrollbar="false" width="346.0" visible="6" x="270" y="200" z="0"  valign="center">
-	<LINE>「Secure Digital Music Initiative」の略。全世界に共通して</LINE>
-	<LINE>使用できる著作権保護技術の統一方式を開発するために、レコード</LINE>
-	<LINE>業界、コンピュータ業界、民生用エレクトロニクス業界など約130社</LINE>
-	<LINE>以上の企業・団体が集まり、構成されたフォーラムです。音楽データ</LINE>
-	<LINE>の違法な使用を阻止し、合法な音楽配信サービスを促進するための枠</LINE>
-	<LINE>組み作りを行っています。</LINE>
+    <TEXTAREA id="textvalue" skipline="1" scrollbar="false" width="346.0" visible="5" x="270" y="200" z="0"  valign="center">
+	<LINE>「Simple Mail Transfer Protocol」の略。</LINE>
+	<LINE>メールソフトウェアがサーバーに対してメールを送信する際に利用</LINE>
+	<LINE>されているプロトコル(通信上の規約)です。</LINE>
+	<LINE>SMTPはメールをやりとりする際、送信元から受信先のメール</LINE>
+	<LINE>サーバーまでの間に使われます。</LINE>
     </TEXTAREA>
 
     <!-- リンク -->
-    <LINK id="ln_back" href="term_B_3.xml" LnkNum="7"/>
+    <LINK id="ln_back" href="term_B_3.xml" LnkNum="8"/>
 
-    <TEXT  id="menu_item_02" group="menu_item"  value="SDMI" />
+    <TEXT  id="menu_item_02" group="menu_item"  value="SMTP" />
     <TEXT  id="menu_item_03" group="menu_item"  value="" />
     <TEXT  id="menu_item_04" group="menu_item"  value="" />
     <TEXT  id="menu_item_05" group="menu_item"  value="" />
