@@ -58,7 +58,7 @@
     <!-- リンク -->
     <LINK id="ln_back" href="kanarazu_B_3.xml" LnkNum="6"/>
 
-    <TEXT  id="menu_item_01" group="menu_item"  value="Restrizioni dovute alla protezione del copyright" />
+    <TEXT  id="menu_item_01" group="menu_item"  value="Restrizioni sul diritto d’autore" />
     <TEXT  id="menu_item_02" group="menu_item"  value="" />
     <TEXT  id="menu_item_03" group="menu_item"  value="" />
     <TEXT  id="menu_item_04" group="menu_item"  value="" />

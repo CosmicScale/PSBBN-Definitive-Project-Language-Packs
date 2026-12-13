@@ -18,6 +18,7 @@
 	<LINE>A "PlayStation 2" hitelesítésről</LINE>
 	<LINE>Díjszabás</LINE>
 	<LINE>Egészségügyi figyelmeztetések</LINE>
+    <LINE>Szerzői jogi korlátozások</LINE>
     </TEXTAREA>
 
     <!-- リンク -->
@@ -27,6 +28,7 @@
     <LINK id="ln_3"   href="kanarazu_C_5.xml" />
     <LINK id="ln_4"   href="kanarazu_C_6.xml" />
     <LINK id="ln_5"   href="kanarazu_C_7.xml" />
+    <LINK id="ln_6"   href="kanarazu_C_8.xml" />
 
     <TEXT  id="menu_item_00" group="menu_item"  value="Először olvass el engem..." />
     <TEXT  id="menu_item_01" group="menu_item"  value="" />

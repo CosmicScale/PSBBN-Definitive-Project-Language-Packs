@@ -18,6 +18,7 @@
 	<LINE>Info sull'autenticazione "PlayStation 2"</LINE>
 	<LINE>Fatturazione</LINE>
 	<LINE>Avvertenze sulla salute</LINE>
+    <LINE>Restrizioni sul diritto d’autore</LINE>
     </TEXTAREA>
 
     <!-- リンク -->
@@ -27,6 +28,7 @@
     <LINK id="ln_3"   href="kanarazu_C_5.xml" />
     <LINK id="ln_4"   href="kanarazu_C_6.xml" />
     <LINK id="ln_5"   href="kanarazu_C_7.xml" />
+    <LINK id="ln_6"   href="kanarazu_C_8.xml" />
 
     <TEXT  id="menu_item_00" group="menu_item"  value="Leggimi prima" />
     <TEXT  id="menu_item_01" group="menu_item"  value="" />

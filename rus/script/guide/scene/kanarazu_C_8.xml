@@ -13,52 +13,56 @@
 
 
     <TEXTAREA id="textvalue" skipline="1" scrollbar="true" width="346.0" visible="13" x="270" y="240" z="0" fontsize="13" margin="5" valign="center">
-	<LINE>Restrictions due to copyright protection in OpenMG X</LINE>
+	<LINE>Ограничения, обусловленные защитой авторских прав в OpenMG X</LINE>
 	<LINE></LINE>
-	<LINE>Music Channel uses the copyright protection technology</LINE>
-	<LINE>"OpenMG X" developed by Sony Corporation as a mechanism</LINE>
-	<LINE>for copyright protection of music content. In order to handle</LINE>
-	<LINE>copyrighted music data on "PlayStation 2", OpenMG X uses</LINE>
-	<LINE>advanced encryption technology according to SDMI</LINE>
-	<LINE>conventions. Therefore, please understand that there are the</LINE>
-	<LINE>following restrictions when using this service.</LINE>
+	<LINE>В музыкальном канале (Music Channel) в качестве механизма</LINE>
+	<LINE>защиты авторских прав на музыкальный контент используется</LINE>
+	<LINE>технология защиты авторских прав «OpenMG X», разработанная</LINE>
+	<LINE>корпорацией Sony. Для работы с музыкальными данными,</LINE>
+	<LINE>защищёнными авторским правом, на PlayStation 2 в OpenMG X</LINE>
+	<LINE>применяется передовая технология шифрования в соответствии</LINE>
+	<LINE>со стандартами SDMI. Поэтому просим принять во внимание</LINE>
+	<LINE>следующие ограничения при использовании данного сервиса.</LINE>
 	<LINE></LINE>
-	<LINE>・Music data saved to the "PlayStation BB Unit" using Music</LINE>
-	<LINE>　Channel cannot be played back even if copied to another</LINE>
-	<LINE>　"PlayStation 2".</LINE>
+	<LINE>・Музыкальные данные, сохранённые на устройстве PlayStation</LINE>
+	<LINE>BB Unit с помощью Music Channel, невозможно воспроизвести,</LINE>
+	<LINE>даже если скопировать их на другую PlayStation 2.</LINE>
 	<LINE></LINE>
-	<LINE>・Music data transferred (checked out) from a "PlayStation</LINE>
-	<LINE>  2" to an external device/media cannot be played back even if</LINE>
-	<LINE>  copied to another "PlayStation 2".</LINE>
+	<LINE>・Музыкальные данные, переданные (с помощью операции Check-out)</LINE>
+	<LINE>с PlayStation 2 на внешнее устройство или носитель, невозможно</LINE>
+	<LINE>воспроизвести, даже если скопировать их на другую PlayStation 2.</LINE>
 	<LINE></LINE>
-	<LINE>・Music data that has been transferred (checked out) to an</LINE>
-	<LINE>  external device/media can only be transferred (checked in)</LINE>
-	<LINE>  to the original PlayStation 2.</LINE>
+	<LINE>・Музыкальные данные, переданные (с помощью операции Check-out)</LINE>
+	<LINE>на внешнее устройство или носитель, можно вернуть (с помощью</LINE>
+	<LINE>операции Check-in) только на исходную PlayStation 2.</LINE>
 	<LINE></LINE>
-	<LINE>・Regarding usage rules for music data If usage rules are</LINE>
-	<LINE>　added to music data at the will of the copyright holder or</LINE>
-	<LINE>　service provider, only operations that comply with these</LINE>
-	<LINE>  rules will be possible. In the case of music data such as</LINE>
-	<LINE>  music CDs that do not have usage conditions attached, only</LINE>
-	<LINE>  operations according to the SDMI Basic Rules (Default</LINE>
-	<LINE>  Usage Rules) are possible.</LINE>
-	<LINE>  According to this basic rule, "the number of check-outs per</LINE>
-	<LINE>  piece of music data is limited to 3".</LINE>
+	<LINE>・Что касается правил использования музыкальных данных, если</LINE>
+	<LINE>правообладатель или поставщик услуг по своему усмотрению</LINE>
+	<LINE>устанавливает для музыкальных данных дополнительные правила</LINE>
+	<LINE>использования, будут доступны только операции, соответствующие</LINE>
+	<LINE>этим правилам. В случае музыкальных данных, таких как аудио-CD,</LINE>
+	<LINE>для которых не установлены условия использования, допускаются</LINE>
+	<LINE>только операции, предусмотренные Основными правилами SDMI</LINE>
+	<LINE>(правилами использования по умолчанию). Согласно этим основным</LINE>
+	<LINE>правилам, «количество операций Check-out для каждой композиции</LINE>
+	<LINE>ограничено тремя».</LINE>
 	<LINE></LINE>
-	<LINE>・Music data that cannot be handled by MUSIC CHANNEL</LINE>
-	<LINE>  due to SDMI regulations, MUSIC CHANNEL cannot handle</LINE>
-	<LINE>  music data embedded with copy prohibition signals.</LINE>
+	<LINE>・Некоторые музыкальные данные не могут обрабатываться Music</LINE>
+	<LINE>Channel в соответствии с требованиями SDMI. Music Channel не</LINE>
+	<LINE>поддерживает музыкальные данные, содержащие встроенную защиту</LINE>
+	<LINE>от копирования.</LINE>
 	<LINE></LINE>
-	<LINE>・Music Channel Upgrade Music Channel is based on the</LINE>
-	<LINE>  current SDMI conventions. If this rule changes to a new one</LINE>
-	<LINE>  in the future, some features of Music Channel may not be</LINE>
-	<LINE>  available. In this case, we plan to provide an upgrade.</LINE>
+	<LINE>・Music Channel разработан в соответствии с действующими</LINE>
+	<LINE>спецификациями SDMI. Если в будущем эти спецификации будут</LINE>
+	<LINE>пересмотрены и заменены новыми стандартами, некоторые функции</LINE>
+	<LINE>Music Channel могут стать недоступными. В таких случаях</LINE>
+	<LINE>планируется решить эту проблему путём выпуска обновления.</LINE>
     </TEXTAREA>
 
     <!-- リンク -->
     <LINK id="ln_back" href="kanarazu_B_3.xml" LnkNum="6"/>
 
-    <TEXT  id="menu_item_01" group="menu_item"  value="Restrictions Due to Copyright Protection" />
+    <TEXT  id="menu_item_01" group="menu_item"  value="Ограничения авторского права" />
     <TEXT  id="menu_item_02" group="menu_item"  value="" />
     <TEXT  id="menu_item_03" group="menu_item"  value="" />
     <TEXT  id="menu_item_04" group="menu_item"  value="" />
