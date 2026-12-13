@@ -2,7 +2,7 @@
 Language packs for the PSBBN Definitive Project: https://github.com/CosmicScale/PSBBN-Definitive-Project
 
 ## PSBBN Localization Team
-- English: [CosmicScale](https://github.com/CosmicScale) &  [Vincent O.](https://github.com/DWGW001)
+- English: [CosmicScale](https://github.com/CosmicScale) & [Vincent O.](https://github.com/DWGW001)
 - French: [Bistroww](https://github.com/Bistroww) & [iSlickick](https://github.com/iSlickick)
 - German: [Argo707](https://github.com/Argo707)
 - Hungarian: [BeLANzO666](https://github.com/BeLANzO666)
