@@ -23,7 +23,7 @@
   <MENUGROUP id="GROUP-TOPMENU" menutype="label" order="left" bgm="enable" mediadetect="all" retgroup="GROUP-TOPLOGO" retitem="BNCH-PSBB" >
       <TITLE id="TITLE-TOPMENU" label = "Главный экран" />
       <ITEM id="BNCH-GAME-COLLECTION" label="Коллекция игр" link="href" linkargs="mode=correction" href="file:/opt0/bn/script/game/game.xml" />
-      <ITEM id="ITEM-CHANNEL" label="Каналы PlayStation®BB" link="subgroup" subgroup="GROUP-CHANNEL" />
+      <ITEM id="ITEM-CHANNEL" label="Каналы" link="subgroup" subgroup="GROUP-CHANNEL" />
       <ITEM id="BNCH-UTILITY" label="Конфигурация" link="subgroup" subgroup="GROUP-UTILITY" />
       <ITEM id="PSBB-GUIDE" label="Руководство по PlayStation®BB" link="href" href="file:/opt0/bn/script/guide/main.xml" />
   </MENUGROUP>
@@ -38,18 +38,18 @@
   </MENUGROUP>
   <MENUGROUP id="CHANNEL-GAME" menutype="label" order="left" bgm="disable" mediadetect="game" retgroup="GROUP-CHANNEL" retitem="BNCH-GAME" >
       <TITLE id="TITLE-GAME" label = "Интернет-канал" /> <!--Ага, game channel стал internet channel-->
-      <ITEM id="PSBBCH-PSNOW" label="PlayStation® Now! (Англ.)" link="href" href="http://psbbn.ru/bb-scej.scei.co.jp/psnow/main.xml"/>
-      <ITEM id="PSBBCH-SCEJ" label="SCEJ Ch. (Англ.)" link="href" href="http://psbbn.ru/scejch.scej-online.jp/JCH/main.xml"/>
-      <ITEM id="PSBBCH-CAPCOM" label="CAPCOM CHANNEL (Англ.)" link="href" href="http://psbbn.ru/www.capcombb.download.2iij.net/top.xml"/>
-      <ITEM id="PSBBCH-KOEI" label="KOEI / GAMECITY (Англ.)" link="href" href="http://psbbn.ru/psbb.gamecity.ne.jp/index.xml"/>
-      <ITEM id="PSBBCH-KONAMI" label="KONAMI CHANNEL (Англ.)" link="href" href="http://psbbn.ru/konami-psbb.net/konami.xml"/>
-      <ITEM id="PSBBCH-NAMCO" label="NAMCO CHANNEL (Англ.)" link="href" href="http://psbbn.ru/namco-ch/namco.xml"/>
-      <ITEM id="PSBBCH-BANDAI" label="BANDAI Entertainment World (Англ.)" link="href" href="http://psbbn.ru/psbb.channel.or.jp/main.xml"/>
-      <ITEM id="PSBBCH-BANDAI2" label="BANDAI CHANNEL (Англ.)" link="href" href="http://psbbn.ru/psbb.channel.or.jp/main2.xml"/>
-      <ITEM id="PSBBCH-HUDSON" label="HUDSON CHANNEL (Англ.)" link="href" href="http://psbbn.ru/psbb.hudson.co.jp/hudson.xml"/>
-      <ITEM id="PSBBCH-EA" label="EA CHANNEL (Англ.)" link="href" href="http://psbbn.ru/psbb.japan.ea.com/PSBB/main/menu1.xml"/>
-      <ITEM id="BNCH-SONET" label="So-Net (Англ.)" link="href" href="http://psbbn.ru/psbb.so-net.ne.jp/index.xml"/>
-	  <ITEM id="BNCH-BIGLOBE" label="BIGLOBE (Англ.)" link="href" href="http://psbbn.ru/ps-bb.biglobe.ne.jp/index.xml"/>
+      <ITEM id="PSBBCH-PSNOW" label="PlayStation® Now!" link="href" href="http://psbbn.ru/bb-scej.scei.co.jp/psnow/main.xml"/>
+      <ITEM id="PSBBCH-SCEJ" label="SCEJ Ch." link="href" href="http://psbbn.ru/scejch.scej-online.jp/JCH/main.xml"/>
+      <ITEM id="PSBBCH-CAPCOM" label="CAPCOM CHANNEL" link="href" href="http://psbbn.ru/www.capcombb.download.2iij.net/top.xml"/>
+      <ITEM id="PSBBCH-KOEI" label="KOEI / GAMECITY" link="href" href="http://psbbn.ru/psbb.gamecity.ne.jp/index.xml"/>
+      <ITEM id="PSBBCH-KONAMI" label="KONAMI CHANNEL" link="href" href="http://psbbn.ru/konami-psbb.net/konami.xml"/>
+      <ITEM id="PSBBCH-NAMCO" label="NAMCO CHANNEL" link="href" href="http://psbbn.ru/namco-ch/namco.xml"/>
+      <ITEM id="PSBBCH-BANDAI" label="BANDAI Entertainment World" link="href" href="http://psbbn.ru/psbb.channel.or.jp/main.xml"/>
+      <ITEM id="PSBBCH-BANDAI2" label="BANDAI CHANNEL" link="href" href="http://psbbn.ru/psbb.channel.or.jp/main2.xml"/>
+      <ITEM id="PSBBCH-HUDSON" label="HUDSON CHANNEL" link="href" href="http://psbbn.ru/psbb.hudson.co.jp/hudson.xml"/>
+      <ITEM id="PSBBCH-EA" label="EA CHANNEL" link="href" href="http://psbbn.ru/psbb.japan.ea.com/PSBB/main/menu1.xml"/>
+      <ITEM id="BNCH-SONET" label="So-Net" link="href" href="http://psbbn.ru/psbb.so-net.ne.jp/index.xml"/>
+	  <ITEM id="BNCH-BIGLOBE" label="BIGLOBE" link="href" href="http://psbbn.ru/ps-bb.biglobe.ne.jp/index.xml"/>
   </MENUGROUP>
   <MENUGROUP id="CHANNEL-MUSIC" menutype="label" order="left" bgm="disable" mediadetect="music" retgroup="GROUP-CHANNEL" retitem="BNCH-MUSIC" >
       <TITLE id="TITLE-MUSIC" label = "Музыкальный канал" />

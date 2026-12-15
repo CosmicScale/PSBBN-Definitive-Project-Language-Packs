@@ -13,8 +13,8 @@
 	<SCRIPT id="confirm_yesno2" src="../game/confirm_yesno2.amx" type="binary/small"/>
 	<SCRIPT id="notice" src="../game/notice.amx" type="binary/small"/>
 
-	<TEXT id="text_inst_check_samever" value="Данные уже существуют в системе,\nповторная установка не требуется." />
-	<TEXT id="text_inst_check_lowver" value="Более новые данные уже существуют\nв системе, установка не требуется." />
+	<TEXT id="text_inst_check_samever" value="Данные уже существуют в системе, овторная установка не требуется." />
+	<TEXT id="text_inst_check_lowver" value="Более новые данные уже существуют в системе, установка не требуется." />
 	<TEXT id="text_inst_check_nospc_dl" value="Недостаточно места для скачивания." />
 	<TEXT id="text_inst_check_nospc_pat" value="Недостаточно места для установки,
 	удалите ненужные данные." />
