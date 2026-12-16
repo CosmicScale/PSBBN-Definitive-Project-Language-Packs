@@ -13,10 +13,10 @@
 	<SCRIPT id="confirm_yesno2" src="../game/confirm_yesno2.amx" type="binary/small"/>
 	<SCRIPT id="notice" src="../game/notice.amx" type="binary/small"/>
 
-	<TEXT id="text_inst_check_samever" value="This data already exists.\nThere is no need to install." />
-	<TEXT id="text_inst_check_lowver" value="A newer version of this data already exists.\nThere is no need to install." />
+	<TEXT id="text_inst_check_samever" value="This content is already installed." />
+	<TEXT id="text_inst_check_lowver" value="A newer version of this content is already installed." />
 	<TEXT id="text_inst_check_nospc_dl" value="Cannot download due to insufficient free space." />
-	<TEXT id="text_inst_check_nospc_pat" value="Cannot install due to insufficient free space.\nPlease delete some games." />
+	<TEXT id="text_inst_check_nospc_pat" value="Cannot install due to insufficient free space. Please delete some games." />
 	<TEXT id="text_inst_check_nospc_inst" value="Cannot install due to insufficient free space." />
 
 	<TEXT id="text_inst_check_unknown" value="An error occurred while preparing the download." />
@@ -51,9 +51,9 @@
 	<TEXT id="text_install_caution0" value="" />
 	<TEXT id="text_install_caution1" value="Do not turn off the PlayStation®2." />
 
-	<TEXT id="text_install_finished_game_playnow" value="Installation completed.\nYou can start it from the Game Collection.\n\nWould you like to start it now?" />
-	<TEXT id="text_install_finished_movie_playnow" value="Installation completed.\nYou can play it from the Movie Channel.\n\nWould you like to play it now?" />
-	<TEXT id="text_install_finished" value="Installation completed." />
+	<TEXT id="text_install_finished_game_playnow" value="Installation complete.\nYou can launch it from the Game Collection.\n\nWould you like to launch it now?" />
+	<TEXT id="text_install_finished_movie_playnow" value="Installation complete.\nYou can play it from the Movie Channel.\n\nWould you like to play it now?" />
+	<TEXT id="text_install_finished" value="Installation complete." />
 	<TEXT id="text_confirm_quit" value="Cancel the download for\n%TITLE.\n\nAre you sure?" />
 
 	<TEXT id="text_yes" value="Yes" />

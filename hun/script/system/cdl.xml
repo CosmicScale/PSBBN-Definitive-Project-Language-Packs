@@ -14,7 +14,7 @@
 	<SCRIPT id="notice" src="../game/notice.amx" type="binary/small"/>
 
 	<TEXT id="text_inst_check_samever" value="Ugyanezek az adatok már léteznek. Nem kell telepítened." />
-	<TEXT id="text_inst_check_lowver" value="Ugyanezen adatok újabb verziója már létezik.\n Nem kell telepítened." />
+	<TEXT id="text_inst_check_lowver" value="Ugyanezen adatok újabb verziója már létezik. Nem kell telepítened." />
 	<TEXT id="text_inst_check_nospc_dl" value="Nincs elég szabad hely a letöltéshez." />
 	<TEXT id="text_inst_check_nospc_pat" value="Nincs elég szabad hely a telepítéshez. \nKérlek, töröld a felesleges játékokat." />
 	<TEXT id="text_inst_check_nospc_inst" value="Nincs elég szabad hely a telepítéshez." />

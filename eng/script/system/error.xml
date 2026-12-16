@@ -10,11 +10,11 @@
 	<TEXT id="msgcom_error_description" value="There is an error in the page description.\n(%ERRORNO)" />
 	<TEXT id="msgcom_error_runtime" value="An error occurred while loading the page." />
 	<TEXT id="msgcom_error_old_version" value="PlayStation®BB Navigator is not up to date.\nPlease update it to view the page.\n(%ERRORNO)" />
-	<TEXT id="msgcom_error_network_connect_verify" value="Failed to load the page.\nPlease make sure that the Ethernet cable is properly connected\nand chevk your Network Settings."/>
+	<TEXT id="msgcom_error_network_connect_verify" value="Failed to load the page.\nPlease make sure that the Ethernet cable is properly connected\nand check your Network Settings."/>
 	<TEXT id="msgcom_error_network_update" value="Failed to load the page.\nPlease update PlayStation®BB Navigator."/>
 
-	<TEXT id="msgcom_error_read_cancel" value="Page loading has been canceled." />
-	<TEXT id="msgcom_error_network_timeout" value="Network connection has timed out." />
+	<TEXT id="msgcom_error_read_cancel" value="Page loading canceled." />
+	<TEXT id="msgcom_error_network_timeout" value="Network connection timed out." />
 
 	<TEXT id="msgcom_error_http" value="HTTP Error" />
 	<TEXT id="msgcom_error_system" value="System Error" />

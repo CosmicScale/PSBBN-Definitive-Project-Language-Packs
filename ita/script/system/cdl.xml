@@ -14,7 +14,7 @@
 	<SCRIPT id="notice" src="../game/notice.amx" type="binary/small"/>
 
 	<TEXT id="text_inst_check_samever" value="Gli stessi dati esistono già. Non è necessario installarli." />
-	<TEXT id="text_inst_check_lowver" value="Esiste già una versione più recente degli stessi dati.\n Non è necessario installarla." />
+	<TEXT id="text_inst_check_lowver" value="Esiste già una versione più recente degli stessi dati. Non è necessario installarla." />
 	<TEXT id="text_inst_check_nospc_dl" value="Spazio libero insufficiente per il download." />
 	<TEXT id="text_inst_check_nospc_pat" value="Spazio libero insufficiente per l'installazione. Elimina i giochi non necessari." />
 	<TEXT id="text_inst_check_nospc_inst" value="Spazio libero insufficiente per l'installazione." />
